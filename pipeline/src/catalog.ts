@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {
   buildSlug,
+  canonicalCircularKey,
   formatCircularLabel,
   formatIssuerSlug,
   isValidDateParts,
@@ -31,7 +32,12 @@ import {
   type TopicCategoryDef,
 } from './schema.js';
 
-export const BB_PORTAL_URL = 'https://www.bb.org.bd/en/index.php/mediaroom/circulars';
+export const BB_BASE_URL = 'https://www.bb.org.bd';
+export const BB_PORTAL_URL = 'https://www.bb.org.bd/en/index.php/mediaroom/circular';
+export const BB_FLAGSHIP_PDF_URLS = [
+  'https://www.bb.org.bd/mediaroom/circulars/fepd/dec012026fepd-144.pdf',
+  'https://www.bb.org.bd/mediaroom/circulars/fepd/feb082018fepd03.pdf',
+];
 export const BFIU_BASE_URL = 'https://www.bfiu.org.bd';
 export const BFIU_CIRCULARS_URL = `${BFIU_BASE_URL}/index.php/legislation/circular`;
 export const BFIU_LETTERS_URL = `${BFIU_BASE_URL}/index.php/legislation/circularLetter`;
@@ -40,9 +46,11 @@ export const BFIU_ROBOTS_URL = `${BFIU_BASE_URL}/robots.txt`;
 export const CATALOG_USER_AGENT =
   'BangladeshBankCircularArchive/1.0 (+https://santohasibbup-lab.github.io)';
 
-const WAF_PATTERN = /Request Rejected|Access Denied|verify you are human|captcha|cloudflare|turnstile/i;
+const WAF_PATTERN = /Request Rejected|Access Denied|verify you are human|captcha|cloudflare|turnstile|\/TSPD\/|bobcmn/i;
 const MAX_BFIU_PDF_BYTES = 1_500_000; // 1.5 MB per PDF
 const MAX_TOTAL_BFIU_PDF_BYTES = 20_000_000; // 20 MB total vaulted BFIU budget
+const MAX_BB_FLAGSHIP_PDF_BYTES = 5_000_000; // 5 MB safety cap for flagship BB PDFs
+const DEFAULT_POLITE_DELAY_MS = 3_000;
 
 const MONTH_ABBR: Record<string, number> = {
   jan: 1,
@@ -88,6 +96,23 @@ export interface BfiuSyncResult {
   catalogPath: string;
 }
 
+export interface BbSyncResult {
+  status: 'ok' | 'blocked' | 'error';
+  reason: string | null;
+  totalListed: number;
+  addedCount: number;
+  updatedCount: number;
+  enrichedExisting: number;
+  skippedDuplicateUrls: number;
+  dedupedFromBfiu: number;
+  skippedInvalid: number;
+  pdfsVaulted: number;
+  vaultedBytes: number;
+  latestDateIssued: string | null;
+  catalogPath: string;
+  noticePath: string;
+}
+
 export function getCatalogDir(paths: PipelinePaths): string {
   return path.join(paths.dataDir, 'catalog');
 }
@@ -104,21 +129,65 @@ function pad2(n: number): string {
   return n < 10 ? `0${n}` : `${n}`;
 }
 
-function safeUrl(raw: string | null | undefined): string | null {
+function decodeHtmlEntities(raw: string): string {
+  return raw
+    .replace(/&#8203;|&#x200b;|\u200b|\ufeff/gi, '')
+    .replace(/&#8208;|&#x2010;/gi, '-')
+    .replace(/&#x([0-9a-f]+);/gi, (_, hex) => {
+      const cp = parseInt(hex, 16);
+      return Number.isFinite(cp) ? String.fromCodePoint(cp) : '';
+    })
+    .replace(/&#(\d+);/g, (_, dec) => {
+      const cp = parseInt(dec, 10);
+      return Number.isFinite(cp) ? String.fromCodePoint(cp) : '';
+    })
+    .replace(/&amp;/gi, '&')
+    .replace(/&lt;/gi, '<')
+    .replace(/&gt;/gi, '>')
+    .replace(/&quot;/gi, '"')
+    .replace(/&apos;/gi, "'")
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&ndash;/gi, '-')
+    .replace(/&mdash;/gi, '-')
+    .replace(/&rsquo;|&lsquo;/gi, "'")
+    .replace(/&rdquo;|&ldquo;/gi, '"');
+}
+
+export function normalizeBbUrl(raw: string | null | undefined, base = `${BB_BASE_URL}/`): string | null {
   if (!raw) return null;
-  const trimmed = raw.trim();
+  const trimmed = decodeHtmlEntities(raw).trim();
   if (!trimmed) return null;
-  if (/^https?:\/\//i.test(trimmed)) return trimmed.replace(/^http:\/\//i, 'https://');
-  return null;
+  try {
+    const resolved = new URL(trimmed, base).toString().replace(/^http:\/\//i, 'https://');
+    if (!/^https:\/\//i.test(resolved)) return null;
+    return resolved;
+  } catch {
+    return null;
+  }
+}
+
+function safeUrl(raw: string | null | undefined): string | null {
+  return normalizeBbUrl(raw);
 }
 
 function basenameFromUrl(url: string | null | undefined, fallback: string): string {
   if (!url) return fallback;
   try {
-    const base = path.posix.basename(new URL(url).pathname);
+    const decodedPath = decodeURIComponent(new URL(url).pathname);
+    const base = path.posix.basename(decodedPath);
     return base && base.includes('.') ? base : fallback;
   } catch {
     return fallback;
+  }
+}
+
+function normalizedBasename(url: string | null | undefined): string | null {
+  if (!url) return null;
+  try {
+    const decoded = decodeURIComponent(path.posix.basename(new URL(url).pathname));
+    return decoded ? decoded.toLowerCase().trim() : null;
+  } catch {
+    return null;
   }
 }
 
@@ -172,27 +241,44 @@ function extractFolderFromUrl(url: string | null | undefined): string | null {
 
 const FOLDER_TO_FAMILY: Record<string, { family: string; issuer: string }> = {
   fepd: { family: 'FEPD', issuer: 'FEPD' },
-  feid: { family: 'FEPD', issuer: 'FEID' },
+  'fepd-2': { family: 'FEPD', issuer: 'FEPD-2' },
+  feid: { family: 'FEID', issuer: 'FEID' },
   feod: { family: 'FEOD', issuer: 'FEOD' },
+  'feod-1': { family: 'FEOD', issuer: 'FEOD-1' },
   brpd: { family: 'BRPD', issuer: 'BRPD' },
+  'brpd-2': { family: 'BRPD', issuer: 'BRPD-2' },
+  'brpd-3': { family: 'BRPD', issuer: 'BRPD-3' },
   dos: { family: 'DOS', issuer: 'DOS' },
-  fid: { family: 'DFIM', issuer: 'DFIM' }, // BB's server stores DFIM circulars under /circulars/fid/
+  fid: { family: 'DFIM', issuer: 'DFIM' }, // BB's server stores historical DFIM/FID circulars under /circulars/fid/
   dfim: { family: 'DFIM', issuer: 'DFIM' },
+  fcrpd: { family: 'DFIM', issuer: 'FCRPD' },
   finincld: { family: 'FID', issuer: 'FID' }, // Financial Inclusion Dept folder on BB server
   psd: { family: 'PSD', issuer: 'PSD' },
+  'psd-2': { family: 'PSD', issuer: 'PSD-2' },
+  pssd: { family: 'PSD', issuer: 'PSSD' },
   dmd: { family: 'DMD', issuer: 'DMD' },
   smespd: { family: 'SMESPD', issuer: 'SMESPD' },
   'smedp-2': { family: 'SPCD', issuer: 'SMEDP-2' },
   gbcrd: { family: 'SFD', issuer: 'SFD' },
+  gbsrd: { family: 'SFD', issuer: 'SFD' },
   sfd: { family: 'SFD', issuer: 'SFD' },
   acd: { family: 'ACD', issuer: 'ACD' },
+  'acd-1': { family: 'ACD', issuer: 'ACD-1' },
+  'acd-2': { family: 'ACD', issuer: 'ACD-2' },
   acspd: { family: 'ACD', issuer: 'ACSPD' },
+  acpd: { family: 'ACD', issuer: 'ACPD' },
+  icd: { family: 'ACD', issuer: 'ICD' },
   aml: { family: 'BFIU', issuer: 'BFIU' },
+  amld: { family: 'BFIU', issuer: 'AMLD' },
   bfiu: { family: 'BFIU', issuer: 'BFIU' },
   dcmps: { family: 'DCM', issuer: 'DCMPS' },
   dcm: { family: 'DCM', issuer: 'DCM' },
   frtmd: { family: 'FRTMD', issuer: 'FRTMD' },
   sd: { family: 'SD', issuer: 'SD' },
+  std: { family: 'SD', issuer: 'STD' },
+  sdad: { family: 'SDAD', issuer: 'SDAD' },
+  ibrpd: { family: 'IBRPD', issuer: 'IBRPD' },
+  scd: { family: 'SCD', issuer: 'SCD' },
   mpd: { family: 'MPD', issuer: 'MPD' },
   eef: { family: 'EEF', issuer: 'EEF' },
   cib: { family: 'CIB', issuer: 'CIB' },
@@ -202,6 +288,7 @@ const FOLDER_TO_FAMILY: Record<string, { family: string; issuer: string }> = {
   ismd: { family: 'ISMD', issuer: 'ISMD' },
   ismc: { family: 'ISMD', issuer: 'ISMC' },
   ficsd: { family: 'FICSD', issuer: 'FICSD' },
+  trds: { family: 'ICTD', issuer: 'TRDS' },
   dbi2: { family: 'DBI', issuer: 'DBI-2' },
   'dbi-3': { family: 'DBI', issuer: 'DBI-3' },
   dbi: { family: 'DBI', issuer: 'DBI' },
@@ -209,11 +296,12 @@ const FOLDER_TO_FAMILY: Record<string, { family: string; issuer: string }> = {
   brru: { family: 'BRD', issuer: 'BRRU' },
   dfei: { family: 'SPCD', issuer: 'DFEI' },
   spcd: { family: 'SPCD', issuer: 'SPCD' },
-  ibrpd: { family: 'SPCD', issuer: 'IBRPD' },
+  fdipp: { family: 'SPCD', issuer: 'FDIPP' },
+  spa: { family: 'SPCD', issuer: 'SPA' },
+  feivd: { family: 'SPCD', issuer: 'FEIVD' },
   ipff: { family: 'SPCD', issuer: 'IPFF' },
   ipffii: { family: 'SPCD', issuer: 'IPFFII' },
   abd: { family: 'SPCD', issuer: 'ABD' },
-  scd: { family: 'SPCD', issuer: 'SCD' },
   fssspd: { family: 'SPCD', issuer: 'FSSSPD' },
   go: { family: 'SPCD', issuer: 'GO' },
   dcp: { family: 'SPCD', issuer: 'DCP' },
@@ -223,6 +311,7 @@ const FOLDER_TO_FAMILY: Record<string, { family: string; issuer: string }> = {
 
 const FAMILY_DEFAULT_TOPIC: Record<string, string> = {
   FEPD: 'foreign-exchange/trade-transactions',
+  FEID: 'foreign-exchange/fdi-external-borrowing',
   FEOD: 'foreign-exchange/trade-transactions',
   BRPD: 'prudential-regulation/corporate-governance',
   DOS: 'prudential-regulation/liquidity-crr-slr',
@@ -242,13 +331,16 @@ const FAMILY_DEFAULT_TOPIC: Record<string, string> = {
   DBI: 'general-admin/regulatory-returns',
   FRTMD: 'foreign-exchange/fc-accounts',
   SD: 'general-admin/regulatory-returns',
+  SDAD: 'general-admin/regulatory-returns',
+  IBRPD: 'prudential-regulation/corporate-governance',
+  SCD: 'general-admin/operations-holidays',
   EEF: 'credit-refinance/cmsme',
   DID: 'prudential-regulation/corporate-governance',
   CGD: 'credit-refinance/cmsme',
   FICSD: 'general-admin/operations-holidays',
   ISMD: 'general-admin/regulatory-returns',
   BRD: 'prudential-regulation/corporate-governance',
-  SPCD: 'credit-refinance/cmsme',
+  SPCD: 'prudential-regulation/corporate-governance',
 };
 
 const TOPIC_RULES: Array<{ re: RegExp; topic: string }> = [
@@ -330,18 +422,26 @@ function detectRelationFromTitle(title: string): RelationType {
   return 'refers_to';
 }
 
+const COLONLESS_REF_RE =
+  /^(?:cancel(?:l?ation|ed)?|amend(?:ment|ed|ing)?|continuation|in\s+continuation|clarif(?:y|ication)|modif(?:y|ication)|revis(?:e|ion)|repeal(?:ed)?|withdraw(?:n|al)?|supersed(?:e|ed|ing))\b/i;
+
 export function extractTitleReferences(
   title: string,
   selfKey: { family: string; issuer: string; type: CircularType; number: number; year: number },
   departments: DepartmentDef[]
 ): Reference[] {
-  // Only scan the subject part after the first colon (or full title if referencing another circular)
+  // Scan subject after first colon; also scan full title for colon-less cancellation/amendment headers
   const colonIdx = title.indexOf(':');
-  const subjectPart = colonIdx !== -1 ? title.slice(colonIdx + 1).trim() : '';
+  const subjectPart =
+    colonIdx !== -1
+      ? title.slice(colonIdx + 1).trim()
+      : COLONLESS_REF_RE.test(title.trim())
+        ? title.trim()
+        : '';
   if (!subjectPart) return [];
 
   const mentionRe =
-    /\b(?:FEPD(?:-?[12])?|FEID|FE|F\.E\.|BRPD(?:-?[12])?|BCD|DOS|DBOD|DFIM|SMESPD|ACD|ACSPD|MPD|PSD|BFIU|AML|DMD|SFD|GBCSRD|GBCRD|FEOD|FID|DCM|DCMPS|FSD|CIB|ICTD|DBI(?:-?[1-4])?|FRTMD|SD|EEF|DID|CGD|FICSD|ISMD)\s+(?:Master\s+)?Circular(?:\s+Letter)?\s*(?:No\.?|Number)?\s*[:\-]?\s*(\d{1,4})(?:\s*\/\s*((?:19|20)\d{2}))?(?:\s*(?:dated|dt\.?)\s*[^;,.)]+)?/gi;
+    /\b(?:FEPD(?:-?[12])?|FEID|FE|F\.E\.|BRPD(?:-?[123])?|BCD|DOS|DBOD|DFIM|FCRPD|SMESPD|ACD(?:-?[12])?|ACFID|ACSPD|ACPD|ICD|MPD|PSD(?:-?[12])?|PSSD|BFIU|AMLD|AML|DMD|SFD|GBCSRD|GBCRD|GBSRD|FEOD(?:-?1)?|FID|DCMPS|DCM|FSD|CIB|ICTD|TRDS|DBI(?:-?[1-4])?|FRTMD|SDAD|STD|SD|IBRPD|FDIPP|SPCD|BRD|SCD|EEF|DID|CGD|FICSD|ISMD)\s+(?:Master\s+)?Circular(?:\s+Letter)?\s*(?:No\.?|Number)?\s*[:\-]?\s*(\d{1,4})(?:\s*\/\s*((?:19|20)\d{2}))?(?:\s*(?:dated|dt\.?)\s*[^;,.)]+)?/gi;
 
   const matches = [...subjectPart.matchAll(mentionRe)];
   if (matches.length === 0) return [];
@@ -361,7 +461,7 @@ export function extractTitleReferences(
       (parsed.year === null || parsed.year === selfKey.year);
     if (isSelf) continue;
 
-    const dedupeKey = `${parsed.family}:${parsed.type}:${parsed.number}:${parsed.year ?? 'any'}`;
+    const dedupeKey = `${parsed.family}:${parsed.issuer}:${parsed.type}:${parsed.number}:${parsed.year ?? 'any'}`;
     if (seen.has(dedupeKey)) continue;
     seen.add(dedupeKey);
 
@@ -385,37 +485,125 @@ export function extractTitleReferences(
   return refs;
 }
 
+function splitTitleHeadAndSubject(title: string): { head: string; subject: string } {
+  const colonIdx = title.indexOf(':');
+  if (colonIdx !== -1) {
+    return { head: title.slice(0, colonIdx).trim(), subject: title.slice(colonIdx + 1).trim() };
+  }
+  const dashMatch = title.match(/\s+[-–—]\s+/);
+  if (dashMatch && dashMatch.index !== undefined) {
+    return {
+      head: title.slice(0, dashMatch.index).trim(),
+      subject: title.slice(dashMatch.index + dashMatch[0].length).trim(),
+    };
+  }
+  const wideDash = title.match(/[–—]/);
+  if (wideDash && wideDash.index !== undefined) {
+    return {
+      head: title.slice(0, wideDash.index).trim(),
+      subject: title.slice(wideDash.index + 1).trim(),
+    };
+  }
+  return { head: title.trim(), subject: '' };
+}
+
+function extractIssuerTypeNumberFromFilename(url: string | null | undefined): {
+  issuer: string | null;
+  type: CircularType | null;
+  number: number | null;
+} {
+  if (!url) return { issuer: null, type: null, number: null };
+  const base = basenameFromUrl(url, '').replace(/\.(?:pdf|html?)$/i, '').toLowerCase();
+  // Strip leading date prefix like feb262026, oct2305, etc.
+  const rest = base.replace(/^(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\d{2}(?:(?:19|20)\d{2}|\d{2})/i, '');
+  const m = rest.match(/^([a-z]+(?:-[1-4])?)(\d{1,3})[a-z_]*$/i);
+  if (m) {
+    let rawIssuer = m[1].toUpperCase();
+    let isLetter = false;
+    // Detect circular-letter 'l' suffix (e.g., bfiul04, fepd-1l43, dosl20) without stripping 'AML'
+    if (rawIssuer.endsWith('L') && rawIssuer !== 'AML' && rawIssuer.length > 2) {
+      rawIssuer = rawIssuer.slice(0, -1);
+      isLetter = true;
+    }
+    const n = Number(m[2]);
+    return {
+      issuer: rawIssuer,
+      type: isLetter ? 'circular-letter' : 'circular',
+      number: Number.isInteger(n) && n > 0 ? n : null,
+    };
+  }
+  const numOnly = base.match(/(\d{1,3})[a-z_]*$/i);
+  const num = numOnly ? Number(numOnly[1]) : null;
+  return {
+    issuer: null,
+    type: null,
+    number: num && Number.isInteger(num) && num > 0 ? num : null,
+  };
+}
+
 function parseIssuerAndTypeFromTitle(
   title: string,
   fallbackFolder: string | null,
-  departments: DepartmentDef[]
+  departments: DepartmentDef[],
+  primaryUrl?: string | null
 ): { family: string; issuer: string; type: CircularType; number: number | null; yearInTitle: number | null } {
-  const head = title.split(/[:\-–—]/)[0].trim();
-  const type = normalizeType(title);
+  const { head, subject } = splitTitleHeadAndSubject(title);
+  const isCancellationHeader = COLONLESS_REF_RE.test(title.trim()) && title.indexOf(':') === -1;
+  const fromFile = extractIssuerTypeNumberFromFilename(primaryUrl);
 
-  // Explicit regex for issuer prefix at start of title
-  const prefixMatch = title.match(
-    /^\s*(F\.?E\.?P\.?D\.?(?:\s*-\s*[12])?|F\.?E\.?|F\.?E\.?I\.?D\.?|F\.?E\.?O\.?D\.?|B\.?R\.?P\.?D\.?(?:\s*-\s*[12])?|B\.?C\.?D\.?|D\.?B\.?O\.?D\.?|D\.?O\.?S\.?|D\.?F\.?I\.?M\.?|S\.?M\.?E\.?S\.?P\.?D\.?|S\.?M\.?E\.?|A\.?C\.?S\.?P\.?D\.?|A\.?C\.?D\.?|M\.?P\.?D\.?|P\.?S\.?D\.?|B\.?F\.?I\.?U\.?|A\.?M\.?L\.?|D\.?M\.?D\.?|S\.?F\.?D\.?|G\.?B\.?C\.?S\.?R\.?D\.?|G\.?B\.?C\.?R\.?D\.?|F\.?I\.?N\.?I\.?N\.?C\.?L\.?D\.?|F\.?I\.?D\.?|D\.?C\.?M\.?P\.?S\.?|D\.?C\.?M\.?|F\.?S\.?D\.?|C\.?I\.?B\.?|I\.?C\.?T\.?D\.?|I\.?S\.?D\.?D\.?|D\.?B\.?I\.?(?:\s*-\s*[1-4])?|F\.?R\.?T\.?M\.?D\.?|E\.?E\.?F\.?|D\.?I\.?D\.?|C\.?G\.?D\.?|F\.?I\.?C\.?S\.?D\.?|I\.?S\.?M\.?D\.?|B\.?R\.?D\.?|S\.?D\.?)(?=\s|\.|,|circular|master|letter|notice|no|$)/i
-  );
+  // Determine circular type ONLY from head (never accidentally promote circular-letter to master-circular)
+  let type: CircularType = normalizeType(head);
+  if (type === 'circular' && (/^\s*Master\s+Circular[:\s]/i.test(subject) || /\bMaster\b/i.test(head))) {
+    type = 'master-circular';
+  }
+  if (isCancellationHeader && fromFile.type) {
+    type = fromFile.type;
+  }
+
+  // Explicit regex for issuer prefix at start of title (supports intra-word hyphens like BRPD-1/2/3, FEPD-1/2, PSD-1/2, ACD-1/2)
+  const prefixMatch = isCancellationHeader
+    ? null
+    : head.match(
+        /^\s*(F\.?E\.?P\.?D\.?(?:\s*-\s*[12])?|F\.?E\.?I\.?D\.?|F\.?E\.?O\.?D\.?(?:\s*-\s*1)?|F\.?E\.?|B\.?R\.?P\.?D\.?(?:\s*-\s*[123])?|B\.?C\.?D\.?|D\.?B\.?O\.?D\.?|D\.?O\.?S\.?|D\.?F\.?I\.?M\.?|F\.?C\.?R\.?P\.?D\.?|S\.?M\.?E\.?S\.?P\.?D\.?|S\.?M\.?E\.?D\.?P\.?(?:\s*-\s*2)?|S\.?M\.?E\.?|A\.?C\.?S\.?P\.?D\.?|A\.?C\.?F\.?I\.?D\.?|A\.?C\.?P\.?D\.?|A\.?C\.?D\.?(?:\s*-\s*[12])?|I\.?C\.?D\.?|M\.?P\.?D\.?|P\.?S\.?S\.?D\.?|P\.?S\.?D\.?(?:\s*-\s*[12])?|B\.?F\.?I\.?U\.?|A\.?M\.?L\.?D\.?|A\.?M\.?L\.?|D\.?M\.?D\.?|S\.?F\.?D\.?|G\.?B\.?C\.?S\.?R\.?D\.?|G\.?B\.?C\.?R\.?D\.?|G\.?B\.?S\.?R\.?D\.?|F\.?I\.?N\.?I\.?N\.?C\.?L\.?D\.?|F\.?I\.?D\.?|D\.?C\.?M\.?P\.?S\.?|D\.?C\.?M\.?|F\.?S\.?D\.?|C\.?I\.?B\.?|I\.?C\.?T\.?D\.?|I\.?S\.?D\.?D\.?|T\.?R\.?D\.?S\.?|D\.?B\.?I\.?(?:\s*-\s*[1-4])?|F\.?R\.?T\.?M\.?D\.?|S\.?D\.?A\.?D\.?|S\.?T\.?D\.?|I\.?B\.?R\.?P\.?D\.?|F\.?D\.?I\.?P\.?P\.?|S\.?P\.?C\.?D\.?|F\.?S\.?S\.?S\.?P\.?D\.?|I\.?P\.?F\.?F\.?(?:II)?|B\.?R\.?R\.?U\.?|B\.?R\.?D\.?|S\.?C\.?D\.?|E\.?E\.?F\.?|D\.?I\.?D\.?|C\.?G\.?D\.?|F\.?I\.?C\.?S\.?D\.?|I\.?S\.?M\.?D\.?|I\.?S\.?M\.?C\.?|S\.?D\.?|A\.?B\.?D\.?|D\.?F\.?E\.?I\.?|C\.?M\.?A\.?D\.?|D\.?C\.?P\.?|L\.?A\.?W\.?|G\.?O\.?)(?=\s|\.|,|circular|master|letter|notice|order|no|$)/i
+      );
 
   let family: string | null = null;
   let issuer: string | null = null;
+  const folder = fallbackFolder?.toLowerCase() ?? null;
 
   if (prefixMatch) {
     const rawIssuer = prefixMatch[1].replace(/\s+/g, '').replace(/\./g, '').toUpperCase();
-    const norm = normalizeDepartment(rawIssuer, departments);
-    if (norm) {
-      family = norm.family;
-      issuer = rawIssuer === 'FE' ? 'FE' : rawIssuer;
-    } else if (FOLDER_TO_FAMILY[rawIssuer.toLowerCase()]) {
-      family = FOLDER_TO_FAMILY[rawIssuer.toLowerCase()].family;
-      issuer = rawIssuer;
+
+    // Folder-aware routing for historical colliding prefixes
+    if (rawIssuer === 'FID' && folder === 'fid') {
+      family = 'DFIM';
+      issuer = 'FID';
+    } else if (rawIssuer === 'SD' && folder === 'scd') {
+      family = 'SCD';
+      issuer = 'SCD';
+    } else {
+      const norm = normalizeDepartment(rawIssuer, departments);
+      if (norm) {
+        family = norm.family;
+        issuer = rawIssuer;
+      } else if (FOLDER_TO_FAMILY[rawIssuer.toLowerCase()]) {
+        family = FOLDER_TO_FAMILY[rawIssuer.toLowerCase()].family;
+        issuer = rawIssuer;
+      }
     }
   }
 
-  if (!family && fallbackFolder && FOLDER_TO_FAMILY[fallbackFolder]) {
-    family = FOLDER_TO_FAMILY[fallbackFolder].family;
-    issuer = FOLDER_TO_FAMILY[fallbackFolder].issuer;
+  if (!family && isCancellationHeader && fromFile.issuer) {
+    const normFile = normalizeDepartment(fromFile.issuer, departments);
+    if (normFile) {
+      family = normFile.family;
+      issuer = fromFile.issuer;
+    }
+  }
+
+  if (!family && folder && FOLDER_TO_FAMILY[folder]) {
+    family = FOLDER_TO_FAMILY[folder].family;
+    issuer = FOLDER_TO_FAMILY[folder].issuer;
   }
 
   if (!family) {
@@ -428,38 +616,35 @@ function parseIssuerAndTypeFromTitle(
 
   if (!family) {
     family = 'SPCD';
-    issuer = fallbackFolder ? fallbackFolder.toUpperCase() : 'BB';
+    issuer = folder ? folder.toUpperCase() : 'BB';
   }
   if (!issuer) issuer = family;
 
-  // Number extraction
+  // Number extraction (use filename for cancellation headers so referenced circular number is not mistaken as self)
   let number: number | null = null;
   let yearInTitle: number | null = null;
-  const numMatch =
-    head.match(/(?:No\.?|Number|#)\s*[:\-–—.]?\s*(\d{1,4})(?:\s*\/\s*((?:19|20)\d{2}))?/i) ??
-    title.match(/(?:Circular\s+Letter|Master\s+Circular|Circular|Notice)\s*(?:No\.?|Number|#)?\s*[:\-–—.]?\s*(\d{1,4})(?:\s*\/\s*((?:19|20)\d{2}))?/i);
-  if (numMatch) {
-    const n = Number(numMatch[1]);
-    if (Number.isInteger(n) && n > 0) number = n;
-    if (numMatch[2]) yearInTitle = Number(numMatch[2]);
+  if (isCancellationHeader && fromFile.number) {
+    number = fromFile.number;
+  } else {
+    const numMatch =
+      head.match(/(?:No\.?|Number|#)\s*[:\-–—.]?\s*(\d{1,4})(?:\s*\/\s*((?:19|20)\d{2}))?/i) ??
+      head.match(/(?:Circular\s+Letter|Master\s+Circular|Circular|Notice|Order)\s*(?:No\.?|Number|#)?\s*[:\-–—.]?\s*(\d{1,4})(?:\s*\/\s*((?:19|20)\d{2}))?/i);
+    if (numMatch) {
+      const n = Number(numMatch[1]);
+      if (Number.isInteger(n) && n > 0) number = n;
+      if (numMatch[2]) yearInTitle = Number(numMatch[2]);
+    }
   }
 
   return { family, issuer, type, number, yearInTitle };
 }
 
 function extractNumberFromFilename(url: string | null | undefined): number | null {
-  if (!url) return null;
-  const base = basenameFromUrl(url, '').replace(/\.pdf$/i, '');
-  const m = base.match(/(\d{1,3})[a-z_]*$/i);
-  if (m) {
-    const n = Number(m[1]);
-    if (Number.isInteger(n) && n > 0) return n;
-  }
-  return null;
+  return extractIssuerTypeNumberFromFilename(url).number;
 }
 
 function cleanTitle(raw: string): string {
-  return raw
+  return decodeHtmlEntities(raw)
     .replace(/\s+/g, ' ')
     .replace(/\s*:\s*/g, ': ')
     .replace(/:\s*$/, '')
@@ -509,18 +694,23 @@ function loadIndividualCircularFiles(paths: PipelinePaths): Map<string, { file: 
   return map;
 }
 
-function keyTuple(c: { key: { family: string; type: string; number: number; year: number } }): string {
-  return `${c.key.family}:${c.key.type}:${c.key.number}:${c.key.year}`;
+function keyTuple(c: { key: { family: string; issuer?: string; type: string; number: number; year: number } }): string {
+  return canonicalCircularKey(c.key);
 }
 
 export const MIT_CATALOG_NOTICE = `# Official Circular Catalog Sources & Attribution
 
-## 1. Bangladesh Bank Official Circular Catalog (2000-2025)
+## 1. Live Official Bangladesh Bank Portal (2000-2026)
+- **Source:** Bangladesh Bank (\`https://www.bb.org.bd/en/index.php/mediaroom/circular\`)
+- **Access:** Single polite GET request respecting WAF/anti-bot boundaries (never bypassing any challenge). Graceful \`blocked\` fallback preserves the existing catalog untouched.
+- **Contents:** All listed official Bangladesh Bank circulars and circular letters (2000 to latest issue date), including legacy \`.html\` circulars and direct English/Bangla PDF links.
+- **Vaulting:** Flagship official PDFs are vaulted byte-for-byte with SHA-256 verification and polite spacing; other entries link directly to their official \`bb.org.bd\` PDF or HTML source.
+
+## 2. Historical Seed Fallback: MIT Bangladesh Bank Catalog (2000-2025)
 - **Source:** \`NayemHasanLoLMan/Download-and-Read-Scripts\` (\`bb_circulars.json\`)
 - **License:** MIT License
 - **Copyright:** Copyright (c) 2025 Hasan Mahmood
-- **Contents:** 4,489 official Bangladesh Bank circular metadata entries (titles, dates, direct \`bb.org.bd\` English & Bangla PDF links).
-- **Note:** Raw PDFs from \`bb.org.bd\` are not scraped or mirrored automatically because \`bb.org.bd\` enforces a WAF gate on automated requests. Users can click through directly to the official \`bb.org.bd\` PDF links or attach local PDFs byte-for-byte with \`npm.cmd run attach:pdf\`.
+- **Contents:** Historical baseline metadata entries (2000 to 2025-11-19) retained only as an offline seed fallback when live \`bb.org.bd\` access is unavailable.
 
 \`\`\`text
 MIT License
@@ -546,7 +736,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 \`\`\`
 
-## 2. Live Official BFIU Portal (2002-2026)
+## 3. Live Official BFIU Portal (2002-2026)
 - **Source:** Bangladesh Financial Intelligence Unit (\`https://www.bfiu.org.bd/\`)
 - **Pages:** \`/index.php/legislation/circular\` and \`/index.php/legislation/circularLetter\`
 - **Access:** Publicly open (\`robots.txt\`: \`Disallow:\` empty, HTTP 200 direct PDF access).
@@ -600,7 +790,8 @@ export function importMitBbCatalog(
     const { family, issuer, type, number: parsedNum, yearInTitle } = parseIssuerAndTypeFromTitle(
       title,
       folder,
-      departments
+      departments,
+      primaryUrl
     );
 
     const year = parsedDate.year ?? urlDate.year ?? yearInTitle;
@@ -618,13 +809,13 @@ export function importMitBbCatalog(
       number = next;
     }
 
-    const candidateKey = `${family}:${type}:${number}:${year}`;
+    const candidateKey = canonicalCircularKey({ family, issuer, type, number, year });
 
     // Match against existing rich individual circular -> enrich its official_pdf_urls, do not duplicate
     const altType = type === 'master-circular' ? 'circular' : type === 'circular' ? 'master-circular' : null;
     const existingInd =
       individualByKey.get(candidateKey) ??
-      (altType ? individualByKey.get(`${family}:${altType}:${number}:${year}`) : undefined);
+      (altType ? individualByKey.get(canonicalCircularKey({ family, issuer, type: altType, number, year })) : undefined);
     if (existingInd) {
       if (!enrichedSlugs.has(existingInd.circular.slug)) {
         const prevUrls = existingInd.circular.source.official_pdf_urls ?? {};
@@ -769,6 +960,13 @@ export function importMitBbCatalog(
   };
 }
 
+export interface ParsedBbRow {
+  date: string;
+  title: string;
+  englishPdf: string | null;
+  banglaPdf: string | null;
+}
+
 interface ParsedBfiuRow {
   date: string;
   title: string;
@@ -779,28 +977,526 @@ interface ParsedBfiuRow {
 }
 
 function stripTags(html: string): string {
-  return html
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/&amp;/g, '&')
-    .replace(/&lt;/g, '<')
-    .replace(/&gt;/g, '>')
-    .replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'")
-    .replace(/&nbsp;/g, ' ')
+  return decodeHtmlEntities(html.replace(/<[^>]+>/g, ' '))
     .replace(/\s+/g, ' ')
     .trim();
 }
 
-function extractPdfLink(cellHtml: string): string | null {
-  const m = cellHtml.match(/href=["']([^"']+\.pdf)["']/i);
+function extractDocumentLink(cellHtml: string, baseUrl: string, allowHtml: boolean): string | null {
+  const re = allowHtml
+    ? /href=["']([^"']+\.(?:pdf|html?))["']/i
+    : /href=["']([^"']+\.pdf)["']/i;
+  const m = cellHtml.match(re);
   if (!m) return null;
-  const raw = m[1].trim();
-  if (/^https?:\/\//i.test(raw)) return raw.replace(/^http:\/\//i, 'https://');
-  try {
-    return new URL(raw, BFIU_BASE_URL).toString();
-  } catch {
-    return null;
+  return normalizeBbUrl(m[1], baseUrl);
+}
+
+function extractPdfLink(cellHtml: string): string | null {
+  return extractDocumentLink(cellHtml, BFIU_BASE_URL, false);
+}
+
+export function parseBbListingHtml(html: string): { rows: ParsedBbRow[]; duplicateUrlCount: number } {
+  const tbody = html.match(/<tbody[^>]*>([\s\S]*?)<\/tbody>/i)?.[1] ?? html;
+  const rowMatches = [...tbody.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/gi)];
+  const byPrimaryUrl = new Map<string, ParsedBbRow>();
+  let duplicateUrlCount = 0;
+
+  for (const rm of rowMatches) {
+    const cells = [...rm[1].matchAll(/<td[^>]*>([\s\S]*?)<\/td>/gi)].map((m) => m[1]);
+    if (cells.length < 4) continue;
+    const date = stripTags(cells[0]);
+    const title = cleanTitle(stripTags(cells[1]));
+    const englishPdf = extractDocumentLink(cells[2], BB_PORTAL_URL, true);
+    const banglaPdf = extractDocumentLink(cells[3], BB_PORTAL_URL, true);
+    if (!title || (!englishPdf && !banglaPdf)) continue;
+
+    const primaryUrl = englishPdf ?? banglaPdf!;
+    const existing = byPrimaryUrl.get(primaryUrl);
+    if (existing) {
+      duplicateUrlCount++;
+      // Prefer richer (longer) title and merge alternate language URL if present
+      if (title.length > existing.title.length) {
+        existing.title = title;
+      }
+      if (!existing.englishPdf && englishPdf) existing.englishPdf = englishPdf;
+      if (!existing.banglaPdf && banglaPdf) existing.banglaPdf = banglaPdf;
+      continue;
+    }
+
+    byPrimaryUrl.set(primaryUrl, { date, title, englishPdf, banglaPdf });
   }
+
+  return { rows: [...byPrimaryUrl.values()], duplicateUrlCount };
+}
+
+export interface BbSyncOptions {
+  fetchImpl?: typeof fetch;
+  htmlFile?: string | null;
+  vaultPdfs?: boolean;
+  vaultUrls?: string[];
+  politeDelayMs?: number;
+  maxPdfBytes?: number;
+  now?: Date;
+}
+
+function sleep(ms: number): Promise<void> {
+  if (ms <= 0) return Promise.resolve();
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+export async function syncLiveBbPortal(
+  paths: PipelinePaths,
+  options: BbSyncOptions = {}
+): Promise<BbSyncResult> {
+  const fetchImpl = options.fetchImpl ?? fetch;
+  const vaultPdfs = options.vaultPdfs !== false;
+  const vaultUrlSet = new Set(
+    (options.vaultUrls ?? BB_FLAGSHIP_PDF_URLS).map((u) => normalizeBbUrl(u) ?? u)
+  );
+  const politeDelayMs = options.politeDelayMs ?? DEFAULT_POLITE_DELAY_MS;
+  const maxPdfBytes = options.maxPdfBytes ?? MAX_BB_FLAGSHIP_PDF_BYTES;
+  const now = options.now ?? new Date();
+  const catalogDir = getCatalogDir(paths);
+  const catalogPath = getBbCatalogPath(paths);
+  const noticePath = path.join(catalogDir, 'NOTICE.md');
+  const departments = loadDepartments(paths);
+  const taxonomy = loadTaxonomy(paths);
+  fs.mkdirSync(catalogDir, { recursive: true });
+
+  const headers = { 'User-Agent': CATALOG_USER_AGENT };
+  let html = '';
+
+  if (options.htmlFile) {
+    try {
+      html = fs.readFileSync(path.resolve(options.htmlFile), 'utf-8');
+    } catch (err) {
+      return {
+        status: 'error',
+        reason: `Failed to read --bb-html file (${options.htmlFile}): ${err instanceof Error ? err.message : String(err)}`,
+        totalListed: 0,
+        addedCount: 0,
+        updatedCount: 0,
+        enrichedExisting: 0,
+        skippedDuplicateUrls: 0,
+        dedupedFromBfiu: 0,
+        skippedInvalid: 0,
+        pdfsVaulted: 0,
+        vaultedBytes: 0,
+        latestDateIssued: null,
+        catalogPath,
+        noticePath,
+      };
+    }
+  } else {
+    try {
+      // Do NOT check bb.org.bd/robots.txt (BB returns F5 rejection there); fetch singular listing once politely.
+      const res = await fetchImpl(BB_PORTAL_URL, { headers });
+      html = await res.text();
+      if (res.status === 403 || res.status === 429 || WAF_PATTERN.test(html)) {
+        return {
+          status: 'blocked',
+          reason: `BB portal blocked listing fetch (${BB_PORTAL_URL}, HTTP ${res.status}). Existing catalog preserved.`,
+          totalListed: 0,
+          addedCount: 0,
+          updatedCount: 0,
+          enrichedExisting: 0,
+          skippedDuplicateUrls: 0,
+          dedupedFromBfiu: 0,
+          skippedInvalid: 0,
+          pdfsVaulted: 0,
+          vaultedBytes: 0,
+          latestDateIssued: null,
+          catalogPath,
+          noticePath,
+        };
+      }
+      if (!res.ok) {
+        return {
+          status: 'error',
+          reason: `BB portal returned HTTP ${res.status} for ${BB_PORTAL_URL}. Existing catalog preserved.`,
+          totalListed: 0,
+          addedCount: 0,
+          updatedCount: 0,
+          enrichedExisting: 0,
+          skippedDuplicateUrls: 0,
+          dedupedFromBfiu: 0,
+          skippedInvalid: 0,
+          pdfsVaulted: 0,
+          vaultedBytes: 0,
+          latestDateIssued: null,
+          catalogPath,
+          noticePath,
+        };
+      }
+    } catch (err) {
+      return {
+        status: 'error',
+        reason: `BB portal fetch error: ${err instanceof Error ? err.message : String(err)}. Existing catalog preserved.`,
+        totalListed: 0,
+        addedCount: 0,
+        updatedCount: 0,
+        enrichedExisting: 0,
+        skippedDuplicateUrls: 0,
+        dedupedFromBfiu: 0,
+        skippedInvalid: 0,
+        pdfsVaulted: 0,
+        vaultedBytes: 0,
+        latestDateIssued: null,
+        catalogPath,
+        noticePath,
+      };
+    }
+  }
+
+  if (WAF_PATTERN.test(html)) {
+    return {
+      status: 'blocked',
+      reason: 'BB portal HTML contained WAF/anti-bot challenge. Existing catalog preserved.',
+      totalListed: 0,
+      addedCount: 0,
+      updatedCount: 0,
+      enrichedExisting: 0,
+      skippedDuplicateUrls: 0,
+      dedupedFromBfiu: 0,
+      skippedInvalid: 0,
+      pdfsVaulted: 0,
+      vaultedBytes: 0,
+      latestDateIssued: null,
+      catalogPath,
+      noticePath,
+    };
+  }
+
+  const parsedListing = parseBbListingHtml(html);
+  const existingCatalog = readJsonFile<Circular[]>(catalogPath, []);
+  const existingByPrimaryUrl = new Map<string, Circular>();
+  const existingByKey = new Map<string, Circular>();
+  for (const prev of existingCatalog) {
+    const prevPrimary = prev.source.official_pdf_urls?.english ?? prev.source.official_pdf_urls?.bangla;
+    if (prevPrimary) existingByPrimaryUrl.set(normalizeBbUrl(prevPrimary) ?? prevPrimary, prev);
+    existingByKey.set(keyTuple(prev), prev);
+  }
+
+  const individualBySlug = loadIndividualCircularFiles(paths);
+  const individualByKey = new Map<string, { file: string; circular: Circular }>();
+  for (const item of individualBySlug.values()) {
+    individualByKey.set(keyTuple(item.circular), item);
+  }
+
+  const bfiuCatalog = readJsonFile<Circular[]>(getBfiuCatalogPath(paths), []);
+  const bfiuKeys = new Set(bfiuCatalog.map(keyTuple));
+  const bfiuSlugs = new Set(bfiuCatalog.map((c) => c.slug));
+  const bfiuBasenames = new Set<string>();
+  for (const c of bfiuCatalog) {
+    const enBase = normalizedBasename(c.source.official_pdf_urls?.english);
+    const bnBase = normalizedBasename(c.source.official_pdf_urls?.bangla);
+    const origBase = c.source.original_filename ? c.source.original_filename.toLowerCase().trim() : null;
+    if (enBase) bfiuBasenames.add(enBase);
+    if (bnBase) bfiuBasenames.add(bnBase);
+    if (origBase) bfiuBasenames.add(origBase);
+  }
+
+  const manifest = readJsonFile<Record<string, ManifestEntry>>(paths.manifestPath, {});
+  const vaultPdfsDir = path.join(paths.root, 'storage', 'vault', 'pdfs');
+  fs.mkdirSync(paths.publicPdfsDir, { recursive: true });
+  fs.mkdirSync(vaultPdfsDir, { recursive: true });
+
+  let pdfsVaulted = 0;
+  let vaultedBytes = 0;
+  let didRemotePdfFetch = false;
+
+  const tryVaultFlagshipPdf = async (
+    pdfUrl: string,
+    slug: string,
+    existingCircular?: Circular
+  ): Promise<{ sha256: string; pdfPath: string; pages: number; filename: string } | null> => {
+    const prevSha = existingCircular?.source.sha256;
+    if (prevSha) {
+      const pubFile = path.join(paths.publicPdfsDir, `${prevSha}.pdf`);
+      if (fs.existsSync(pubFile)) {
+        const vaultFile = path.join(vaultPdfsDir, `${prevSha}.pdf`);
+        if (!fs.existsSync(vaultFile)) fs.copyFileSync(pubFile, vaultFile);
+        const buf = fs.readFileSync(pubFile);
+        vaultedBytes += buf.byteLength;
+        const pages = existingCircular.source.pages || (await countPdfPages(buf).catch(() => 1));
+        return {
+          sha256: prevSha,
+          pdfPath: `/pdfs/${prevSha}.pdf`,
+          pages,
+          filename: basenameFromUrl(pdfUrl, `${slug}.pdf`),
+        };
+      }
+    }
+
+    if (!vaultPdfs || !vaultUrlSet.has(pdfUrl) || !/\.pdf$/i.test(new URL(pdfUrl).pathname)) {
+      return null;
+    }
+
+    if (didRemotePdfFetch && politeDelayMs > 0) {
+      await sleep(politeDelayMs);
+    }
+    didRemotePdfFetch = true;
+
+    try {
+      const res = await fetchImpl(pdfUrl, { headers });
+      if (!res.ok) return null;
+      const contentLen = Number(res.headers.get('content-length') || '0');
+      if (contentLen > maxPdfBytes) return null;
+      const buf = Buffer.from(await res.arrayBuffer());
+      if (buf.byteLength === 0 || buf.byteLength > maxPdfBytes) return null;
+      if (!buf.subarray(0, 5).toString('ascii').startsWith('%PDF-')) return null;
+
+      const sha256 = sha256Buffer(buf);
+      const pubFile = path.join(paths.publicPdfsDir, `${sha256}.pdf`);
+      const vaultFile = path.join(vaultPdfsDir, `${sha256}.pdf`);
+      if (!fs.existsSync(pubFile)) fs.writeFileSync(pubFile, buf);
+      if (!fs.existsSync(vaultFile)) fs.copyFileSync(pubFile, vaultFile);
+      vaultedBytes += buf.byteLength;
+
+      const pages = await countPdfPages(buf).catch(() => 1);
+      const filename = basenameFromUrl(pdfUrl, `${slug}.pdf`);
+      manifest[sha256] = {
+        sha256,
+        slug,
+        original_filename: filename,
+        pdf_path: `/pdfs/${sha256}.pdf`,
+        pages,
+        processed_at: now.toISOString(),
+        model: 'official-bb-portal',
+      };
+      pdfsVaulted++;
+      return { sha256, pdfPath: `/pdfs/${sha256}.pdf`, pages, filename };
+    } catch {
+      return null;
+    }
+  };
+
+  const usedSlugs = new Set<string>([...individualBySlug.keys(), ...bfiuSlugs]);
+  const fallbackSerials = new Map<string, number>();
+  const enrichedSlugs = new Set<string>();
+  const nextCatalog: Circular[] = [];
+  let addedCount = 0;
+  let updatedCount = 0;
+  let enrichedExisting = 0;
+  let dedupedFromBfiu = 0;
+  let skippedInvalid = 0;
+
+  for (const row of parsedListing.rows) {
+    const englishPdf = safeUrl(row.englishPdf);
+    const banglaPdf = safeUrl(row.banglaPdf);
+    const title = cleanTitle(row.title || '');
+    if (!title || (!englishPdf && !banglaPdf)) {
+      skippedInvalid++;
+      continue;
+    }
+
+    const primaryUrl = englishPdf ?? banglaPdf!;
+    const folder = extractFolderFromUrl(primaryUrl);
+    const parsedDate = parseDdMmYy(row.date);
+    const urlDate = !parsedDate.iso ? parseDateFromPdfUrl(primaryUrl) : { iso: null, year: null };
+    const { family, issuer, type, number: parsedNum, yearInTitle } = parseIssuerAndTypeFromTitle(
+      title,
+      folder,
+      departments,
+      primaryUrl
+    );
+
+    const year = parsedDate.year ?? urlDate.year ?? yearInTitle;
+    if (!year || year < 1971 || year > 2100) {
+      skippedInvalid++;
+      continue;
+    }
+    const dateIssued = parsedDate.iso ?? urlDate.iso ?? `${year}-01-01`;
+
+    let number = parsedNum ?? extractNumberFromFilename(primaryUrl);
+    if (!number || number <= 0) {
+      const serKey = `${family}:${type}:${year}`;
+      const next = (fallbackSerials.get(serKey) ?? 900) + 1;
+      fallbackSerials.set(serKey, next);
+      number = next;
+    }
+
+    const candidateKey = canonicalCircularKey({ family, issuer, type, number, year });
+    const altType = type === 'master-circular' ? 'circular' : type === 'circular' ? 'master-circular' : null;
+    const altKey = altType ? canonicalCircularKey({ family, issuer, type: altType, number, year }) : null;
+
+    // Enrich matching individual rich record without duplicating
+    const existingInd = individualByKey.get(candidateKey) ?? (altKey ? individualByKey.get(altKey) : undefined);
+    if (existingInd) {
+      if (!enrichedSlugs.has(existingInd.circular.slug)) {
+        const prevUrls = existingInd.circular.source.official_pdf_urls ?? {};
+        const updated: Circular = {
+          ...existingInd.circular,
+          source: {
+            ...existingInd.circular.source,
+            official_pdf_urls: {
+              english: prevUrls.english ?? englishPdf,
+              bangla: prevUrls.bangla ?? banglaPdf,
+              portal_page: prevUrls.portal_page ?? BB_PORTAL_URL,
+            },
+            provenance_tier:
+              existingInd.circular.source.provenance_tier ??
+              (existingInd.circular.pipeline.model === 'sample-fixture'
+                ? 'bilingual-specimen'
+                : 'official-pdf-vaulted'),
+          },
+        };
+        writeJsonFile(existingInd.file, updated);
+        existingInd.circular = updated;
+        enrichedSlugs.add(updated.slug);
+        enrichedExisting++;
+      }
+      continue;
+    }
+
+    // Deduplicate vs authoritative live BFIU catalog by BOTH canonical key AND PDF basename
+    const enBase = normalizedBasename(englishPdf);
+    const bnBase = normalizedBasename(banglaPdf);
+    const matchesBfiu =
+      bfiuKeys.has(candidateKey) ||
+      (altKey !== null && bfiuKeys.has(altKey)) ||
+      (enBase !== null && bfiuBasenames.has(enBase)) ||
+      (bnBase !== null && bfiuBasenames.has(bnBase));
+    if (matchesBfiu) {
+      dedupedFromBfiu++;
+      continue;
+    }
+
+    const prev = existingByPrimaryUrl.get(primaryUrl) ?? existingByKey.get(candidateKey);
+    let slug = prev?.slug ?? buildSlug(issuer, type, number, year);
+    if (usedSlugs.has(slug)) {
+      const dateSuffix = dateIssued.replace(/-/g, '');
+      slug = `${slug}-${dateSuffix}`;
+    }
+    let seq = 2;
+    while (usedSlugs.has(slug)) {
+      slug = `${buildSlug(issuer, type, number, year)}-${seq++}`;
+    }
+    usedSlugs.add(slug);
+
+    const targetVaultUrl =
+      (englishPdf && vaultUrlSet.has(englishPdf) ? englishPdf : null) ??
+      (banglaPdf && vaultUrlSet.has(banglaPdf) ? banglaPdf : null) ??
+      primaryUrl;
+    const vaulted = await tryVaultFlagshipPdf(targetVaultUrl, slug, prev);
+
+    const isLegacyHtml = /\.html?$/i.test(new URL(primaryUrl).pathname);
+    const originalLanguage = englishPdf && banglaPdf ? 'mixed' : englishPdf ? 'en' : 'bn';
+    const label = formatCircularLabel(issuer, type, number, year);
+    const topics = classifyCircularTopics(title, family, taxonomy);
+    const refs = extractTitleReferences(title, { family, issuer, type, number, year }, departments);
+    const body = buildPortalBodyMarkdown({
+      label,
+      title,
+      dateIssued,
+      family,
+      englishPdf,
+      banglaPdf,
+      portalPage: BB_PORTAL_URL,
+      slug,
+      sourceLabel: 'the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular)',
+    });
+
+    const circular = CircularSchema.parse({
+      slug,
+      key: { family, issuer, type, number, year },
+      memo_no: null,
+      title_en: title,
+      title_bn: null,
+      date_issued: dateIssued,
+      date_effective: null,
+      original_language: originalLanguage,
+      addressees: ['Scheduled Banks and Financial Institutions in Bangladesh'],
+      signatory: null,
+      body_en: body,
+      body_original: body,
+      summary_en: vaulted
+        ? `Official ${label} issued on ${dateIssued} by ${family}. ${title}. Authentic official PDF vaulted locally (${vaulted.pages} page(s), SHA-256 verified).`
+        : `Official ${label} issued on ${dateIssued} by ${family}. ${title}. Direct official ${isLegacyHtml ? 'HTML notice' : 'PDF'} link provided from bb.org.bd.`,
+      key_points_en: [
+        vaulted
+          ? `Authentic official PDF vaulted locally (${vaulted.pages} page(s), SHA-256 verified).`
+          : `Official portal links: ${[englishPdf ? 'English' : null, banglaPdf ? 'Bangla' : null].filter(Boolean).join(' and ')} ${isLegacyHtml ? 'legacy HTML' : 'PDF'}.`,
+        `Department family: ${family} (issuer ${issuer}).`,
+      ],
+      annexures: [],
+      topics,
+      tags: [
+        family.toLowerCase(),
+        type,
+        String(year),
+        vaulted ? 'official-vaulted-pdf' : 'official-catalog',
+        ...(englishPdf ? ['english-pdf'] : []),
+        ...(banglaPdf ? ['bangla-pdf'] : []),
+        ...(isLegacyHtml ? ['legacy-html'] : []),
+      ],
+      applies_to: ['Scheduled banks', 'Financial institutions'],
+      references: refs,
+      status: 'active',
+      source: {
+        sha256: vaulted?.sha256 ?? '',
+        pdf_path: vaulted?.pdfPath ?? '',
+        original_filename: vaulted?.filename ?? basenameFromUrl(primaryUrl, `${slug}.pdf`),
+        pages: vaulted?.pages ?? 0,
+        official_pdf_urls: {
+          english: englishPdf,
+          bangla: banglaPdf,
+          portal_page: BB_PORTAL_URL,
+        },
+        provenance_tier: vaulted ? 'official-pdf-vaulted' : 'official-portal-linked',
+        catalog_source: 'Official Bangladesh Bank Portal (bb.org.bd)',
+      },
+      pipeline: {
+        model: vaulted ? 'official-bb-portal' : 'official-bb-catalog',
+        prompt_version: 'bb-live-v1',
+        extracted_at: prev?.pipeline.extracted_at ?? now.toISOString(),
+        qa_warnings: [],
+        human_reviewed: false,
+      },
+    });
+
+    if (!prev) addedCount++;
+    else if (
+      prev.title_en !== circular.title_en ||
+      prev.source.sha256 !== circular.source.sha256 ||
+      prev.key.family !== circular.key.family ||
+      prev.key.issuer !== circular.key.issuer ||
+      prev.key.type !== circular.key.type
+    ) {
+      updatedCount++;
+    }
+
+    nextCatalog.push(circular);
+  }
+
+  nextCatalog.sort(
+    (a, b) =>
+      b.date_issued.localeCompare(a.date_issued) ||
+      b.key.year - a.key.year ||
+      b.key.number - a.key.number ||
+      a.slug.localeCompare(b.slug)
+  );
+
+  writeJsonFile(catalogPath, nextCatalog);
+  writeJsonFile(paths.manifestPath, manifest);
+  fs.writeFileSync(noticePath, MIT_CATALOG_NOTICE, 'utf-8');
+
+  return {
+    status: 'ok',
+    reason: null,
+    totalListed: parsedListing.rows.length,
+    addedCount,
+    updatedCount,
+    enrichedExisting,
+    skippedDuplicateUrls: parsedListing.duplicateUrlCount,
+    dedupedFromBfiu,
+    skippedInvalid,
+    pdfsVaulted,
+    vaultedBytes,
+    latestDateIssued: nextCatalog[0]?.date_issued ?? null,
+    catalogPath,
+    noticePath,
+  };
 }
 
 export function parseBfiuListingHtml(
@@ -1118,11 +1814,11 @@ export async function syncLiveBfiuPortal(
       number = next;
     }
 
-    const k = `${family}:${type}:${number}:${year}`;
+    const k = canonicalCircularKey({ family, issuer, type, number, year });
     const altType = type === 'master-circular' ? 'circular' : type === 'circular' ? 'master-circular' : null;
     const existingInd =
       individualByKey.get(k) ??
-      (altType ? individualByKey.get(`${family}:${altType}:${number}:${year}`) : undefined);
+      (altType ? individualByKey.get(canonicalCircularKey({ family, issuer, type: altType, number, year })) : undefined);
     if (existingInd) {
       const updatedInd: Circular = {
         ...existingInd.circular,
@@ -1249,13 +1945,28 @@ export async function syncLiveBfiuPortal(
   writeJsonFile(catalogPath, nextCatalog);
   writeJsonFile(paths.manifestPath, manifest);
 
-  // Deduplicate BB catalog against authoritative live BFIU catalog
+  // Deduplicate BB catalog against authoritative live BFIU catalog (canonical key + PDF basename)
+  const nextBasenames = new Set<string>();
+  for (const c of nextCatalog) {
+    const enBase = normalizedBasename(c.source.official_pdf_urls?.english);
+    const bnBase = normalizedBasename(c.source.official_pdf_urls?.bangla);
+    const origBase = c.source.original_filename ? c.source.original_filename.toLowerCase().trim() : null;
+    if (enBase) nextBasenames.add(enBase);
+    if (bnBase) nextBasenames.add(bnBase);
+    if (origBase) nextBasenames.add(origBase);
+  }
   let dedupedFromBb = 0;
   const bbCatalogPath = getBbCatalogPath(paths);
   if (fs.existsSync(bbCatalogPath)) {
     const bbCatalog = readJsonFile<Circular[]>(bbCatalogPath, []);
     const filtered = bbCatalog.filter((c) => {
-      if (nextKeys.has(keyTuple(c))) {
+      const enBase = normalizedBasename(c.source.official_pdf_urls?.english);
+      const bnBase = normalizedBasename(c.source.official_pdf_urls?.bangla);
+      if (
+        nextKeys.has(keyTuple(c)) ||
+        (enBase !== null && nextBasenames.has(enBase)) ||
+        (bnBase !== null && nextBasenames.has(bnBase))
+      ) {
         dedupedFromBb++;
         return false;
       }

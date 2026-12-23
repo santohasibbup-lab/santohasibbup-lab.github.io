@@ -13,7 +13,7 @@ const {
   provenance,
   isSample = false,
   pdfPath,
-  officialPortalUrl = 'https://www.bb.org.bd/en/index.php/mediaroom/circulars',
+  officialPortalUrl = 'https://www.bb.org.bd/en/index.php/mediaroom/circular',
   catalogSource,
 } = Astro.props;
 
@@ -57,6 +57,6 @@ const tier = provenance ?? (isSample ? 'bilingual-specimen' : 'official-pdf-vaul
     <strong>Translation disclaimer:</strong>{' '}
     {originalLanguage === 'en' ? 'Specimen English-language circular.' : 'Unofficial literal English rendering of Bangla specimen text.'}{' '}
     Verify against the{' '}
-    <a class="inline-link" href={officialPortalUrl ?? 'https://www.bb.org.bd/en/index.php/mediaroom/circulars'} target="_blank" rel="noopener noreferrer">official portal</a>.
+    <a class="inline-link" href={officialPortalUrl ?? 'https://www.bb.org.bd/en/index.php/mediaroom/circular'} target="_blank" rel="noopener noreferrer">official portal</a>.
   </div>
 )}

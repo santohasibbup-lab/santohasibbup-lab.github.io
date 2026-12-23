@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { formatCircularLabel, normalizeDepartment, parseCitationText } from './citation.js';
+import { canonicalCircularKey, formatCircularLabel, normalizeDepartment, parseCitationText } from './citation.js';
 import {
   attachOfficialPdf,
   loadAllCirculars,
@@ -320,7 +320,7 @@ export function syncStorageVault(
       pdf_path: c.source.pdf_path,
       sha256: c.source.sha256,
       official_pdf_urls: c.source.official_pdf_urls ?? null,
-      official_portal_url: c.source.official_pdf_urls?.portal_page ?? 'https://www.bb.org.bd/en/index.php/mediaroom/circulars',
+      official_portal_url: c.source.official_pdf_urls?.portal_page ?? 'https://www.bb.org.bd/en/index.php/mediaroom/circular',
     };
   });
 
@@ -442,6 +442,7 @@ export async function autoAttachFolder(
   const byFamilyNum = new Map<string, Circular[]>();
 
   for (const c of circulars) {
+    byFamilyNumYear.set(canonicalCircularKey(c.key), c);
     byFamilyNumYear.set(`${c.key.family}:${c.key.number}:${c.key.year}`, c);
     const fnKey = `${c.key.family}:${c.key.number}`;
     const list = byFamilyNum.get(fnKey) ?? [];

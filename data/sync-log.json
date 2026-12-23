@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-23T07:34:39.051Z",
+  "updated_at": "2026-12-23T11:15:00.460Z",
   "total_runs": 9,
   "runs": [
     {
-      "run_id": "sync-2026-12-23-073439",
-      "ran_at": "2026-12-23T07:34:39.051Z",
+      "run_id": "sync-2026-12-23-111500",
+      "ran_at": "2026-12-23T11:15:00.460Z",
       "date": "2026-12-23",
       "status": "ok",
       "watch_folder": {
-        "configured": false,
-        "dir": null,
-        "status": "skipped",
+        "configured": true,
+        "dir": "C:\\Users\\20240197\\Downloads\\BB-Circulars",
+        "status": "ok",
         "imported": [],
         "skipped": 0
       },
@@ -22,10 +22,19 @@
         "downloaded": [],
         "notices": []
       },
+      "bb": {
+        "status": "ok",
+        "total_listed": 4858,
+        "added": 0,
+        "updated": 0,
+        "pdfs_vaulted": 0,
+        "latest_date_issued": "2026-12-23",
+        "reason": null
+      },
       "bfiu": {
         "status": "ok",
         "total_listed": 89,
-        "added": 0,
+        "added": 1,
         "pdfs_vaulted": 0,
         "reason": null
       },
@@ -33,25 +42,26 @@
       "pending_pdfs": 0,
       "failed_pdfs": 0,
       "archive": {
-        "total_circulars": 4563,
-        "official_vaulted": 74,
-        "official_portal_linked": 4385,
-        "specimen_pdfs": 104,
-        "active_departments": 27,
-        "total_departments": 27,
+        "total_circulars": 4861,
+        "official_vaulted": 76,
+        "official_portal_linked": 4785,
+        "specimen_pdfs": 0,
+        "active_departments": 31,
+        "total_departments": 31,
         "covered_subtopics": 27,
         "total_subtopics": 27,
-        "total_edges": 96,
-        "total_stubs": 5,
-        "qa_warnings": 2
+        "total_edges": 23,
+        "total_stubs": 6,
+        "qa_warnings": 0
       },
       "build_status": "ok",
       "link_check_status": "ok",
       "report_path": "reports/daily-sync-2026-12-23.md",
       "notes": [
-        "Live BFIU portal synced: 89 listed, 0 added, 0 new PDF(s) vaulted.",
+        "Live BFIU portal synced: 89 listed, 1 added, 0 new PDF(s) vaulted.",
+        "Live BB portal synced: 4858 listed, 0 added, 0 updated, 0 new PDF(s) vaulted, latest 2026-12-23.",
         "No new unprocessed PDFs found in inbox/; citation graph and QA report verified.",
-        "Storage vault synced: 4563 circulars, 74 vaulted official / 4385 portal-linked official / 104 specimen, integrity=OK."
+        "Storage vault synced: 4861 circulars, 76 vaulted official / 4785 portal-linked official / 0 specimen, integrity=OK."
       ]
     },
     {

@@ -23,7 +23,7 @@ const statuses = [...new Set(circulars.map((c) => c.status))];
 
 <Base
   title={`Circulars from ${year}`}
-  description={`All ${circulars.length} indexed Bangladesh Bank circular(s) issued in ${year}.`}
+  description={`All ${allYearCirculars.length.toLocaleString('en-US')} indexed Bangladesh Bank circular(s) issued in ${year}.`}
 >
   <div class="wrap page-main">
     <nav class="breadcrumbs">

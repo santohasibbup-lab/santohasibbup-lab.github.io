@@ -7,6 +7,7 @@
   "scripts": {
     "pipeline": "tsx pipeline/src/cli.ts",
     "catalog:import": "tsx scripts/import-official-catalogs.ts",
+    "catalog:sync-bb": "tsx pipeline/src/cli.ts sync-bb",
     "catalog:sync-bfiu": "tsx pipeline/src/cli.ts sync-bfiu",
     "sync:daily": "tsx pipeline/src/cli.ts sync --build",
     "import:folder": "tsx pipeline/src/cli.ts import-folder",

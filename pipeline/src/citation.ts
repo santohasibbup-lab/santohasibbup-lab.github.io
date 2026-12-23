@@ -208,6 +208,90 @@ export function buildSlug(issuer: string, type: CircularType, number: number, ye
   return `${issuerPart}-${type}-${numPart}-${year}`;
 }
 
+const ISSUER_RENAME_MAP: Record<string, string> = {
+  FE: 'FEPD',
+  BCD: 'BRPD',
+  DBOD: 'DOS',
+  DFIM: 'DFIM',
+  FCRPD: 'DFIM',
+  ACFID: 'ACD',
+  ACSPD: 'ACD',
+  ACPD: 'ACD',
+  ICD: 'ACD',
+  STD: 'SD',
+  GBCSRD: 'SFD',
+  GBCRD: 'SFD',
+  GBSRD: 'SFD',
+  DCMPS: 'DCM',
+  DCMPD: 'DCM',
+  AML: 'BFIU',
+  FININCLD: 'FID',
+  PSSD: 'PSD',
+  TRDS: 'ICTD',
+  ISDD: 'ICTD',
+  ITOD: 'ICTD',
+  FEID: 'FEID',
+};
+
+const WING_ISSUER_PATTERN = /^(BRPD|FEPD|PSD|ACD|DBI|FEOD)-?([1-4])$/;
+
+/**
+ * Normalizes issuer labels into canonical dedupe/lookup keys:
+ * - Collapses historical renames (FE->FEPD, BCD->BRPD, DBOD->DOS, FCRPD->DFIM,
+ *   ACFID/ACSPD/ACPD/ICD->ACD, STD->SD, GBCSRD/GBCRD/GBSRD->SFD, DCMPS->DCM, AML->BFIU).
+ * - Keeps sibling wings (BRPD-1/2/3, FEPD-1/2, PSD-1/2, ACD-1/2, DBI-2/3, FEOD-1)
+ *   and FEID strictly distinct.
+ */
+export function canonicalIssuerKey(issuer: string | null | undefined, family: string): string {
+  const famUpper = (family || 'UNKNOWN').toUpperCase().replace(/[^A-Z0-9-]/g, '');
+  const raw = banglaToWesternDigits(issuer || famUpper)
+    .toUpperCase()
+    .replace(/\./g, '')
+    .replace(/\s+/g, '')
+    .replace(/\((\d+)\)/g, '-$1');
+
+  const wingMatch = raw.match(WING_ISSUER_PATTERN);
+  if (wingMatch) {
+    return `${wingMatch[1]}-${wingMatch[2]}`;
+  }
+
+  // Folder-historical FID under DFIM must not collide with Financial Inclusion FID
+  if (raw === 'FID' && famUpper === 'DFIM') {
+    return 'DFIM';
+  }
+  // Historical SD under SCD must not collide with Statistics SD
+  if (raw === 'SD' && famUpper === 'SCD') {
+    return 'SCD';
+  }
+
+  if (ISSUER_RENAME_MAP[raw]) {
+    return ISSUER_RENAME_MAP[raw];
+  }
+
+  return raw || famUpper;
+}
+
+export function canonicalCircularKey(key: {
+  family: string;
+  issuer?: string | null;
+  type: string;
+  number: number;
+  year: number;
+}): string {
+  const ckIssuer = canonicalIssuerKey(key.issuer, key.family);
+  return `${key.family}:${ckIssuer}:${key.type}:${key.number}:${key.year}`;
+}
+
+export function canonicalFtnKey(key: {
+  family: string;
+  issuer?: string | null;
+  type: string;
+  number: number;
+}): string {
+  const ckIssuer = canonicalIssuerKey(key.issuer, key.family);
+  return `${key.family}:${ckIssuer}:${key.type}:${key.number}`;
+}
+
 export function buildStubSlug(
   family: string,
   type: CircularType,
@@ -324,8 +408,8 @@ export function parseCitationText(rawText: string, departments: DepartmentDef[])
 export function extractCitationMentions(text: string): string[] {
   const normalized = banglaToWesternDigits(text);
   const patterns = [
-    /\b(?:FEPD(?:-?[12])?|FEID|FE|F\.E\.|BRPD(?:-?[12])?|BCD|DOS|DFIM|SMESPD|ACD|MPD|PSD|BFIU|DMD|SFD|GBCSRD|FEOD|FID|DCM|FSD|CIB|ICTD|DBI(?:-?[1-4])?)\s+(?:Master\s+)?Circular(?:\s+Letter)?\s*(?:No\.?|Number)?\s*[:\-–—]?\s*\d{1,4}(?:\s*\/\s*(?:19|20)\d{2})?/gi,
-    /(?:এফইপিডি(?:-?\d)?|এফই|এফ\.ই\.|বিআরপিডি|বিসিডি|ডিওএস|ডিএফআইএম|এসএমইএসপিডি|এসিডি|এমপিডি|পিএসডি|বিএফআইইউ|ডিএমডি|এসএফডি|এফইওডি|এফআইডি|ডিসিএম|এফএসডি|সিআইবি|আইসিটিডি|ডিবিআই)\s*(?:মাস্টার\s+)?সার্কুলার(?:\s*(?:লেটার|পত্র))?\s*(?:নং|নম্বর)?\s*[:\-–—]?\s*\d{1,4}(?:\s*\/\s*(?:19|20)\d{2})?/g,
+    /\b(?:FEPD(?:-?[12])?|FEID|FE|F\.E\.|BRPD(?:-?[123])?|BCD|DOS|DBOD|DFIM|FCRPD|SMESPD|ACD(?:-?[12])?|ACFID|ACSPD|ACPD|ICD|MPD|PSD(?:-?[12])?|PSSD|BFIU|AMLD|AML|DMD|SFD|GBCSRD|GBCRD|GBSRD|FEOD(?:-?1)?|FID|DCMPS|DCM|FSD|CIB|ICTD|TRDS|DBI(?:-?[1-4])?|FRTMD|SDAD|STD|SD|IBRPD|FDIPP|SPCD|BRD|SCD|EEF|DID|CGD|FICSD|ISMD)\s+(?:Master\s+)?Circular(?:\s+Letter)?\s*(?:No\.?|Number)?\s*[:\-–—]?\s*\d{1,4}(?:\s*\/\s*(?:19|20)\d{2})?/gi,
+    /(?:এফইপিডি(?:-?\d)?|এফইআইডি|এফই|এফ\.ই\.|বিআরপিডি(?:-?\d)?|বিসিডি|ডিওএস|ডিএফআইএম|এফসিআরপিডি|এসএমইএসপিডি|এসিডি(?:-?\d)?|এমপিডি|পিএসডি(?:-?\d)?|পিএসএসডি|বিএফআইইউ|ডিএমডি|এসএফডি|এফইওডি|এফআইডি|ডিসিএম|এফএসডি|সিআইবি|আইসিটিডি|ডিবিআই(?:-?\d)?|এসডিএডি|আইবিআরপিডি)\s*(?:মাস্টার\s+)?সার্কুলার(?:\s*(?:লেটার|পত্র))?\s*(?:নং|নম্বর)?\s*[:\-–—]?\s*\d{1,4}(?:\s*\/\s*(?:19|20)\d{2})?/g,
   ];
 
   const found = new Set<string>();

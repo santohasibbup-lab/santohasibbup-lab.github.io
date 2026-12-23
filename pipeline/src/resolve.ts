@@ -1,5 +1,8 @@
 import {
   buildStubSlug,
+  canonicalCircularKey,
+  canonicalFtnKey,
+  canonicalIssuerKey,
   formatCircularLabel,
   normalizeDepartment,
   normalizeType,
@@ -14,20 +17,53 @@ export interface ResolveResult {
   warningsAdded: Array<{ slug: string; warning: string }>;
 }
 
+function pickBestCandidate(
+  candidates: Circular[] | undefined,
+  issuer: string,
+  family: string,
+  dateIso: string | null,
+  selfSlug: string
+): Circular | null {
+  if (!candidates || candidates.length === 0) return null;
+  const pool = candidates.filter((cand) => cand.slug !== selfSlug);
+  if (pool.length === 0) return null;
+  if (pool.length === 1) return pool[0];
+
+  const targetIssuerKey = canonicalIssuerKey(issuer, family);
+  const exactWing = pool.filter(
+    (cand) => canonicalIssuerKey(cand.key.issuer, cand.key.family) === targetIssuerKey
+  );
+  if (exactWing.length === 1) return exactWing[0];
+
+  const wingPool = exactWing.length > 0 ? exactWing : pool;
+  if (dateIso) {
+    const exactDate = wingPool.filter((cand) => cand.date_issued === dateIso);
+    if (exactDate.length === 1) return exactDate[0];
+  }
+
+  return exactWing.length > 0 ? null : pool.length === 1 ? pool[0] : null;
+}
+
 export function resolveReferences(
   circulars: Circular[],
   departments: DepartmentDef[]
 ): ResolveResult {
-  const byExact = new Map<string, Circular>();
+  const byExact = new Map<string, Circular[]>();
+  const byFamilyExact = new Map<string, Circular[]>();
   const byFTN = new Map<string, Circular[]>();
+  const byFamilyFTN = new Map<string, Circular[]>();
+
+  const pushMap = (map: Map<string, Circular[]>, key: string, c: Circular) => {
+    const list = map.get(key) ?? [];
+    list.push(c);
+    map.set(key, list);
+  };
 
   for (const c of circulars) {
-    const exactKey = `${c.key.family}:${c.key.type}:${c.key.number}:${c.key.year}`;
-    byExact.set(exactKey, c);
-    const ftnKey = `${c.key.family}:${c.key.type}:${c.key.number}`;
-    const list = byFTN.get(ftnKey) ?? [];
-    list.push(c);
-    byFTN.set(ftnKey, list);
+    pushMap(byExact, canonicalCircularKey(c.key), c);
+    pushMap(byFamilyExact, `${c.key.family}:${c.key.type}:${c.key.number}:${c.key.year}`, c);
+    pushMap(byFTN, canonicalFtnKey(c.key), c);
+    pushMap(byFamilyFTN, `${c.key.family}:${c.key.type}:${c.key.number}`, c);
   }
 
   const stubMap = new Map<string, StubRecord>();
@@ -54,24 +90,49 @@ export function resolveReferences(
       let matched: Circular | null = null;
       let matchNote: string | undefined;
 
-      // 1. Exact match on (family, type, number, year)
+      // 1. Exact canonical issuer-aware match (keeps wings like BRPD-1 vs BRPD-2 distinct)
       if (family !== 'UNKNOWN' && number !== null && year !== null) {
-        matched = byExact.get(`${family}:${type}:${number}:${year}`) ?? null;
+        const ck = canonicalCircularKey({ family, issuer, type, number, year });
+        matched = pickBestCandidate(byExact.get(ck), issuer, family, dateIso, c.slug);
         if (matched) {
           matchNote = 'exact';
-        } else if (type === 'circular' || type === 'master-circular') {
-          const altType = type === 'circular' ? 'master-circular' : 'circular';
-          matched = byExact.get(`${family}:${altType}:${number}:${year}`) ?? null;
-          if (matched) matchNote = 'exact-master-equiv';
+        } else {
+          // Fallback to family-level exact match when reference omits wing suffix
+          const famKey = `${family}:${type}:${number}:${year}`;
+          matched = pickBestCandidate(byFamilyExact.get(famKey), issuer, family, dateIso, c.slug);
+          if (matched) {
+            matchNote = 'exact-family';
+          } else if (type === 'circular' || type === 'master-circular') {
+            const altType = type === 'circular' ? 'master-circular' : 'circular';
+            const altCk = canonicalCircularKey({ family, issuer, type: altType, number, year });
+            matched =
+              pickBestCandidate(byExact.get(altCk), issuer, family, dateIso, c.slug) ??
+              pickBestCandidate(
+                byFamilyExact.get(`${family}:${altType}:${number}:${year}`),
+                issuer,
+                family,
+                dateIso,
+                c.slug
+              );
+            if (matched) matchNote = 'exact-master-equiv';
+          }
         }
       }
 
-      // 2. Fallback: unique match on (family, type, number) when year is missing
+      // 2. Fallback: unique match on (family, issuer, type, number) or (family, type, number) when year is missing
       if (!matched && family !== 'UNKNOWN' && number !== null && year === null) {
-        const candidates = byFTN.get(`${family}:${type}:${number}`) ?? [];
-        if (candidates.length === 1) {
-          matched = candidates[0];
+        const issuerFtn = byFTN.get(canonicalFtnKey({ family, issuer, type, number })) ?? [];
+        if (issuerFtn.length === 1 && issuerFtn[0].slug !== c.slug) {
+          matched = issuerFtn[0];
           matchNote = 'unique-ftn';
+        } else {
+          const candidates = (byFamilyFTN.get(`${family}:${type}:${number}`) ?? []).filter(
+            (cand) => cand.slug !== c.slug
+          );
+          if (candidates.length === 1) {
+            matched = candidates[0];
+            matchNote = 'unique-ftn';
+          }
         }
       }
 

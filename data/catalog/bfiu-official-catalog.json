@@ -193,6 +193,70 @@
     }
   },
   {
+    "slug": "bfiu-circular-31-2026",
+    "key": {
+      "family": "BFIU",
+      "issuer": "BFIU",
+      "type": "circular",
+      "number": 31,
+      "year": 2026
+    },
+    "memo_no": null,
+    "title_en": "BFIU Circular No. 31: Instructions to be followed by Capital market Intermediaries for prevention of money laundering, terrorist financing and proliferation financing",
+    "title_bn": null,
+    "date_issued": "2026-09-15",
+    "date_effective": null,
+    "original_language": "bn",
+    "addressees": [
+      "Reporting Organizations regulated by BFIU"
+    ],
+    "signatory": null,
+    "body_en": "**BFIU Circular No. 31 (2026)** (issued 2026-09-15, department family `BFIU`).\n\n**Official subject:** BFIU Circular No. 31: Instructions to be followed by Capital market Intermediaries for prevention of money laundering, terrorist financing and proliferation financing\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bfiu.org.bd/pdf/circular/aml/sep152026bfiu31.pdf\n- Official portal: https://www.bfiu.org.bd/index.php/legislation/circular\n\nIndexed from the live official Bangladesh Financial Intelligence Unit (bfiu.org.bd) portal. Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- bfiu-circular-31-2026 \"path/to/official.pdf\"`.",
+    "body_original": "**BFIU Circular No. 31 (2026)** (issued 2026-09-15, department family `BFIU`).\n\n**Official subject:** BFIU Circular No. 31: Instructions to be followed by Capital market Intermediaries for prevention of money laundering, terrorist financing and proliferation financing\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bfiu.org.bd/pdf/circular/aml/sep152026bfiu31.pdf\n- Official portal: https://www.bfiu.org.bd/index.php/legislation/circular\n\nIndexed from the live official Bangladesh Financial Intelligence Unit (bfiu.org.bd) portal. Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- bfiu-circular-31-2026 \"path/to/official.pdf\"`.",
+    "summary_en": "Official BFIU Circular No. 31 (2026) issued on 2026-09-15 by BFIU. BFIU Circular No. 31: Instructions to be followed by Capital market Intermediaries for prevention of money laundering, terrorist financing and proliferation financing.",
+    "key_points_en": [
+      "Direct official PDF link provided from bfiu.org.bd (exceeds inline vault budget or unavailable for download)."
+    ],
+    "annexures": [],
+    "topics": [
+      "aml-cft/reporting-sanctions"
+    ],
+    "tags": [
+      "bfiu",
+      "aml-cft",
+      "circular",
+      "2026",
+      "official-catalog"
+    ],
+    "applies_to": [
+      "Scheduled banks",
+      "Financial institutions",
+      "Reporting organizations"
+    ],
+    "references": [],
+    "status": "active",
+    "source": {
+      "sha256": "",
+      "pdf_path": "",
+      "original_filename": "sep152026bfiu31.pdf",
+      "pages": 0,
+      "official_pdf_urls": {
+        "english": null,
+        "bangla": "https://www.bfiu.org.bd/pdf/circular/aml/sep152026bfiu31.pdf",
+        "portal_page": "https://www.bfiu.org.bd/index.php/legislation/circular"
+      },
+      "provenance_tier": "official-portal-linked",
+      "catalog_source": "Official BFIU Portal (bfiu.org.bd)"
+    },
+    "pipeline": {
+      "model": "official-bfiu-catalog",
+      "prompt_version": "bfiu-live-v1",
+      "extracted_at": "2026-12-23T11:15:00.460Z",
+      "qa_warnings": [],
+      "human_reviewed": false
+    }
+  },
+  {
     "slug": "bfiu-circular-letter-05-2026",
     "key": {
       "family": "BFIU",

@@ -135,4 +135,19 @@ describe('graph builder', () => {
     const g = buildGraph([base, am, sup, rep], []);
     expect(g.statuses.base).toBe('repealed');
   });
+
+  it('prevents sample-fixture incoming edges from mutating status of real official circulars', () => {
+    const official = {
+      ...makeCirc('official', 3, 2018),
+      pipeline: { model: 'official-bb-portal', prompt_version: 'bb-live-v1', extracted_at: '2026-01-01T00:00:00Z', qa_warnings: [], human_reviewed: false },
+    };
+    const fixture = {
+      ...makeCirc('fixture', 44, 2026, [
+        { raw_text: 'official', raw_text_en: 'official', relation: 'supersedes' as const, target: { issuer: 'FEPD', type: 'circular', number: 3, year: 2018, date: null }, context_en: '', resolved_slug: 'official' },
+      ]),
+      pipeline: { model: 'sample-fixture', prompt_version: 'fixture-v1', extracted_at: '2026-01-01T00:00:00Z', qa_warnings: [], human_reviewed: false },
+    };
+    const g = buildGraph([official, fixture], []);
+    expect(g.statuses.official).toBe('active');
+  });
 });

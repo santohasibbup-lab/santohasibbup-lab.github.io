@@ -36,6 +36,7 @@ export function runCircularQa(circular: Circular, departments: DepartmentDef[] =
 
   const isCatalogEntry =
     circular.pipeline.model === 'official-bb-catalog' ||
+    circular.pipeline.model === 'official-bb-portal' ||
     circular.pipeline.model === 'official-bfiu-catalog' ||
     circular.pipeline.model === 'official-bfiu-portal';
 

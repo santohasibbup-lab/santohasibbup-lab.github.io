@@ -13,7 +13,6 @@
       "FEPD-2",
       "FEPD (1)",
       "FEPD (2)",
-      "FEID",
       "Foreign Exchange Policy Department",
       "Foreign Exchange Department",
       "এফই",
@@ -28,6 +27,19 @@
     ]
   },
   {
+    "family": "FEID",
+    "name_en": "Foreign Exchange Investment Department",
+    "name_bn": "বৈদেশিক মুদ্রা বিনিয়োগ বিভাগ",
+    "description": "Foreign direct investment (FDI), non-resident equity/share transfers, external borrowing, dividend repatriation, and cross-border investment policy.",
+    "aliases": [
+      "FEID",
+      "F.E.I.D.",
+      "Foreign Exchange Investment Department",
+      "এফইআইডি",
+      "বৈদেশিক মুদ্রা বিনিয়োগ বিভাগ"
+    ]
+  },
+  {
     "family": "BRPD",
     "name_en": "Banking Regulation and Policy Department",
     "name_bn": "ব্যাংকিং প্রবিধি ও নীতি বিভাগ",
@@ -37,6 +49,10 @@
       "B.R.P.D.",
       "BRPD-1",
       "BRPD-2",
+      "BRPD-3",
+      "BRPD (1)",
+      "BRPD (2)",
+      "BRPD (3)",
       "BCD",
       "B.C.D.",
       "Banking Regulation and Policy Department",
@@ -67,14 +83,18 @@
   },
   {
     "family": "DFIM",
-    "name_en": "Department of Financial Institutions and Markets",
-    "name_bn": "আর্থিক প্রতিষ্ঠান ও বাজার বিভাগ",
-    "description": "Regulation, licensing, prudential standards, and supervision of non-bank financial institutions (NBFIs / finance companies).",
+    "name_en": "Finance Company Regulation and Policy Department (formerly DFIM)",
+    "name_bn": "ফাইন্যান্স কোম্পানি প্রবিধি ও নীতি বিভাগ (পূর্বতন ডিএফআইএম)",
+    "description": "Regulation, licensing, prudential standards, and supervision of non-bank financial institutions (finance companies / formerly NBFIs).",
     "aliases": [
       "DFIM",
       "D.F.I.M.",
+      "FCRPD",
+      "F.C.R.P.D.",
+      "Finance Company Regulation and Policy Department",
       "Department of Financial Institutions and Markets",
       "ডিএফআইএম",
+      "এফসিআরপিডি",
       "আর্থিক প্রতিষ্ঠান ও বাজার বিভাগ"
     ]
   },
@@ -100,8 +120,12 @@
     "aliases": [
       "ACD",
       "A.C.D.",
+      "ACD-1",
+      "ACD-2",
       "ACFID",
       "ACSPD",
+      "ACPD",
+      "ICD",
       "Agricultural Credit Department",
       "Agricultural Credit & Special Programmes Department",
       "এসিডি",
@@ -129,10 +153,13 @@
     "aliases": [
       "PSD",
       "P.S.D.",
+      "PSD-1",
+      "PSD-2",
       "PSSD",
       "Payment Systems Department",
       "Payment Systems Supervision Department",
       "পিএসডি",
+      "পিএসএসডি",
       "পেমেন্ট সিস্টেমস বিভাগ"
     ]
   },
@@ -145,7 +172,9 @@
       "BFIU",
       "B.F.I.U.",
       "AML",
+      "AMLD",
       "Bangladesh Financial Intelligence Unit",
+      "Anti-Money Laundering Department",
       "বিএফআইইউ",
       "বাংলাদেশ ফিন্যান্সিয়াল ইন্টেলিজেন্স ইউনিট"
     ]
@@ -173,6 +202,7 @@
       "S.F.D.",
       "GBCSRD",
       "GBCRD",
+      "GBSRD",
       "Sustainable Finance Department",
       "Green Banking and CSR Department",
       "Green Banking and CSR",
@@ -187,6 +217,7 @@
     "description": "Operational reporting, online export/import monitoring systems, PRC tracking, and foreign exchange compliance checks.",
     "aliases": [
       "FEOD",
+      "FEOD-1",
       "FEID-O",
       "Foreign Exchange Operation Department",
       "এফইওডি",
@@ -256,6 +287,7 @@
       "ICTD",
       "ITOD",
       "ISDD",
+      "TRDS",
       "Information Systems Development Department",
       "Information and Communication Technology Department",
       "আইসিটিডি",
@@ -299,8 +331,48 @@
     "aliases": [
       "SD",
       "S.D.",
+      "STD",
       "Statistics Department",
+      "এসডি",
       "পরিসংখ্যান বিভাগ"
+    ]
+  },
+  {
+    "family": "SDAD",
+    "name_en": "Supervisory Data Management and Analytics Department",
+    "name_bn": "সুপারভাইজরি ডেটা ম্যানেজমেন্ট এন্ড অ্যানালিটিক্স বিভাগ",
+    "description": "Supervisory data collection, automated regulatory returns, CRR/SLR/liquidity analytics, and consolidated reporting templates.",
+    "aliases": [
+      "SDAD",
+      "S.D.A.D.",
+      "Supervisory Data Management and Analytics Department",
+      "এসডিএডি",
+      "সুপারভাইজরি ডেটা ম্যানেজমেন্ট এন্ড অ্যানালিটিক্স বিভাগ"
+    ]
+  },
+  {
+    "family": "IBRPD",
+    "name_en": "Islami Banking Regulations and Policy Department",
+    "name_bn": "ইসলামী ব্যাংকিং প্রবিধি ও নীতি বিভাগ",
+    "description": "Shariah-compliant banking regulation, Islamic financing contracts, profit-sharing governance, and Islamic banking policy.",
+    "aliases": [
+      "IBRPD",
+      "I.B.R.P.D.",
+      "Islami Banking Regulations and Policy Department",
+      "আইবিআরপিডি",
+      "ইসলামী ব্যাংকিং প্রবিধি ও নীতি বিভাগ"
+    ]
+  },
+  {
+    "family": "SCD",
+    "name_en": "Secretary's Department",
+    "name_bn": "সচিব বিভাগ",
+    "description": "Board secretariat directives, statutory Bangladesh Bank regulations, and corporate administration notices.",
+    "aliases": [
+      "SCD",
+      "S.C.D.",
+      "Secretary's Department",
+      "সচিব বিভাগ"
     ]
   },
   {
@@ -363,36 +435,39 @@
   },
   {
     "family": "BRD",
-    "name_en": "Banking Reform and Research Department",
-    "name_bn": "ব্যাংকিং সংস্কার ও গবেষণা বিভাগ",
-    "description": "Banking sector reform initiatives, resolution units, and policy research circulars.",
+    "name_en": "Bank Resolution Department",
+    "name_bn": "ব্যাংক রেজোলিউশন বিভাগ",
+    "description": "Bank resolution framework, restructuring orders, distressed institution intervention, and Bank Resolution Act implementation.",
     "aliases": [
       "BRD",
       "BRRU",
+      "Bank Resolution Department",
       "Banking Reform and Research Department",
       "Bank Restructuring and Resolution Unit"
     ]
   },
   {
     "family": "SPCD",
-    "name_en": "Special Programmes and Project Departments",
-    "name_bn": "বিশেষ কর্মসূচি ও প্রকল্প বিভাগসমূহ",
-    "description": "Project-specific financing facilities, IPFF, SMEDP, Islamic banking regulation, legal affairs, and administrative circulars.",
+    "name_en": "Supervisory Policy and Coordination Department",
+    "name_bn": "সুপারভাইজরি পলিসি এন্ড কোঅর্ডিনেশন বিভাগ",
+    "description": "Cross-departmental supervisory coordination, policy harmonization, project-specific financing facilities (IPFF, SMEDP, FDIPP), and special circulars.",
     "aliases": [
       "SPCD",
       "IPFF",
       "IPFFII",
       "SMEDP-2",
       "SMEDP",
-      "IBRPD",
+      "FDIPP",
+      "SPA",
+      "FEIVD",
       "ABD",
-      "SCD",
       "FSSSPD",
       "DCP",
       "CMAD",
       "LAW",
       "GO",
       "DFEI",
+      "Supervisory Policy and Coordination Department",
       "Special Programmes and Project Departments"
     ]
   }

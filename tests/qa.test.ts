@@ -77,4 +77,22 @@ describe('QA checks', () => {
     );
     expect(warnings.some((w) => w.includes('missed citation'))).toBe(true);
   });
+
+  it('skips translation-ratio warnings for official-bb-portal catalog records', () => {
+    const warnings = runCircularQa(
+      makeCircular({
+        body_original: 'Short portal metadata',
+        body_en: 'Short',
+        pipeline: {
+          model: 'official-bb-portal',
+          prompt_version: 'bb-live-v1',
+          extracted_at: '2026-12-23T00:00:00.000Z',
+          qa_warnings: [],
+          human_reviewed: false,
+        },
+      }),
+      departments
+    );
+    expect(warnings).toHaveLength(0);
+  });
 });

@@ -52,7 +52,7 @@ const graph = getGraph();
   const officialBnUrl = circular.source.official_pdf_urls?.bangla ?? null;
   const officialPortalUrl =
     circular.source.official_pdf_urls?.portal_page ??
-    'https://www.bb.org.bd/en/index.php/mediaroom/circulars';
+    'https://www.bb.org.bd/en/index.php/mediaroom/circular';
   const downloadName = circular.source.original_filename?.toLowerCase().endsWith('.pdf')
     ? circular.source.original_filename
     : `${circular.slug}.pdf`;

@@ -9,7 +9,7 @@ import {
   runDryRun,
   runIngest,
 } from './ingest.js';
-import { syncLiveBfiuPortal } from './catalog.js';
+import { syncLiveBbPortal, syncLiveBfiuPortal } from './catalog.js';
 import { importFromWatchFolder, runDailySync } from './sync.js';
 import { autoAttachFolder, syncStorageVault, verifyStorage } from './storage.js';
 import { readJsonFile } from './ingest.js';
@@ -28,6 +28,26 @@ async function main() {
   const only = getArgValue(args, '--only');
   const reprocess = getArgValue(args, '--reprocess');
   const paths = getDefaultPaths();
+
+  if (command === 'sync-bb') {
+    const htmlFile = getArgValue(args, '--bb-html') ?? null;
+    const vaultPdfs = !args.includes('--no-vault');
+    const res = await syncLiveBbPortal(paths, { htmlFile, vaultPdfs });
+    console.log(`=== Live BB Sync (${res.status.toUpperCase()}) ===`);
+    console.log(`Listed           : ${res.totalListed} (dup URLs skipped: ${res.skippedDuplicateUrls})`);
+    console.log(`Added / Updated  : ${res.addedCount} / ${res.updatedCount}`);
+    console.log(`Enriched existing: ${res.enrichedExisting}`);
+    console.log(`Deduped vs BFIU  : ${res.dedupedFromBfiu}`);
+    console.log(`Skipped invalid  : ${res.skippedInvalid}`);
+    console.log(`PDFs vaulted     : ${res.pdfsVaulted} (${(res.vaultedBytes / 1024 / 1024).toFixed(2)} MB)`);
+    console.log(`Latest issued    : ${res.latestDateIssued ?? 'n/a'}`);
+    if (res.reason) console.log(`Reason           : ${res.reason}`);
+    if (res.status === 'ok') {
+      rebuildDerivedData(paths);
+      syncStorageVault(paths);
+    }
+    return;
+  }
 
   if (command === 'sync-bfiu') {
     const res = await syncLiveBfiuPortal(paths);
@@ -121,11 +141,15 @@ async function main() {
     const build = args.includes('--build');
     const forceBuild = args.includes('--force-build');
     const syncBfiu = !args.includes('--no-bfiu');
+    const syncBb = !args.includes('--no-bb');
+    const bbHtmlFile = getArgValue(args, '--bb-html') ?? null;
 
     const record = await runDailySync(paths, {
       watchDir,
       watchPattern,
       feedUrl,
+      syncBb,
+      bbHtmlFile,
       syncBfiu,
       build,
       forceBuild,
@@ -133,6 +157,7 @@ async function main() {
     });
     console.log(`=== Daily Sync Complete (${record.status.toUpperCase()}) ===`);
     console.log(`Run ID    : ${record.run_id}`);
+    console.log(`BB        : ${record.bb?.status ?? 'skipped'} (${record.bb?.total_listed ?? 0} listed, ${record.bb?.added ?? 0} added, ${record.bb?.updated ?? 0} updated, ${record.bb?.pdfs_vaulted ?? 0} vaulted, latest ${record.bb?.latest_date_issued ?? 'n/a'})`);
     console.log(`BFIU      : ${record.bfiu?.status ?? 'skipped'} (${record.bfiu?.total_listed ?? 0} listed, ${record.bfiu?.added ?? 0} added, ${record.bfiu?.pdfs_vaulted ?? 0} vaulted)`);
     console.log(`Watch     : ${record.watch_folder.status} (${record.watch_folder.imported.length} imported, ${record.watch_folder.skipped} skipped)`);
     console.log(`Feed      : ${record.feed.status} (${record.feed.downloaded.length} downloaded, ${record.feed.notices.length} notices)`);

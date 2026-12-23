@@ -15,6 +15,8 @@ const circulars = getAllCirculars();
 const departments = getDepartments();
 const taxonomy = getTaxonomy();
 const years = getAllYears(circulars);
+const minYear = years.length ? Math.min(...years) : 2000;
+const maxYear = years.length ? Math.max(...years) : 2026;
 const activeFamilies = [...new Set(circulars.map((c) => c.key.family))].sort();
 const deptMap = new Map(departments.map((d) => [d.family, d]));
 const deptCounts = new Map<string, number>();
@@ -38,7 +40,7 @@ const tierLabel = (tier: ReturnType<typeof getCircularProvenance>) => {
 
 <Base
   title="All circulars"
-  description={`Browse and filter all ${circulars.length} indexed Bangladesh Bank and BFIU circulars across ${activeFamilies.length} departments, 2000 to 2026.`}
+  description={`Browse and filter all ${circulars.length} indexed Bangladesh Bank and BFIU circulars across ${activeFamilies.length} departments, ${minYear} to ${maxYear}.`}
 >
   <div class="wrap page-main">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
@@ -48,7 +50,7 @@ const tierLabel = (tier: ReturnType<typeof getCircularProvenance>) => {
     <header class="page-header">
       <h1>All circulars ({circulars.length.toLocaleString('en-US')})</h1>
       <p style="color: var(--c-muted); max-width: 72ch;">
-        Unified index across {activeFamilies.length} Bangladesh Bank and BFIU department families (2000 to 2026). Filter instantly by department, year, status, source language, provenance tier, topic, or keyword.
+        Unified index across {activeFamilies.length} Bangladesh Bank and BFIU department families ({minYear} to {maxYear}). Filter instantly by department, year, status, source language, provenance tier, topic, or keyword.
       </p>
     </header>
 

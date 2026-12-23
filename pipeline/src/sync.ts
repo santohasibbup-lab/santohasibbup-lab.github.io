@@ -15,7 +15,7 @@ import {
   writeJsonFile,
   type PipelinePaths,
 } from './ingest.js';
-import { syncLiveBfiuPortal } from './catalog.js';
+import { syncLiveBfiuPortal, syncLiveBbPortal } from './catalog.js';
 import { syncStorageVault } from './storage.js';
 import type { ManifestEntry } from './schema.js';
 
@@ -42,6 +42,16 @@ export interface FeedCheckResult {
   notices: FeedNotice[];
 }
 
+export interface BbChannelResult {
+  status: 'ok' | 'skipped' | 'blocked' | 'error';
+  total_listed: number;
+  added: number;
+  updated: number;
+  pdfs_vaulted: number;
+  latest_date_issued: string | null;
+  reason: string | null;
+}
+
 export interface BfiuChannelResult {
   status: 'ok' | 'skipped' | 'blocked' | 'error';
   total_listed: number;
@@ -57,6 +67,7 @@ export interface SyncRunRecord {
   status: 'ok' | 'partial' | 'blocked' | 'error';
   watch_folder: WatchFolderResult;
   feed: FeedCheckResult;
+  bb?: BbChannelResult;
   bfiu?: BfiuChannelResult;
   ingested: string[];
   pending_pdfs: number;
@@ -90,6 +101,8 @@ export interface DailySyncOptions {
   watchDir?: string | null;
   watchPattern?: string | null;
   feedUrl?: string | null;
+  syncBb?: boolean;
+  bbHtmlFile?: string | null;
   syncBfiu?: boolean;
   build?: boolean;
   forceBuild?: boolean;
@@ -378,6 +391,7 @@ export function renderDailyReportMarkdown(record: SyncRunRecord): string {
     '',
     '## Channel Results',
     '',
+    `- **Live BB portal:** ${record.bb ? `${record.bb.status} (${record.bb.total_listed} listed, ${record.bb.added} added, ${record.bb.updated} updated, ${record.bb.pdfs_vaulted} PDFs vaulted${record.bb.latest_date_issued ? `, latest ${record.bb.latest_date_issued}` : ''})${record.bb.reason ? ` - ${record.bb.reason}` : ''}` : 'Skipped'}`,
     `- **Live BFIU portal:** ${record.bfiu ? `${record.bfiu.status} (${record.bfiu.total_listed} listed, ${record.bfiu.added} added, ${record.bfiu.pdfs_vaulted} PDFs vaulted)${record.bfiu.reason ? ` - ${record.bfiu.reason}` : ''}` : 'Skipped'}`,
     `- **Watch folder:** ${record.watch_folder.configured ? `${record.watch_folder.status} (${record.watch_folder.imported.length} imported, ${record.watch_folder.skipped} skipped)` : 'Not configured (`CIRCULAR_WATCH_DIR` unset)'}`,
     `- **Optional feed:** ${record.feed.configured ? `${record.feed.status} (${record.feed.downloaded.length} PDFs downloaded, ${record.feed.notices.length} notices)${record.feed.reason ? ` - ${record.feed.reason}` : ''}` : 'Not configured (`CIRCULAR_FEED_URL` unset)'}`,
@@ -492,6 +506,44 @@ export async function runDailySync(
     }
   }
 
+  // 2c. Live official Bangladesh Bank portal sync (singular URL, polite single GET, WAF-safe fallback)
+  let bbRes: BbChannelResult = {
+    status: 'skipped',
+    total_listed: 0,
+    added: 0,
+    updated: 0,
+    pdfs_vaulted: 0,
+    latest_date_issued: null,
+    reason: null,
+  };
+  let bbChanged = false;
+  if (options.syncBb) {
+    const liveBb = await syncLiveBbPortal(paths, {
+      fetchImpl: options.fetchImpl,
+      htmlFile: options.bbHtmlFile ?? null,
+      now,
+    });
+    bbRes = {
+      status: liveBb.status,
+      total_listed: liveBb.totalListed,
+      added: liveBb.addedCount,
+      updated: liveBb.updatedCount,
+      pdfs_vaulted: liveBb.pdfsVaulted,
+      latest_date_issued: liveBb.latestDateIssued,
+      reason: liveBb.reason,
+    };
+    if (liveBb.addedCount > 0 || liveBb.updatedCount > 0 || liveBb.pdfsVaulted > 0) {
+      bbChanged = true;
+    }
+    if (liveBb.status === 'ok') {
+      notes.push(
+        `Live BB portal synced: ${liveBb.totalListed} listed, ${liveBb.addedCount} added, ${liveBb.updatedCount} updated, ${liveBb.pdfsVaulted} new PDF(s) vaulted, latest ${liveBb.latestDateIssued ?? 'n/a'}.`
+      );
+    } else if (liveBb.reason) {
+      notes.push(`Live BB portal (${liveBb.status}): ${liveBb.reason}`);
+    }
+  }
+
   // 3. Check pending PDFs in inbox/
   const dry = await runDryRun(paths);
   let ingested: string[] = [];
@@ -555,6 +607,7 @@ export async function runDailySync(
     status: baseStatus,
     watch_folder: watchRes,
     feed: feedRes,
+    bb: bbRes,
     bfiu: bfiuRes,
     ingested,
     pending_pdfs: pendingPdfs,
@@ -572,8 +625,8 @@ export async function runDailySync(
       total_stubs: rebuilt.stubs.length,
       qa_warnings: rebuilt.qaReport.total_warnings,
     },
-    build_status: options.build && (ingested.length > 0 || bfiuChanged || options.forceBuild) ? 'ok' : 'skipped',
-    link_check_status: options.build && (ingested.length > 0 || bfiuChanged || options.forceBuild) ? 'ok' : 'skipped',
+    build_status: options.build && (ingested.length > 0 || bfiuChanged || bbChanged || options.forceBuild) ? 'ok' : 'skipped',
+    link_check_status: options.build && (ingested.length > 0 || bfiuChanged || bbChanged || options.forceBuild) ? 'ok' : 'skipped',
     report_path: reportRelPath,
     notes,
   };
@@ -589,7 +642,7 @@ export async function runDailySync(
   // 4. Optional build + link check
   let buildStatus: SyncRunRecord['build_status'] = 'skipped';
   let linkCheckStatus: SyncRunRecord['link_check_status'] = 'skipped';
-  const shouldBuild = Boolean(options.build && (ingested.length > 0 || bfiuChanged || options.forceBuild));
+  const shouldBuild = Boolean(options.build && (ingested.length > 0 || bfiuChanged || bbChanged || options.forceBuild));
 
   if (shouldBuild) {
     try {

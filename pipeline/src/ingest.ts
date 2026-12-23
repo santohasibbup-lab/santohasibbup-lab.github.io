@@ -2,7 +2,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import pLimit from 'p-limit';
-import { buildSlug, normalizeDepartment, parseDateString } from './citation.js';
+import { buildSlug, canonicalCircularKey, normalizeDepartment, parseDateString } from './citation.js';
 import { countPdfPages, type ExtractorClient } from './gemini.js';
 import { buildGraph } from './graph.js';
 import { applyOverrides } from './overrides.js';
@@ -108,7 +108,7 @@ export function getCatalogDirFromCirculars(circularsDir: string): string {
 }
 
 function keyTuple(c: Circular): string {
-  return `${c.key.family}:${c.key.type}:${c.key.number}:${c.key.year}`;
+  return canonicalCircularKey(c.key);
 }
 
 export type CircularOrigin = 'individual' | 'bfiu-catalog' | 'bb-catalog';

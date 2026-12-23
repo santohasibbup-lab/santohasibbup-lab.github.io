@@ -1,11 +1,16 @@
 # Official Circular Catalog Sources & Attribution
 
-## 1. Bangladesh Bank Official Circular Catalog (2000-2025)
+## 1. Live Official Bangladesh Bank Portal (2000-2026)
+- **Source:** Bangladesh Bank (`https://www.bb.org.bd/en/index.php/mediaroom/circular`)
+- **Access:** Single polite GET request respecting WAF/anti-bot boundaries (never bypassing any challenge). Graceful `blocked` fallback preserves the existing catalog untouched.
+- **Contents:** All listed official Bangladesh Bank circulars and circular letters (2000 to latest issue date), including legacy `.html` circulars and direct English/Bangla PDF links.
+- **Vaulting:** Flagship official PDFs are vaulted byte-for-byte with SHA-256 verification and polite spacing; other entries link directly to their official `bb.org.bd` PDF or HTML source.
+
+## 2. Historical Seed Fallback: MIT Bangladesh Bank Catalog (2000-2025)
 - **Source:** `NayemHasanLoLMan/Download-and-Read-Scripts` (`bb_circulars.json`)
 - **License:** MIT License
 - **Copyright:** Copyright (c) 2025 Hasan Mahmood
-- **Contents:** 4,489 official Bangladesh Bank circular metadata entries (titles, dates, direct `bb.org.bd` English & Bangla PDF links).
-- **Note:** Raw PDFs from `bb.org.bd` are not scraped or mirrored automatically because `bb.org.bd` enforces a WAF gate on automated requests. Users can click through directly to the official `bb.org.bd` PDF links or attach local PDFs byte-for-byte with `npm.cmd run attach:pdf`.
+- **Contents:** Historical baseline metadata entries (2000 to 2025-11-19) retained only as an offline seed fallback when live `bb.org.bd` access is unavailable.
 
 ```text
 MIT License
@@ -31,7 +36,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## 2. Live Official BFIU Portal (2002-2026)
+## 3. Live Official BFIU Portal (2002-2026)
 - **Source:** Bangladesh Financial Intelligence Unit (`https://www.bfiu.org.bd/`)
 - **Pages:** `/index.php/legislation/circular` and `/index.php/legislation/circularLetter`
 - **Access:** Publicly open (`robots.txt`: `Disallow:` empty, HTTP 200 direct PDF access).

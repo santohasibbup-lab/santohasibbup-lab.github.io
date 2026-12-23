@@ -1,60 +1,540 @@
 {
   "snapshot_date": "2026-12-23",
-  "generated_at": "2026-12-23T07:34:39.051Z",
-  "total_circulars": 4563,
-  "official_pdf_count": 74,
-  "official_portal_linked_count": 4385,
-  "specimen_pdf_count": 104,
-  "total_edges": 96,
-  "total_stubs": 5,
+  "generated_at": "2026-12-23T11:15:00.460Z",
+  "total_circulars": 4861,
+  "official_pdf_count": 76,
+  "official_portal_linked_count": 4785,
+  "specimen_pdf_count": 0,
+  "total_edges": 23,
+  "total_stubs": 6,
   "records": [
     {
-      "slug": "dcm-circular-03-2026",
-      "sha256": "226296888e0759f2ac02139d443ddb66ded87151df2cdf0681048b445cf2b688",
-      "provenance": "specimen",
+      "slug": "brpd-1-circular-letter-43-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-23",
+      "edges_out": 0
+    },
+    {
+      "slug": "ibrpd-circular-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-23",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-46-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-22",
+      "edges_out": 0
+    },
+    {
+      "slug": "feid-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-22",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-42-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-21",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-letter-20-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-20",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-2-circular-14-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-15",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-2-circular-letter-05-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-15",
+      "edges_out": 0
+    },
+    {
+      "slug": "ibrpd-circular-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-15",
+      "edges_out": 0
+    },
+    {
+      "slug": "fcrpd-circular-letter-22-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-13",
+      "edges_out": 0
+    },
+    {
+      "slug": "sfd-circular-letter-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-13",
+      "edges_out": 0
+    },
+    {
+      "slug": "std-master-circular-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
       "date_issued": "2026-12-10",
-      "edges_out": 1
+      "edges_out": 0
     },
     {
-      "slug": "mpd-circular-06-2026",
-      "sha256": "5028ae577ba0ee2a04c311713c1adfef0ceb7f1c4df863d9f6402bd6a61f4993",
-      "provenance": "specimen",
+      "slug": "brpd-1-circular-19-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-08",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-26-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-07",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-2-circular-13-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-07",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-27-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-06",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-2-circular-letter-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-06",
+      "edges_out": 0
+    },
+    {
+      "slug": "smespd-circular-letter-05-2026",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
       "date_issued": "2026-12-03",
-      "edges_out": 1
+      "edges_out": 0
     },
     {
-      "slug": "dbi-circular-03-2026",
-      "sha256": "8a2f79907d49207a60fe2cb3108cd53bb406f4fea1fe0f50ce5efec6c585195f",
-      "provenance": "specimen",
+      "slug": "fepd-1-circular-45-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-02",
+      "edges_out": 0
+    },
+    {
+      "slug": "ibrpd-circular-letter-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-02",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-44-2026",
+      "sha256": "3a4bad36b120bda969e7fdd200b9371375402fab9fb8b938c3ca72ed4870c0ab",
+      "provenance": "official-vaulted",
+      "status": "active",
+      "date_issued": "2026-12-01",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-41-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-01",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-26-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-01",
+      "edges_out": 0
+    },
+    {
+      "slug": "fcrpd-circular-letter-21-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-01",
+      "edges_out": 0
+    },
+    {
+      "slug": "dmd-circular-letter-13-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-01",
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-2-circular-letter-08-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-01",
+      "edges_out": 0
+    },
+    {
+      "slug": "trds-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-01",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-25-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-30",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-25-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-29",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-letter-19-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-29",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-2-circular-letter-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
       "date_issued": "2026-11-26",
-      "edges_out": 1
+      "edges_out": 0
     },
     {
-      "slug": "feod-circular-09-2026",
-      "sha256": "a4f701299b9eaa5104ac5c19188d533d903db2ad3a89c2b73aa3bd4501d9b42a",
-      "provenance": "specimen",
+      "slug": "sdad-circular-letter-24-2026",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
-      "date_issued": "2026-11-18",
-      "edges_out": 1
+      "date_issued": "2026-11-25",
+      "edges_out": 0
     },
     {
-      "slug": "bfiu-circular-31-2026",
-      "sha256": "ec251f84d2ef96b3e04583e2889b1fc967f406d1b908d9349fa596959a0a6d55",
-      "provenance": "specimen",
+      "slug": "sdad-circular-letter-23-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-25",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-24-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-24",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-23-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-24",
+      "edges_out": 0
+    },
+    {
+      "slug": "brd-circular-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-24",
+      "edges_out": 0
+    },
+    {
+      "slug": "fdipp-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-23",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-22-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-22",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-40-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-19",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-39-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-19",
+      "edges_out": 0
+    },
+    {
+      "slug": "acd-1-circular-letter-05-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-19",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-43-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-16",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-22-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-16",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-21-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-16",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-2-circular-12-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-12",
+      "edges_out": 0
+    },
+    {
+      "slug": "fcrpd-circular-06-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-12",
+      "edges_out": 0
+    },
+    {
+      "slug": "fid-circular-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-12",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-42-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-11",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-21-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-11",
+      "edges_out": 0
+    },
+    {
+      "slug": "fcrpd-circular-letter-20-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-10",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-20-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-10",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-2-circular-11-2026",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
       "date_issued": "2026-11-09",
-      "edges_out": 1
+      "edges_out": 0
     },
     {
-      "slug": "acd-circular-03-2026",
-      "sha256": "72ac3c24ad59b2741b0f33af361caf8223bff5d74f6f193a6ef40c47668a0985",
-      "provenance": "specimen",
+      "slug": "fid-circular-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
-      "date_issued": "2026-10-22",
-      "edges_out": 1
+      "date_issued": "2026-11-09",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-38-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-08",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-37-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-05",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-letter-18-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-04",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-2-circular-10-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-04",
+      "edges_out": 0
+    },
+    {
+      "slug": "feid-circular-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-11-03",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-2-circular-09-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-10-29",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-20-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-10-28",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-19-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-10-28",
+      "edges_out": 0
+    },
+    {
+      "slug": "fcrpd-circular-letter-19-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-10-26",
+      "edges_out": 0
+    },
+    {
+      "slug": "fcrpd-circular-letter-18-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-10-26",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-18-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-10-26",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-letter-17-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-10-26",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-2-circular-08-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-10-25",
+      "edges_out": 0
     },
     {
       "slug": "bfiu-circular-34-2026",
@@ -65,20 +545,148 @@
       "edges_out": 0
     },
     {
-      "slug": "fepd-1-circular-44-2026",
-      "sha256": "6c058da49218f84d041ae15ed74cdcc7a86e74b10e4e64726bb8fd24e1c21e24",
-      "provenance": "specimen",
+      "slug": "fepd-1-circular-letter-19-2026",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
-      "date_issued": "2026-10-15",
-      "edges_out": 3
+      "date_issued": "2026-10-18",
+      "edges_out": 0
     },
     {
-      "slug": "fsd-circular-02-2026",
-      "sha256": "dadab842618ca52f7a20337832c9d2d3755cd8dbfa33aec51c08f68dc3b614a4",
-      "provenance": "specimen",
+      "slug": "fepd-2-circular-07-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-10-17",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-17-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-10-14",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-16-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-10-14",
+      "edges_out": 0
+    },
+    {
+      "slug": "fcrpd-circular-letter-17-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-10-12",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-letter-16-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-10-12",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-letter-15-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-10-12",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-letter-14-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-10-12",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-36-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-10-11",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-35-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-10-11",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-15-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-10-11",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-41-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-10-08",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-letter-13-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-10-08",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-2-circular-letter-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-10-08",
+      "edges_out": 0
+    },
+    {
+      "slug": "ibrpd-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-10-08",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-2-circular-06-2026",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
       "date_issued": "2026-10-07",
-      "edges_out": 1
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-34-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-10-01",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-40-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-30",
+      "edges_out": 0
     },
     {
       "slug": "bfiu-circular-33-2026",
@@ -89,12 +697,44 @@
       "edges_out": 0
     },
     {
-      "slug": "dmd-circular-05-2026",
-      "sha256": "5a99499ac127a4cc9c67ac8be4647a6e217ad67c959307c9a9fe915a3565545b",
-      "provenance": "specimen",
+      "slug": "fepd-1-circular-39-2026",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
       "date_issued": "2026-09-28",
-      "edges_out": 1
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-2-circular-letter-07-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-27",
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-2-circular-05-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-27",
+      "edges_out": 0
+    },
+    {
+      "slug": "ibrpd-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-27",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-33-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-24",
+      "edges_out": 0
     },
     {
       "slug": "bfiu-circular-32-2026",
@@ -105,20 +745,292 @@
       "edges_out": 0
     },
     {
-      "slug": "cib-circular-04-2026",
-      "sha256": "6e9c07a3e308f6cf7719f7a15eddac76909d218bb0028c3e77052471a4277fd4",
-      "provenance": "specimen",
+      "slug": "fepd-1-circular-38-2026",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
-      "date_issued": "2026-09-16",
-      "edges_out": 1
+      "date_issued": "2026-09-23",
+      "edges_out": 0
     },
     {
-      "slug": "psd-circular-04-2026",
-      "sha256": "aa28bce2cf5fa2e53dcd6eaf2095790571640a6c51ab7a59c6b118f9762bf648",
-      "provenance": "specimen",
+      "slug": "sdad-circular-letter-14-2026",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
-      "date_issued": "2026-09-10",
-      "edges_out": 1
+      "date_issued": "2026-09-23",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-2-circular-05-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-23",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-37-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-21",
+      "edges_out": 0
+    },
+    {
+      "slug": "amld-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-21",
+      "edges_out": 0
+    },
+    {
+      "slug": "smespd-circular-letter-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-20",
+      "edges_out": 0
+    },
+    {
+      "slug": "std-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-20",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-32-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-17",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-18-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-17",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-06-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-17",
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-1-circular-05-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-17",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-36-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-16",
+      "edges_out": 0
+    },
+    {
+      "slug": "bfiu-circular-31-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-15",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-35-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-14",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-34-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-13",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-17-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-13",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-05-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-13",
+      "edges_out": 0
+    },
+    {
+      "slug": "smespd-circular-05-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-13",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-31-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-07",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-18-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-07",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-33-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-06",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-17-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-06",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-16-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-03",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-15-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-03",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-32-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-02",
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-2-circular-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-09-01",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-30-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-31",
+      "edges_out": 0
+    },
+    {
+      "slug": "brd-circular-letter-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-31",
+      "edges_out": 0
+    },
+    {
+      "slug": "frtmd-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-31",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-16-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-30",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-14-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-30",
+      "edges_out": 0
+    },
+    {
+      "slug": "acd-1-circular-letter-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-30",
+      "edges_out": 0
+    },
+    {
+      "slug": "acd-1-circular-letter-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-30",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-31-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-27",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-20",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-letter-12-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-19",
+      "edges_out": 0
     },
     {
       "slug": "bfiu-circular-letter-05-2026",
@@ -129,14 +1041,6 @@
       "edges_out": 0
     },
     {
-      "slug": "mpd-circular-04-2026",
-      "sha256": "853597c43dab01a3b04a17507fa89aad764e8917fe13b773064555fe5022277a",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2026-08-19",
-      "edges_out": 1
-    },
-    {
       "slug": "bfiu-circular-30-2026",
       "sha256": "",
       "provenance": "official-portal",
@@ -145,68 +1049,1196 @@
       "edges_out": 0
     },
     {
-      "slug": "acd-circular-02-2026",
-      "sha256": "bec015303f90146306362f8e318a16bc435919f3676c9bb2889d574c91fa87a3",
-      "provenance": "specimen",
+      "slug": "brpd-1-circular-letter-29-2026",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
-      "date_issued": "2026-08-05",
-      "edges_out": 1
+      "date_issued": "2026-08-18",
+      "edges_out": 0
     },
     {
-      "slug": "ictd-circular-02-2026",
-      "sha256": "da4e6b09fa984a27217c3339b340653a0a94793024b1133c6baa93ae93153df2",
-      "provenance": "specimen",
+      "slug": "fcrpd-circular-letter-16-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-17",
+      "edges_out": 0
+    },
+    {
+      "slug": "dmd-circular-letter-12-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-17",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-28-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-16",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-letter-11-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-16",
+      "edges_out": 0
+    },
+    {
+      "slug": "acd-1-circular-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-16",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-30-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-13",
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-1-circular-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-11",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-29-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-10",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-27-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-10",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-letter-10-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-10",
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-2-circular-letter-06-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-10",
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-2-circular-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-10",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-28-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-09",
+      "edges_out": 0
+    },
+    {
+      "slug": "brd-circular-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-09",
+      "edges_out": 0
+    },
+    {
+      "slug": "brd-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-09",
+      "edges_out": 0
+    },
+    {
+      "slug": "brd-circular-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-06",
+      "edges_out": 0
+    },
+    {
+      "slug": "brd-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-06",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-27-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-04",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-13-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-04",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-13-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-04",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-26-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-03",
+      "edges_out": 0
+    },
+    {
+      "slug": "mpd-circular-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-08-02",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-26-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-30",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-15-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-30",
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-1-circular-letter-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-30",
+      "edges_out": 0
+    },
+    {
+      "slug": "sd-circular-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-30",
+      "edges_out": 0
+    },
+    {
+      "slug": "did-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-30",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-25-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-29",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-25-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-29",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-24-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-26",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-14-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-26",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-master-circular-24-2026",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
       "date_issued": "2026-07-23",
-      "edges_out": 1
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-12-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-23",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-12-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-23",
+      "edges_out": 0
+    },
+    {
+      "slug": "cib-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-23",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-23-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-22",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-22-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-22",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-11-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-21",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-letter-09-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-21",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-21",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-21-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-16",
+      "edges_out": 0
+    },
+    {
+      "slug": "fcrpd-circular-05-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-16",
+      "edges_out": 0
+    },
+    {
+      "slug": "fcrpd-circular-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-16",
+      "edges_out": 0
+    },
+    {
+      "slug": "fcrpd-circular-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-15",
+      "edges_out": 0
+    },
+    {
+      "slug": "feid-circular-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-15",
+      "edges_out": 0
+    },
+    {
+      "slug": "fcrpd-circular-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-15",
+      "edges_out": 0
+    },
+    {
+      "slug": "fcrpd-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-15",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-11-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-14",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-letter-08-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-14",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-20-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-13",
+      "edges_out": 0
+    },
+    {
+      "slug": "fcrpd-circular-letter-15-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-13",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-10-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-13",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-19-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-12",
+      "edges_out": 0
+    },
+    {
+      "slug": "dmd-circular-letter-11-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-07",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-3-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-07",
+      "edges_out": 0
+    },
+    {
+      "slug": "dmd-circular-letter-10-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-06",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-letter-07-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-06",
+      "edges_out": 0
+    },
+    {
+      "slug": "acd-1-circular-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-06",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-18-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-05",
+      "edges_out": 0
     },
     {
       "slug": "fepd-1-circular-17-2026",
-      "sha256": "df8123e5b70f7503ca53bf119c6d26689882795d54e6d1f08c7ac1be3a5c4511",
-      "provenance": "specimen",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
-      "date_issued": "2026-07-08",
-      "edges_out": 1
+      "date_issued": "2026-07-05",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-16-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-02",
+      "edges_out": 0
+    },
+    {
+      "slug": "smespd-circular-letter-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-02",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-15-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-01",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-10-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-01",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-09-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-01",
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-2-circular-letter-05-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-01",
+      "edges_out": 0
+    },
+    {
+      "slug": "acd-1-circular-letter-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-07-01",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-23-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-29",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-22-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-29",
+      "edges_out": 0
+    },
+    {
+      "slug": "fcrpd-circular-letter-14-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-29",
+      "edges_out": 0
+    },
+    {
+      "slug": "fcrpd-circular-letter-13-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-28",
+      "edges_out": 0
+    },
+    {
+      "slug": "acd-1-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-28",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-21-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-25",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-08-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-25",
+      "edges_out": 0
+    },
+    {
+      "slug": "sfd-circular-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-25",
+      "edges_out": 0
+    },
+    {
+      "slug": "std-circular-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-25",
+      "edges_out": 0
+    },
+    {
+      "slug": "dmd-circular-letter-09-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-24",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-20-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-23",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-14-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-23",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-09-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-22",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-13-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-18",
+      "edges_out": 0
+    },
+    {
+      "slug": "dfim-circular-letter-12-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-16",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-12-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-15",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-11-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-11",
+      "edges_out": 0
+    },
+    {
+      "slug": "brd-circular-01-2026-20260610",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-10",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-2-circular-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-08",
+      "edges_out": 0
+    },
+    {
+      "slug": "smespd-circular-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-08",
+      "edges_out": 0
+    },
+    {
+      "slug": "sfd-circular-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-08",
+      "edges_out": 0
+    },
+    {
+      "slug": "acd-1-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-08",
+      "edges_out": 0
     },
     {
       "slug": "sfd-circular-02-2026",
-      "sha256": "4900b7413d6ba7c61c398ee7ddd1023e392658dfba467a89cd541810764bf7b8",
-      "provenance": "specimen",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
-      "date_issued": "2026-06-30",
-      "edges_out": 1
+      "date_issued": "2026-06-07",
+      "edges_out": 0
     },
     {
-      "slug": "dos-circular-02-2026",
-      "sha256": "1fcbe1493b98e8e864eebc6fe2d3453a902ecaf875e0b2f5b8aa8259c9a5693e",
-      "provenance": "specimen",
+      "slug": "brpd-1-circular-13-2026",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
-      "date_issued": "2026-06-15",
-      "edges_out": 1
+      "date_issued": "2026-06-04",
+      "edges_out": 0
     },
     {
-      "slug": "dfim-circular-03-2026",
-      "sha256": "2037a03b02a38779ae4a88e356188286229e4e207a99f398522d59bdc5f455ce",
-      "provenance": "specimen",
+      "slug": "fid-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-02",
+      "edges_out": 0
+    },
+    {
+      "slug": "dmd-circular-letter-08-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-06-01",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-19-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-24",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-2-circular-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-24",
+      "edges_out": 0
+    },
+    {
+      "slug": "smespd-circular-letter-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-24",
+      "edges_out": 0
+    },
+    {
+      "slug": "spcd-circular-06-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-23",
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-1-circular-letter-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-23",
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-2-circular-letter-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-21",
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-2-circular-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-21",
+      "edges_out": 0
+    },
+    {
+      "slug": "feid-circular-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-20",
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-1-circular-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-19",
+      "edges_out": 0
+    },
+    {
+      "slug": "dfim-circular-letter-11-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-18",
+      "edges_out": 0
+    },
+    {
+      "slug": "dmd-circular-letter-07-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-18",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-07-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-18",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-18-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-14",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-17-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-13",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-12-2026",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
       "date_issued": "2026-05-12",
-      "edges_out": 1
+      "edges_out": 0
     },
     {
-      "slug": "fid-circular-01-2026",
-      "sha256": "3154c6a6a822922babd3a413f6a15624dba0d22948ded7fd52cbb3c29856361f",
-      "provenance": "specimen",
+      "slug": "brpd-1-circular-11-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-11",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-10-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-11",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-09-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-11",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-08-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-11",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-07-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-11",
+      "edges_out": 0
+    },
+    {
+      "slug": "sfd-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-11",
+      "edges_out": 0
+    },
+    {
+      "slug": "dcm-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-10",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-16-2026",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
       "date_issued": "2026-05-07",
-      "edges_out": 1
+      "edges_out": 0
     },
     {
-      "slug": "smespd-circular-03-2026",
-      "sha256": "890f450c171a1798d7edde301a00e7ae64bb47b0c258db1ad6cc09174064f784",
-      "provenance": "specimen",
+      "slug": "brpd-1-circular-10-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-07",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-08-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-07",
+      "edges_out": 0
+    },
+    {
+      "slug": "did-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-06",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-15-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-05",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-14-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-05",
+      "edges_out": 0
+    },
+    {
+      "slug": "dmd-circular-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-05-04",
+      "edges_out": 0
+    },
+    {
+      "slug": "dmd-circular-letter-06-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-30",
+      "edges_out": 0
+    },
+    {
+      "slug": "dmd-circular-letter-05-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-30",
+      "edges_out": 0
+    },
+    {
+      "slug": "fssspd-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-30",
+      "edges_out": 0
+    },
+    {
+      "slug": "sd-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-30",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-13-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-29",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-06-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-29",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-letter-06-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-28",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-3-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-28",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-05-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-23",
+      "edges_out": 0
+    },
+    {
+      "slug": "dfim-circular-letter-10-2026",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
       "date_issued": "2026-04-16",
-      "edges_out": 1
+      "edges_out": 0
+    },
+    {
+      "slug": "dmd-circular-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-13",
+      "edges_out": 0
+    },
+    {
+      "slug": "dcm-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-12",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-12-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-09",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-09",
+      "edges_out": 0
+    },
+    {
+      "slug": "sfd-circular-letter-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-09",
+      "edges_out": 0
+    },
+    {
+      "slug": "dfim-circular-letter-09-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-08",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-11-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-07",
+      "edges_out": 0
+    },
+    {
+      "slug": "dfim-circular-letter-08-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-07",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-06-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-06",
+      "edges_out": 0
+    },
+    {
+      "slug": "dfim-circular-letter-07-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-04",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-05-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-04",
+      "edges_out": 0
+    },
+    {
+      "slug": "dmd-circular-letter-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-04",
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-2-circular-letter-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-04",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-letter-05-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-02",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-07-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-01",
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-1-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-04-01",
+      "edges_out": 0
     },
     {
       "slug": "bfiu-circular-29-2026",
@@ -217,20 +2249,204 @@
       "edges_out": 0
     },
     {
-      "slug": "feod-circular-05-2026",
-      "sha256": "edd81773faec7c1f94d68cc63acbb79fdaa354fc583d36b8980d206758f35c6e",
-      "provenance": "specimen",
+      "slug": "brpd-2-circular-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
-      "date_issued": "2026-03-19",
+      "date_issued": "2026-03-29",
       "edges_out": 0
     },
     {
-      "slug": "cib-circular-01-2026",
-      "sha256": "23f4746652ecdee44765d6f444117f42fb13b22024997c4716fae8373f6350c4",
-      "provenance": "specimen",
+      "slug": "brpd-2-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-03-29",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-letter-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-03-25",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-06-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-03-16",
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-1-circular-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-03-16",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-09-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-03-15",
+      "edges_out": 0
+    },
+    {
+      "slug": "spcd-circular-05-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-03-15",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-2-circular-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-03-15",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-letter-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-03-12",
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-2-circular-letter-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-03-12",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-10-2026",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
       "date_issued": "2026-03-11",
-      "edges_out": 2
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-08-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-03-11",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-07-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-03-11",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-letter-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-03-11",
+      "edges_out": 0
+    },
+    {
+      "slug": "feod-1-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-03-11",
+      "edges_out": 0
+    },
+    {
+      "slug": "dfim-circular-letter-06-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-03-10",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-03-10",
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-2-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-03-09",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-06-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-03-08",
+      "edges_out": 0
+    },
+    {
+      "slug": "feid-master-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-03-08",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-09-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-03-05",
+      "edges_out": 0
+    },
+    {
+      "slug": "dfim-circular-letter-05-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-03-05",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-08-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-03-04",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-07-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-03-03",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-05-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-03-03",
+      "edges_out": 0
     },
     {
       "slug": "bfiu-circular-letter-04-2026",
@@ -241,17 +2457,153 @@
       "edges_out": 1
     },
     {
-      "slug": "fepd-circular-09-2026",
-      "sha256": "4a426b51bd8eb292cfa4c5a0b0952f320f9f2ed039f8725b4c6ff8456e3456d3",
-      "provenance": "specimen",
+      "slug": "fepd-1-circular-letter-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-02-26",
+      "edges_out": 1
+    },
+    {
+      "slug": "dmd-circular-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-02-26",
+      "edges_out": 0
+    },
+    {
+      "slug": "spcd-circular-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-02-25",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-2-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-02-24",
+      "edges_out": 0
+    },
+    {
+      "slug": "dfim-circular-letter-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-02-23",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-06-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-02-22",
+      "edges_out": 0
+    },
+    {
+      "slug": "dmd-circular-letter-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-02-17",
+      "edges_out": 0
+    },
+    {
+      "slug": "dfim-circular-letter-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
       "date_issued": "2026-02-16",
-      "edges_out": 1
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-2-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-02-16",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-05-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-02-10",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-02-10",
+      "edges_out": 0
+    },
+    {
+      "slug": "fid-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-02-09",
+      "edges_out": 0
+    },
+    {
+      "slug": "mpd-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-02-09",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-02-08",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-02-08",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-02-08",
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-1-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-02-08",
+      "edges_out": 0
     },
     {
       "slug": "bfiu-circular-letter-03-2026",
       "sha256": "6842ec2b3bca7c6be17ea3dbdc436b195a245247c6650420f3a8047fa4a70ed9",
       "provenance": "official-vaulted",
+      "status": "active",
+      "date_issued": "2026-02-05",
+      "edges_out": 0
+    },
+    {
+      "slug": "smespd-circular-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
       "date_issued": "2026-02-05",
       "edges_out": 0
@@ -265,12 +2617,140 @@
       "edges_out": 0
     },
     {
-      "slug": "psd-circular-01-2026",
-      "sha256": "6ff95bfe157536c9dd876cf9ec8628e7da2bc5743812ab4705ab60580ec18b9f",
-      "provenance": "specimen",
+      "slug": "smespd-circular-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
-      "date_issued": "2026-01-21",
-      "edges_out": 1
+      "date_issued": "2026-02-05",
+      "edges_out": 0
+    },
+    {
+      "slug": "smespd-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-02-05",
+      "edges_out": 0
+    },
+    {
+      "slug": "smespd-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-02-05",
+      "edges_out": 0
+    },
+    {
+      "slug": "dfim-circular-letter-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-02-03",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-02-01",
+      "edges_out": 0
+    },
+    {
+      "slug": "dmd-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-01-28",
+      "edges_out": 0
+    },
+    {
+      "slug": "dfim-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-01-27",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-05-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-01-26",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-01-26",
+      "edges_out": 0
+    },
+    {
+      "slug": "sdad-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-01-22",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-01-20",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-01-15",
+      "edges_out": 0
+    },
+    {
+      "slug": "sfd-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-01-13",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-04-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-01-12",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-2-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-01-12",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-01-11",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-03-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-01-08",
+      "edges_out": 0
     },
     {
       "slug": "bfiu-circular-letter-01-2026",
@@ -281,20 +2761,316 @@
       "edges_out": 0
     },
     {
-      "slug": "brpd-circular-letter-29-2025",
-      "sha256": "89d8a1755514d89266c5c0eebf0b4da16bad69f4f6ee13ab28c40a55d9e0007f",
-      "provenance": "specimen",
+      "slug": "fepd-2-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
-      "date_issued": "2025-12-22",
-      "edges_out": 1
+      "date_issued": "2026-01-07",
+      "edges_out": 0
     },
     {
-      "slug": "bfiu-circular-28-2025",
-      "sha256": "e586fd0e7f75061df9430df0513a97bd0730ab44ea9533c9e57d0c4259ed0ab7",
-      "provenance": "specimen",
+      "slug": "brpd-1-circular-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-01-06",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-01-06",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-01-06",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-1-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-01-06",
+      "edges_out": 0
+    },
+    {
+      "slug": "dmd-circular-letter-02-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-01-05",
+      "edges_out": 0
+    },
+    {
+      "slug": "pssd-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-01-05",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-1-circular-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-01-04",
+      "edges_out": 0
+    },
+    {
+      "slug": "dmd-circular-letter-01-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-01-01",
+      "edges_out": 0
+    },
+    {
+      "slug": "dfim-circular-letter-24-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-12-30",
+      "edges_out": 0
+    },
+    {
+      "slug": "dos-circular-letter-22-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-12-30",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-circular-51-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-12-29",
+      "edges_out": 0
+    },
+    {
+      "slug": "brd-circular-letter-01-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-12-29",
+      "edges_out": 0
+    },
+    {
+      "slug": "dos-circular-letter-21-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-12-24",
+      "edges_out": 0
+    },
+    {
+      "slug": "spcd-circular-03-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-12-24",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-circular-letter-29-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-12-21",
+      "edges_out": 0
+    },
+    {
+      "slug": "brd-circular-01-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-12-21",
+      "edges_out": 0
+    },
+    {
+      "slug": "dmd-circular-01-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-12-18",
+      "edges_out": 0
+    },
+    {
+      "slug": "dcm-circular-04-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-12-15",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-circular-50-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-12-10",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-circular-49-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-12-09",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-circular-12-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-12-09",
+      "edges_out": 0
+    },
+    {
+      "slug": "cgd-circular-01-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-12-09",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-circular-11-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-12-03",
+      "edges_out": 0
+    },
+    {
+      "slug": "dmd-circular-letter-14-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-12-02",
+      "edges_out": 0
+    },
+    {
+      "slug": "std-circular-03-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-12-02",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-circular-letter-37-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-12-01",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-circular-letter-28-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-12-01",
+      "edges_out": 0
+    },
+    {
+      "slug": "dfim-circular-letter-23-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-11-27",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-circular-letter-27-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-11-26",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-circular-10-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-11-26",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-circular-48-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-11-24",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-circular-letter-26-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-11-24",
+      "edges_out": 0
+    },
+    {
+      "slug": "dfim-circular-letter-22-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-11-24",
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-circular-14-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-11-24",
+      "edges_out": 0
+    },
+    {
+      "slug": "dfim-circular-letter-21-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-11-23",
+      "edges_out": 0
+    },
+    {
+      "slug": "did-circular-01-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-11-23",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-circular-letter-25-2025",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
       "date_issued": "2025-11-20",
-      "edges_out": 1
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-circular-13-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-11-20",
+      "edges_out": 0
     },
     {
       "slug": "fepd-circular-47-2025",
@@ -364,14 +3140,6 @@
       "slug": "fepd-circular-44-2025",
       "sha256": "",
       "provenance": "official-portal",
-      "status": "active",
-      "date_issued": "2025-11-12",
-      "edges_out": 0
-    },
-    {
-      "slug": "psd-circular-08-2025",
-      "sha256": "887d90ebcce06282057a9ac595def1821f583036ab4e463624a46ef219d491f6",
-      "provenance": "specimen",
       "status": "active",
       "date_issued": "2025-11-12",
       "edges_out": 0
@@ -457,14 +3225,6 @@
       "edges_out": 0
     },
     {
-      "slug": "ictd-circular-03-2025",
-      "sha256": "0f0ffecb3e109ce8d401fb927bb8d61d7dc937c94ade8b54004af17999f5b378",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-10-29",
-      "edges_out": 0
-    },
-    {
       "slug": "fepd-circular-40-2025",
       "sha256": "",
       "provenance": "official-portal",
@@ -505,14 +3265,6 @@
       "edges_out": 0
     },
     {
-      "slug": "brpd-circular-letter-22-2025",
-      "sha256": "1e0a4c4458a938f6a7dd4d5a7ae34393b8f25ff50c97197e63a85d0ac4026ca3",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-10-16",
-      "edges_out": 1
-    },
-    {
       "slug": "dos-circular-19-2025",
       "sha256": "",
       "provenance": "official-portal",
@@ -545,6 +3297,14 @@
       "edges_out": 0
     },
     {
+      "slug": "brpd-circular-letter-22-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-10-13",
+      "edges_out": 0
+    },
+    {
       "slug": "brpd-circular-letter-21-2025",
       "sha256": "",
       "provenance": "official-portal",
@@ -561,28 +3321,12 @@
       "edges_out": 0
     },
     {
-      "slug": "dmd-circular-06-2025",
-      "sha256": "5a41ad11bcf33cddf1812a070e2f558177608ad6b2225eda8b5ccce5a97d4bdf",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-10-12",
-      "edges_out": 1
-    },
-    {
       "slug": "dcm-circular-02-2025",
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2025-10-09",
       "edges_out": 0
-    },
-    {
-      "slug": "feod-circular-07-2025",
-      "sha256": "29f9ecb64399fde0a56e0cdf59e4329d46f8c1bab9f93322d857de0960580673",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-10-08",
-      "edges_out": 1
     },
     {
       "slug": "fepd-circular-39-2025",
@@ -622,14 +3366,6 @@
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2025-09-30",
-      "edges_out": 0
-    },
-    {
-      "slug": "psd-circular-06-2025",
-      "sha256": "5d5a4692594fd92d694228b1c453c16123c987c90210b2af8a2909f15317aa88",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-09-29",
       "edges_out": 0
     },
     {
@@ -681,14 +3417,6 @@
       "edges_out": 0
     },
     {
-      "slug": "smespd-circular-06-2025",
-      "sha256": "9f155cdc48366a3824348935e58b9e69ed7def94b10ae155e625f6df1d9223e1",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-09-25",
-      "edges_out": 1
-    },
-    {
       "slug": "cib-circular-letter-03-2025",
       "sha256": "",
       "provenance": "official-portal",
@@ -713,7 +3441,7 @@
       "edges_out": 0
     },
     {
-      "slug": "dmd-circular-letter-14-2025",
+      "slug": "dmd-circular-letter-14-2025-20250922",
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",
@@ -740,14 +3468,6 @@
       "slug": "fepd-circular-letter-30-2025",
       "sha256": "",
       "provenance": "official-portal",
-      "status": "active",
-      "date_issued": "2025-09-14",
-      "edges_out": 0
-    },
-    {
-      "slug": "dfim-circular-05-2025",
-      "sha256": "010b2c7948a005c25d3f4f7e270b9fc4b882865cc3f0adb9ae360b909969d5c7",
-      "provenance": "specimen",
       "status": "active",
       "date_issued": "2025-09-14",
       "edges_out": 0
@@ -783,14 +3503,6 @@
       "status": "active",
       "date_issued": "2025-09-07",
       "edges_out": 0
-    },
-    {
-      "slug": "dbi-circular-04-2025",
-      "sha256": "36dc22cda0d558e0403d5f8f8f550914a7f3545052217da6ad5486f4b3f23f36",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-09-04",
-      "edges_out": 1
     },
     {
       "slug": "dfim-circular-letter-19-2025",
@@ -833,28 +3545,12 @@
       "edges_out": 0
     },
     {
-      "slug": "ictd-circular-01-2025",
-      "sha256": "49251c1da349b80bb292d8b9f2cf4e74756ef32ccbf911480a2431a884df3680",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-08-27",
-      "edges_out": 1
-    },
-    {
       "slug": "brpd-circular-letter-19-2025",
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2025-08-21",
       "edges_out": 0
-    },
-    {
-      "slug": "sfd-circular-04-2025",
-      "sha256": "ab7e2fa37b38767a5f6dead65d6e5125369e7188dd32f8fa6d1eed659daedbf3",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-08-21",
-      "edges_out": 1
     },
     {
       "slug": "brpd-circular-letter-18-2025",
@@ -889,15 +3585,15 @@
       "edges_out": 0
     },
     {
-      "slug": "dcm-circular-04-2025",
-      "sha256": "2d111cf00ed2afe6ac8eb165a07a7f7790bf22a10740103f372a955906462914",
-      "provenance": "specimen",
+      "slug": "brpd-circular-letter-17-2025",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
-      "date_issued": "2025-08-14",
-      "edges_out": 1
+      "date_issued": "2025-08-12",
+      "edges_out": 0
     },
     {
-      "slug": "brpd-circular-letter-17-2025",
+      "slug": "acd-circular-01-2025",
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",
@@ -929,14 +3625,6 @@
       "edges_out": 0
     },
     {
-      "slug": "cib-circular-03-2025",
-      "sha256": "f4c909eafa064d34460980d97db4eae8fc5b686b81b9fa8b86b2dd38ff912542",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-08-06",
-      "edges_out": 0
-    },
-    {
       "slug": "brpd-circular-letter-14-2025",
       "sha256": "",
       "provenance": "official-portal",
@@ -951,14 +3639,6 @@
       "status": "active",
       "date_issued": "2025-08-04",
       "edges_out": 0
-    },
-    {
-      "slug": "acd-circular-01-2025",
-      "sha256": "e4c9735d9ba89c9d3238b17aaebe1d0623d721c5a66d68571b55216b8274afd3",
-      "provenance": "specimen",
-      "status": "superseded",
-      "date_issued": "2025-08-03",
-      "edges_out": 1
     },
     {
       "slug": "spcd-circular-01-2025",
@@ -985,14 +3665,6 @@
       "edges_out": 0
     },
     {
-      "slug": "fid-circular-04-2025",
-      "sha256": "6586354ab2fd3e09632f2ebe438fd91ebc19d3b3901f34f27ddb186ffaacf248",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-07-30",
-      "edges_out": 1
-    },
-    {
       "slug": "fepd-circular-30-2025",
       "sha256": "",
       "provenance": "official-portal",
@@ -1017,20 +3689,12 @@
       "edges_out": 0
     },
     {
-      "slug": "brd-circular-01-2025",
+      "slug": "brd-circular-01-2025-20250722",
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2025-07-22",
       "edges_out": 0
-    },
-    {
-      "slug": "bfiu-circular-26-2025",
-      "sha256": "7694629869988fbed72605705f18b86810ddda9db34d9d4e3db19842b1d1f280",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-07-21",
-      "edges_out": 2
     },
     {
       "slug": "dfim-circular-letter-16-2025",
@@ -1046,6 +3710,14 @@
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2025-07-17",
+      "edges_out": 0
+    },
+    {
+      "slug": "mpd-circular-02-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-07-15",
       "edges_out": 0
     },
     {
@@ -1066,11 +3738,11 @@
     },
     {
       "slug": "fepd-circular-28-2025",
-      "sha256": "34b2d19c50cf30a0fbf4d74674992f4c2219a128910f84b2d8c97d7fd287f99e",
-      "provenance": "specimen",
-      "status": "superseded",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
       "date_issued": "2025-07-10",
-      "edges_out": 1
+      "edges_out": 0
     },
     {
       "slug": "smespd-master-circular-02-2025",
@@ -1201,14 +3873,6 @@
       "edges_out": 0
     },
     {
-      "slug": "fsd-circular-03-2025",
-      "sha256": "24d5250f56557e610246d98e0e5cfd1fbe5fb5dd2a724245608b4851636cd147",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-06-23",
-      "edges_out": 1
-    },
-    {
       "slug": "fepd-circular-23-2025",
       "sha256": "",
       "provenance": "official-portal",
@@ -1279,14 +3943,6 @@
       "status": "active",
       "date_issued": "2025-06-16",
       "edges_out": 0
-    },
-    {
-      "slug": "smespd-circular-letter-05-2025",
-      "sha256": "c03e63b62867169113e1ff74c0e7d46feff1f9d9a87a24fa917028b2beb581f7",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-06-11",
-      "edges_out": 1
     },
     {
       "slug": "dos-circular-letter-10-2025",
@@ -1361,6 +4017,14 @@
       "edges_out": 0
     },
     {
+      "slug": "psd-circular-08-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-05-29",
+      "edges_out": 0
+    },
+    {
       "slug": "psd-circular-07-2025",
       "sha256": "",
       "provenance": "official-portal",
@@ -1401,14 +4065,6 @@
       "edges_out": 0
     },
     {
-      "slug": "brpd-circular-11-2025",
-      "sha256": "3f41794bffa99edcdbce64d53017b7fec5f24ca28dd59d1e175b49f6a4b5b997",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-05-26",
-      "edges_out": 1
-    },
-    {
       "slug": "dos-circular-letter-08-2025",
       "sha256": "",
       "provenance": "official-portal",
@@ -1433,11 +4089,35 @@
       "edges_out": 0
     },
     {
+      "slug": "dfim-circular-02-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-05-18",
+      "edges_out": 0
+    },
+    {
+      "slug": "brpd-circular-letter-11-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-05-17",
+      "edges_out": 0
+    },
+    {
       "slug": "brru-circular-01-2025",
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2025-05-15",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-circular-18-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-05-14",
       "edges_out": 0
     },
     {
@@ -1449,11 +4129,11 @@
       "edges_out": 0
     },
     {
-      "slug": "fepd-circular-14-2025",
-      "sha256": "35c9fe9343a8f78f4a16f5dd55283c4733a43825c56e28275622bcbe650cae3f",
-      "provenance": "specimen",
+      "slug": "psd-circular-06-2025",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
-      "date_issued": "2025-05-11",
+      "date_issued": "2025-05-12",
       "edges_out": 0
     },
     {
@@ -1553,14 +4233,6 @@
       "edges_out": 0
     },
     {
-      "slug": "dbi-circular-02-2025",
-      "sha256": "824ff919a8112c072e890fe517cd13813bf8a82899916c9fc457496928b9bc47",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-04-22",
-      "edges_out": 1
-    },
-    {
       "slug": "fepd-circular-15-2025",
       "sha256": "",
       "provenance": "official-portal",
@@ -1574,6 +4246,14 @@
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2025-04-21",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-circular-14-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-04-20",
       "edges_out": 0
     },
     {
@@ -1649,20 +4329,20 @@
       "edges_out": 0
     },
     {
+      "slug": "dos-circular-letter-04-2025",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2025-04-08",
+      "edges_out": 0
+    },
+    {
       "slug": "dos-circular-letter-03-2025",
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2025-04-07",
       "edges_out": 0
-    },
-    {
-      "slug": "fepd-circular-18-2025",
-      "sha256": "c340da62438920f48b286768b67f057af633b37bb6083d0775351f5160f48103",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-04-06",
-      "edges_out": 2
     },
     {
       "slug": "fepd-circular-letter-15-2025",
@@ -1703,14 +4383,6 @@
       "status": "active",
       "date_issued": "2025-03-27",
       "edges_out": 0
-    },
-    {
-      "slug": "dmd-circular-04-2025",
-      "sha256": "e59d98500db05dace0d71a97dcc62005153e98e1ffea23a26d9af58c4cfd3114",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-03-25",
-      "edges_out": 1
     },
     {
       "slug": "psd-circular-letter-03-2025",
@@ -1801,14 +4473,6 @@
       "edges_out": 0
     },
     {
-      "slug": "dos-circular-03-2025",
-      "sha256": "a9676c5219c4aeb3586ee4a6d6c630e378786dd68c902a12ec7a3b2b639b4851",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-03-19",
-      "edges_out": 1
-    },
-    {
       "slug": "dfim-circular-letter-03-2025",
       "sha256": "",
       "provenance": "official-portal",
@@ -1865,28 +4529,12 @@
       "edges_out": 0
     },
     {
-      "slug": "dos-circular-letter-04-2025",
-      "sha256": "235cf341521a60d0d671f9a3db4a33301b02519fd78ab7edc60e48edc7322b8e",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-03-10",
-      "edges_out": 0
-    },
-    {
       "slug": "cib-circular-letter-01-2025",
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2025-03-05",
       "edges_out": 0
-    },
-    {
-      "slug": "fid-circular-02-2025",
-      "sha256": "1d215579b27cb42216af1baacc77e7b4c5a4be34116f008865c283794fc5e939",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-03-04",
-      "edges_out": 1
     },
     {
       "slug": "mpd-circular-01-2025",
@@ -1937,14 +4585,6 @@
       "edges_out": 0
     },
     {
-      "slug": "dcm-circular-01-2025",
-      "sha256": "5735b088872f61403875e51f0d61751a1000689176f99fd63552786ba25e6171",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-02-25",
-      "edges_out": 0
-    },
-    {
       "slug": "dos-circular-letter-01-2025",
       "sha256": "",
       "provenance": "official-portal",
@@ -1966,7 +4606,7 @@
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2025-02-20",
-      "edges_out": 0
+      "edges_out": 1
     },
     {
       "slug": "fepd-circular-12-2025",
@@ -1974,14 +4614,6 @@
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2025-02-19",
-      "edges_out": 0
-    },
-    {
-      "slug": "mpd-circular-02-2025",
-      "sha256": "07f9c81f712530bc51ec155abc3f0548e22851b2d83436b5bf66980ff96e8fe4",
-      "provenance": "specimen",
-      "status": "superseded",
-      "date_issued": "2025-02-18",
       "edges_out": 0
     },
     {
@@ -2057,14 +4689,6 @@
       "edges_out": 0
     },
     {
-      "slug": "dfim-circular-02-2025",
-      "sha256": "3a3cd6833cab9521194a03fd31476175b492993379dab2d7ff577d515f412ff2",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-02-05",
-      "edges_out": 0
-    },
-    {
       "slug": "dmd-circular-letter-06-2025",
       "sha256": "",
       "provenance": "official-portal",
@@ -2105,14 +4729,6 @@
       "edges_out": 0
     },
     {
-      "slug": "ibrpd-circular-01-2025-20250128",
-      "sha256": "",
-      "provenance": "official-portal",
-      "status": "active",
-      "date_issued": "2025-01-28",
-      "edges_out": 0
-    },
-    {
       "slug": "feid-circular-01-2025",
       "sha256": "",
       "provenance": "official-portal",
@@ -2135,14 +4751,6 @@
       "status": "active",
       "date_issued": "2025-01-26",
       "edges_out": 0
-    },
-    {
-      "slug": "fsd-circular-01-2025",
-      "sha256": "fffb5b3b33e0dd059c4bcf2963e6fa1f8f937aa0645aa16d35251336976a96c8",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2025-01-26",
-      "edges_out": 1
     },
     {
       "slug": "brpd-circular-letter-03-2025",
@@ -2497,14 +5105,6 @@
       "edges_out": 0
     },
     {
-      "slug": "dfim-circular-04-2024",
-      "sha256": "caa57542f0db262075cd32f8f12b889f1ee02499caa5b0705129f3eb6c1ea078",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2024-12-18",
-      "edges_out": 2
-    },
-    {
       "slug": "dfim-circular-letter-41-2024",
       "sha256": "",
       "provenance": "official-portal",
@@ -2551,14 +5151,6 @@
       "status": "active",
       "date_issued": "2024-12-09",
       "edges_out": 0
-    },
-    {
-      "slug": "sfd-circular-03-2024",
-      "sha256": "a2b040aadcbdbe98f316ae13e361e3b50e3434b1a7267311af1ba23ca9440b33",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2024-12-09",
-      "edges_out": 1
     },
     {
       "slug": "dfim-circular-letter-39-2024",
@@ -2681,12 +5273,12 @@
       "edges_out": 0
     },
     {
-      "slug": "brpd-circular-15-2024",
-      "sha256": "e45dc29f5f2d8d39d72a550ee72dd2041e1bbf4946837bcba92bded9e432fe74",
-      "provenance": "specimen",
-      "status": "amended",
+      "slug": "brpd-master-circular-15-2024",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
       "date_issued": "2024-11-27",
-      "edges_out": 1
+      "edges_out": 0
     },
     {
       "slug": "dmd-circular-letter-14-2024",
@@ -2977,6 +5569,14 @@
       "edges_out": 0
     },
     {
+      "slug": "fepd-circular-21-2024",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2024-10-17",
+      "edges_out": 0
+    },
+    {
       "slug": "brpd-circular-letter-44-2024",
       "sha256": "",
       "provenance": "official-portal",
@@ -2994,6 +5594,14 @@
     },
     {
       "slug": "dmd-circular-letter-11-2024",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2024-10-14",
+      "edges_out": 0
+    },
+    {
+      "slug": "dmd-circular-02-2024",
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",
@@ -3047,14 +5655,6 @@
       "status": "active",
       "date_issued": "2024-10-03",
       "edges_out": 0
-    },
-    {
-      "slug": "ictd-circular-02-2024",
-      "sha256": "abe148d2422378af3ce2559fd391b29688e56eb08ed6829797189b36862c82e9",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2024-10-03",
-      "edges_out": 1
     },
     {
       "slug": "cib-circular-letter-02-2024",
@@ -3145,14 +5745,6 @@
       "edges_out": 0
     },
     {
-      "slug": "mpd-circular-03-2024",
-      "sha256": "d4988e8df5215c5ad72e38c7600859683081e7fdf6969cae2bd9ea5dac893793",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2024-09-24",
-      "edges_out": 1
-    },
-    {
       "slug": "brpd-circular-letter-43-2024",
       "sha256": "",
       "provenance": "official-portal",
@@ -3167,14 +5759,6 @@
       "status": "active",
       "date_issued": "2024-09-12",
       "edges_out": 0
-    },
-    {
-      "slug": "feod-circular-03-2024",
-      "sha256": "045d7a5e305009eeeda4ba20ff6f686ec5bb62e5d24bf24f3016446e5b47a127",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2024-09-12",
-      "edges_out": 2
     },
     {
       "slug": "brpd-circular-letter-42-2024",
@@ -3233,11 +5817,27 @@
       "edges_out": 0
     },
     {
+      "slug": "acd-circular-01-2024",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2024-08-29",
+      "edges_out": 0
+    },
+    {
       "slug": "dfim-circular-letter-26-2024",
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2024-08-27",
+      "edges_out": 0
+    },
+    {
+      "slug": "mpd-circular-03-2024",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2024-08-25",
       "edges_out": 0
     },
     {
@@ -3263,22 +5863,6 @@
       "status": "active",
       "date_issued": "2024-08-20",
       "edges_out": 0
-    },
-    {
-      "slug": "dos-circular-06-2024",
-      "sha256": "e44939f840b09c5d4b95f73fb39113a0312445deec3c26ed6ae68a660a8ecbae",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2024-08-19",
-      "edges_out": 0
-    },
-    {
-      "slug": "acd-circular-01-2024",
-      "sha256": "d1008bd94954d267693687cef7efd22a9da192cf88b44295993dd2361f07a38c",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2024-08-18",
-      "edges_out": 1
     },
     {
       "slug": "bfiu-circular-letter-01-2024",
@@ -3361,6 +5945,14 @@
       "edges_out": 0
     },
     {
+      "slug": "feod-circular-03-2024",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2024-07-31",
+      "edges_out": 0
+    },
+    {
       "slug": "dos-circular-letter-21-2024",
       "sha256": "",
       "provenance": "official-portal",
@@ -3423,14 +6015,6 @@
       "status": "active",
       "date_issued": "2024-07-18",
       "edges_out": 0
-    },
-    {
-      "slug": "bfiu-circular-24-2024",
-      "sha256": "7557cfc4dd49a428cbb891f194310e69c833b6a4c672b48b7f33f6c7c8049552",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2024-07-16",
-      "edges_out": 1
     },
     {
       "slug": "fepd-circular-letter-12-2024",
@@ -3601,12 +6185,12 @@
       "edges_out": 0
     },
     {
-      "slug": "fepd-circular-21-2024",
-      "sha256": "f133b50b2c8d20dea915f77cc6df343bedbbe6a1e33f5d99b19b7930299efd21",
-      "provenance": "specimen",
+      "slug": "cib-circular-02-2024",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
-      "date_issued": "2024-06-20",
-      "edges_out": 1
+      "date_issued": "2024-06-23",
+      "edges_out": 0
     },
     {
       "slug": "dmd-circular-letter-07-2024",
@@ -3724,14 +6308,6 @@
       "slug": "psd-circular-05-2024",
       "sha256": "",
       "provenance": "official-portal",
-      "status": "active",
-      "date_issued": "2024-06-05",
-      "edges_out": 0
-    },
-    {
-      "slug": "dmd-circular-02-2024",
-      "sha256": "675b4f943264a2d9a31559c1885c30effb6d3e8a161991b3b75571df951c7082",
-      "provenance": "specimen",
       "status": "active",
       "date_issued": "2024-06-05",
       "edges_out": 0
@@ -4001,14 +6577,6 @@
       "edges_out": 0
     },
     {
-      "slug": "dbi-circular-03-2024",
-      "sha256": "d2dba733ffd943b67aeaa49cb0a881bd8df25d2d7d1fb69cd27a175bbbf95354",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2024-05-06",
-      "edges_out": 0
-    },
-    {
       "slug": "cib-circular-letter-01-2024",
       "sha256": "",
       "provenance": "official-portal",
@@ -4089,14 +6657,6 @@
       "edges_out": 0
     },
     {
-      "slug": "cib-circular-02-2024",
-      "sha256": "155fe02331497a920ae4567d46f331a297a1391354d5be34a163eb0c847b0127",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2024-04-15",
-      "edges_out": 0
-    },
-    {
       "slug": "brpd-circular-letter-19-2024",
       "sha256": "",
       "provenance": "official-portal",
@@ -4137,14 +6697,6 @@
       "edges_out": 0
     },
     {
-      "slug": "smespd-circular-01-2024",
-      "sha256": "dca9ca9338f77784b07628f38160f872b9c17943c1131c316dd6c0681201fea6",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2024-04-08",
-      "edges_out": 1
-    },
-    {
       "slug": "brpd-circular-08-2024",
       "sha256": "",
       "provenance": "official-portal",
@@ -4178,6 +6730,14 @@
     },
     {
       "slug": "brpd-circular-07-2024",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2024-04-03",
+      "edges_out": 0
+    },
+    {
+      "slug": "dfim-circular-04-2024",
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",
@@ -4246,14 +6806,6 @@
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2024-03-25",
-      "edges_out": 0
-    },
-    {
-      "slug": "dcm-circular-02-2024",
-      "sha256": "d35d0cc2ae2d8e91864e2fe4d19c3860f75129615bd35fc591da6a195ec6e312",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2024-03-19",
       "edges_out": 0
     },
     {
@@ -4505,19 +7057,19 @@
       "edges_out": 0
     },
     {
+      "slug": "brpd-circular-03-2024",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2024-02-14",
+      "edges_out": 0
+    },
+    {
       "slug": "fepd-circular-05-2024",
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2024-02-12",
-      "edges_out": 0
-    },
-    {
-      "slug": "brpd-circular-03-2024",
-      "sha256": "7a75a2411be58ed50ab5c92ae31efd03371e6f67021814a89056e47fa4311ccc",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2024-02-11",
       "edges_out": 0
     },
     {
@@ -5369,14 +7921,6 @@
       "edges_out": 0
     },
     {
-      "slug": "fid-circular-03-2023",
-      "sha256": "6ad94bf12ec1b452a2c4c2b9b8a3b7fcf2832e99c8d9b836bb17a1fa20dc5190",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2023-10-16",
-      "edges_out": 0
-    },
-    {
       "slug": "brpd-circular-letter-50-2023",
       "sha256": "",
       "provenance": "official-portal",
@@ -5607,14 +8151,6 @@
       "status": "active",
       "date_issued": "2023-09-18",
       "edges_out": 0
-    },
-    {
-      "slug": "fsd-circular-02-2023",
-      "sha256": "42b5093f6283ab2673f7befcccdb3a853e23fb0c75db31f140ae1e80bbfb1412",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2023-09-18",
-      "edges_out": 1
     },
     {
       "slug": "brpd-circular-letter-40-2023",
@@ -5873,6 +8409,14 @@
       "edges_out": 0
     },
     {
+      "slug": "acd-circular-02-2023",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2023-08-06",
+      "edges_out": 0
+    },
+    {
       "slug": "brpd-circular-15-2023",
       "sha256": "",
       "provenance": "official-portal",
@@ -5980,14 +8524,6 @@
       "slug": "dcm-circular-03-2023",
       "sha256": "",
       "provenance": "official-portal",
-      "status": "active",
-      "date_issued": "2023-07-24",
-      "edges_out": 0
-    },
-    {
-      "slug": "acd-circular-02-2023",
-      "sha256": "5760abcaf56a4ab8117072ce1a8e3bc23de4611ed19c8739b19ee54dc59d6a7d",
-      "provenance": "specimen",
       "status": "active",
       "date_issued": "2023-07-24",
       "edges_out": 0
@@ -6281,14 +8817,6 @@
       "edges_out": 0
     },
     {
-      "slug": "mpd-circular-01-2023",
-      "sha256": "1365616787457ced050862221b690d1687da8a10366213b9c0285212d3a80d78",
-      "provenance": "specimen",
-      "status": "superseded",
-      "date_issued": "2023-06-18",
-      "edges_out": 0
-    },
-    {
       "slug": "brpd-circular-letter-18-2023",
       "sha256": "",
       "provenance": "official-portal",
@@ -6409,6 +8937,14 @@
       "edges_out": 0
     },
     {
+      "slug": "dos-circular-01-2023",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2023-05-24",
+      "edges_out": 0
+    },
+    {
       "slug": "brpd-circular-letter-17-2023",
       "sha256": "",
       "provenance": "official-portal",
@@ -6445,14 +8981,6 @@
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",
-      "date_issued": "2023-05-18",
-      "edges_out": 0
-    },
-    {
-      "slug": "smespd-circular-02-2023",
-      "sha256": "0563cd7bd939fb7193d5210f1a1c6673816e9a1dec9e333bc6118c904878bd12",
-      "provenance": "specimen",
-      "status": "amended",
       "date_issued": "2023-05-18",
       "edges_out": 0
     },
@@ -6518,14 +9046,6 @@
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2023-05-08",
-      "edges_out": 0
-    },
-    {
-      "slug": "dmd-circular-01-2023",
-      "sha256": "f36b37775101c19d229ad9dd6c24673249acd08874288c5c1d9d10c7864c5c59",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2023-05-04",
       "edges_out": 0
     },
     {
@@ -6665,14 +9185,6 @@
       "edges_out": 0
     },
     {
-      "slug": "ictd-circular-01-2023",
-      "sha256": "90511ce17a9e4ecbf7d03ab90590f1226d64ccde3c96c6ba9fa1678edcf07c39",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2023-04-12",
-      "edges_out": 0
-    },
-    {
       "slug": "feod-circular-02-2023",
       "sha256": "",
       "provenance": "official-portal",
@@ -6702,6 +9214,14 @@
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2023-04-09",
+      "edges_out": 0
+    },
+    {
+      "slug": "psd-circular-02-2023",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2023-04-02",
       "edges_out": 0
     },
     {
@@ -6761,14 +9281,6 @@
       "edges_out": 0
     },
     {
-      "slug": "psd-circular-02-2023",
-      "sha256": "5a74ffb7fb8e83dbfd4b56dd116f592821f724d1655deb55037f128ba0407875",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2023-03-20",
-      "edges_out": 1
-    },
-    {
       "slug": "psd-circular-letter-02-2023",
       "sha256": "",
       "provenance": "official-portal",
@@ -6786,6 +9298,14 @@
     },
     {
       "slug": "dfim-circular-letter-05-2023",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2023-03-19",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-circular-05-2023",
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",
@@ -6838,14 +9358,6 @@
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2023-03-12",
-      "edges_out": 0
-    },
-    {
-      "slug": "fepd-circular-05-2023",
-      "sha256": "85f3f83343f1eee7a6bc26d9504701b3529885a12834785fe5ceeb498349033a",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2023-03-07",
       "edges_out": 0
     },
     {
@@ -6919,14 +9431,6 @@
       "status": "active",
       "date_issued": "2023-02-22",
       "edges_out": 0
-    },
-    {
-      "slug": "dos-circular-01-2023",
-      "sha256": "4c7d46209e6e3906dfc1cd3629a8d8d12bcb860f78390c953a5dce769e550457",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2023-02-19",
-      "edges_out": 1
     },
     {
       "slug": "cgd-circular-letter-01-2023",
@@ -7137,6 +9641,14 @@
       "edges_out": 0
     },
     {
+      "slug": "dmd-circular-01-2023",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2023-01-17",
+      "edges_out": 0
+    },
+    {
       "slug": "dmd-circular-letter-01-2023",
       "sha256": "",
       "provenance": "official-portal",
@@ -7162,6 +9674,14 @@
     },
     {
       "slug": "dfim-circular-letter-01-2023",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2023-01-15",
+      "edges_out": 0
+    },
+    {
+      "slug": "mpd-circular-01-2023",
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",
@@ -7524,14 +10044,6 @@
       "slug": "brpd-circular-letter-45-2022",
       "sha256": "",
       "provenance": "official-portal",
-      "status": "active",
-      "date_issued": "2022-11-14",
-      "edges_out": 0
-    },
-    {
-      "slug": "dcm-circular-01-2022",
-      "sha256": "d12b63b47b824253cf246f2ecd106639643df9dca8b5aeb2904560da78095001",
-      "provenance": "specimen",
       "status": "active",
       "date_issued": "2022-11-14",
       "edges_out": 0
@@ -7977,14 +10489,6 @@
       "edges_out": 0
     },
     {
-      "slug": "bfiu-circular-21-2022",
-      "sha256": "14acb1533b4701a545fd81b1ecfe9f8605311dea7917e12ff5171134c00ecf01",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2022-09-08",
-      "edges_out": 0
-    },
-    {
       "slug": "fepd-circular-letter-2022-2022",
       "sha256": "",
       "provenance": "official-portal",
@@ -8087,14 +10591,6 @@
       "status": "active",
       "date_issued": "2022-08-25",
       "edges_out": 0
-    },
-    {
-      "slug": "feod-circular-02-2022",
-      "sha256": "b6ecb585ea37e1a59e796e6085e7892c8dca15ccc0e5a51bebce30d81acf5e78",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2022-08-24",
-      "edges_out": 1
     },
     {
       "slug": "dfim-circular-letter-20-2022",
@@ -8737,14 +11233,6 @@
       "edges_out": 0
     },
     {
-      "slug": "sfd-circular-01-2022",
-      "sha256": "79a72cb7120f50148ac9adb3826fc0c078e8b1b880e6288b5bf58416ae69a284",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2022-06-26",
-      "edges_out": 1
-    },
-    {
       "slug": "dos-circular-letter-23-2022",
       "sha256": "",
       "provenance": "official-portal",
@@ -9201,14 +11689,6 @@
       "edges_out": 0
     },
     {
-      "slug": "fepd-circular-07-2022",
-      "sha256": "3937dccdf1d2fc6f7bd152073bc8aa36546aaa65d7859a7b262666490601b6a6",
-      "provenance": "specimen",
-      "status": "repealed",
-      "date_issued": "2022-05-10",
-      "edges_out": 0
-    },
-    {
       "slug": "fepd-circular-08-2022",
       "sha256": "",
       "provenance": "official-portal",
@@ -9306,6 +11786,14 @@
     },
     {
       "slug": "dos-circular-letter-13-2022",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2022-04-20",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-circular-07-2022",
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",
@@ -9524,14 +12012,6 @@
       "slug": "fepd-circular-04-2022",
       "sha256": "",
       "provenance": "official-portal",
-      "status": "active",
-      "date_issued": "2022-03-14",
-      "edges_out": 0
-    },
-    {
-      "slug": "dbi-circular-01-2022",
-      "sha256": "61b2e6e0c5487a521558c39c4f7d6fc20ea41ac5c58883073bcf824bbcd0f2c4",
-      "provenance": "specimen",
       "status": "active",
       "date_issued": "2022-03-14",
       "edges_out": 0
@@ -9873,14 +12353,6 @@
       "edges_out": 0
     },
     {
-      "slug": "dfim-circular-01-2022",
-      "sha256": "c6716903e6e64cc6ed2edac1f647e3ed09841302326c89897829f1b218cf2b3a",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2022-01-17",
-      "edges_out": 0
-    },
-    {
       "slug": "dmd-circular-letter-01-2022",
       "sha256": "",
       "provenance": "official-portal",
@@ -9913,6 +12385,14 @@
       "edges_out": 0
     },
     {
+      "slug": "dfim-circular-01-2022",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2022-01-16",
+      "edges_out": 0
+    },
+    {
       "slug": "dos-circular-letter-02-2022",
       "sha256": "",
       "provenance": "official-portal",
@@ -9938,6 +12418,14 @@
     },
     {
       "slug": "brpd-circular-letter-01-2022",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2022-01-09",
+      "edges_out": 0
+    },
+    {
+      "slug": "sfd-circular-01-2022",
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",
@@ -10543,14 +13031,6 @@
       "status": "active",
       "date_issued": "2021-09-23",
       "edges_out": 0
-    },
-    {
-      "slug": "fepd-circular-letter-12-2021",
-      "sha256": "46eb9d1ca030394c0a8a4863147939758096eca8bf68f898750c86d821daffd5",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2021-09-22",
-      "edges_out": 1
     },
     {
       "slug": "fepd-circular-letter-26-2021",
@@ -11401,11 +13881,11 @@
       "edges_out": 0
     },
     {
-      "slug": "fsd-circular-01-2021",
-      "sha256": "39e90b62f75c48ab8d61f9463c20e8bfa2e6fb617c49ce6f1489441cdd159e4e",
-      "provenance": "specimen",
+      "slug": "cib-circular-01-2021",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
-      "date_issued": "2021-06-14",
+      "date_issued": "2021-06-16",
       "edges_out": 0
     },
     {
@@ -11574,6 +14054,14 @@
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2021-05-23",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-circular-letter-12-2021",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2021-05-20",
       "edges_out": 0
     },
     {
@@ -12042,8 +14530,8 @@
     },
     {
       "slug": "smespd-circular-04-2021",
-      "sha256": "de07dbef609e567228c960713b0f634efab131daf157965b42737b2c0b69528e",
-      "provenance": "specimen",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
       "date_issued": "2021-03-29",
       "edges_out": 0
@@ -12308,14 +14796,6 @@
       "slug": "brpd-circular-letter-12-2021",
       "sha256": "",
       "provenance": "official-portal",
-      "status": "active",
-      "date_issued": "2021-02-22",
-      "edges_out": 0
-    },
-    {
-      "slug": "cib-circular-01-2021",
-      "sha256": "340b6f3cefeac26c76e63bd35ec210adc196bf4923318c530bf8e437e8e9cd05",
-      "provenance": "specimen",
       "status": "active",
       "date_issued": "2021-02-22",
       "edges_out": 0
@@ -14481,6 +16961,14 @@
       "edges_out": 0
     },
     {
+      "slug": "fid-circular-01-2020",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2020-04-20",
+      "edges_out": 0
+    },
+    {
       "slug": "fepd-circular-letter-13-2020",
       "sha256": "",
       "provenance": "official-portal",
@@ -15081,14 +17569,6 @@
       "edges_out": 0
     },
     {
-      "slug": "fid-circular-01-2020",
-      "sha256": "93340482fa3971fd6937f6e855cedd4af782413ed78ab93e0356d5c357042091",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2020-02-12",
-      "edges_out": 0
-    },
-    {
       "slug": "fepd-circular-08-2020",
       "sha256": "",
       "provenance": "official-portal",
@@ -15303,14 +17783,6 @@
       "status": "active",
       "date_issued": "2020-01-08",
       "edges_out": 0
-    },
-    {
-      "slug": "bfiu-circular-19-2020",
-      "sha256": "b276087f76aa943a6bce9291af1e96434cfdf92b941919ffcb8d5793ab2d1eeb",
-      "provenance": "specimen",
-      "status": "superseded",
-      "date_issued": "2020-01-08",
-      "edges_out": 1
     },
     {
       "slug": "fepd-circular-01-2020",
@@ -16201,6 +18673,14 @@
       "edges_out": 0
     },
     {
+      "slug": "psd-circular-03-2019",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2019-06-27",
+      "edges_out": 0
+    },
+    {
       "slug": "fepd-circular-letter-15-2019",
       "sha256": "",
       "provenance": "official-portal",
@@ -16433,14 +18913,6 @@
       "edges_out": 0
     },
     {
-      "slug": "psd-circular-03-2019",
-      "sha256": "a5df257a0a4521bd9ac1dd2b5b9a699fc2c57dad5b7b5671ca3a21a346b70dda",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2019-05-19",
-      "edges_out": 0
-    },
-    {
       "slug": "acd-circular-01-2019",
       "sha256": "",
       "provenance": "official-portal",
@@ -16609,14 +19081,6 @@
       "edges_out": 0
     },
     {
-      "slug": "brpd-circular-08-2019",
-      "sha256": "dbe69eb37351932a56326456b9317e8e53b04cd3677a4b5253ef04a2cc3023f2",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2019-04-21",
-      "edges_out": 1
-    },
-    {
       "slug": "brpd-circular-03-2019",
       "sha256": "",
       "provenance": "official-portal",
@@ -16663,14 +19127,6 @@
       "status": "active",
       "date_issued": "2019-04-15",
       "edges_out": 0
-    },
-    {
-      "slug": "fepd-circular-08-2019",
-      "sha256": "6e46a1580fa947ecdaf68a7a05e53c65a2fefe743d8e0a38e974018568c26fa1",
-      "provenance": "specimen",
-      "status": "superseded",
-      "date_issued": "2019-04-14",
-      "edges_out": 1
     },
     {
       "slug": "dos-circular-letter-10-2019",
@@ -17062,6 +19518,14 @@
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2019-01-23",
+      "edges_out": 0
+    },
+    {
+      "slug": "fepd-circular-08-2019",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2019-01-22",
       "edges_out": 0
     },
     {
@@ -18633,6 +21097,14 @@
       "edges_out": 0
     },
     {
+      "slug": "dos-circular-02-2018",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2018-02-20",
+      "edges_out": 0
+    },
+    {
       "slug": "brpd-circular-01-2018",
       "sha256": "",
       "provenance": "official-portal",
@@ -18673,12 +21145,12 @@
       "edges_out": 0
     },
     {
-      "slug": "fe-circular-03-2018",
-      "sha256": "babf5787afb3c22e1f83b27719d982b71bb9bdc16f3b31757f60c4b07b427bdf",
-      "provenance": "specimen",
-      "status": "superseded",
+      "slug": "fepd-circular-03-2018",
+      "sha256": "15a8a0cb089c086c6b5dc023d3ad319de3549a177ea99f13cfe053d7e6b12718",
+      "provenance": "official-vaulted",
+      "status": "active",
       "date_issued": "2018-02-08",
-      "edges_out": 2
+      "edges_out": 0
     },
     {
       "slug": "brpd-circular-letter-02-2018-20180207",
@@ -18702,14 +21174,6 @@
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2018-02-05",
-      "edges_out": 0
-    },
-    {
-      "slug": "dos-circular-02-2018",
-      "sha256": "853c182bf702f684acc2f0d72dc16553ca82cd2e9e60d2109acc101456c04259",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2018-01-30",
       "edges_out": 0
     },
     {
@@ -19457,14 +21921,6 @@
       "edges_out": 0
     },
     {
-      "slug": "fe-circular-09-2017",
-      "sha256": "d2a9a8e0d622dc3610ecc8b110266eb0a836484e29411b08ca6464dbf8690352",
-      "provenance": "specimen",
-      "status": "active",
-      "date_issued": "2017-07-14",
-      "edges_out": 1
-    },
-    {
       "slug": "dos-circular-letter-20-2017",
       "sha256": "",
       "provenance": "official-portal",
@@ -20049,6 +22505,14 @@
       "edges_out": 0
     },
     {
+      "slug": "fepd-circular-09-2017",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2017-03-19",
+      "edges_out": 0
+    },
+    {
       "slug": "sfd-master-circular-03-2017",
       "sha256": "",
       "provenance": "official-portal",
@@ -20378,6 +22842,14 @@
     },
     {
       "slug": "dfim-circular-letter-05-2016",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2016-12-04",
+      "edges_out": 0
+    },
+    {
+      "slug": "sfd-circular-02-2016",
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",
@@ -21510,14 +23982,6 @@
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2016-03-01",
-      "edges_out": 0
-    },
-    {
-      "slug": "gbcsrd-circular-02-2016",
-      "sha256": "02695638235f260b62ad0d2ee9cf72b1d3448b29e43926a48e869d16c6a7b709",
-      "provenance": "specimen",
-      "status": "amended",
-      "date_issued": "2016-02-28",
       "edges_out": 0
     },
     {
@@ -23682,8 +26146,8 @@
     },
     {
       "slug": "brpd-circular-18-2014",
-      "sha256": "7b83c17c673f6318ed8b241fd6d0798ee72810d4a2a8f961e1a08f0ff17543b2",
-      "provenance": "specimen",
+      "sha256": "",
+      "provenance": "official-portal",
       "status": "active",
       "date_issued": "2014-12-21",
       "edges_out": 0
@@ -26553,14 +29017,6 @@
       "edges_out": 0
     },
     {
-      "slug": "gbcsrd-circular-letter-02-2013",
-      "sha256": "",
-      "provenance": "official-portal",
-      "status": "active",
-      "date_issued": "2013-04-16",
-      "edges_out": 0
-    },
-    {
       "slug": "gbcsrd-circular-letter-02-2013-20130416",
       "sha256": "",
       "provenance": "official-portal",
@@ -26586,14 +29042,6 @@
     },
     {
       "slug": "brpd-circular-letter-06-2013",
-      "sha256": "",
-      "provenance": "official-portal",
-      "status": "active",
-      "date_issued": "2013-04-11",
-      "edges_out": 0
-    },
-    {
-      "slug": "gbcsrd-circular-letter-01-2013",
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",
@@ -27412,7 +29860,7 @@
       "slug": "brpd-master-circular-14-2012",
       "sha256": "",
       "provenance": "official-portal",
-      "status": "superseded",
+      "status": "active",
       "date_issued": "2012-09-23",
       "edges_out": 0
     },
@@ -32745,14 +35193,6 @@
       "edges_out": 0
     },
     {
-      "slug": "frtmd-circular-letter-01-2008",
-      "sha256": "",
-      "provenance": "official-portal",
-      "status": "active",
-      "date_issued": "2008-03-05",
-      "edges_out": 0
-    },
-    {
       "slug": "frtmd-circular-letter-01-2008-20080305",
       "sha256": "",
       "provenance": "official-portal",
@@ -33137,7 +35577,7 @@
       "edges_out": 0
     },
     {
-      "slug": "brpd-circular-07-2007",
+      "slug": "brpd-circular-07-2007-20070709",
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",
@@ -33225,14 +35665,6 @@
       "edges_out": 0
     },
     {
-      "slug": "brpd-circular-07-2007-20070709",
-      "sha256": "",
-      "provenance": "official-portal",
-      "status": "active",
-      "date_issued": "2007-07-09",
-      "edges_out": 0
-    },
-    {
       "slug": "dcmps-circular-letter-01-2007-20070704",
       "sha256": "",
       "provenance": "official-portal",
@@ -33265,14 +35697,6 @@
       "edges_out": 0
     },
     {
-      "slug": "frtmd-circular-letter-02-2007",
-      "sha256": "",
-      "provenance": "official-portal",
-      "status": "active",
-      "date_issued": "2007-06-25",
-      "edges_out": 0
-    },
-    {
       "slug": "frtmd-circular-letter-02-2007-20070625",
       "sha256": "",
       "provenance": "official-portal",
@@ -33282,14 +35706,6 @@
     },
     {
       "slug": "fepd-circular-01-2007",
-      "sha256": "",
-      "provenance": "official-portal",
-      "status": "active",
-      "date_issued": "2007-06-25",
-      "edges_out": 0
-    },
-    {
-      "slug": "frtmd-circular-letter-01-2007",
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",
@@ -33761,14 +36177,6 @@
       "edges_out": 0
     },
     {
-      "slug": "dos-circular-09-2006",
-      "sha256": "",
-      "provenance": "official-portal",
-      "status": "active",
-      "date_issued": "2006-07-27",
-      "edges_out": 0
-    },
-    {
       "slug": "dos-circular-letter-09-2006",
       "sha256": "",
       "provenance": "official-portal",
@@ -33785,27 +36193,11 @@
       "edges_out": 0
     },
     {
-      "slug": "brpd-circular-04-2006",
-      "sha256": "",
-      "provenance": "official-portal",
-      "status": "active",
-      "date_issued": "2006-07-11",
-      "edges_out": 0
-    },
-    {
       "slug": "brpd-circular-letter-04-2006",
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2006-07-11",
-      "edges_out": 0
-    },
-    {
-      "slug": "acspd-circular-02-2006",
-      "sha256": "",
-      "provenance": "official-portal",
-      "status": "active",
-      "date_issued": "2006-07-06",
       "edges_out": 0
     },
     {
@@ -35506,14 +37898,6 @@
     },
     {
       "slug": "eef-circular-13-2003",
-      "sha256": "",
-      "provenance": "official-portal",
-      "status": "active",
-      "date_issued": "2003-07-29",
-      "edges_out": 0
-    },
-    {
-      "slug": "frtmd-circular-06-2003",
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",

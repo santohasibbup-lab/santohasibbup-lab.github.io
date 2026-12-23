@@ -32,7 +32,7 @@ const runsWithDownload = syncLog.runs.map((run) => ({
 
 <Base
   title="Daily sync & ecosystem"
-  description="Daily circular check schedule (10:00 AM Asia/Dhaka), coverage health across all 18 departments, ingestion channels, and recent sync run history."
+  description={`Daily circular check schedule (10:00 AM Asia/Dhaka), coverage health across all ${departments.length} departments, live BB and BFIU ingestion channels, and recent sync run history.`}
 >
   <div class="wrap page-main">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
@@ -85,19 +85,19 @@ const runsWithDownload = syncLog.runs.map((run) => ({
             <span class="dept-code">CHANNEL 1</span>
             <span class="stamp stamp--active">live daily</span>
           </div>
-          <h3 style="font-size: 0.98rem;">Live Official BFIU Portal</h3>
+          <h3 style="font-size: 0.98rem;">Live Official BB Portal</h3>
           <p style="font-size: var(--t-xs); color: var(--c-muted);">
-            Polls <code>bfiu.org.bd</code> (respecting <code>robots.txt</code>) daily for new circulars and circular letters, vaulting compact official PDFs directly with SHA-256 verification.
+            Polls <code>bb.org.bd/en/index.php/mediaroom/circular</code> once daily with graceful WAF fallback, indexing all official PDF and legacy HTML circulars through the latest issue date.
           </p>
         </div>
         <div class="sync-channel-card">
           <div class="matrix-cell__top">
             <span class="dept-code">CHANNEL 2</span>
-            <span class="stamp stamp--active">indexed</span>
+            <span class="stamp stamp--active">live daily</span>
           </div>
-          <h3 style="font-size: 0.98rem;">MIT BB Official Catalog</h3>
+          <h3 style="font-size: 0.98rem;">Live Official BFIU Portal</h3>
           <p style="font-size: var(--t-xs); color: var(--c-muted);">
-            Integrates 4,400+ official Bangladesh Bank records (2000 to 2025) with direct <code>bb.org.bd</code> English and Bangla PDF source links without bypassing any WAF.
+            Polls <code>bfiu.org.bd</code> (respecting <code>robots.txt</code>) daily for new circulars and circular letters, vaulting compact official PDFs directly with SHA-256 verification.
           </p>
         </div>
         <div class="sync-channel-card">
@@ -149,8 +149,9 @@ const runsWithDownload = syncLog.runs.map((run) => ({
                 <tr>
                   <th>Date</th>
                   <th>Status</th>
+                  <th>BB</th>
+                  <th>BFIU</th>
                   <th>Watch</th>
-                  <th>Feed</th>
                   <th>Ingested</th>
                   <th>Pending</th>
                   <th>Build / Links</th>
@@ -162,8 +163,9 @@ const runsWithDownload = syncLog.runs.map((run) => ({
                   <tr>
                     <td class="mono">{run.date}</td>
                     <td><span class={`stamp stamp--${run.status === 'ok' ? 'active' : run.status === 'blocked' ? 'superseded' : 'amended'}`}>{run.status}</span></td>
+                    <td class="mono">{run.bb ? `${run.bb.status} (${run.bb.added}/${run.bb.pdfs_vaulted})` : 'skipped'}</td>
+                    <td class="mono">{run.bfiu ? `${run.bfiu.status} (${run.bfiu.added}/${run.bfiu.pdfs_vaulted})` : 'skipped'}</td>
                     <td class="mono">{run.watch_folder.status} ({run.watch_folder.imported.length})</td>
-                    <td class="mono">{run.feed.status} ({run.feed.downloaded.length})</td>
                     <td class="mono">{run.ingested.length}</td>
                     <td class="mono">{run.pending_pdfs}</td>
                     <td class="mono">{run.build_status} / {run.link_check_status}</td>
@@ -188,7 +190,7 @@ const runsWithDownload = syncLog.runs.map((run) => ({
                   <span class={`stamp stamp--${run.status === 'ok' ? 'active' : run.status === 'blocked' ? 'superseded' : 'amended'}`}>{run.status}</span>
                 </div>
                 <div class="mono" style="font-size: var(--t-xs); color: var(--c-muted);">
-                  Ingested: {run.ingested.length} · Pending: {run.pending_pdfs} · Watch: {run.watch_folder.status} · Feed: {run.feed.status}
+                  BB: {run.bb ? run.bb.status : 'skipped'} · BFIU: {run.bfiu ? run.bfiu.status : 'skipped'} · Ingested: {run.ingested.length} · Pending: {run.pending_pdfs}
                 </div>
                 <div class="mono" style="font-size: var(--t-xs); color: var(--c-accent); margin-top: 0.25rem;">
                   Build: {run.build_status} · Links: {run.link_check_status}

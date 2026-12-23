@@ -139,4 +139,70 @@ describe('reference resolver', () => {
     expect(result.stubs[0].citation_count).toBe(1);
     expect(result.circulars[0].references[0].is_stub).toBe(true);
   });
+
+  it('keeps sibling wings distinct and disambiguates by exact wing and issue date', () => {
+    const w1 = makeCircular({
+      slug: 'brpd-1-circular-letter-05-2026',
+      key: { family: 'BRPD', issuer: 'BRPD-1', type: 'circular-letter', number: 5, year: 2026 },
+      date_issued: '2026-04-10',
+    });
+    const w2 = makeCircular({
+      slug: 'brpd-2-circular-letter-05-2026',
+      key: { family: 'BRPD', issuer: 'BRPD-2', type: 'circular-letter', number: 5, year: 2026 },
+      date_issued: '2026-06-20',
+    });
+    const citer = makeCircular({
+      slug: 'brpd-1-circular-letter-09-2026',
+      key: { family: 'BRPD', issuer: 'BRPD-1', type: 'circular-letter', number: 9, year: 2026 },
+      date_issued: '2026-07-01',
+      references: [
+        {
+          raw_text: 'BRPD-2 Circular Letter No. 05',
+          raw_text_en: 'BRPD-2 Circular Letter No. 05',
+          relation: 'amends',
+          target: { family: 'BRPD', issuer: 'BRPD-2', type: 'circular-letter', number: 5, year: 2026, date: '2026-06-20' },
+          context_en: 'Amends BRPD-2 Circular Letter No. 05.',
+          resolved_slug: null,
+        },
+        {
+          raw_text: 'BRPD Circular Letter No. 05 dated 10 April 2026',
+          raw_text_en: 'BRPD Circular Letter No. 05 dated 10 April 2026',
+          relation: 'refers_to',
+          target: { family: 'BRPD', issuer: 'BRPD', type: 'circular-letter', number: 5, year: 2026, date: '2026-04-10' },
+          context_en: 'Refers to BRPD-1 issued 10 April 2026.',
+          resolved_slug: null,
+        },
+      ],
+    });
+
+    const result = resolveReferences([citer, w1, w2], departments);
+    const out = result.circulars.find((c) => c.slug === 'brpd-1-circular-letter-09-2026')!;
+    expect(out.references[0].resolved_slug).toBe('brpd-2-circular-letter-05-2026');
+    expect(out.references[1].resolved_slug).toBe('brpd-1-circular-letter-05-2026');
+  });
+
+  it('resolves historical department renames (FCRPD->DFIM, STD->SD, AML->BFIU)', () => {
+    const dfim = makeCircular({
+      slug: 'dfim-circular-01-2025',
+      key: { family: 'DFIM', issuer: 'DFIM', type: 'circular', number: 1, year: 2025 },
+      date_issued: '2025-02-01',
+    });
+    const fcrpd = makeCircular({
+      slug: 'fcrpd-circular-04-2026',
+      key: { family: 'DFIM', issuer: 'FCRPD', type: 'circular', number: 4, year: 2026 },
+      date_issued: '2026-05-01',
+      references: [
+        {
+          raw_text: 'DFIM Circular No. 01/2025',
+          raw_text_en: 'DFIM Circular No. 01/2025',
+          relation: 'amends',
+          target: { family: 'DFIM', issuer: 'DFIM', type: 'circular', number: 1, year: 2025, date: null },
+          context_en: 'Amends DFIM Circular No. 01/2025.',
+          resolved_slug: null,
+        },
+      ],
+    });
+    const res = resolveReferences([fcrpd, dfim], departments);
+    expect(res.circulars[0].references[0].resolved_slug).toBe('dfim-circular-01-2025');
+  });
 });

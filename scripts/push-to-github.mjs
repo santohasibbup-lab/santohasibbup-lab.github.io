@@ -20,7 +20,14 @@ function findGh() {
 
 const GH = findGh();
 
-function ghApi(endpoint, { method = 'GET', body = null } = {}) {
+function sleepSync(ms) {
+  const end = Date.now() + ms;
+  while (Date.now() < end) {
+    // brief synchronous backoff without external dependencies
+  }
+}
+
+function ghApi(endpoint, { method = 'GET', body = null, retries = 3 } = {}) {
   const args = ['api'];
   if (method !== 'GET') args.push('-X', method);
   args.push(endpoint);
@@ -31,12 +38,25 @@ function ghApi(endpoint, { method = 'GET', body = null } = {}) {
       fs.writeFileSync(tmpFile, JSON.stringify(body), 'utf-8');
       args.push('--input', tmpFile);
     }
-    const raw = execFileSync(GH, args, {
-      encoding: 'utf-8',
-      maxBuffer: 40 * 1024 * 1024,
-      shell: process.platform === 'win32',
-    });
-    return raw.trim() ? JSON.parse(raw) : null;
+    let lastErr = null;
+    for (let attempt = 1; attempt <= retries; attempt++) {
+      try {
+        const raw = execFileSync(GH, args, {
+          encoding: 'utf-8',
+          maxBuffer: 40 * 1024 * 1024,
+          shell: process.platform === 'win32',
+        });
+        return raw.trim() ? JSON.parse(raw) : null;
+      } catch (err) {
+        lastErr = err;
+        if (attempt < retries) {
+          const waitMs = 1500 * Math.pow(2, attempt - 1);
+          console.warn(`gh api retry ${attempt}/${retries} for ${method} ${endpoint} in ${waitMs}ms...`);
+          sleepSync(waitMs);
+        }
+      }
+    }
+    throw lastErr;
   } finally {
     if (tmpFile && fs.existsSync(tmpFile)) fs.unlinkSync(tmpFile);
   }
@@ -58,9 +78,21 @@ const IGNORE_DIRS = new Set([
   'logs',
 ]);
 
+// Skip regenerable exports/catalog mirrors because GitHub Actions rebuilds them before deploy
 const IGNORE_REL_PREFIXES = [
   'storage/vault/',
+  'storage/catalog/',
+  'public/exports/',
   'scripts/sources/',
+];
+
+const MANAGED_DELETE_PREFIXES = [
+  'data/',
+  'public/pdfs/',
+  'src/',
+  'pipeline/',
+  'scripts/',
+  'tests/',
 ];
 
 function shouldIgnoreFile(relPosix) {
@@ -92,6 +124,11 @@ function walkWorkspace(root, rel = '') {
   return out;
 }
 
+function isManagedForDeletion(relPosix) {
+  if (shouldIgnoreFile(relPosix)) return false;
+  return MANAGED_DELETE_PREFIXES.some((prefix) => relPosix.startsWith(prefix));
+}
+
 function main() {
   const args = process.argv.slice(2);
   const dryRun = args.includes('--dry-run');
@@ -99,7 +136,7 @@ function main() {
   const message =
     msgIdx !== -1 && args[msgIdx + 1]
       ? args[msgIdx + 1]
-      : `feat: full BB/BFIU official circular corpus and GitHub Pages sync (${new Date().toISOString().slice(0, 10)})`;
+      : `feat: sync live BB/BFIU official circular archive (${new Date().toISOString().slice(0, 10)})`;
 
   const root = process.cwd();
   console.log(`Target repo: ${REPO} (${BRANCH})`);
@@ -117,6 +154,7 @@ function main() {
   console.log(`Remote HEAD: ${headCommitSha.slice(0, 7)} (${remoteMap.size} files)`);
 
   const localFiles = walkWorkspace(root).sort();
+  const localSet = new Set(localFiles);
   const changed = [];
   let totalBytes = 0;
 
@@ -129,20 +167,32 @@ function main() {
     totalBytes += buf.byteLength;
   }
 
+  const deletions = [];
+  for (const remotePath of remoteMap.keys()) {
+    if (!localSet.has(remotePath) && isManagedForDeletion(remotePath)) {
+      deletions.push(remotePath);
+    }
+  }
+  deletions.sort();
+
   console.log(
-    `Local files: ${localFiles.length} | New/modified: ${changed.length} (${(totalBytes / 1024 / 1024).toFixed(2)} MB)`
+    `Local files: ${localFiles.length} | New/modified: ${changed.length} (${(totalBytes / 1024 / 1024).toFixed(2)} MB) | Deleted: ${deletions.length}`
   );
 
-  if (changed.length === 0) {
+  if (changed.length === 0 && deletions.length === 0) {
     console.log('Nothing to push; remote is up to date.');
     return;
   }
 
   if (dryRun) {
-    for (const c of changed.slice(0, 40)) {
+    for (const c of changed.slice(0, 30)) {
       console.log(`  ${remoteMap.has(c.rel) ? 'MOD' : 'NEW'} ${c.rel} (${(c.size / 1024).toFixed(1)} KB)`);
     }
-    if (changed.length > 40) console.log(`  ...and ${changed.length - 40} more file(s)`);
+    if (changed.length > 30) console.log(`  ...and ${changed.length - 30} more new/modified file(s)`);
+    for (const d of deletions.slice(0, 30)) {
+      console.log(`  DEL ${d}`);
+    }
+    if (deletions.length > 30) console.log(`  ...and ${deletions.length - 30} more deletion(s)`);
     return;
   }
 
@@ -177,7 +227,18 @@ function main() {
       sha: blobSha,
     });
   }
-  console.log(`Uploaded ${uploaded} unique blobs total (${reused} reused across identical copies).`);
+
+  for (const delPath of deletions) {
+    treeEntries.push({
+      path: delPath,
+      mode: '100644',
+      type: 'blob',
+      sha: null,
+    });
+  }
+  console.log(
+    `Uploaded ${uploaded} unique blobs total (${reused} reused). Applying ${deletions.length} deletion(s).`
+  );
 
   // Create tree(s) referencing base_tree in chunks of 250 entries
   let currentTreeSha = baseTreeSha;

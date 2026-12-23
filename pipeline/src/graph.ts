@@ -95,13 +95,19 @@ export function buildGraph(
     unknown: 0,
   };
 
+  // Guard: sample-fixture incoming edges must never mutate status of real official circulars
+  const isFixtureBySlug = new Map(circulars.map((c) => [c.slug, c.pipeline.model === 'sample-fixture']));
+
   for (const c of circulars) {
     const manual = explicitStatuses.get(c.slug);
     let computed: StatusType = 'active';
     if (manual) {
       computed = manual;
     } else {
-      const inc = incoming[c.slug] ?? [];
+      const targetIsFixture = isFixtureBySlug.get(c.slug) ?? false;
+      const inc = (incoming[c.slug] ?? []).filter(
+        (e) => targetIsFixture || !isFixtureBySlug.get(e.from)
+      );
       if (inc.some((e) => e.relation === 'repeals')) {
         computed = 'repealed';
       } else if (inc.some((e) => e.relation === 'supersedes' || e.relation === 'consolidates')) {

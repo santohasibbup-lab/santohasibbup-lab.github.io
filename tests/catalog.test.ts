@@ -4,10 +4,14 @@ import path from 'node:path';
 import { PDFDocument } from 'pdf-lib';
 import { afterEach, describe, expect, it } from 'vitest';
 import {
+  BB_PORTAL_URL,
   classifyCircularTopics,
   extractTitleReferences,
   importMitBbCatalog,
+  normalizeBbUrl,
+  parseBbListingHtml,
   parseBfiuListingHtml,
+  syncLiveBbPortal,
   syncLiveBfiuPortal,
 } from '../pipeline/src/catalog.js';
 import { getDefaultPaths, loadAllCirculars, writeJsonFile } from '../pipeline/src/ingest.js';
@@ -240,5 +244,240 @@ describe('live BFIU portal sync', () => {
       new Response('Request Rejected', { status: 200 });
     const blockedRes = await syncLiveBfiuPortal(paths, { fetchImpl: blockedFetch });
     expect(blockedRes.status).toBe('blocked');
+  });
+});
+
+describe('live BB portal parser and sync', () => {
+  it('uses singular BB portal URL and normalizes spaces and relative URLs', () => {
+    expect(BB_PORTAL_URL).toBe('https://www.bb.org.bd/en/index.php/mediaroom/circular');
+    expect(normalizeBbUrl('https://www.bb.org.bd/mediaroom/circulars/did/nov232025did 01.pdf')).toBe(
+      'https://www.bb.org.bd/mediaroom/circulars/did/nov232025did%2001.pdf'
+    );
+    expect(normalizeBbUrl('https://www.bb.org.bd/mediaroom/circulars/../../aboutus/regulationguideline/agri_policy2013-2014.pdf')).toBe(
+      'https://www.bb.org.bd/aboutus/regulationguideline/agri_policy2013-2014.pdf'
+    );
+    expect(normalizeBbUrl('../../../../../mediaroom/circulars/sd/81_Annexure-1.pdf', BB_PORTAL_URL)).toBe(
+      'https://www.bb.org.bd/mediaroom/circulars/sd/81_Annexure-1.pdf'
+    );
+  });
+
+  it('decodes HTML entities, preserves .html legacy links, ignores xlsx/zip, and deduplicates duplicate primary URLs preferring richer title', () => {
+    const html = `
+      <table><tbody>
+        <tr>
+          <td>23/12/26</td>
+          <td>IBRPD Circular No. 03: Circular&#8203; on Bai&#8208;Murabahah&#39;s Financing</td>
+          <td><a href="https://www.bb.org.bd/mediaroom/circulars/ibrpd/dec232026ibrpd03e.pdf">English</a></td>
+          <td>Not Available</td>
+        </tr>
+        <tr>
+          <td>23/10/05</td>
+          <td>BRPD Circular No. 14: Legacy HTML Notice</td>
+          <td><a href="https://www.bb.org.bd/mediaroom/circulars/brpd/oct2305brpd14.html">English</a></td>
+          <td>Not Available</td>
+        </tr>
+        <tr>
+          <td>06/07/06</td>
+          <td>ACSPD Circular No. 2</td>
+          <td>Not Available</td>
+          <td><a href="https://www.bb.org.bd/mediaroom/circulars/acspd/july0606acspd02.pdf">Bangla</a></td>
+        </tr>
+        <tr>
+          <td>06/07/06</td>
+          <td>ACSPD Circular No. 02 : Norms for Agricultural/Rural Credit Programme for 2006-2007</td>
+          <td>Not Available</td>
+          <td><a href="https://www.bb.org.bd/mediaroom/circulars/acspd/july0606acspd02.pdf">Bangla</a></td>
+        </tr>
+        <tr>
+          <td>01/01/26</td>
+          <td>Template Only</td>
+          <td><a href="../../../../../mediaroom/circulars/psd/TSA_Bank Template.xlsx">Excel</a></td>
+          <td>Not Available</td>
+        </tr>
+      </tbody></table>
+    `;
+    const { rows, duplicateUrlCount } = parseBbListingHtml(html);
+    expect(rows).toHaveLength(3);
+    expect(duplicateUrlCount).toBe(1);
+    expect(rows[0].title).toBe("IBRPD Circular No. 03: Circular on Bai-Murabahah's Financing");
+    expect(rows[1].englishPdf).toBe('https://www.bb.org.bd/mediaroom/circulars/brpd/oct2305brpd14.html');
+    expect(rows[2].title).toContain('Norms for Agricultural/Rural Credit Programme');
+  });
+
+  it('keeps sibling wings distinct, handles folder-aware routing, avoids false master promotion, parses cancellation filenames, vaults flagship PDFs, deduplicates vs BFIU, and preserves catalog on WAF block', async () => {
+    const { paths, departments } = makeTempWorkspace();
+    const doc = await PDFDocument.create();
+    doc.addPage();
+    const pdfBytes = Buffer.from(await doc.save());
+
+    // Pre-seed BFIU catalog entry to test dedupe by canonical key and basename
+    writeJsonFile(path.join(paths.dataDir, 'catalog', 'bfiu-official-catalog.json'), [
+      CircularSchema.parse({
+        slug: 'bfiu-circular-29-2026',
+        key: { family: 'BFIU', issuer: 'BFIU', type: 'circular', number: 29, year: 2026 },
+        memo_no: null,
+        title_en: 'BFIU Circular No. 29: e-KYC Guidelines',
+        title_bn: null,
+        date_issued: '2026-03-30',
+        date_effective: null,
+        original_language: 'en',
+        addressees: [],
+        signatory: null,
+        body_en: 'BFIU body',
+        body_original: 'BFIU body',
+        summary_en: 'BFIU summary',
+        key_points_en: [],
+        annexures: [],
+        topics: ['aml-cft/kyc-cdd'],
+        tags: ['bfiu'],
+        applies_to: [],
+        references: [],
+        status: 'active',
+        source: {
+          sha256: '',
+          pdf_path: '',
+          original_filename: 'mar302026bfiu29e.pdf',
+          pages: 0,
+          official_pdf_urls: { english: 'https://www.bfiu.org.bd/pdf/circular/aml/mar302026bfiu29e.pdf' },
+          provenance_tier: 'official-portal-linked',
+        },
+        pipeline: { model: 'official-bfiu-catalog', prompt_version: 'bfiu-live-v1', extracted_at: '2026-03-30T00:00:00Z', qa_warnings: [], human_reviewed: false },
+      }),
+    ]);
+
+    const html = `
+      <table><tbody>
+        <tr>
+          <td>01/12/26</td>
+          <td>FEPD-1 Circular No. 44: Export subsidy/cash incentive against export of software, ITES and hardware.</td>
+          <td>Not Available</td>
+          <td><a href="https://www.bb.org.bd/mediaroom/circulars/fepd/dec012026fepd-144.pdf">Bangla</a></td>
+        </tr>
+        <tr>
+          <td>01/12/26</td>
+          <td>FEPD-2 Circular No. 44: Sibling wing directive.</td>
+          <td>Not Available</td>
+          <td><a href="https://www.bb.org.bd/mediaroom/circulars/fepd-2/dec012026fepd-244.pdf">Bangla</a></td>
+        </tr>
+        <tr>
+          <td>22/12/26</td>
+          <td>FEID Circular Letter No. 01: FDI repatriation rules.</td>
+          <td><a href="https://www.bb.org.bd/mediaroom/circulars/feid/dec222026feidl01e.pdf">English</a></td>
+          <td>Not Available</td>
+        </tr>
+        <tr>
+          <td>20/06/26</td>
+          <td>BRPD-1 Circular Letter No. 05: Amendment to Master Circular on Loan Classification.</td>
+          <td>Not Available</td>
+          <td><a href="https://www.bb.org.bd/mediaroom/circulars/brpd/jun202026brpd-1l05.pdf">Bangla</a></td>
+        </tr>
+        <tr>
+          <td>20/06/26</td>
+          <td>BRPD-3 Circular Letter No. 05: Distinct BRPD-3 wing directive.</td>
+          <td>Not Available</td>
+          <td><a href="https://www.bb.org.bd/mediaroom/circulars/brpd-3/jun202026brpd-3l05.pdf">Bangla</a></td>
+        </tr>
+        <tr>
+          <td>15/03/07</td>
+          <td>FID Circular No. 03: Policy for Write Off of Loan/Lease</td>
+          <td>Not Available</td>
+          <td><a href="https://www.bb.org.bd/mediaroom/circulars/fid/mar1507fid03.pdf">Bangla</a></td>
+        </tr>
+        <tr>
+          <td>22/12/24</td>
+          <td>SD Circular no 01 : The Special Regulations of Bangladesh Bank,2024</td>
+          <td><a href="https://www.bb.org.bd/mediaroom/circulars/scd/dec222024scd01e.pdf">English</a></td>
+          <td>Not Available</td>
+        </tr>
+        <tr>
+          <td>26/02/26</td>
+          <td>Cancellation of BFIU Circular Letter No. 1</td>
+          <td>Not Available</td>
+          <td><a href="https://www.bb.org.bd/mediaroom/circulars/aml/feb262026bfiul04.pdf">Bangla</a></td>
+        </tr>
+        <tr>
+          <td>30/03/26</td>
+          <td>BFIU Circular No. 29: e-KYC Guidelines</td>
+          <td><a href="https://www.bb.org.bd/mediaroom/circulars/aml/mar302026bfiu29e.pdf">English</a></td>
+          <td>Not Available</td>
+        </tr>
+      </tbody></table>
+    `;
+
+    // Test colon-less title reference extraction
+    const cancelRefs = extractTitleReferences(
+      'Cancellation of BFIU Circular Letter No. 1',
+      { family: 'BFIU', issuer: 'BFIU', type: 'circular-letter', number: 4, year: 2026 },
+      departments
+    );
+    expect(cancelRefs).toHaveLength(1);
+    expect(cancelRefs[0].relation).toBe('repeals');
+    expect(cancelRefs[0].target.number).toBe(1);
+
+    const mockFetch: typeof fetch = async (input) => {
+      const url = String(input);
+      if (url === BB_PORTAL_URL) return new Response(html, { status: 200 });
+      if (url.endsWith('dec012026fepd-144.pdf')) {
+        return new Response(new Uint8Array(pdfBytes), {
+          status: 200,
+          headers: { 'content-type': 'application/pdf', 'content-length': String(pdfBytes.byteLength) },
+        });
+      }
+      return new Response('Not found', { status: 404 });
+    };
+
+    const res = await syncLiveBbPortal(paths, { fetchImpl: mockFetch, politeDelayMs: 0 });
+    expect(res.status).toBe('ok');
+    expect(res.dedupedFromBfiu).toBe(1);
+    expect(res.pdfsVaulted).toBe(1);
+
+    const bb = JSON.parse(fs.readFileSync(res.catalogPath, 'utf-8'));
+    // 9 rows minus 1 deduped vs BFIU = 8
+    expect(bb).toHaveLength(8);
+
+    const fepd1 = bb.find((c: { key: { issuer: string } }) => c.key.issuer === 'FEPD-1');
+    const fepd2 = bb.find((c: { key: { issuer: string } }) => c.key.issuer === 'FEPD-2');
+    expect(fepd1).toBeTruthy();
+    expect(fepd2).toBeTruthy();
+    expect(fepd1.source.provenance_tier).toBe('official-pdf-vaulted');
+    expect(fepd1.pipeline.model).toBe('official-bb-portal');
+    expect(fepd1.source.sha256).toHaveLength(64);
+
+    const feid = bb.find((c: { key: { family: string } }) => c.key.family === 'FEID');
+    expect(feid).toBeTruthy();
+
+    const brpd1 = bb.find((c: { key: { issuer: string } }) => c.key.issuer === 'BRPD-1');
+    const brpd3 = bb.find((c: { key: { issuer: string } }) => c.key.issuer === 'BRPD-3');
+    expect(brpd1.key.type).toBe('circular-letter'); // NOT wrongly promoted to master-circular!
+    expect(brpd3.key.type).toBe('circular-letter');
+
+    const fidUnderDfim = bb.find((c: { source: { original_filename: string } }) => c.source.original_filename === 'mar1507fid03.pdf');
+    expect(fidUnderDfim.key.family).toBe('DFIM');
+
+    const sdUnderScd = bb.find((c: { source: { original_filename: string } }) => c.source.original_filename === 'dec222024scd01e.pdf');
+    expect(sdUnderScd.key.family).toBe('SCD');
+
+    const cancel = bb.find((c: { source: { original_filename: string } }) => c.source.original_filename === 'feb262026bfiul04.pdf');
+    expect(cancel.key.family).toBe('BFIU');
+    expect(cancel.key.type).toBe('circular-letter');
+    expect(cancel.key.number).toBe(4);
+
+    // Incremental re-run preserves existing vaulted sha256 even when PDF download is disabled
+    const res2 = await syncLiveBbPortal(paths, { fetchImpl: mockFetch, vaultPdfs: false, politeDelayMs: 0 });
+    expect(res2.status).toBe('ok');
+    const bb2 = JSON.parse(fs.readFileSync(res2.catalogPath, 'utf-8'));
+    const fepd1Again = bb2.find((c: { key: { issuer: string } }) => c.key.issuer === 'FEPD-1');
+    expect(fepd1Again.source.sha256).toBe(fepd1.source.sha256);
+
+    // TSPD / bobcmn WAF block leaves existing catalog untouched
+    const tspdFetch: typeof fetch = async () =>
+      new Response('<html><script src="/TSPD/08abc?bobcmn=1"></script></html>', { status: 200 });
+    const blockedRes = await syncLiveBbPortal(paths, { fetchImpl: tspdFetch, politeDelayMs: 0 });
+    expect(blockedRes.status).toBe('blocked');
+    const bbAfterBlock = JSON.parse(fs.readFileSync(res.catalogPath, 'utf-8'));
+    expect(bbAfterBlock).toHaveLength(8);
+
+    // Unified corpus loads both BFIU (1) and BB (8) with zero collisions
+    expect(loadAllCirculars(paths.circularsDir)).toHaveLength(9);
   });
 });

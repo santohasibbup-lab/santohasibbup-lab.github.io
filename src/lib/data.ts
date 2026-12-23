@@ -11,7 +11,7 @@ import type {
   StubRecord,
   TopicCategoryDef,
 } from '../../pipeline/src/schema.js';
-import { formatCircularLabel } from '../../pipeline/src/citation.js';
+import { canonicalCircularKey, formatCircularLabel } from '../../pipeline/src/citation.js';
 import type { SyncLogFile } from '../../pipeline/src/sync.js';
 import type { StorageHealthReport } from '../../pipeline/src/storage.js';
 
@@ -62,7 +62,7 @@ export function getAllCirculars(): Circular[] {
   const items: Circular[] = [];
   const seenSlugs = new Set<string>();
   const seenKeys = new Set<string>();
-  const keyOf = (c: Circular) => `${c.key.family}:${c.key.type}:${c.key.number}:${c.key.year}`;
+  const keyOf = (c: Circular) => canonicalCircularKey(c.key);
 
   const dir = path.join(DATA_DIR, 'circulars');
   if (fs.existsSync(dir)) {

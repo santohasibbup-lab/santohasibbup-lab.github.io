@@ -664,5 +664,23 @@
     "pages": 6,
     "processed_at": "2026-12-23T07:13:12.897Z",
     "model": "official-bfiu-portal"
+  },
+  "3a4bad36b120bda969e7fdd200b9371375402fab9fb8b938c3ca72ed4870c0ab": {
+    "sha256": "3a4bad36b120bda969e7fdd200b9371375402fab9fb8b938c3ca72ed4870c0ab",
+    "slug": "fepd-1-circular-44-2026",
+    "original_filename": "dec012026fepd-144.pdf",
+    "pdf_path": "/pdfs/3a4bad36b120bda969e7fdd200b9371375402fab9fb8b938c3ca72ed4870c0ab.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T11:09:03.912Z",
+    "model": "official-bb-portal"
+  },
+  "15a8a0cb089c086c6b5dc023d3ad319de3549a177ea99f13cfe053d7e6b12718": {
+    "sha256": "15a8a0cb089c086c6b5dc023d3ad319de3549a177ea99f13cfe053d7e6b12718",
+    "slug": "fepd-circular-03-2018",
+    "original_filename": "feb082018fepd03.pdf",
+    "pdf_path": "/pdfs/15a8a0cb089c086c6b5dc023d3ad319de3549a177ea99f13cfe053d7e6b12718.pdf",
+    "pages": 8,
+    "processed_at": "2026-12-23T11:09:03.912Z",
+    "model": "official-bb-portal"
   }
 }
