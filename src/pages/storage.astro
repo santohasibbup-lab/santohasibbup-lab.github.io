@@ -1,0 +1,187 @@
+---
+import Base from '../layouts/Base.astro';
+import { getAllCirculars, getCircularProvenance, getDepartments, getStorageHealth } from '../lib/data.js';
+
+const circulars = getAllCirculars();
+const departments = getDepartments();
+const health = getStorageHealth();
+
+const formatBytes = (bytes: number) => {
+  if (bytes >= 1024 * 1024) return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
+  if (bytes >= 1024) return `${(bytes / 1024).toFixed(1)} KB`;
+  return `${bytes} B`;
+};
+
+const deptRows = departments
+  .map((dept) => {
+    const list = circulars.filter((c) => c.key.family === dept.family);
+    let vaulted = 0;
+    let portal = 0;
+    let specimen = 0;
+    for (const c of list) {
+      const p = getCircularProvenance(c);
+      if (p === 'official-pdf-vaulted') vaulted++;
+      else if (p === 'official-portal-linked') portal++;
+      else specimen++;
+    }
+    const latest = list.map((c) => c.date_issued).sort().at(-1) ?? '-';
+    return { dept, total: list.length, vaulted, portal, specimen, latest };
+  })
+  .sort((a, b) => b.total - a.total || a.dept.family.localeCompare(b.dept.family));
+
+const exportDescriptions: Record<string, string> = {
+  'circulars.jsonl': 'One complete circular JSON record per line (English, Bangla, references, metadata).',
+  'circulars.csv': 'Flat spreadsheet-ready CSV table of every circular, status, topic, and SHA-256.',
+  'archive-index.json': 'Master catalog index with totals by department, year, status, and provenance.',
+  'graph.json': 'Full bidirectional citation graph (nodes, directed edges, lineage chains).',
+};
+---
+
+<Base
+  title="Circular storage & vault"
+  description="Immutable SHA-256 verified Bangladesh Bank circular PDF vault, full machine-readable catalog exports (JSONL, CSV, JSON), and dated snapshots."
+>
+  <div class="wrap page-main">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Archive</a> / <span>Circular storage</span>
+    </nav>
+
+    <header class="page-header">
+      <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+        <span class="dept-code">STORAGE VAULT</span>
+        <span class={`stamp stamp--${health.verified_ok ? 'active' : 'superseded'}`}>
+          {health.verified_ok ? 'verified' : 'check issues'}
+        </span>
+        {health.latest_date_issued && (
+          <span class="tag-chip mono">Up to {health.latest_date_issued}</span>
+        )}
+        {health.latest_snapshot && (
+          <span class="tag-chip mono">{health.latest_snapshot}</span>
+        )}
+      </div>
+      <h1>Circular storage & vault</h1>
+      <p style="color: var(--c-muted); max-width: 72ch;">
+        Content-addressed PDF vault, SHA-256 integrity verification, dated point-in-time snapshots, and downloadable catalog exports covering all {health.active_departments} departments and {health.covered_subtopics} regulatory subtopics.
+      </p>
+    </header>
+
+    <section class="facts-grid" style="margin-bottom: 1.5rem; border: 1px solid var(--c-line); background: var(--c-card);" aria-label="Storage vault metrics">
+      <div class="fact-cell">
+        <span class="fact-num">{health.total_circulars.toLocaleString('en-US')}</span>
+        <span class="fact-label">Total stored circulars</span>
+      </div>
+      <div class="fact-cell">
+        <span class="fact-num" style="color: var(--c-accent);">{health.official_pdf_count}</span>
+        <span class="fact-label">Vaulted official PDFs ({formatBytes(health.total_pdf_bytes)})</span>
+      </div>
+      <div class="fact-cell">
+        <span class="fact-num">{(health.official_portal_linked_count ?? 0).toLocaleString('en-US')}</span>
+        <span class="fact-label">Official portal PDF links</span>
+      </div>
+      <div class="fact-cell">
+        <span class="fact-num">{health.specimen_pdf_count}</span>
+        <span class="fact-label">Bilingual specimens</span>
+      </div>
+    </section>
+
+    <section class="panel" style="margin-bottom: 1.25rem;">
+      <div class="section-head" style="margin-bottom: 0.75rem;">
+        <h2 style="font-size: var(--t-m);">Download full storage exports</h2>
+        <span class="mono" style="font-size: var(--t-xs); color: var(--c-muted);">
+          Mirrored in storage/catalog/
+        </span>
+      </div>
+      <div class="sync-channel-grid">
+        {health.exports.map((exp) => (
+          <div class="sync-channel-card">
+            <div class="matrix-cell__top">
+              <span class="dept-code">{exp.name.split('.').pop()?.toUpperCase()}</span>
+              <span class="mono" style="font-size: var(--t-xs); color: var(--c-muted);">{formatBytes(exp.bytes)}</span>
+            </div>
+            <h3 style="font-size: 0.96rem;" class="mono">{exp.name}</h3>
+            <p style="font-size: var(--t-xs); color: var(--c-muted); flex: 1;">
+              {exportDescriptions[exp.name] ?? 'Structured full archive export.'}
+            </p>
+            <a href={exp.url} download={exp.name} class="btn-ink btn-ink--sm" data-fill style="align-self: flex-start; margin-top: 0.35rem;">
+              <span class="btn-fill" aria-hidden="true"></span>
+              <span>Download {exp.name.split('.').pop()?.toUpperCase()}</span>
+            </a>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="panel" style="margin-bottom: 1.25rem;">
+      <h2 style="font-size: var(--t-m); margin-bottom: 0.55rem;">Bulk official PDF attachment & verification</h2>
+      <p style="font-size: var(--t-s); color: var(--c-muted); margin-bottom: 0.75rem;">
+        Download authentic circular PDFs from{' '}
+        <a class="inline-link" href="https://www.bb.org.bd/en/index.php/mediaroom/circular" target="_blank" rel="noopener noreferrer">bb.org.bd</a>{' '}
+        into any local folder, then run the commands below to attach them byte-for-byte into the immutable vault and rebuild exports.
+      </p>
+      <pre class="mono" style="background: var(--c-surface); border: 1px solid var(--c-line); padding: 1rem; border-radius: var(--radius); overflow-x: auto; font-size: 0.8rem;"><code>npm.cmd run storage:auto-attach -- "C:\path\to\downloaded-bb-pdfs"
+npm.cmd run storage:verify
+npm.cmd run sync:daily</code></pre>
+    </section>
+
+    <section class="panel">
+      <div class="section-head" style="margin-bottom: 0.75rem;">
+        <h2 style="font-size: var(--t-m);">Department storage breakdown ({departments.length})</h2>
+        <span class="mono" style="font-size: var(--t-xs); color: var(--c-muted);">
+          {health.active_departments}/{health.total_departments} active · {health.covered_subtopics}/{health.total_subtopics} subtopics
+        </span>
+      </div>
+
+      <div class="table-scroll has-mobile-cards">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Dept</th>
+              <th>Department name</th>
+              <th>Total</th>
+              <th>Vaulted PDF</th>
+              <th>Portal Link</th>
+              <th>Specimen</th>
+              <th>Latest issued</th>
+            </tr>
+          </thead>
+          <tbody>
+            {deptRows.map((row) => (
+              <tr>
+                <td>
+                  <a href={`/departments/${row.dept.family.toLowerCase()}`} class="dept-code" style="text-decoration:none;">
+                    {row.dept.family}
+                  </a>
+                </td>
+                <td>
+                  <a href={`/departments/${row.dept.family.toLowerCase()}`} class="inline-link" style="width: fit-content; display: inline-block;">
+                    {row.dept.name_en}
+                  </a>
+                </td>
+                <td class="mono"><strong>{row.total.toLocaleString('en-US')}</strong></td>
+                <td class="mono" style="color: var(--c-accent);">{row.vaulted}</td>
+                <td class="mono">{row.portal.toLocaleString('en-US')}</td>
+                <td class="mono" style="color: var(--c-muted);">{row.specimen}</td>
+                <td class="mono">{row.latest}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="missing-mobile-list" aria-label="Department storage list">
+        {deptRows.map((row) => (
+          <a href={`/departments/${row.dept.family.toLowerCase()}`} class="missing-mobile-card" style="text-decoration:none; color:inherit;">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.3rem;">
+              <span class="dept-code">{row.dept.family}</span>
+              <span class="tag-chip mono">{row.total.toLocaleString('en-US')} stored</span>
+            </div>
+            <div style="font-weight: 600; font-size: 0.94rem;">{row.dept.name_en}</div>
+            <div class="mono" style="font-size: var(--t-xs); color: var(--c-muted); margin-top: 0.25rem;">
+              Vaulted: {row.vaulted} · Portal: {row.portal} · Specimen: {row.specimen} · Latest: {row.latest}
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+  </div>
+</Base>

@@ -62,10 +62,17 @@
   ],
   "status": "active",
   "source": {
-    "sha256": "d257ca33d112616d769d93fd3b4456ef3686090858adbfdb5ee7a7c2c5e83f05",
-    "pdf_path": "/pdfs/d257ca33d112616d769d93fd3b4456ef3686090858adbfdb5ee7a7c2c5e83f05.pdf",
+    "sha256": "d1008bd94954d267693687cef7efd22a9da192cf88b44295993dd2361f07a38c",
+    "pdf_path": "/pdfs/d1008bd94954d267693687cef7efd22a9da192cf88b44295993dd2361f07a38c.pdf",
     "original_filename": "acd-circular-01-2024-sample.pdf",
-    "pages": 1
+    "pages": 1,
+    "official_pdf_urls": {
+      "english": null,
+      "bangla": "https://www.bb.org.bd/mediaroom/circulars/acd/aug292024acd01.pdf",
+      "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circulars"
+    },
+    "provenance_tier": "bilingual-specimen",
+    "catalog_source": "Bangladesh Bank Official Circular Catalog (MIT: NayemHasanLoLMan/Download-and-Read-Scripts)"
   },
   "pipeline": {
     "model": "sample-fixture",

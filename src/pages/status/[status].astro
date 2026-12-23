@@ -11,7 +11,9 @@ export function getStaticPaths() {
 }
 
 const { status } = Astro.props;
-const circulars = getAllCirculars().filter((c) => c.status === status);
+const allStatusCirculars = getAllCirculars().filter((c) => c.status === status);
+const DISPLAY_CAP = 60;
+const circulars = allStatusCirculars.slice(0, DISPLAY_CAP);
 const allStatuses: StatusType[] = ['active', 'amended', 'superseded', 'repealed'];
 ---
 
@@ -44,9 +46,22 @@ const allStatuses: StatusType[] = ['active', 'amended', 'superseded', 'repealed'
         <p style="color: var(--c-muted);">No circulars currently carry status "{formatStatusLabel(status)}".</p>
       </div>
     ) : (
-      <div class="card-grid">
-        {circulars.map((c) => <CircularCard circular={c} />)}
-      </div>
+      <>
+        <div class="card-grid">
+          {circulars.map((c) => <CircularCard circular={c} />)}
+        </div>
+        {allStatusCirculars.length > DISPLAY_CAP && (
+          <div class="panel" style="margin-top: 1.25rem; display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+            <span style="color: var(--c-muted); font-size: var(--t-s);">
+              Showing latest {DISPLAY_CAP} of <strong>{allStatusCirculars.length.toLocaleString('en-US')}</strong> {formatStatusLabel(status).toLowerCase()} circulars.
+            </span>
+            <a href={`/circulars?status=${status}`} class="btn-ink btn-ink--primary btn-ink--sm" data-fill>
+              <span class="btn-fill" aria-hidden="true"></span>
+              <span>Browse all {allStatusCirculars.length.toLocaleString('en-US')} in full catalog →</span>
+            </a>
+          </div>
+        )}
+      </>
     )}
   </div>
 </Base>

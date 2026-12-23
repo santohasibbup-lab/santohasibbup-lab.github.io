@@ -1,7 +1,7 @@
 // Central site metadata and navigation.
 // Assumptions:
-// - The 68 circulars currently in data/circulars/ are clearly badged sample fixtures
-//   covering all 18 department families and all 27 subtopics.
+// - The 104 circulars currently in data/circulars/ are clearly badged sample fixtures
+//   covering all 18 department families and all 27 subtopics through December 2026.
 // - Replace site.url with the production domain before deploying.
 
 export const site = {
@@ -35,6 +35,7 @@ export const site = {
       links: [
         { href: '/graph', label: 'Citation lineage graph' },
         { href: '/search', label: 'Full-text search' },
+        { href: '/storage', label: 'Circular storage & exports' },
         { href: '/sync', label: 'Daily sync status' },
         { href: '/missing', label: 'Missing cited stubs' },
         { href: '/about', label: 'Method and glossary' },
@@ -84,7 +85,7 @@ export const site = {
       slug: 'stub-fepd-circular-14-2002',
       code: 'FE 14 / 2002',
       label: 'FE Circular No. 14 (2002)',
-      relation: 'Baseline stub cited 4 times',
+      relation: 'Baseline stub cited 6 times',
       date: '2002-05-12',
       summary:
         'Baseline export declaration and retention circular referenced across 2017, 2018, and 2026 directives. Held as an unfiled stub until the archival PDF is cataloged.',

@@ -1,0 +1,77 @@
+{
+  "slug": "fid-circular-04-2025",
+  "key": {
+    "family": "FID",
+    "issuer": "FID",
+    "type": "circular",
+    "number": 4,
+    "year": 2025
+  },
+  "memo_no": "BB/FID(Ref)/2025-0422",
+  "title_en": "BDT 750 Crore Revolving Refinance Scheme for 10, 50, and 100 Taka Account Holders",
+  "title_bn": "১০, ৫০ ও ১০০ টাকার ব্যাংক হিসাবধারীদের জন্য ৭৫০ কোটি টাকার ঘূর্ণায়মান পুনঃঅর্থায়ন স্কিম প্রসঙ্গে।",
+  "date_issued": "2025-07-30",
+  "date_effective": "2025-08-01",
+  "original_language": "bn",
+  "addressees": [
+    "All Scheduled Banks in Bangladesh"
+  ],
+  "signatory": {
+    "name": "Md. Abul Kalam",
+    "designation": "Director (FID)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: BDT 750 Crore Revolving Refinance Scheme for 10, 50, and 100 Taka Account Holders.**\n\n1. In continuation of **FID Circular No. 01, dated 12 February 2020**, Bangladesh Bank expands the revolving refinance scheme to **BDT 750 crore** for marginal farmers, small traders, and low-income professionals holding no-frill accounts.\n\n2. Banks may obtain refinance at **1%** and lend up to **BDT 5 lakh** individually at a maximum **7%** annual rate.\n\nYours faithfully,\n**Md. Abul Kalam**\nDirector (FID)",
+  "body_original": "মহোদয়,\n\n**বিষয়: ১০, ৫০ ও ১০০ টাকার ব্যাংক হিসাবধারীদের জন্য ৭৫০ কোটি টাকার ঘূর্ণায়মান পুনঃঅর্থায়ন স্কিম প্রসঙ্গে।**\n\n১। **এফআইডি সার্কুলার নং-০১, তারিখ: ১২ ফেব্রুয়ারি ২০২০**-এর ধারাবাহিকতায় ১০, ৫০ ও ১০০ টাকার হিসাবধারী প্রান্তিক কৃষক, ক্ষুদ্র ব্যবসায়ী ও স্বল্প আয়ের পেশাজীবীদের জন্য ঘূর্ণায়মান পুনঃঅর্থায়ন স্কিম **৭৫০ কোটি টাকায়** উন্নীত করা হলো।\n\n২। ব্যাংকসমূহ **১%** সুদে পুনঃঅর্থায়ন নিয়ে এককভাবে সর্বোচ্চ **৫ লক্ষ টাকা** পর্যন্ত সর্বোচ্চ **৭%** বার্ষিক সুদে ঋণ বিতরণ করতে পারবে।\n\nবিনীত,\n**মো. আবুল কালাম**\nপরিচালক (এফআইডি)",
+  "summary_en": "Continues FID Circular No. 01 (2020), expanding the no-frill account holder revolving refinance fund to BDT 750 crore at 1% bank cost / 7% borrower cap.",
+  "key_points_en": [
+    "BDT 750 crore pool for 10/50/100 Taka account holders.",
+    "1% refinance rate; 7% borrower cap up to BDT 5 lakh."
+  ],
+  "annexures": [],
+  "topics": [
+    "credit-refinance/cmsme",
+    "credit-refinance/agricultural-credit"
+  ],
+  "tags": [
+    "10 taka account",
+    "financial inclusion",
+    "FID",
+    "refinance"
+  ],
+  "applies_to": [
+    "Scheduled Banks"
+  ],
+  "references": [
+    {
+      "raw_text": "এফআইডি সার্কুলার নং-০১, তারিখ: ১২ ফেব্রুয়ারি ২০২০",
+      "raw_text_en": "FID Circular No. 01, dated 12 February 2020",
+      "relation": "in_continuation_of",
+      "target": {
+        "family": "FID",
+        "issuer": "FID",
+        "type": "circular",
+        "number": 1,
+        "year": 2020,
+        "date": "2020-02-12"
+      },
+      "context_en": "In continuation of FID Circular No. 01, dated 12 February 2020, the fund expands to BDT 750 crore.",
+      "resolved_slug": "fid-circular-01-2020",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "6586354ab2fd3e09632f2ebe438fd91ebc19d3b3901f34f27ddb186ffaacf248",
+    "pdf_path": "/pdfs/6586354ab2fd3e09632f2ebe438fd91ebc19d3b3901f34f27ddb186ffaacf248.pdf",
+    "original_filename": "fid-circular-04-2025-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

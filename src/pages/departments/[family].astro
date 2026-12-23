@@ -12,7 +12,9 @@ export function getStaticPaths() {
 }
 
 const { dept } = Astro.props;
-const circulars = getAllCirculars().filter((c) => c.key.family === dept.family);
+const allDeptCirculars = getAllCirculars().filter((c) => c.key.family === dept.family);
+const DISPLAY_CAP = 60;
+const circulars = allDeptCirculars.slice(0, DISPLAY_CAP);
 const types = [...new Set(circulars.map((c) => c.key.type))];
 const years = [...new Set(circulars.map((c) => c.key.year))].sort((a, b) => b - a);
 const topicIds = [...new Set(circulars.flatMap((c) => c.topics))];
@@ -51,6 +53,17 @@ const statuses = [...new Set(circulars.map((c) => c.status))];
         <div class="card-grid" id="dept-list">
           {circulars.map((c) => <CircularCard circular={c} />)}
         </div>
+        {allDeptCirculars.length > DISPLAY_CAP && (
+          <div class="panel" style="margin-top: 1.25rem; display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+            <span style="color: var(--c-muted); font-size: var(--t-s);">
+              Showing latest {DISPLAY_CAP} of <strong>{allDeptCirculars.length.toLocaleString('en-US')}</strong> {dept.family} circulars.
+            </span>
+            <a href={`/circulars?dept=${dept.family.toLowerCase()}`} class="btn-ink btn-ink--primary btn-ink--sm" data-fill>
+              <span class="btn-fill" aria-hidden="true"></span>
+              <span>Browse all {allDeptCirculars.length.toLocaleString('en-US')} {dept.family} circulars →</span>
+            </a>
+          </div>
+        )}
       </>
     )}
   </div>

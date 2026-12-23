@@ -83,31 +83,31 @@ const runsWithDownload = syncLog.runs.map((run) => ({
         <div class="sync-channel-card">
           <div class="matrix-cell__top">
             <span class="dept-code">CHANNEL 1</span>
-            <span class="stamp stamp--active">ready</span>
+            <span class="stamp stamp--active">live daily</span>
           </div>
-          <h3 style="font-size: 0.98rem;">Manual PDF intake</h3>
+          <h3 style="font-size: 0.98rem;">Live Official BFIU Portal</h3>
           <p style="font-size: var(--t-xs); color: var(--c-muted);">
-            Official Bangladesh Bank PDFs placed in the local intake folder are deduplicated by SHA-256, literally translated, and linked automatically.
+            Polls <code>bfiu.org.bd</code> (respecting <code>robots.txt</code>) daily for new circulars and circular letters, vaulting compact official PDFs directly with SHA-256 verification.
           </p>
         </div>
         <div class="sync-channel-card">
           <div class="matrix-cell__top">
             <span class="dept-code">CHANNEL 2</span>
-            <span class="stamp stamp--amended">optional</span>
+            <span class="stamp stamp--active">indexed</span>
           </div>
-          <h3 style="font-size: 0.98rem;">Local watch folder</h3>
+          <h3 style="font-size: 0.98rem;">MIT BB Official Catalog</h3>
           <p style="font-size: var(--t-xs); color: var(--c-muted);">
-            Set <code>CIRCULAR_WATCH_DIR</code> to monitor a browser Downloads or cloud-synced folder and automatically queue new circular PDFs.
+            Integrates 4,400+ official Bangladesh Bank records (2000 to 2025) with direct <code>bb.org.bd</code> English and Bangla PDF source links without bypassing any WAF.
           </p>
         </div>
         <div class="sync-channel-card">
           <div class="matrix-cell__top">
             <span class="dept-code">CHANNEL 3</span>
-            <span class="stamp stamp--amended">optional</span>
+            <span class="stamp stamp--amended">manual</span>
           </div>
-          <h3 style="font-size: 0.98rem;">JSON / RSS feed</h3>
+          <h3 style="font-size: 0.98rem;">Local intake & watch folder</h3>
           <p style="font-size: var(--t-xs); color: var(--c-muted);">
-            Set <code>CIRCULAR_FEED_URL</code> to poll any open regulatory feed. WAF blocks are logged cleanly without bypassing access controls.
+            Drop downloaded BB PDFs into <code>inbox/</code> or set <code>CIRCULAR_WATCH_DIR</code> to attach untouched original PDFs byte-for-byte into the SHA-256 vault.
           </p>
         </div>
         <div class="sync-channel-card">
@@ -115,9 +115,9 @@ const runsWithDownload = syncLog.runs.map((run) => ({
             <span class="dept-code">AUTOMATION</span>
             <span class="stamp stamp--active">10:00 BDT</span>
           </div>
-          <h3 style="font-size: 0.98rem;">Daily scheduler & CI</h3>
+          <h3 style="font-size: 0.98rem;">GitHub Actions CI & Pages</h3>
           <p style="font-size: var(--t-xs); color: var(--c-muted);">
-            Scheduled automation plus GitHub Actions workflow trigger daily at 10:00 AM Asia/Dhaka (04:00 UTC) and publish updated reports.
+            Runs daily at 10:00 AM Asia/Dhaka (04:00 UTC), verifies vault hashes and links, rebuilds Astro + Pagefind, and deploys automatically to GitHub Pages.
           </p>
         </div>
       </div>
@@ -126,9 +126,15 @@ const runsWithDownload = syncLog.runs.map((run) => ({
     <section class="panel">
       <div class="section-head" style="margin-bottom: 0.75rem;">
         <h2 style="font-size: var(--t-m);">Recent sync runs ({syncLog.total_runs})</h2>
-        <span class="mono" style="font-size: var(--t-xs); color: var(--c-muted);">
-          {graph.stats.total_edges} citation links · {unresolved.total_missing} stubs
-        </span>
+        <div style="display:flex; align-items:center; gap:0.75rem; flex-wrap:wrap;">
+          <span class="mono" style="font-size: var(--t-xs); color: var(--c-muted);">
+            {graph.stats.total_edges} citation links · {unresolved.total_missing} stubs
+          </span>
+          <a href="/storage" class="btn-ink btn-ink--sm" data-fill>
+            <span class="btn-fill" aria-hidden="true"></span>
+            <span>Open storage vault →</span>
+          </a>
+        </div>
       </div>
 
       {syncLog.runs.length === 0 ? (

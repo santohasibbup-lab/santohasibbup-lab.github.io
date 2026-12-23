@@ -43,10 +43,17 @@
   "references": [],
   "status": "active",
   "source": {
-    "sha256": "75fa8a3c2899639b04e85ce3bbc40ac99c9fe8c09c988c2845ef15315fabb139",
-    "pdf_path": "/pdfs/75fa8a3c2899639b04e85ce3bbc40ac99c9fe8c09c988c2845ef15315fabb139.pdf",
+    "sha256": "a5df257a0a4521bd9ac1dd2b5b9a699fc2c57dad5b7b5671ca3a21a346b70dda",
+    "pdf_path": "/pdfs/a5df257a0a4521bd9ac1dd2b5b9a699fc2c57dad5b7b5671ca3a21a346b70dda.pdf",
     "original_filename": "psd-circular-03-2019-sample.pdf",
-    "pages": 1
+    "pages": 1,
+    "official_pdf_urls": {
+      "english": null,
+      "bangla": "https://www.bb.org.bd/mediaroom/circulars/psd/jun272019psd03.pdf",
+      "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circulars"
+    },
+    "provenance_tier": "bilingual-specimen",
+    "catalog_source": "Bangladesh Bank Official Circular Catalog (MIT: NayemHasanLoLMan/Download-and-Read-Scripts)"
   },
   "pipeline": {
     "model": "sample-fixture",

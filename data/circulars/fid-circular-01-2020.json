@@ -44,10 +44,17 @@
   "references": [],
   "status": "active",
   "source": {
-    "sha256": "5f2473dd15795758dcc2a74c383156bf738042fb00fd6f2b8e1062c58a9fc8fb",
-    "pdf_path": "/pdfs/5f2473dd15795758dcc2a74c383156bf738042fb00fd6f2b8e1062c58a9fc8fb.pdf",
+    "sha256": "93340482fa3971fd6937f6e855cedd4af782413ed78ab93e0356d5c357042091",
+    "pdf_path": "/pdfs/93340482fa3971fd6937f6e855cedd4af782413ed78ab93e0356d5c357042091.pdf",
     "original_filename": "fid-circular-01-2020-sample.pdf",
-    "pages": 1
+    "pages": 1,
+    "official_pdf_urls": {
+      "english": null,
+      "bangla": "https://www.bb.org.bd/mediaroom/circulars/finincld/apr202020fid01.pdf",
+      "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circulars"
+    },
+    "provenance_tier": "bilingual-specimen",
+    "catalog_source": "Bangladesh Bank Official Circular Catalog (MIT: NayemHasanLoLMan/Download-and-Read-Scripts)"
   },
   "pipeline": {
     "model": "sample-fixture",

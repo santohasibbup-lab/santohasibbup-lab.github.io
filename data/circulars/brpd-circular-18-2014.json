@@ -44,10 +44,17 @@
   "references": [],
   "status": "active",
   "source": {
-    "sha256": "24a01fa4369377d69cb0f133c57df233ba2281fa52a4b4ad96f3ec949d48d2e0",
-    "pdf_path": "/pdfs/24a01fa4369377d69cb0f133c57df233ba2281fa52a4b4ad96f3ec949d48d2e0.pdf",
+    "sha256": "7b83c17c673f6318ed8b241fd6d0798ee72810d4a2a8f961e1a08f0ff17543b2",
+    "pdf_path": "/pdfs/7b83c17c673f6318ed8b241fd6d0798ee72810d4a2a8f961e1a08f0ff17543b2.pdf",
     "original_filename": "brpd-circular-18-2014-sample.pdf",
-    "pages": 1
+    "pages": 1,
+    "official_pdf_urls": {
+      "english": "https://www.bb.org.bd/mediaroom/circulars/brpd/dec212014brpd18e.pdf",
+      "bangla": null,
+      "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circulars"
+    },
+    "provenance_tier": "bilingual-specimen",
+    "catalog_source": "Bangladesh Bank Official Circular Catalog (MIT: NayemHasanLoLMan/Download-and-Read-Scripts)"
   },
   "pipeline": {
     "model": "sample-fixture",

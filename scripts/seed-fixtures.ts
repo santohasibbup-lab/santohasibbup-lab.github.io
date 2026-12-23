@@ -10,6 +10,7 @@ import { PRUDENTIAL_SUPERVISION_SEEDS } from './seeds/prudential-supervision.js'
 import { CREDIT_INCLUSION_SEEDS } from './seeds/credit-inclusion.js';
 import { PAYMENTS_AML_TECH_SEEDS } from './seeds/payments-aml-tech.js';
 import { MONETARY_DEBT_ADMIN_SEEDS } from './seeds/monetary-debt-admin.js';
+import { UPDATES_2025_2026_SEEDS } from './seeds/updates-2025-2026.js';
 
 const SEEDS: SeedInput[] = [
   ...(core18Json as SeedInput[]),
@@ -18,6 +19,7 @@ const SEEDS: SeedInput[] = [
   ...CREDIT_INCLUSION_SEEDS,
   ...PAYMENTS_AML_TECH_SEEDS,
   ...MONETARY_DEBT_ADMIN_SEEDS,
+  ...UPDATES_2025_2026_SEEDS,
 ];
 
 async function generateSamplePdf(seed: SeedInput): Promise<Buffer> {
@@ -108,6 +110,14 @@ async function main() {
   for (const seed of SEEDS) {
     if (seen.has(seed.slug)) continue;
     seen.add(seed.slug);
+
+    const outJson = path.join(paths.circularsDir, `${seed.slug}.json`);
+    if (fs.existsSync(outJson)) {
+      const existing = JSON.parse(fs.readFileSync(outJson, 'utf-8')) as Partial<Circular>;
+      if (existing.pipeline?.model && existing.pipeline.model !== 'sample-fixture') {
+        continue;
+      }
+    }
 
     const pdfBuf = await generateSamplePdf(seed);
     const sha256 = sha256Buffer(pdfBuf);

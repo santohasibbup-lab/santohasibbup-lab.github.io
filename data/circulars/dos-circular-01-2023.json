@@ -63,10 +63,17 @@
   ],
   "status": "active",
   "source": {
-    "sha256": "f4bfc5dde6d67a44a7edf005dabdbbf203f8e2a41d95fa4a89c1c3d644871b46",
-    "pdf_path": "/pdfs/f4bfc5dde6d67a44a7edf005dabdbbf203f8e2a41d95fa4a89c1c3d644871b46.pdf",
+    "sha256": "4c7d46209e6e3906dfc1cd3629a8d8d12bcb860f78390c953a5dce769e550457",
+    "pdf_path": "/pdfs/4c7d46209e6e3906dfc1cd3629a8d8d12bcb860f78390c953a5dce769e550457.pdf",
     "original_filename": "dos-circular-01-2023-sample.pdf",
-    "pages": 1
+    "pages": 1,
+    "official_pdf_urls": {
+      "english": null,
+      "bangla": "https://www.bb.org.bd/mediaroom/circulars/dos/may242023dos01.pdf",
+      "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circulars"
+    },
+    "provenance_tier": "bilingual-specimen",
+    "catalog_source": "Bangladesh Bank Official Circular Catalog (MIT: NayemHasanLoLMan/Download-and-Read-Scripts)"
   },
   "pipeline": {
     "model": "sample-fixture",

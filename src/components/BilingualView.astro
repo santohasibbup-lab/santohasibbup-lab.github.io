@@ -11,7 +11,8 @@ interface Props {
 const { bodyEn, bodyOriginal, originalLanguage, idPrefix = 'main' } = Astro.props;
 const htmlEn = renderMarkdownSafe(bodyEn);
 const htmlOrig = renderMarkdownSafe(bodyOriginal);
-const showToggle = originalLanguage !== 'en' || bodyEn.trim() !== bodyOriginal.trim();
+const showToggle = bodyEn.trim() !== bodyOriginal.trim();
+const isSingleCatalog = !showToggle;
 ---
 
 <div class="bilingual-container" data-bilingual={idPrefix}>
@@ -32,7 +33,11 @@ const showToggle = originalLanguage !== 'en' || bodyEn.trim() !== bodyOriginal.t
   <div class="bilingual-grid" data-mode="en">
     <div class="pane-en">
       <div class="pane-label">
-        {originalLanguage === 'en' ? 'Circular text (English)' : 'Literal English translation'}
+        {isSingleCatalog
+          ? 'Official circular record (English metadata)'
+          : originalLanguage === 'en'
+            ? 'Circular text (English)'
+            : 'Literal English translation'}
       </div>
       <div class="prose" set:html={htmlEn} />
     </div>

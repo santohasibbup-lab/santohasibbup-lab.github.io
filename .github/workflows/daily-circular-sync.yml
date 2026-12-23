@@ -44,18 +44,21 @@ jobs:
           CIRCULAR_WATCH_PATTERN: ${{ vars.CIRCULAR_WATCH_PATTERN }}
         run: npx tsx pipeline/src/cli.ts sync --build --force-build
 
+      - name: Verify storage vault integrity
+        run: npm run storage:verify
+
       - name: Verify built links
         run: npm run check:links
 
       - name: Run test suite
         run: npm test
 
-      - name: Commit updated archive data, PDFs, and sync report
+      - name: Commit updated archive data, PDFs, exports, and sync report
         run: |
-          if [ -n "$(git status --porcelain data reports public/pdfs)" ]; then
+          if [ -n "$(git status --porcelain data reports public/pdfs public/exports storage/catalog storage/snapshots)" ]; then
             git config user.name "bb-archive-bot"
             git config user.email "bb-archive-bot@users.noreply.github.com"
-            git add data reports public/pdfs
+            git add data reports public/pdfs public/exports storage/catalog storage/snapshots
             git commit -m "chore(sync): daily circular sync $(date -u +%Y-%m-%d)"
             git push
           else

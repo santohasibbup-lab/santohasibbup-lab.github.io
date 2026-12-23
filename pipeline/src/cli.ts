@@ -1,6 +1,7 @@
 import 'dotenv/config';
 import { GeminiExtractor } from './gemini.js';
 import {
+  attachOfficialPdf,
   getDefaultPaths,
   loadGlossary,
   loadTaxonomy,
@@ -8,7 +9,9 @@ import {
   runDryRun,
   runIngest,
 } from './ingest.js';
+import { syncLiveBfiuPortal } from './catalog.js';
 import { importFromWatchFolder, runDailySync } from './sync.js';
+import { autoAttachFolder, syncStorageVault, verifyStorage } from './storage.js';
 import { readJsonFile } from './ingest.js';
 import type { ManifestEntry } from './schema.js';
 
@@ -25,6 +28,78 @@ async function main() {
   const only = getArgValue(args, '--only');
   const reprocess = getArgValue(args, '--reprocess');
   const paths = getDefaultPaths();
+
+  if (command === 'sync-bfiu') {
+    const res = await syncLiveBfiuPortal(paths);
+    console.log(`=== Live BFIU Sync (${res.status.toUpperCase()}) ===`);
+    console.log(`Listed           : ${res.totalListed}`);
+    console.log(`Added / Updated  : ${res.addedCount} / ${res.updatedCount}`);
+    console.log(`Enriched existing: ${res.enrichedExisting}`);
+    console.log(`PDFs vaulted     : ${res.pdfsVaulted} (${(res.vaultedBytes / 1024 / 1024).toFixed(2)} MB)`);
+    console.log(`Deduped from BB  : ${res.dedupedFromBb}`);
+    if (res.reason) console.log(`Reason           : ${res.reason}`);
+    if (res.status === 'ok') {
+      rebuildDerivedData(paths);
+      syncStorageVault(paths);
+    }
+    return;
+  }
+
+  if (command === 'storage-sync') {
+    const report = syncStorageVault(paths);
+    console.log('=== Circular Storage Vault Synced ===');
+    console.log(`Verified OK   : ${report.verified_ok}`);
+    console.log(`Circulars     : ${report.total_circulars} (${report.official_pdf_count} vaulted official / ${report.official_portal_linked_count} portal-linked official / ${report.specimen_pdf_count} specimen)`);
+    console.log(`Vault PDFs    : ${report.vault_pdf_count} (${(report.total_pdf_bytes / 1024).toFixed(1)} KB)`);
+    console.log(`Coverage      : ${report.active_departments}/${report.total_departments} depts, ${report.covered_subtopics}/${report.total_subtopics} subtopics`);
+    console.log(`Latest issued : ${report.latest_date_issued ?? 'n/a'}`);
+    console.log(`Snapshot      : ${report.latest_snapshot ?? 'n/a'}`);
+    if (!report.verified_ok) {
+      for (const issue of report.issues) console.error(`  ISSUE: ${issue}`);
+      process.exit(1);
+    }
+    return;
+  }
+
+  if (command === 'storage-verify') {
+    const report = verifyStorage(paths);
+    console.log(`Storage verification: ${report.verified_ok ? 'PASSED' : 'FAILED'} (${report.total_circulars} circulars, ${report.issues.length} issue(s))`);
+    if (!report.verified_ok) {
+      for (const issue of report.issues) console.error(`  ISSUE: ${issue}`);
+      process.exit(1);
+    }
+    return;
+  }
+
+  if (command === 'auto-attach') {
+    const dir = args[1];
+    if (!dir) {
+      console.error('Usage: npm run storage:auto-attach -- <folder-with-official-pdfs>');
+      process.exit(1);
+    }
+    const res = await autoAttachFolder(paths, dir);
+    console.log(`Auto-attach complete: ${res.attached.length} attached, ${res.queuedToInbox.length} queued to inbox/, ${res.skipped} skipped.`);
+    for (const a of res.attached) {
+      console.log(`  ATTACHED ${a.file} -> ${a.slug} (sha256:${a.sha256.slice(0, 12)}...)`);
+    }
+    return;
+  }
+
+  if (command === 'attach-pdf') {
+    const slug = args[1];
+    const pdfFile = args[2];
+    if (!slug || !pdfFile) {
+      console.error('Usage: npm run attach:pdf -- <slug> <path-to-official.pdf>');
+      process.exit(1);
+    }
+    const res = await attachOfficialPdf(paths, slug, pdfFile);
+    console.log(`Attached official PDF byte-for-byte to "${res.slug}":`);
+    console.log(`  Source file : ${res.originalFilename} (${res.pages} page(s))`);
+    console.log(`  Archived    : public${res.pdfPath}`);
+    console.log(`  SHA-256     : ${res.sha256}`);
+    console.log('Run "npm run build" to update the static site.');
+    return;
+  }
 
   if (command === 'import-folder') {
     const dir = args[1] && !args[1].startsWith('--') ? args[1] : process.env.CIRCULAR_WATCH_DIR;
@@ -45,17 +120,20 @@ async function main() {
     const feedUrl = getArgValue(args, '--feed') ?? process.env.CIRCULAR_FEED_URL ?? null;
     const build = args.includes('--build');
     const forceBuild = args.includes('--force-build');
+    const syncBfiu = !args.includes('--no-bfiu');
 
     const record = await runDailySync(paths, {
       watchDir,
       watchPattern,
       feedUrl,
+      syncBfiu,
       build,
       forceBuild,
       apiKey: process.env.GEMINI_API_KEY?.trim() || null,
     });
     console.log(`=== Daily Sync Complete (${record.status.toUpperCase()}) ===`);
     console.log(`Run ID    : ${record.run_id}`);
+    console.log(`BFIU      : ${record.bfiu?.status ?? 'skipped'} (${record.bfiu?.total_listed ?? 0} listed, ${record.bfiu?.added ?? 0} added, ${record.bfiu?.pdfs_vaulted ?? 0} vaulted)`);
     console.log(`Watch     : ${record.watch_folder.status} (${record.watch_folder.imported.length} imported, ${record.watch_folder.skipped} skipped)`);
     console.log(`Feed      : ${record.feed.status} (${record.feed.downloaded.length} downloaded, ${record.feed.notices.length} notices)`);
     console.log(`Ingested  : ${record.ingested.length} | Pending PDFs: ${record.pending_pdfs} | Failed: ${record.failed_pdfs}`);

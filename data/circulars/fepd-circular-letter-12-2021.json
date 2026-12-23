@@ -63,10 +63,17 @@
   ],
   "status": "active",
   "source": {
-    "sha256": "64412625eb2994393a4bf5e5fc122d9ed30b681625b1cc3d3df91da86ec75099",
-    "pdf_path": "/pdfs/64412625eb2994393a4bf5e5fc122d9ed30b681625b1cc3d3df91da86ec75099.pdf",
+    "sha256": "46eb9d1ca030394c0a8a4863147939758096eca8bf68f898750c86d821daffd5",
+    "pdf_path": "/pdfs/46eb9d1ca030394c0a8a4863147939758096eca8bf68f898750c86d821daffd5.pdf",
     "original_filename": "fepd-circular-letter-12-2021-sample.pdf",
-    "pages": 1
+    "pages": 1,
+    "official_pdf_urls": {
+      "english": "https://www.bb.org.bd/mediaroom/circulars/fepd/may202021fepdl12.pdf",
+      "bangla": null,
+      "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circulars"
+    },
+    "provenance_tier": "bilingual-specimen",
+    "catalog_source": "Bangladesh Bank Official Circular Catalog (MIT: NayemHasanLoLMan/Download-and-Read-Scripts)"
   },
   "pipeline": {
     "model": "sample-fixture",

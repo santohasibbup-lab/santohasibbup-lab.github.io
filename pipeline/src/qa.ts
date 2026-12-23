@@ -34,6 +34,15 @@ function countWords(text: string): number {
 export function runCircularQa(circular: Circular, departments: DepartmentDef[] = []): string[] {
   const warnings: string[] = [];
 
+  const isCatalogEntry =
+    circular.pipeline.model === 'official-bb-catalog' ||
+    circular.pipeline.model === 'official-bfiu-catalog' ||
+    circular.pipeline.model === 'official-bfiu-portal';
+
+  if (isCatalogEntry) {
+    return warnings;
+  }
+
   // 1. Page coverage check
   const origWords = countWords(circular.body_original);
   const enWords = countWords(circular.body_en);

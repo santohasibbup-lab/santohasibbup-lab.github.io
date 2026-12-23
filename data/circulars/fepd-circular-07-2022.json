@@ -46,10 +46,17 @@
   "references": [],
   "status": "repealed",
   "source": {
-    "sha256": "331758a8de9a3f6bd99bf2a8a4de2786f0e040d1253966a94d5664a637c11e79",
-    "pdf_path": "/pdfs/331758a8de9a3f6bd99bf2a8a4de2786f0e040d1253966a94d5664a637c11e79.pdf",
+    "sha256": "3937dccdf1d2fc6f7bd152073bc8aa36546aaa65d7859a7b262666490601b6a6",
+    "pdf_path": "/pdfs/3937dccdf1d2fc6f7bd152073bc8aa36546aaa65d7859a7b262666490601b6a6.pdf",
     "original_filename": "fepd-circular-07-2022-sample.pdf",
-    "pages": 1
+    "pages": 1,
+    "official_pdf_urls": {
+      "english": "https://www.bb.org.bd/mediaroom/circulars/fepd/apr202022fepd07e.pdf",
+      "bangla": null,
+      "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circulars"
+    },
+    "provenance_tier": "bilingual-specimen",
+    "catalog_source": "Bangladesh Bank Official Circular Catalog (MIT: NayemHasanLoLMan/Download-and-Read-Scripts)"
   },
   "pipeline": {
     "model": "sample-fixture",

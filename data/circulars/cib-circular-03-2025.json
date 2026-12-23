@@ -1,0 +1,60 @@
+{
+  "slug": "cib-circular-03-2025",
+  "key": {
+    "family": "CIB",
+    "issuer": "CIB",
+    "type": "circular",
+    "number": 3,
+    "year": 2025
+  },
+  "memo_no": "BB/CIB(Nano)/2025-0322",
+  "title_en": "Mandatory CIB Reporting for MFS Nano-Loans and Digital Micro-Credit above BDT 500",
+  "title_bn": null,
+  "date_issued": "2025-08-06",
+  "date_effective": "2025-09-01",
+  "original_language": "en",
+  "addressees": [
+    "All Scheduled Banks and Partner MFS Providers"
+  ],
+  "signatory": {
+    "name": "Md. Anisur Rahman",
+    "designation": "Director (CIB)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Mandatory CIB Reporting for MFS Nano-Loans and Digital Micro-Credit above BDT 500.**\n\n1. Partner scheduled banks offering app-based nano-loans through MFS channels exceeding **BDT 500** must report active balances, overdue counts, and repayments monthly to CIB.\n\n2. Digital borrowers must receive automated SMS confirmation whenever an adverse default flag is recorded or cleared.\n\nYours faithfully,\n**Md. Anisur Rahman**\nDirector (CIB)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Mandatory CIB Reporting for MFS Nano-Loans and Digital Micro-Credit above BDT 500.**\n\n1. Partner scheduled banks offering app-based nano-loans through MFS channels exceeding **BDT 500** must report active balances, overdue counts, and repayments monthly to CIB.\n\n2. Digital borrowers must receive automated SMS confirmation whenever an adverse default flag is recorded or cleared.\n\nYours faithfully,\n**Md. Anisur Rahman**\nDirector (CIB)",
+  "summary_en": "Extends monthly CIB credit bureau reporting to app-based MFS nano-loans above BDT 500 with automated borrower SMS alerts.",
+  "key_points_en": [
+    "Monthly CIB reporting for MFS nano-loans above BDT 500.",
+    "Mandatory automated SMS alerts on default flag changes."
+  ],
+  "annexures": [],
+  "topics": [
+    "general-admin/regulatory-returns",
+    "payments-digital/mfs-psp"
+  ],
+  "tags": [
+    "nano-loan",
+    "MFS",
+    "CIB",
+    "digital credit"
+  ],
+  "applies_to": [
+    "Scheduled Banks",
+    "MFS Providers"
+  ],
+  "references": [],
+  "status": "active",
+  "source": {
+    "sha256": "f4c909eafa064d34460980d97db4eae8fc5b686b81b9fa8b86b2dd38ff912542",
+    "pdf_path": "/pdfs/f4c909eafa064d34460980d97db4eae8fc5b686b81b9fa8b86b2dd38ff912542.pdf",
+    "original_filename": "cib-circular-03-2025-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

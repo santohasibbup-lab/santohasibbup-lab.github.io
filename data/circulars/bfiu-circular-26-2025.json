@@ -77,15 +77,15 @@
         "date": "2014-06-16"
       },
       "context_en": "Baseline record-keeping instructions issued under BFIU Circular No. 10, dated 16 June 2014 remain enforceable alongside this directive.",
-      "resolved_slug": "stub-bfiu-circular-10-2014",
-      "is_stub": true,
-      "match_note": "stub"
+      "resolved_slug": "bfiu-master-circular-10-2014",
+      "is_stub": false,
+      "match_note": "exact-master-equiv"
     }
   ],
   "status": "active",
   "source": {
-    "sha256": "0f7819e324bc92aa049b14e218aab97ce54a7a35bbf03bc75b3907fead896ace",
-    "pdf_path": "/pdfs/0f7819e324bc92aa049b14e218aab97ce54a7a35bbf03bc75b3907fead896ace.pdf",
+    "sha256": "7694629869988fbed72605705f18b86810ddda9db34d9d4e3db19842b1d1f280",
+    "pdf_path": "/pdfs/7694629869988fbed72605705f18b86810ddda9db34d9d4e3db19842b1d1f280.pdf",
     "original_filename": "bfiu-circular-26-2025-sample.pdf",
     "pages": 1
   },
@@ -93,7 +93,9 @@
     "model": "sample-fixture",
     "prompt_version": "1.0.0",
     "extracted_at": "2026-12-19T00:00:00.000Z",
-    "qa_warnings": [],
+    "qa_warnings": [
+      "Citation date mismatch: \"BFIU Circular No. 10, dated 16 June 2014\" cites 2014-06-16 but bfiu-master-circular-10-2014 is dated 2014-12-28."
+    ],
     "human_reviewed": false
   }
 }

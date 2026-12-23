@@ -1,0 +1,76 @@
+{
+  "slug": "dcm-circular-04-2025",
+  "key": {
+    "family": "DCM",
+    "issuer": "DCM",
+    "type": "circular",
+    "number": 4,
+    "year": 2025
+  },
+  "memo_no": "BB/DCM(Clean)/2025-0428",
+  "title_en": "Clean Note Policy and ATM Cassette Fitness Sorting for BDT 500 and 1,000 Notes",
+  "title_bn": null,
+  "date_issued": "2025-08-14",
+  "date_effective": "2025-09-01",
+  "original_language": "en",
+  "addressees": [
+    "All Scheduled Banks in Bangladesh"
+  ],
+  "signatory": {
+    "name": "Md. Shamsuddin",
+    "designation": "Director (DCM)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Clean Note Policy and ATM Cassette Fitness Sorting for BDT 500 and 1,000 Notes.**\n\n1. Supporting **DCM Circular No. 02, dated 19 March 2024**, banks shall load ATMs exclusively with machine-sorted fit **BDT 500** and **BDT 1,000** banknotes free of staples or ink markings.\n\n2. Unfit notes collected at branches must be returned to Bangladesh Bank Currency Offices within **15 working days**.\n\nYours faithfully,\n**Md. Shamsuddin**\nDirector (DCM)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Clean Note Policy and ATM Cassette Fitness Sorting for BDT 500 and 1,000 Notes.**\n\n1. Supporting **DCM Circular No. 02, dated 19 March 2024**, banks shall load ATMs exclusively with machine-sorted fit **BDT 500** and **BDT 1,000** banknotes free of staples or ink markings.\n\n2. Unfit notes collected at branches must be returned to Bangladesh Bank Currency Offices within **15 working days**.\n\nYours faithfully,\n**Md. Shamsuddin**\nDirector (DCM)",
+  "summary_en": "Requires machine-sorted fit BDT 500 and 1,000 notes in ATMs and return of unfit notes within 15 working days.",
+  "key_points_en": [
+    "Only fit, staple-free BDT 500/1,000 notes permitted in ATMs.",
+    "15 working days turnaround for returning unfit notes."
+  ],
+  "annexures": [],
+  "topics": [
+    "general-admin/operations-holidays"
+  ],
+  "tags": [
+    "clean note",
+    "ATM",
+    "DCM",
+    "banknotes"
+  ],
+  "applies_to": [
+    "Scheduled Banks"
+  ],
+  "references": [
+    {
+      "raw_text": "DCM Circular No. 02, dated 19 March 2024",
+      "raw_text_en": "DCM Circular No. 02, dated 19 March 2024",
+      "relation": "refers_to",
+      "target": {
+        "family": "DCM",
+        "issuer": "DCM",
+        "type": "circular",
+        "number": 2,
+        "year": 2024,
+        "date": "2024-03-19"
+      },
+      "context_en": "Supporting DCM Circular No. 02, dated 19 March 2024, ATMs must load machine-sorted fit notes.",
+      "resolved_slug": "dcm-circular-02-2024",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "2d111cf00ed2afe6ac8eb165a07a7f7790bf22a10740103f372a955906462914",
+    "pdf_path": "/pdfs/2d111cf00ed2afe6ac8eb165a07a7f7790bf22a10740103f372a955906462914.pdf",
+    "original_filename": "dcm-circular-04-2025-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

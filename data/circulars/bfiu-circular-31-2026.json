@@ -1,0 +1,84 @@
+{
+  "slug": "bfiu-circular-31-2026",
+  "key": {
+    "family": "BFIU",
+    "issuer": "BFIU",
+    "type": "circular",
+    "number": 31,
+    "year": 2026
+  },
+  "memo_no": "BB/BFIU(TBML)/2026-3104",
+  "title_en": "2026 Trade-Based Money Laundering (TBML) Red-Flag and Master CTR Reporting Rules",
+  "title_bn": "২০২৬ সালের বাণিজ্যভিত্তিক অর্থপাচার প্রতিরোধ ও মাস্টার সিটিআর প্রতিবেদন বিধিমালা প্রসঙ্গে।",
+  "date_issued": "2026-11-09",
+  "date_effective": "2026-12-01",
+  "original_language": "bn",
+  "addressees": [
+    "All Scheduled Banks and Authorized Dealers"
+  ],
+  "signatory": {
+    "name": "Md. Rafiqul Islam",
+    "designation": "Head of BFIU"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: 2026 Trade-Based Money Laundering (TBML) Red-Flag and Master CTR Reporting Rules.**\n\n1. Clarifying **BFIU Circular No. 24, dated 16 July 2024**, Authorized Dealer (AD) banks must flag invoice price variances exceeding **20%** against international market benchmarks before releasing trade payments.\n\n2. Consolidated Master Cash Transaction Reports (CTRs) must continue submitting via goAML by the **21st day** of each month.\n\nYours faithfully,\n**Md. Rafiqul Islam**\nHead of BFIU",
+  "body_original": "মহোদয়,\n\n**বিষয়: ২০২৬ সালের বাণিজ্যভিত্তিক অর্থপাচার প্রতিরোধ ও মাস্টার সিটিআর প্রতিবেদন বিধিমালা প্রসঙ্গে।**\n\n১। **বিএফআইইউ সার্কুলার নং-২৪, তারিখ: ১৬ জুলাই ২০২৪** স্পষ্ট করে জানানো যাচ্ছে যে, বাণিজ্য মূল্য পরিশোধের পূর্বে আন্তর্জাতিক বাজার মূল্যের সাথে ইনভয়েস মূল্যের **২০%**-এর অধিক পার্থক্য শনাক্ত হলে তা চিহ্নিত করতে হবে।\n\n২। সমন্বিত মাস্টার ক্যাশ ট্রানজেকশন রিপোর্ট (সিটিআর) প্রতি মাসের **২১ তারিখের** মধ্যে গো-এএমএল পোর্টালে দাখিল অব্যাহত থাকবে।\n\nবিনীত,\n**মো. রফিকুল ইসলাম**\nপ্রধান (বিএফআইইউ)",
+  "summary_en": "Clarifies BFIU Circular No. 24 (2024) by adding a 20% trade invoice price-variance red-flag check and reiterating the 21st-day monthly goAML CTR deadline.",
+  "key_points_en": [
+    "Flags trade invoice deviations above 20% vs market benchmarks.",
+    "Reiterates monthly goAML CTR filing by the 21st day."
+  ],
+  "annexures": [],
+  "topics": [
+    "aml-cft/reporting-sanctions",
+    "foreign-exchange/trade-transactions"
+  ],
+  "tags": [
+    "TBML",
+    "CTR",
+    "goAML",
+    "BFIU",
+    "2026"
+  ],
+  "applies_to": [
+    "Authorized Dealers",
+    "Scheduled Banks"
+  ],
+  "references": [
+    {
+      "raw_text": "বিএফআইইউ সার্কুলার নং-২৪, তারিখ: ১৬ জুলাই ২০২৪",
+      "raw_text_en": "BFIU Circular No. 24, dated 16 July 2024",
+      "relation": "clarifies",
+      "target": {
+        "family": "BFIU",
+        "issuer": "BFIU",
+        "type": "circular",
+        "number": 24,
+        "year": 2024,
+        "date": "2024-07-16"
+      },
+      "context_en": "Clarifying BFIU Circular No. 24, dated 16 July 2024, banks must flag trade invoice price variances above 20%.",
+      "resolved_slug": "bfiu-circular-24-2024",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "ec251f84d2ef96b3e04583e2889b1fc967f406d1b908d9349fa596959a0a6d55",
+    "pdf_path": "/pdfs/ec251f84d2ef96b3e04583e2889b1fc967f406d1b908d9349fa596959a0a6d55.pdf",
+    "original_filename": "bfiu-circular-31-2026-sample.pdf",
+    "pages": 1,
+    "official_pdf_urls": {
+      "english": null,
+      "bangla": "https://www.bfiu.org.bd/pdf/circular/aml/sep152026bfiu31.pdf",
+      "portal_page": "https://www.bfiu.org.bd/index.php/legislation/circular"
+    }
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

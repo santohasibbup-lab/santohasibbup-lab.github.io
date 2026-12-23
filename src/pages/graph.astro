@@ -3,13 +3,29 @@ import Base from '../layouts/Base.astro';
 import { getGraph } from '../lib/data.js';
 
 const graph = getGraph();
+const connectedSlugs = new Set<string>();
+for (const e of graph.edges) {
+  connectedSlugs.add(e.from);
+  connectedSlugs.add(e.to);
+}
+const connectedNodes: typeof graph.nodes = {};
+for (const slug of connectedSlugs) {
+  if (graph.nodes[slug]) connectedNodes[slug] = graph.nodes[slug];
+}
+const connectedOutgoing: typeof graph.outgoing = {};
+const connectedIncoming: typeof graph.incoming = {};
+for (const slug of connectedSlugs) {
+  connectedOutgoing[slug] = graph.outgoing[slug] ?? [];
+  connectedIncoming[slug] = graph.incoming[slug] ?? [];
+}
 const graphJson = JSON.stringify({
-  nodes: graph.nodes,
+  nodes: connectedNodes,
   edges: graph.edges,
-  outgoing: graph.outgoing,
-  incoming: graph.incoming,
+  outgoing: connectedOutgoing,
+  incoming: connectedIncoming,
 });
-const families = [...new Set(Object.values(graph.nodes).map((n) => n.family))].sort();
+const families = [...new Set(Object.values(connectedNodes).map((n) => n.family))].sort();
+const connectedCount = Object.keys(connectedNodes).length;
 ---
 
 <Base
@@ -37,7 +53,7 @@ const families = [...new Set(Object.values(graph.nodes).map((n) => n.family))].s
         <div style="display:flex; align-items:center; gap:0.65rem; flex-wrap:wrap;">
           <button type="button" class="ctrl-btn" id="graph-fit-toggle" aria-pressed="false">Fit width</button>
           <span class="mono" style="font-size: var(--t-xs); color: var(--c-muted);">
-            {graph.stats.total_circulars} filed / {graph.stats.total_stubs} stubs / {graph.stats.total_edges} links
+            Showing {connectedCount} linked / {graph.stats.total_stubs} stubs / {graph.stats.total_edges} edges (of {graph.stats.total_circulars.toLocaleString('en-US')} total archived)
           </span>
         </div>
       </div>
@@ -57,10 +73,11 @@ const families = [...new Set(Object.values(graph.nodes).map((n) => n.family))].s
 
       <!-- Mobile readable vertical card stack (SSR pre-rendered to eliminate mobile CLS) -->
       <div class="graph-mobile-list" id="bb-graph-mobile" aria-label="Mobile citation lineage list">
-        {Object.values(graph.nodes)
+        {Object.values(connectedNodes)
           .sort((a, b) => a.family.localeCompare(b.family) || (b.year ?? 0) - (a.year ?? 0))
+          .slice(0, 60)
           .map((n) => {
-            const outEdges = graph.outgoing[n.slug] ?? [];
+            const outEdges = connectedOutgoing[n.slug] ?? [];
             const cls = n.is_stub
               ? 'is-stub'
               : n.status === 'superseded' || n.status === 'repealed'

@@ -82,10 +82,17 @@
   ],
   "status": "active",
   "source": {
-    "sha256": "c7e13ba161d77998ed10ee5b12aca53e16218b6cbc7c8b4f788912a63ea94995",
-    "pdf_path": "/pdfs/c7e13ba161d77998ed10ee5b12aca53e16218b6cbc7c8b4f788912a63ea94995.pdf",
+    "sha256": "045d7a5e305009eeeda4ba20ff6f686ec5bb62e5d24bf24f3016446e5b47a127",
+    "pdf_path": "/pdfs/045d7a5e305009eeeda4ba20ff6f686ec5bb62e5d24bf24f3016446e5b47a127.pdf",
     "original_filename": "feod-circular-03-2024-sample.pdf",
-    "pages": 1
+    "pages": 1,
+    "official_pdf_urls": {
+      "english": null,
+      "bangla": "https://www.bb.org.bd/mediaroom/circulars/feod/jul312024feod03.pdf",
+      "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circulars"
+    },
+    "provenance_tier": "bilingual-specimen",
+    "catalog_source": "Bangladesh Bank Official Circular Catalog (MIT: NayemHasanLoLMan/Download-and-Read-Scripts)"
   },
   "pipeline": {
     "model": "sample-fixture",

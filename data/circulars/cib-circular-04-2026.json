@@ -1,0 +1,77 @@
+{
+  "slug": "cib-circular-04-2026",
+  "key": {
+    "family": "CIB",
+    "issuer": "CIB",
+    "type": "circular",
+    "number": 4,
+    "year": 2026
+  },
+  "memo_no": "BB/CIB(WD)/2026-0409",
+  "title_en": "Unified Real-Time Willful Defaulter Tagging via CIB API for Banks and NBFIs",
+  "title_bn": null,
+  "date_issued": "2026-09-16",
+  "date_effective": "2026-10-01",
+  "original_language": "en",
+  "addressees": [
+    "All Scheduled Banks and Finance Companies"
+  ],
+  "signatory": {
+    "name": "Md. Anisur Rahman",
+    "designation": "Director (CIB)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Unified Real-Time Willful Defaulter Tagging via CIB API for Banks and NBFIs.**\n\n1. Clarifying **CIB Circular No. 01, dated 11 March 2026**, finalized willful defaulter flags from both scheduled banks and finance companies must sync via the CIB REST API within **24 hours** of board approval.\n\n2. Historical dispute resolution records must remain auditable for **7 years**.\n\nYours faithfully,\n**Md. Anisur Rahman**\nDirector (CIB)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Unified Real-Time Willful Defaulter Tagging via CIB API for Banks and NBFIs.**\n\n1. Clarifying **CIB Circular No. 01, dated 11 March 2026**, finalized willful defaulter flags from both scheduled banks and finance companies must sync via the CIB REST API within **24 hours** of board approval.\n\n2. Historical dispute resolution records must remain auditable for **7 years**.\n\nYours faithfully,\n**Md. Anisur Rahman**\nDirector (CIB)",
+  "summary_en": "Clarifies CIB Circular No. 01 (2026), unifying real-time bank and NBFI willful defaulter tagging within 24 hours via REST API.",
+  "key_points_en": [
+    "24-hour CIB REST API sync for bank and NBFI willful defaulters.",
+    "7-year audit trail on dispute records."
+  ],
+  "annexures": [],
+  "topics": [
+    "general-admin/regulatory-returns"
+  ],
+  "tags": [
+    "CIB API",
+    "willful defaulter",
+    "NBFI",
+    "2026"
+  ],
+  "applies_to": [
+    "Scheduled Banks",
+    "Finance Companies"
+  ],
+  "references": [
+    {
+      "raw_text": "CIB Circular No. 01, dated 11 March 2026",
+      "raw_text_en": "CIB Circular No. 01, dated 11 March 2026",
+      "relation": "clarifies",
+      "target": {
+        "family": "CIB",
+        "issuer": "CIB",
+        "type": "circular",
+        "number": 1,
+        "year": 2026,
+        "date": "2026-03-11"
+      },
+      "context_en": "Clarifying CIB Circular No. 01, dated 11 March 2026, willful defaulter flags sync within 24 hours.",
+      "resolved_slug": "cib-circular-01-2026",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "6e9c07a3e308f6cf7719f7a15eddac76909d218bb0028c3e77052471a4277fd4",
+    "pdf_path": "/pdfs/6e9c07a3e308f6cf7719f7a15eddac76909d218bb0028c3e77052471a4277fd4.pdf",
+    "original_filename": "cib-circular-04-2026-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

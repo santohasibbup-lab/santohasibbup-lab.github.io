@@ -37,6 +37,27 @@ const activeDepts = departments
   .sort((a, b) => (deptCounts.get(b.family) ?? 0) - (deptCounts.get(a.family) ?? 0) || a.family.localeCompare(b.family));
 const topDepts = activeDepts.slice(0, 6);
 const chain = site.featuredChain;
+// Keep homepage HTML crisp: embed top recent circulars (per quick-filter dept + recent) capped at 40
+const homeRegistryItems = (() => {
+  const chosen: typeof circulars = [];
+  const seen = new Set<string>();
+  const add = (c: (typeof circulars)[number]) => {
+    if (!seen.has(c.slug)) {
+      seen.add(c.slug);
+      chosen.push(c);
+    }
+  };
+  circulars.slice(0, 20).forEach(add);
+  for (const d of topDepts) {
+    circulars.filter((c) => c.key.family === d.family).slice(0, 5).forEach(add);
+  }
+  for (const st of ['amended', 'superseded', 'repealed'] as const) {
+    circulars.filter((c) => c.status === st).slice(0, 5).forEach(add);
+  }
+  return chosen
+    .sort((a, b) => b.date_issued.localeCompare(a.date_issued))
+    .slice(0, 40);
+})();
 ---
 
 <Base
@@ -110,11 +131,11 @@ const chain = site.featuredChain;
           <!-- Node 4: FE No. 14 (2002) Stub -->
           <circle cx="48" cy="336" r="6" fill="var(--c-bg)" stroke="var(--c-slate)" stroke-width="2" stroke-dasharray="3 2" />
           <text x="72" y="332" font-family="JetBrains Mono, monospace" font-size="12" font-weight="500" fill="var(--c-fg)">FE No. 14 (2002)</text>
-          <text x="72" y="350" font-family="Switzer, sans-serif" font-size="12" fill="var(--c-muted)">Unfiled stub · cited 4 times</text>
+          <text x="72" y="350" font-family="Switzer, sans-serif" font-size="12" fill="var(--c-muted)">Unfiled stub · cited 6 times</text>
 
           <line x1="20" y1="372" x2="300" y2="372" stroke="var(--c-line)" stroke-width="1" />
           <text x="20" y="390" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--c-muted)">CURATED SPECIMEN CHAIN</text>
-          <text x="300" y="390" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--c-muted)">1972 TO 2026</text>
+          <text x="300" y="390" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--c-muted)">2000 TO 2026</text>
         </svg>
       </aside>
     </div>
@@ -237,7 +258,7 @@ const chain = site.featuredChain;
       </div>
 
       <ul class="registry-list" id="home-registry">
-        {circulars.map((c, idx) => {
+        {homeRegistryItems.map((c, idx) => {
           const label = getCircularLabel(c);
           return (
             <li

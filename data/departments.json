@@ -56,8 +56,11 @@
     "aliases": [
       "DOS",
       "D.O.S.",
+      "DBOD",
+      "D.B.O.D.",
       "Department of Off-Site Supervision",
       "Off-Site Supervision Department",
+      "Department of Banking Operations and Development",
       "ডিওএস",
       "অফ-সাইট সুপারভিশন বিভাগ"
     ]
@@ -98,7 +101,9 @@
       "ACD",
       "A.C.D.",
       "ACFID",
+      "ACSPD",
       "Agricultural Credit Department",
+      "Agricultural Credit & Special Programmes Department",
       "এসিডি",
       "কৃষি ঋণ বিভাগ"
     ]
@@ -167,8 +172,10 @@
       "SFD",
       "S.F.D.",
       "GBCSRD",
+      "GBCRD",
       "Sustainable Finance Department",
       "Green Banking and CSR Department",
+      "Green Banking and CSR",
       "এসএফডি",
       "সাসটেইনেবল ফাইন্যান্স বিভাগ"
     ]
@@ -194,6 +201,7 @@
     "aliases": [
       "FID",
       "F.I.D.",
+      "FININCLD",
       "Financial Inclusion Department",
       "এফআইডি",
       "আর্থিক অন্তর্ভুক্তি বিভাগ"
@@ -247,6 +255,7 @@
     "aliases": [
       "ICTD",
       "ITOD",
+      "ISDD",
       "Information Systems Development Department",
       "Information and Communication Technology Department",
       "আইসিটিডি",
@@ -264,9 +273,127 @@
       "DBI-2",
       "DBI-3",
       "DBI-4",
+      "DBI2",
       "Department of Banking Inspection",
       "ডিবিআই",
       "ব্যাংক পরিদর্শন বিভাগ"
+    ]
+  },
+  {
+    "family": "FRTMD",
+    "name_en": "Forex Reserve and Treasury Management Department",
+    "name_bn": "ফরেক্স রিজার্ভ এন্ড ট্রেজারি ম্যানেজমেন্ট বিভাগ",
+    "description": "Foreign exchange reserve management, treasury operations, intervention guidelines, and cross-currency market circulars.",
+    "aliases": [
+      "FRTMD",
+      "F.R.T.M.D.",
+      "Forex Reserve and Treasury Management Department",
+      "এফআরটিএমডি"
+    ]
+  },
+  {
+    "family": "SD",
+    "name_en": "Statistics Department",
+    "name_bn": "পরিসংখ্যান বিভাগ",
+    "description": "Monetary, banking, balance of payments, and scheduled bank statistical reporting directives and formats.",
+    "aliases": [
+      "SD",
+      "S.D.",
+      "Statistics Department",
+      "পরিসংখ্যান বিভাগ"
+    ]
+  },
+  {
+    "family": "EEF",
+    "name_en": "Equity and Entrepreneurship Fund Unit",
+    "name_bn": "ইক্যুইটি এন্ড এন্টারপ্রেনারশিপ ফান্ড ইউনিট",
+    "description": "Equity support and entrepreneurship fund guidelines for ICT, agro-processing, and priority startup sectors.",
+    "aliases": [
+      "EEF",
+      "E.E.F.",
+      "ESF",
+      "Equity and Entrepreneurship Fund Unit",
+      "Equity and Entrepreneurship Fund"
+    ]
+  },
+  {
+    "family": "DID",
+    "name_en": "Deposit Insurance Department",
+    "name_bn": "ডিপোজিট ইন্স্যুরেন্স বিভাগ",
+    "description": "Deposit insurance scheme premiums, coverage limits, reporting statements, and depositor protection rules.",
+    "aliases": [
+      "DID",
+      "D.I.D.",
+      "Deposit Insurance Department"
+    ]
+  },
+  {
+    "family": "CGD",
+    "name_en": "Credit Guarantee Department",
+    "name_bn": "ক্রেডিট গ্যারান্টি বিভাগ",
+    "description": "Credit guarantee schemes for CMSMEs, women entrepreneurs, marginal farmers, and priority refinance loans.",
+    "aliases": [
+      "CGD",
+      "C.G.D.",
+      "Credit Guarantee Department",
+      "Credit Guarantee Scheme Unit"
+    ]
+  },
+  {
+    "family": "FICSD",
+    "name_en": "Financial Integrity and Customer Services Department",
+    "name_bn": "ফাইন্যান্সিয়াল ইন্টিগ্রিটি এন্ড কাস্টমার সার্ভিসেস বিভাগ",
+    "description": "Customer complaint handling, grievance redressal cells, integrity standards, and service charter directives.",
+    "aliases": [
+      "FICSD",
+      "F.I.C.S.D.",
+      "Financial Integrity and Customer Services Department"
+    ]
+  },
+  {
+    "family": "ISMD",
+    "name_en": "Integrated Supervision Management Department",
+    "name_bn": "ইন্টিগ্রেটেড সুপারভিশন ম্যানেজমেন্ট বিভাগ",
+    "description": "Integrated supervisory data systems, automated bank monitoring templates, and consolidated reporting guidelines.",
+    "aliases": [
+      "ISMD",
+      "ISMC",
+      "Integrated Supervision Management Department"
+    ]
+  },
+  {
+    "family": "BRD",
+    "name_en": "Banking Reform and Research Department",
+    "name_bn": "ব্যাংকিং সংস্কার ও গবেষণা বিভাগ",
+    "description": "Banking sector reform initiatives, resolution units, and policy research circulars.",
+    "aliases": [
+      "BRD",
+      "BRRU",
+      "Banking Reform and Research Department",
+      "Bank Restructuring and Resolution Unit"
+    ]
+  },
+  {
+    "family": "SPCD",
+    "name_en": "Special Programmes and Project Departments",
+    "name_bn": "বিশেষ কর্মসূচি ও প্রকল্প বিভাগসমূহ",
+    "description": "Project-specific financing facilities, IPFF, SMEDP, Islamic banking regulation, legal affairs, and administrative circulars.",
+    "aliases": [
+      "SPCD",
+      "IPFF",
+      "IPFFII",
+      "SMEDP-2",
+      "SMEDP",
+      "IBRPD",
+      "ABD",
+      "SCD",
+      "FSSSPD",
+      "DCP",
+      "CMAD",
+      "LAW",
+      "GO",
+      "DFEI",
+      "Special Programmes and Project Departments"
     ]
   }
 ]

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T06:27:16.020Z",
-  "total_missing": 3,
+  "generated_at": "2026-12-23T07:14:43.309Z",
+  "total_missing": 5,
   "stubs": [
     {
       "slug": "stub-fepd-circular-14-2002",
@@ -64,69 +64,104 @@
       "citation_count": 6
     },
     {
-      "slug": "stub-bfiu-circular-10-2014",
+      "slug": "stub-bfiu-circular-letter-01",
       "family": "BFIU",
       "issuer": "BFIU",
-      "type": "circular",
-      "number": 10,
-      "year": 2014,
-      "date": "2014-06-16",
+      "type": "circular-letter",
+      "number": 1,
+      "year": null,
+      "date": null,
       "raw_texts": [
-        "BFIU Circular No. 10, dated 16 June 2014",
-        "বিএফআইইউ সার্কুলার নং-১০, তারিখ: ১৬ জুন ২০১৪"
+        "BFIU Circular Letter No. 1"
       ],
       "raw_texts_en": [
-        "BFIU Circular No. 10, dated 16 June 2014"
+        "BFIU Circular Letter No. 1"
       ],
       "cited_by": [
         {
-          "slug": "bfiu-circular-19-2020",
-          "label": "BFIU Circular No. 19 (2020)",
-          "relation": "in_continuation_of",
-          "context_en": "In continuation of BFIU Circular No. 10, dated 16 June 2014, institutions may conduct paperless onboarding using NID verification.",
-          "date_issued": "2020-01-08"
-        },
-        {
-          "slug": "bfiu-circular-26-2025",
-          "label": "BFIU Circular No. 26 (2025)",
-          "relation": "refers_to",
-          "context_en": "Baseline record-keeping instructions issued under BFIU Circular No. 10, dated 16 June 2014 remain enforceable alongside this directive.",
-          "date_issued": "2025-07-21"
+          "slug": "bfiu-circular-letter-04-2026",
+          "label": "BFIU Circular Letter No. 04 (2026)",
+          "relation": "repeals",
+          "context_en": "Cancellation of BFIU Circular Letter No. 1",
+          "date_issued": "2026-02-26"
         }
       ],
-      "citation_count": 2
+      "citation_count": 1
     },
     {
-      "slug": "stub-brpd-circular-14-2012",
-      "family": "BRPD",
-      "issuer": "BRPD",
-      "type": "circular",
-      "number": 14,
-      "year": 2012,
-      "date": "2012-09-23",
+      "slug": "stub-dos-circular-letter-20",
+      "family": "DOS",
+      "issuer": "DOS",
+      "type": "circular-letter",
+      "number": 20,
+      "year": null,
+      "date": null,
       "raw_texts": [
-        "BRPD Circular No. 14, dated 23 September 2012"
+        "DOS Circular Letter No. 20"
       ],
       "raw_texts_en": [
-        "BRPD Circular No. 14, dated 23 September 2012"
+        "DOS Circular Letter No. 20"
       ],
       "cited_by": [
         {
-          "slug": "brpd-circular-08-2019",
-          "label": "BRPD Circular No. 08 (2019)",
-          "relation": "partially_amends",
-          "context_en": "Partially amending BRPD Circular No. 14, dated 23 September 2012, the past-due counting period for term loans shall commence after 6 months.",
-          "date_issued": "2019-04-21"
-        },
-        {
-          "slug": "brpd-circular-15-2024",
-          "label": "BRPD Master Circular No. 15 (2024)",
-          "relation": "consolidates",
-          "context_en": "This Master Circular consolidates earlier directives including BRPD Circular No. 14, dated 23 September 2012.",
-          "date_issued": "2024-11-27"
+          "slug": "dos-circular-letter-22-2014",
+          "label": "DOS Circular Letter No. 22 (2014)",
+          "relation": "clarifies",
+          "context_en": "Clarification of DOS Circular Letter No. 20 & 21",
+          "date_issued": "2014-07-24"
         }
       ],
-      "citation_count": 2
+      "citation_count": 1
+    },
+    {
+      "slug": "stub-fepd-circular-13",
+      "family": "FEPD",
+      "issuer": "FE",
+      "type": "circular",
+      "number": 13,
+      "year": null,
+      "date": null,
+      "raw_texts": [
+        "FE Circular No-13"
+      ],
+      "raw_texts_en": [
+        "FE Circular No-13"
+      ],
+      "cited_by": [
+        {
+          "slug": "fe-circular-14-2008",
+          "label": "FE Circular No. 14 (2008)",
+          "relation": "refers_to",
+          "context_en": "Amendmant of FE Circular No-13, Date: 20-09-2008",
+          "date_issued": "2008-10-14"
+        }
+      ],
+      "citation_count": 1
+    },
+    {
+      "slug": "stub-fid-circular-letter-06",
+      "family": "FID",
+      "issuer": "FID",
+      "type": "circular-letter",
+      "number": 6,
+      "year": null,
+      "date": null,
+      "raw_texts": [
+        "FID Circular Letter No: 06"
+      ],
+      "raw_texts_en": [
+        "FID Circular Letter No: 06"
+      ],
+      "cited_by": [
+        {
+          "slug": "dfim-circular-letter-06-2011",
+          "label": "DFIM Circular Letter No. 06 (2011)",
+          "relation": "repeals",
+          "context_en": "Cancellation of FID Circular Letter No: 06, Dated 07 July, 2002",
+          "date_issued": "2011-02-23"
+        }
+      ],
+      "citation_count": 1
     }
   ]
 }

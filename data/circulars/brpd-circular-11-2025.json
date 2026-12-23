@@ -61,10 +61,17 @@
   ],
   "status": "active",
   "source": {
-    "sha256": "fe28521847918a770bebe197d6be3aa11374cbd3fab076b2ade8f64c50989a40",
-    "pdf_path": "/pdfs/fe28521847918a770bebe197d6be3aa11374cbd3fab076b2ade8f64c50989a40.pdf",
+    "sha256": "3f41794bffa99edcdbce64d53017b7fec5f24ca28dd59d1e175b49f6a4b5b997",
+    "pdf_path": "/pdfs/3f41794bffa99edcdbce64d53017b7fec5f24ca28dd59d1e175b49f6a4b5b997.pdf",
     "original_filename": "brpd-circular-11-2025-sample.pdf",
-    "pages": 1
+    "pages": 1,
+    "official_pdf_urls": {
+      "english": null,
+      "bangla": "https://www.bb.org.bd/mediaroom/circulars/brpd/may172025brpdl11.pdf",
+      "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circulars"
+    },
+    "provenance_tier": "bilingual-specimen",
+    "catalog_source": "Bangladesh Bank Official Circular Catalog (MIT: NayemHasanLoLMan/Download-and-Read-Scripts)"
   },
   "pipeline": {
     "model": "sample-fixture",

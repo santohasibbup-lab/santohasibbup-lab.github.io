@@ -1,0 +1,78 @@
+{
+  "slug": "psd-circular-04-2026",
+  "key": {
+    "family": "PSD",
+    "issuer": "PSD",
+    "type": "circular",
+    "number": 4,
+    "year": 2026
+  },
+  "memo_no": "BB/PSD(QR)/2026-0421",
+  "title_en": "Clarification on Interoperable Bangla QR Merchant Fees and Settlement Uptime SLA",
+  "title_bn": null,
+  "date_issued": "2026-09-10",
+  "date_effective": "2026-10-01",
+  "original_language": "en",
+  "addressees": [
+    "All Scheduled Banks, MFS Providers, PSPs, and PSOs"
+  ],
+  "signatory": {
+    "name": "Md. Mezbaul Haque",
+    "designation": "Director (PSD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Clarification on Interoperable Bangla QR Merchant Fees and Settlement Uptime SLA.**\n\n1. Clarifying **PSD Circular No. 06, dated 29 September 2025**, interoperable Bangla QR peer-to-merchant transfers up to **BDT 1,000** for micro-traders shall carry **0%** customer surcharge and max **0.70%** MDR.\n\n2. Acquiring institutions must publish monthly switch uptime metrics targeting **99.90%** continuous availability.\n\nYours faithfully,\n**Md. Mezbaul Haque**\nDirector (PSD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Clarification on Interoperable Bangla QR Merchant Fees and Settlement Uptime SLA.**\n\n1. Clarifying **PSD Circular No. 06, dated 29 September 2025**, interoperable Bangla QR peer-to-merchant transfers up to **BDT 1,000** for micro-traders shall carry **0%** customer surcharge and max **0.70%** MDR.\n\n2. Acquiring institutions must publish monthly switch uptime metrics targeting **99.90%** continuous availability.\n\nYours faithfully,\n**Md. Mezbaul Haque**\nDirector (PSD)",
+  "summary_en": "Clarifies PSD Circular No. 06 (2025), lowering micro-trader QR MDR to 0.70% with 0% customer surcharge up to BDT 1,000 and 99.90% switch uptime.",
+  "key_points_en": [
+    "0% customer surcharge and max 0.70% MDR for micro-traders up to BDT 1,000.",
+    "99.90% monthly switch availability target."
+  ],
+  "annexures": [],
+  "topics": [
+    "payments-digital/mfs-psp"
+  ],
+  "tags": [
+    "Bangla QR",
+    "MDR",
+    "interoperability",
+    "PSD"
+  ],
+  "applies_to": [
+    "Scheduled Banks",
+    "MFS Providers",
+    "PSPs"
+  ],
+  "references": [
+    {
+      "raw_text": "PSD Circular No. 06, dated 29 September 2025",
+      "raw_text_en": "PSD Circular No. 06, dated 29 September 2025",
+      "relation": "clarifies",
+      "target": {
+        "family": "PSD",
+        "issuer": "PSD",
+        "type": "circular",
+        "number": 6,
+        "year": 2025,
+        "date": "2025-09-29"
+      },
+      "context_en": "Clarifying PSD Circular No. 06, dated 29 September 2025, micro-trader QR MDR is capped at 0.70%.",
+      "resolved_slug": "psd-circular-06-2025",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "aa28bce2cf5fa2e53dcd6eaf2095790571640a6c51ab7a59c6b118f9762bf648",
+    "pdf_path": "/pdfs/aa28bce2cf5fa2e53dcd6eaf2095790571640a6c51ab7a59c6b118f9762bf648.pdf",
+    "original_filename": "psd-circular-04-2026-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

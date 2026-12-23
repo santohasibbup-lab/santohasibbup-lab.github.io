@@ -28,9 +28,11 @@ export function getStaticPaths() {
 
 const { isParent, category, label, description, topicId } = Astro.props;
 const all = getAllCirculars();
-const circulars = isParent
+const matchedCirculars = isParent
   ? all.filter((c) => c.topics.some((t) => t === topicId || t.startsWith(`${topicId}/`)))
   : all.filter((c) => c.topics.includes(topicId));
+const DISPLAY_CAP = 60;
+const circulars = matchedCirculars.slice(0, DISPLAY_CAP);
 ---
 
 <Base title={label} description={description}>
@@ -61,9 +63,22 @@ const circulars = isParent
         <p style="color: var(--c-muted);">No circulars are tagged under this topic yet.</p>
       </div>
     ) : (
-      <div class="card-grid">
-        {circulars.map((c) => <CircularCard circular={c} />)}
-      </div>
+      <>
+        <div class="card-grid">
+          {circulars.map((c) => <CircularCard circular={c} />)}
+        </div>
+        {matchedCirculars.length > DISPLAY_CAP && (
+          <div class="panel" style="margin-top: 1.25rem; display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+            <span style="color: var(--c-muted); font-size: var(--t-s);">
+              Showing latest {DISPLAY_CAP} of <strong>{matchedCirculars.length.toLocaleString('en-US')}</strong> circulars under {label}.
+            </span>
+            <a href={`/circulars?topic=${encodeURIComponent(topicId)}`} class="btn-ink btn-ink--primary btn-ink--sm" data-fill>
+              <span class="btn-fill" aria-hidden="true"></span>
+              <span>Browse all {matchedCirculars.length.toLocaleString('en-US')} in full catalog →</span>
+            </a>
+          </div>
+        )}
+      </>
     )}
   </div>
 </Base>

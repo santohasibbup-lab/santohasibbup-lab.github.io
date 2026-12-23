@@ -62,10 +62,17 @@
   ],
   "status": "active",
   "source": {
-    "sha256": "e869d409ceb7f3cef2448a0a77e3bc89e80bdbd54a4fc3b24be8d9827723d868",
-    "pdf_path": "/pdfs/e869d409ceb7f3cef2448a0a77e3bc89e80bdbd54a4fc3b24be8d9827723d868.pdf",
+    "sha256": "d4988e8df5215c5ad72e38c7600859683081e7fdf6969cae2bd9ea5dac893793",
+    "pdf_path": "/pdfs/d4988e8df5215c5ad72e38c7600859683081e7fdf6969cae2bd9ea5dac893793.pdf",
     "original_filename": "mpd-circular-03-2024-sample.pdf",
-    "pages": 1
+    "pages": 1,
+    "official_pdf_urls": {
+      "english": null,
+      "bangla": "https://www.bb.org.bd/mediaroom/circulars/mpd/aug252024mpd03.pdf",
+      "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circulars"
+    },
+    "provenance_tier": "bilingual-specimen",
+    "catalog_source": "Bangladesh Bank Official Circular Catalog (MIT: NayemHasanLoLMan/Download-and-Read-Scripts)"
   },
   "pipeline": {
     "model": "sample-fixture",

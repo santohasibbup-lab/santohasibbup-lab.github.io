@@ -1,0 +1,77 @@
+{
+  "slug": "acd-circular-02-2026",
+  "key": {
+    "family": "ACD",
+    "issuer": "ACD",
+    "type": "circular",
+    "number": 2,
+    "year": 2026
+  },
+  "memo_no": "BB/ACD(Policy)/2026-0204",
+  "title_en": "Annual Agricultural and Rural Credit Policy for FY 2026-27 (Climate-Smart Target)",
+  "title_bn": "২০২৬-২৭ অর্থবছরের বার্ষিক কৃষি ও পল্লী ঋণ নীতিমালা ও জলবায়ু-স্মার্ট লক্ষ্যমাত্রা প্রসঙ্গে।",
+  "date_issued": "2026-08-05",
+  "date_effective": "2026-08-05",
+  "original_language": "bn",
+  "addressees": [
+    "Managing Directors/CEOs of All Scheduled Banks"
+  ],
+  "signatory": {
+    "name": "Md. Golam Moula",
+    "designation": "Director (ACD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Annual Agricultural and Rural Credit Policy for FY 2026-27 (Climate-Smart Target).**\n\n1. Superseding **ACD Circular No. 01, dated 03 August 2025**, the FY **2026-27** national agricultural and rural credit disbursement target is raised to **BDT 41,000 crore**.\n\n2. At least **60%** of total disbursement shall serve crop production, including **10%** earmarked for climate-smart drought- and flood-tolerant seed varieties.\n\nYours faithfully,\n**Md. Golam Moula**\nDirector (ACD)",
+  "body_original": "মহোদয়,\n\n**বিষয়: ২০২৬-২৭ অর্থবছরের বার্ষিক কৃষি ও পল্লী ঋণ নীতিমালা ও জলবায়ু-স্মার্ট লক্ষ্যমাত্রা প্রসঙ্গে।**\n\n১। **এসিডি সার্কুলার নং-০১, তারিখ: ০৩ আগস্ট ২০২৫** প্রতিস্থাপন করে **২০২৬-২৭** অর্থবছরের জাতীয় কৃষি ও পল্লী ঋণ বিতরণের লক্ষ্যমাত্রা **৪১,০০০ কোটি টাকা** নির্ধারণ করা হলো।\n\n২। মোট বিতরণের ন্যূনতম **৬০%** শস্য উৎপাদনে ব্যয় করতে হবে, যার মধ্যে **১০%** জলবায়ু-স্মার্ট খরা ও বন্যা সহনশীল বীজ চাষাবাদের জন্য সংরক্ষিত থাকবে।\n\nবিনীত,\n**মো. গোলাম মাওলা**\nপরিচালক (এসিডি)",
+  "summary_en": "Supersedes ACD Circular No. 01 (2025), raising FY 2026-27 agricultural credit target to BDT 41,000 crore with 60% crops and 10% climate-smart farming.",
+  "key_points_en": [
+    "BDT 41,000 crore FY 2026-27 agricultural credit target.",
+    "10% earmarked for climate-smart seed and crop resilience."
+  ],
+  "annexures": [],
+  "topics": [
+    "credit-refinance/agricultural-credit",
+    "credit-refinance/sustainable-finance"
+  ],
+  "tags": [
+    "agricultural credit",
+    "FY 2026-27",
+    "climate-smart",
+    "ACD"
+  ],
+  "applies_to": [
+    "Scheduled Banks"
+  ],
+  "references": [
+    {
+      "raw_text": "এসিডি সার্কুলার নং-০১, তারিখ: ০৩ আগস্ট ২০২৫",
+      "raw_text_en": "ACD Circular No. 01, dated 03 August 2025",
+      "relation": "supersedes",
+      "target": {
+        "family": "ACD",
+        "issuer": "ACD",
+        "type": "circular",
+        "number": 1,
+        "year": 2025,
+        "date": "2025-08-03"
+      },
+      "context_en": "Superseding ACD Circular No. 01, dated 03 August 2025, the FY 2026-27 target is raised to BDT 41,000 crore.",
+      "resolved_slug": "acd-circular-01-2025",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "bec015303f90146306362f8e318a16bc435919f3676c9bb2889d574c91fa87a3",
+    "pdf_path": "/pdfs/bec015303f90146306362f8e318a16bc435919f3676c9bb2889d574c91fa87a3.pdf",
+    "original_filename": "acd-circular-02-2026-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

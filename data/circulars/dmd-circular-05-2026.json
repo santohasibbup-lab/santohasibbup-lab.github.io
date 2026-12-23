@@ -1,0 +1,77 @@
+{
+  "slug": "dmd-circular-05-2026",
+  "key": {
+    "family": "DMD",
+    "issuer": "DMD",
+    "type": "circular",
+    "number": 5,
+    "year": 2026
+  },
+  "memo_no": "BB/DMD(Auction)/2026-0519",
+  "title_en": "FY 2026-27 Treasury Bill and Bond Auction Calendar Aligned to 9.50% Policy Rate",
+  "title_bn": null,
+  "date_issued": "2026-09-28",
+  "date_effective": "2026-10-01",
+  "original_language": "en",
+  "addressees": [
+    "All Primary Dealers, Scheduled Banks, and Financial Institutions"
+  ],
+  "signatory": {
+    "name": "Shahina Begum",
+    "designation": "Director (DMD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: FY 2026-27 Treasury Bill and Bond Auction Calendar Aligned to 9.50% Policy Rate.**\n\n1. The Q2 FY **2026-27** gross sovereign borrowing calendar covers **BDT 1,35,000 crore** across **91-day**, **182-day**, and **364-day** T-Bills and **2-year to 20-year** T-Bonds.\n\n2. Primary Dealers shall submit MI Module bids benchmarked to the **9.50%** policy repo rate set in **MPD Circular No. 04, dated 19 August 2026**.\n\nYours faithfully,\n**Shahina Begum**\nDirector (DMD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: FY 2026-27 Treasury Bill and Bond Auction Calendar Aligned to 9.50% Policy Rate.**\n\n1. The Q2 FY **2026-27** gross sovereign borrowing calendar covers **BDT 1,35,000 crore** across **91-day**, **182-day**, and **364-day** T-Bills and **2-year to 20-year** T-Bonds.\n\n2. Primary Dealers shall submit MI Module bids benchmarked to the **9.50%** policy repo rate set in **MPD Circular No. 04, dated 19 August 2026**.\n\nYours faithfully,\n**Shahina Begum**\nDirector (DMD)",
+  "summary_en": "Sets Q2 FY 2026-27 T-Bill and T-Bond gross issuance at BDT 1,35,000 crore aligned to the 9.50% repo rate under MPD Circular No. 04 (2026).",
+  "key_points_en": [
+    "BDT 1,35,000 crore indicative Q2 FY 2026-27 issuance.",
+    "Aligned to 9.50% policy repo rate."
+  ],
+  "annexures": [],
+  "topics": [
+    "debt-monetary/govt-securities"
+  ],
+  "tags": [
+    "Treasury Bills",
+    "Treasury Bonds",
+    "FY 2026-27",
+    "DMD"
+  ],
+  "applies_to": [
+    "Primary Dealers",
+    "Scheduled Banks"
+  ],
+  "references": [
+    {
+      "raw_text": "MPD Circular No. 04, dated 19 August 2026",
+      "raw_text_en": "MPD Circular No. 04, dated 19 August 2026",
+      "relation": "refers_to",
+      "target": {
+        "family": "MPD",
+        "issuer": "MPD",
+        "type": "circular",
+        "number": 4,
+        "year": 2026,
+        "date": "2026-08-19"
+      },
+      "context_en": "MI Module bids are benchmarked to the 9.50% repo rate set in MPD Circular No. 04, dated 19 August 2026.",
+      "resolved_slug": "mpd-circular-04-2026",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "5a99499ac127a4cc9c67ac8be4647a6e217ad67c959307c9a9fe915a3565545b",
+    "pdf_path": "/pdfs/5a99499ac127a4cc9c67ac8be4647a6e217ad67c959307c9a9fe915a3565545b.pdf",
+    "original_filename": "dmd-circular-05-2026-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

@@ -44,10 +44,17 @@
   "references": [],
   "status": "active",
   "source": {
-    "sha256": "7259c70e95ea90df69b7f25274e9da9fa07d6d37ea9720e22c6ef57345a9981f",
-    "pdf_path": "/pdfs/7259c70e95ea90df69b7f25274e9da9fa07d6d37ea9720e22c6ef57345a9981f.pdf",
+    "sha256": "3a3cd6833cab9521194a03fd31476175b492993379dab2d7ff577d515f412ff2",
+    "pdf_path": "/pdfs/3a3cd6833cab9521194a03fd31476175b492993379dab2d7ff577d515f412ff2.pdf",
     "original_filename": "dfim-circular-02-2025-sample.pdf",
-    "pages": 1
+    "pages": 1,
+    "official_pdf_urls": {
+      "english": null,
+      "bangla": "https://www.bb.org.bd/mediaroom/circulars/fid/may182025dfim02.pdf",
+      "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circulars"
+    },
+    "provenance_tier": "bilingual-specimen",
+    "catalog_source": "Bangladesh Bank Official Circular Catalog (MIT: NayemHasanLoLMan/Download-and-Read-Scripts)"
   },
   "pipeline": {
     "model": "sample-fixture",

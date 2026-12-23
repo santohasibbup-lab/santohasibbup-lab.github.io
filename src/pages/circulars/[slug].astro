@@ -13,6 +13,7 @@ import {
   getAllCirculars,
   getCircularBySlug,
   getCircularLabel,
+  getCircularProvenance,
   getGraph,
   getTopicLabel,
   getUnresolved,
@@ -46,7 +47,12 @@ const graph = getGraph();
   const outgoing = graph.outgoing[circular.slug] ?? [];
   const incoming = graph.incoming[circular.slug] ?? [];
   const lineageEntries = graph.lineage[circular.slug] ?? [];
-  const isSample = circular.pipeline.model === 'sample-fixture';
+  const tier = getCircularProvenance(circular);
+  const officialEnUrl = circular.source.official_pdf_urls?.english ?? null;
+  const officialBnUrl = circular.source.official_pdf_urls?.bangla ?? null;
+  const officialPortalUrl =
+    circular.source.official_pdf_urls?.portal_page ??
+    'https://www.bb.org.bd/en/index.php/mediaroom/circulars';
   const downloadName = circular.source.original_filename?.toLowerCase().endsWith('.pdf')
     ? circular.source.original_filename
     : `${circular.slug}.pdf`;
@@ -133,8 +139,10 @@ const graph = getGraph();
 
             <Disclaimer
               originalLanguage={circular.original_language}
-              isSample={isSample}
+              provenance={tier}
               pdfPath={circular.source.pdf_path}
+              officialPortalUrl={officialPortalUrl}
+              catalogSource={circular.source.catalog_source}
             />
 
             <section class="panel panel--muted" style="margin-bottom: 1.25rem;">
@@ -193,32 +201,138 @@ const graph = getGraph();
             </div>
 
             <section class="panel" data-pagefind-ignore>
-              <h2 style="font-size: var(--t-m); margin-bottom: 0.45rem;">Original PDF document</h2>
-              <p style="font-size: var(--t-xs); color: var(--c-muted); margin-bottom: 0.8rem;">
-                Source file: <span class="mono">{circular.source.original_filename}</span> ({circular.source.pages} page)
-              </p>
-              <div class="action-row" style="margin-bottom:0.8rem;">
-                <a href={circular.source.pdf_path} download={downloadName} class="btn-ink btn-ink--sm" data-fill>
-                  <span class="btn-fill" aria-hidden="true"></span>
-                  <span>Download PDF</span>
-                </a>
-                <a href={circular.source.pdf_path} class="btn-ink btn-ink--sm" data-fill target="_blank" rel="noopener noreferrer">
-                  <span class="btn-fill" aria-hidden="true"></span>
-                  <span>Open in new tab</span>
-                </a>
-              </div>
-              <object
-                data={circular.source.pdf_path}
-                type="application/pdf"
-                width="100%"
-                height="480"
-                style="border: 1px solid var(--c-line); border-radius: var(--radius); background: var(--c-surface);"
-              >
-                <p style="padding: 1rem; font-size: var(--t-s);">
-                  Inline PDF preview is unavailable.{' '}
-                  <a class="inline-link" href={circular.source.pdf_path} target="_blank" rel="noopener noreferrer">Open PDF in new tab</a>.
-                </p>
-              </object>
+              {tier === 'official-pdf-vaulted' && (
+                <>
+                  <h2 style="font-size: var(--t-m); margin-bottom: 0.45rem;">Original official PDF (SHA-256 verified)</h2>
+                  <p style="font-size: var(--t-xs); color: var(--c-muted); margin-bottom: 0.8rem;">
+                    Verified source file: <span class="mono">{circular.source.original_filename}</span> ({circular.source.pages} page(s), SHA-256: <span class="mono">{circular.source.sha256.slice(0, 12)}...</span>)
+                  </p>
+                  <div class="action-row" style="margin-bottom:0.85rem;">
+                    <a href={circular.source.pdf_path} download={downloadName} class="btn-ink btn-ink--primary btn-ink--sm" data-fill>
+                      <span class="btn-fill" aria-hidden="true"></span>
+                      <span>Download original PDF</span>
+                    </a>
+                    <a href={circular.source.pdf_path} class="btn-ink btn-ink--sm" data-fill target="_blank" rel="noopener noreferrer">
+                      <span class="btn-fill" aria-hidden="true"></span>
+                      <span>Open in new tab</span>
+                    </a>
+                    {officialEnUrl && (
+                      <a href={officialEnUrl} class="btn-ink btn-ink--sm" data-fill target="_blank" rel="noopener noreferrer">
+                        <span class="btn-fill" aria-hidden="true"></span>
+                        <span>Source English PDF ↗</span>
+                      </a>
+                    )}
+                    {officialBnUrl && (
+                      <a href={officialBnUrl} class="btn-ink btn-ink--sm" data-fill target="_blank" rel="noopener noreferrer">
+                        <span class="btn-fill" aria-hidden="true"></span>
+                        <span>Source Bangla PDF ↗</span>
+                      </a>
+                    )}
+                  </div>
+                  <iframe
+                    src={circular.source.pdf_path}
+                    title="Original official PDF"
+                    width="100%"
+                    height="560"
+                    style="border: 1px solid var(--c-line); border-radius: var(--radius); background: #fff;"
+                    loading="lazy"
+                  ></iframe>
+                </>
+              )}
+
+              {tier === 'official-portal-linked' && (
+                <>
+                  <h2 style="font-size: var(--t-m); margin-bottom: 0.45rem;">Original official PDF (direct source links)</h2>
+                  <p style="font-size: var(--t-xs); color: var(--c-muted); margin-bottom: 0.8rem;">
+                    Official file: <span class="mono">{circular.source.original_filename}</span>. Source: {circular.source.catalog_source ?? 'Official regulatory catalog'}. No duplicate or generated PDF is embedded here.
+                  </p>
+                  <div class="action-row" style="margin-bottom:0.85rem;">
+                    {officialEnUrl && (
+                      <a href={officialEnUrl} class="btn-ink btn-ink--primary btn-ink--sm" data-fill target="_blank" rel="noopener noreferrer">
+                        <span class="btn-fill" aria-hidden="true"></span>
+                        <span>Open official English PDF ↗</span>
+                      </a>
+                    )}
+                    {officialBnUrl && (
+                      <a
+                        href={officialBnUrl}
+                        class={`btn-ink btn-ink--sm ${!officialEnUrl ? 'btn-ink--primary' : ''}`}
+                        data-fill
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        <span class="btn-fill" aria-hidden="true"></span>
+                        <span>Open official Bangla PDF ↗</span>
+                      </a>
+                    )}
+                    <a href={officialPortalUrl} class="btn-ink btn-ink--sm" data-fill target="_blank" rel="noopener noreferrer">
+                      <span class="btn-fill" aria-hidden="true"></span>
+                      <span>Official portal page ↗</span>
+                    </a>
+                  </div>
+                  <div class="notice-box" style="font-size: var(--t-xs);">
+                    <strong>Vault locally with full text:</strong> After downloading the official PDF from the link above, attach it untouched into the SHA-256 vault:
+                    <pre class="mono" style="margin-top:0.45rem; overflow-x:auto; font-size:0.78rem;"><code>npm.cmd run attach:pdf -- {circular.slug} "path/to/official.pdf"
+npm.cmd run build</code></pre>
+                  </div>
+                </>
+              )}
+
+              {tier === 'bilingual-specimen' && (
+                <>
+                  <h2 style="font-size: var(--t-m); margin-bottom: 0.45rem;">Specimen PDF (official scan not yet vaulted)</h2>
+                  <p style="font-size: var(--t-xs); color: var(--c-muted); margin-bottom: 0.8rem;">
+                    Generated specimen: <span class="mono">{circular.source.original_filename}</span> ({circular.source.pages} page). Use the direct official link below to open the authoritative PDF.
+                  </p>
+                  <div class="action-row" style="margin-bottom:0.85rem;">
+                    {officialEnUrl && (
+                      <a href={officialEnUrl} class="btn-ink btn-ink--primary btn-ink--sm" data-fill target="_blank" rel="noopener noreferrer">
+                        <span class="btn-fill" aria-hidden="true"></span>
+                        <span>Open official English PDF ↗</span>
+                      </a>
+                    )}
+                    {officialBnUrl && (
+                      <a
+                        href={officialBnUrl}
+                        class={`btn-ink btn-ink--sm ${!officialEnUrl ? 'btn-ink--primary' : ''}`}
+                        data-fill
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        <span class="btn-fill" aria-hidden="true"></span>
+                        <span>Open official Bangla PDF ↗</span>
+                      </a>
+                    )}
+                    {!officialEnUrl && !officialBnUrl && (
+                      <a href={officialPortalUrl} class="btn-ink btn-ink--primary btn-ink--sm" data-fill target="_blank" rel="noopener noreferrer">
+                        <span class="btn-fill" aria-hidden="true"></span>
+                        <span>Find official PDF on bb.org.bd ↗</span>
+                      </a>
+                    )}
+                    <a href={circular.source.pdf_path} download={downloadName} class="btn-ink btn-ink--sm" data-fill>
+                      <span class="btn-fill" aria-hidden="true"></span>
+                      <span>Download specimen PDF</span>
+                    </a>
+                    <a href={circular.source.pdf_path} class="btn-ink btn-ink--sm" data-fill target="_blank" rel="noopener noreferrer">
+                      <span class="btn-fill" aria-hidden="true"></span>
+                      <span>Open specimen in new tab</span>
+                    </a>
+                  </div>
+                  <div class="notice-box" style="margin-bottom:0.85rem; font-size: var(--t-xs);">
+                    <strong>Attach the official PDF:</strong> Download the original PDF from bb.org.bd, then attach it untouched (no re-processing or modification):
+                    <pre class="mono" style="margin-top:0.45rem; overflow-x:auto; font-size:0.78rem;"><code>npm.cmd run attach:pdf -- {circular.slug} "path/to/official.pdf"
+npm.cmd run build</code></pre>
+                  </div>
+                  <iframe
+                    src={circular.source.pdf_path}
+                    title="Specimen PDF preview"
+                    width="100%"
+                    height="480"
+                    style="border: 1px solid var(--c-line); border-radius: var(--radius); background: #fff;"
+                    loading="lazy"
+                  ></iframe>
+                </>
+              )}
             </section>
           </article>
 

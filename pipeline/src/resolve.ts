@@ -57,7 +57,13 @@ export function resolveReferences(
       // 1. Exact match on (family, type, number, year)
       if (family !== 'UNKNOWN' && number !== null && year !== null) {
         matched = byExact.get(`${family}:${type}:${number}:${year}`) ?? null;
-        if (matched) matchNote = 'exact';
+        if (matched) {
+          matchNote = 'exact';
+        } else if (type === 'circular' || type === 'master-circular') {
+          const altType = type === 'circular' ? 'master-circular' : 'circular';
+          matched = byExact.get(`${family}:${altType}:${number}:${year}`) ?? null;
+          if (matched) matchNote = 'exact-master-equiv';
+        }
       }
 
       // 2. Fallback: unique match on (family, type, number) when year is missing

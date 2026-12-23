@@ -45,10 +45,17 @@
   "references": [],
   "status": "superseded",
   "source": {
-    "sha256": "b7dd74b5271549512ba31bf282c1fe98db5057d3483dae853586dc3440539524",
-    "pdf_path": "/pdfs/b7dd74b5271549512ba31bf282c1fe98db5057d3483dae853586dc3440539524.pdf",
+    "sha256": "1365616787457ced050862221b690d1687da8a10366213b9c0285212d3a80d78",
+    "pdf_path": "/pdfs/1365616787457ced050862221b690d1687da8a10366213b9c0285212d3a80d78.pdf",
     "original_filename": "mpd-circular-01-2023-sample.pdf",
-    "pages": 1
+    "pages": 1,
+    "official_pdf_urls": {
+      "english": null,
+      "bangla": "https://www.bb.org.bd/mediaroom/circulars/mpd/jan152023mpd01.pdf",
+      "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circulars"
+    },
+    "provenance_tier": "bilingual-specimen",
+    "catalog_source": "Bangladesh Bank Official Circular Catalog (MIT: NayemHasanLoLMan/Download-and-Read-Scripts)"
   },
   "pipeline": {
     "model": "sample-fixture",

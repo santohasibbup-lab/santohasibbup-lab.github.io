@@ -43,10 +43,17 @@
   "references": [],
   "status": "active",
   "source": {
-    "sha256": "125ab05b77a9d3298fc27d5940b294882df38f914ef8f6c19d6959cb3a7a2afd",
-    "pdf_path": "/pdfs/125ab05b77a9d3298fc27d5940b294882df38f914ef8f6c19d6959cb3a7a2afd.pdf",
+    "sha256": "155fe02331497a920ae4567d46f331a297a1391354d5be34a163eb0c847b0127",
+    "pdf_path": "/pdfs/155fe02331497a920ae4567d46f331a297a1391354d5be34a163eb0c847b0127.pdf",
     "original_filename": "cib-circular-02-2024-sample.pdf",
-    "pages": 1
+    "pages": 1,
+    "official_pdf_urls": {
+      "english": null,
+      "bangla": "https://www.bb.org.bd/mediaroom/circulars/cib/jun232024cib02.pdf",
+      "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circulars"
+    },
+    "provenance_tier": "bilingual-specimen",
+    "catalog_source": "Bangladesh Bank Official Circular Catalog (MIT: NayemHasanLoLMan/Download-and-Read-Scripts)"
   },
   "pipeline": {
     "model": "sample-fixture",

@@ -6,19 +6,39 @@ import {
   getAllCirculars,
   getAllYears,
   getCircularLabel,
+  getCircularProvenance,
   getDepartments,
+  getTaxonomy,
 } from '../../lib/data.js';
 
 const circulars = getAllCirculars();
 const departments = getDepartments();
+const taxonomy = getTaxonomy();
 const years = getAllYears(circulars);
 const activeFamilies = [...new Set(circulars.map((c) => c.key.family))].sort();
 const deptMap = new Map(departments.map((d) => [d.family, d]));
+const deptCounts = new Map<string, number>();
+for (const c of circulars) {
+  deptCounts.set(c.key.family, (deptCounts.get(c.key.family) ?? 0) + 1);
+}
+
+const PAGE_SIZE = 25;
+const initialSlice = circulars.slice(0, PAGE_SIZE);
+const allTopics = taxonomy.flatMap((cat) => [
+  { id: cat.id, label: `${cat.label} (all)` },
+  ...cat.subtopics.map((s) => ({ id: s.id, label: `${cat.label} / ${s.label}` })),
+]);
+
+const tierLabel = (tier: ReturnType<typeof getCircularProvenance>) => {
+  if (tier === 'official-pdf-vaulted') return 'Official PDF';
+  if (tier === 'official-portal-linked') return 'Portal PDF link';
+  return 'Specimen';
+};
 ---
 
 <Base
   title="All circulars"
-  description={`Browse and filter all ${circulars.length} indexed Bangladesh Bank circulars across ${activeFamilies.length} departments, statuses, languages, and years.`}
+  description={`Browse and filter all ${circulars.length} indexed Bangladesh Bank and BFIU circulars across ${activeFamilies.length} departments, 2000 to 2026.`}
 >
   <div class="wrap page-main">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
@@ -26,9 +46,9 @@ const deptMap = new Map(departments.map((d) => [d.family, d]));
     </nav>
 
     <header class="page-header">
-      <h1>All circulars ({circulars.length})</h1>
-      <p style="color: var(--c-muted); max-width: 70ch;">
-        Complete bilingual index across {activeFamilies.length} Bangladesh Bank department families. Filter by department, status, year, original language, or keyword.
+      <h1>All circulars ({circulars.length.toLocaleString('en-US')})</h1>
+      <p style="color: var(--c-muted); max-width: 72ch;">
+        Unified index across {activeFamilies.length} Bangladesh Bank and BFIU department families (2000 to 2026). Filter instantly by department, year, status, source language, provenance tier, topic, or keyword.
       </p>
     </header>
 
@@ -36,7 +56,7 @@ const deptMap = new Map(departments.map((d) => [d.family, d]));
       <div class="catalog-filters" id="catalog-filters">
         <label class="catalog-field">
           <span class="mono">Search</span>
-          <input type="search" id="cat-q" placeholder="Number, title, tag, or বাংলা..." />
+          <input type="search" id="cat-q" placeholder="Number, title, dept, or বাংলা..." />
         </label>
         <label class="catalog-field">
           <span class="mono">Department</span>
@@ -44,9 +64,25 @@ const deptMap = new Map(departments.map((d) => [d.family, d]));
             <option value="">All ({activeFamilies.length})</option>
             {activeFamilies.map((fam) => (
               <option value={fam.toLowerCase()}>
-                {fam} - {deptMap.get(fam)?.name_en ?? fam}
+                {fam} ({deptCounts.get(fam) ?? 0}) - {deptMap.get(fam)?.name_en ?? fam}
               </option>
             ))}
+          </select>
+        </label>
+        <label class="catalog-field">
+          <span class="mono">Topic</span>
+          <select id="cat-topic">
+            <option value="">All topics</option>
+            {allTopics.map((t) => (
+              <option value={t.id}>{t.label}</option>
+            ))}
+          </select>
+        </label>
+        <label class="catalog-field">
+          <span class="mono">Year</span>
+          <select id="cat-year">
+            <option value="">All years</option>
+            {years.map((y) => <option value={String(y)}>{y}</option>)}
           </select>
         </label>
         <label class="catalog-field">
@@ -60,51 +96,44 @@ const deptMap = new Map(departments.map((d) => [d.family, d]));
           </select>
         </label>
         <label class="catalog-field">
-          <span class="mono">Year</span>
-          <select id="cat-year">
-            <option value="">All years</option>
-            {years.map((y) => <option value={String(y)}>{y}</option>)}
-          </select>
-        </label>
-        <label class="catalog-field">
           <span class="mono">Source language</span>
           <select id="cat-lang">
             <option value="">All</option>
             <option value="bn">Bangla (বাংলা)</option>
             <option value="en">English</option>
-            <option value="mixed">Mixed</option>
+            <option value="mixed">Mixed (EN + BN)</option>
+          </select>
+        </label>
+        <label class="catalog-field">
+          <span class="mono">Provenance tier</span>
+          <select id="cat-tier">
+            <option value="">All tiers</option>
+            <option value="official-vaulted">Official PDF vaulted</option>
+            <option value="official-portal">Official portal PDF link</option>
+            <option value="specimen">Bilingual specimen</option>
           </select>
         </label>
       </div>
 
       <div style="display:flex; justify-content:space-between; align-items:center; gap:0.75rem; flex-wrap:wrap; margin-top:0.85rem;">
         <span class="mono" style="font-size: var(--t-xs); color: var(--c-muted);" id="cat-count">
-          Showing 1-{Math.min(20, circulars.length)} of {circulars.length} circulars
+          Showing 1-{Math.min(PAGE_SIZE, circulars.length)} of {circulars.length.toLocaleString('en-US')} circulars
         </span>
         <button type="button" class="ctrl-btn" id="cat-reset">Reset filters</button>
       </div>
     </section>
 
     <ul class="registry-list" id="catalog-list">
-      {circulars.map((c, idx) => {
+      {initialSlice.map((c) => {
         const label = getCircularLabel(c);
-        const searchText = `${label} ${c.title_en} ${c.title_bn ?? ''} ${c.tags.join(' ')} ${c.memo_no ?? ''}`.toLowerCase();
+        const tier = getCircularProvenance(c);
         return (
-          <li
-            class="index-row"
-            data-cat-row
-            data-family={c.key.family.toLowerCase()}
-            data-status={c.status}
-            data-year={String(c.key.year)}
-            data-lang={c.original_language}
-            data-search={searchText}
-            style={idx >= 20 ? 'display:none;' : undefined}
-          >
+          <li class="index-row">
             <a href={`/circulars/${c.slug}`} class="index-row__link" data-transition-label={label}>
               <span class="index-row__code">
                 {label}
                 <span style="display: block; color: var(--c-muted); font-size: 0.75rem;">
-                  {formatTypeLabel(c.key.type)}
+                  {formatTypeLabel(c.key.type)} · {tierLabel(tier)}
                 </span>
               </span>
               <span class="index-row__main">
@@ -125,45 +154,122 @@ const deptMap = new Map(departments.map((d) => [d.family, d]));
 
     <nav class="catalog-pager" id="catalog-pager" aria-label="Catalog pagination">
       <button type="button" class="ctrl-btn" id="cat-prev" disabled>Previous</button>
-      <span class="mono" style="font-size: var(--t-xs); color: var(--c-muted);" id="cat-page-label">Page 1 of {Math.max(1, Math.ceil(circulars.length / 20))}</span>
-      <button type="button" class="ctrl-btn" id="cat-next" disabled={circulars.length <= 20}>Next</button>
+      <span class="mono" style="font-size: var(--t-xs); color: var(--c-muted);" id="cat-page-label">
+        Page 1 of {Math.max(1, Math.ceil(circulars.length / PAGE_SIZE))}
+      </span>
+      <button type="button" class="ctrl-btn" id="cat-next" disabled={circulars.length <= PAGE_SIZE}>Next</button>
     </nav>
   </div>
 
   <script>
     import { onPage } from '../../engine';
+
+    interface IndexItem {
+      slug: string;
+      label: string;
+      key: { family: string; issuer: string; type: string; number: number; year: number };
+      memo_no: string | null;
+      title_en: string;
+      title_bn: string | null;
+      date_issued: string;
+      status: string;
+      original_language: string;
+      provenance: string;
+      topics: string[];
+      tags: string[];
+    }
+
+    let cachedItems: IndexItem[] | null = null;
+
+    const esc = (s: unknown) =>
+      String(s ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+
+    const typeLabel = (t: string) => {
+      if (t === 'circular-letter') return 'Circular Letter';
+      if (t === 'master-circular') return 'Master Circular';
+      if (t === 'notice') return 'Notice';
+      return 'Circular';
+    };
+
+    const provLabel = (p: string) => {
+      if (p === 'official-vaulted') return 'Official PDF';
+      if (p === 'official-portal') return 'Portal PDF link';
+      return 'Specimen';
+    };
+
     onPage(() => {
       const q = document.getElementById('cat-q') as HTMLInputElement | null;
       const dept = document.getElementById('cat-dept') as HTMLSelectElement | null;
+      const topic = document.getElementById('cat-topic') as HTMLSelectElement | null;
       const status = document.getElementById('cat-status') as HTMLSelectElement | null;
       const year = document.getElementById('cat-year') as HTMLSelectElement | null;
       const lang = document.getElementById('cat-lang') as HTMLSelectElement | null;
+      const tier = document.getElementById('cat-tier') as HTMLSelectElement | null;
       const reset = document.getElementById('cat-reset');
       const countEl = document.getElementById('cat-count');
       const emptyEl = document.getElementById('catalog-empty');
+      const listEl = document.getElementById('catalog-list');
       const prevBtn = document.getElementById('cat-prev') as HTMLButtonElement | null;
       const nextBtn = document.getElementById('cat-next') as HTMLButtonElement | null;
       const pageLabel = document.getElementById('cat-page-label');
-      const rows = [...document.querySelectorAll<HTMLElement>('[data-cat-row]')];
-      if (!rows.length) return;
+      if (!listEl) return;
 
-      const PAGE_SIZE = 20;
+      const PAGE_SIZE = 25;
       let page = 1;
+      let items: IndexItem[] = cachedItems ?? [];
+      let disposed = false;
 
-      const apply = (resetPage = false) => {
+      // Apply URL query parameters for deep linking
+      const params = new URLSearchParams(window.location.search);
+      if (q && params.get('q')) q.value = params.get('q') || '';
+      if (dept && params.get('dept')) dept.value = (params.get('dept') || '').toLowerCase();
+      if (topic && params.get('topic')) topic.value = params.get('topic') || '';
+      if (status && params.get('status')) status.value = (params.get('status') || '').toLowerCase();
+      if (year && params.get('year')) year.value = params.get('year') || '';
+      if (lang && params.get('lang')) lang.value = (params.get('lang') || '').toLowerCase();
+      if (tier && params.get('tier')) tier.value = (params.get('tier') || '').toLowerCase();
+
+      const syncUrl = () => {
+        const next = new URLSearchParams();
+        if (q?.value.trim()) next.set('q', q.value.trim());
+        if (dept?.value) next.set('dept', dept.value);
+        if (topic?.value) next.set('topic', topic.value);
+        if (status?.value) next.set('status', status.value);
+        if (year?.value) next.set('year', year.value);
+        if (lang?.value) next.set('lang', lang.value);
+        if (tier?.value) next.set('tier', tier.value);
+        const qs = next.toString();
+        window.history.replaceState(null, '', qs ? `?${qs}` : window.location.pathname);
+      };
+
+      const render = (resetPage = false) => {
+        if (!items.length || disposed) return;
         if (resetPage) page = 1;
+        syncUrl();
+
         const qv = (q?.value || '').trim().toLowerCase();
-        const dv = dept?.value || '';
+        const dv = (dept?.value || '').toLowerCase();
+        const tv = topic?.value || '';
         const sv = status?.value || '';
         const yv = year?.value || '';
         const lv = lang?.value || '';
+        const pv = tier?.value || '';
 
-        const matched = rows.filter((r) => {
-          if (dv && r.dataset.family !== dv) return false;
-          if (sv && r.dataset.status !== sv) return false;
-          if (yv && r.dataset.year !== yv) return false;
-          if (lv && r.dataset.lang !== lv) return false;
-          if (qv && !(r.dataset.search || '').includes(qv)) return false;
+        const matched = items.filter((item) => {
+          if (dv && item.key.family.toLowerCase() !== dv) return false;
+          if (sv && item.status !== sv) return false;
+          if (yv && String(item.key.year) !== yv) return false;
+          if (lv && item.original_language !== lv) return false;
+          if (pv && item.provenance !== pv) return false;
+          if (tv && !item.topics.some((t) => t === tv || t.startsWith(`${tv}/`))) return false;
+          if (qv) {
+            const hay = `${item.label} ${item.title_en} ${item.title_bn ?? ''} ${item.key.family} ${item.memo_no ?? ''} ${(item.tags || []).join(' ')}`.toLowerCase();
+            if (!hay.includes(qv)) return false;
+          }
           return true;
         });
 
@@ -171,16 +277,34 @@ const deptMap = new Map(departments.map((d) => [d.family, d]));
         if (page > totalPages) page = totalPages;
         const start = (page - 1) * PAGE_SIZE;
         const end = Math.min(matched.length, start + PAGE_SIZE);
-        const visibleSet = new Set(matched.slice(start, end));
+        const slice = matched.slice(start, end);
 
-        rows.forEach((r) => {
-          r.style.display = visibleSet.has(r) ? '' : 'none';
-        });
+        listEl.innerHTML = slice
+          .map(
+            (c) => `<li class="index-row">
+              <a href="/circulars/${esc(c.slug)}" class="index-row__link" data-transition-label="${esc(c.label)}">
+                <span class="index-row__code">
+                  ${esc(c.label)}
+                  <span style="display: block; color: var(--c-muted); font-size: 0.75rem;">
+                    ${esc(typeLabel(c.key.type))} · ${esc(provLabel(c.provenance))}
+                  </span>
+                </span>
+                <span class="index-row__main">
+                  <span class="index-row__title">${esc(c.title_en)}</span>
+                  ${c.title_bn ? `<span class="index-row__bn" lang="bn">${esc(c.title_bn)}</span>` : ''}
+                </span>
+                <span class="index-row__date">${esc(c.date_issued)}</span>
+                <span class="index-row__status"><span class="stamp stamp--${esc(c.status)}">${esc(c.status)}</span></span>
+              </a>
+            </li>`
+          )
+          .join('');
 
         if (countEl) {
-          countEl.textContent = matched.length === 0
-            ? 'Showing 0 circulars'
-            : `Showing ${start + 1}-${end} of ${matched.length} circular(s)`;
+          countEl.textContent =
+            matched.length === 0
+              ? 'Showing 0 circulars'
+              : `Showing ${start + 1}-${end} of ${matched.length.toLocaleString('en-US')} circular(s)`;
         }
         if (emptyEl) emptyEl.style.display = matched.length === 0 ? '' : 'none';
         if (pageLabel) pageLabel.textContent = `Page ${page} of ${totalPages}`;
@@ -188,33 +312,85 @@ const deptMap = new Map(departments.map((d) => [d.family, d]));
         if (nextBtn) nextBtn.disabled = page >= totalPages;
       };
 
-      const onInput = () => apply(true);
+      const loadIndex = async () => {
+        if (cachedItems) {
+          items = cachedItems;
+          render(false);
+          return;
+        }
+        if (countEl) countEl.textContent = 'Loading full circular index...';
+        try {
+          const res = await fetch('/exports/archive-index.json');
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          const data = (await res.json()) as { items?: IndexItem[] };
+          cachedItems = data.items ?? [];
+          items = cachedItems;
+          if (!disposed) render(false);
+        } catch {
+          if (countEl) countEl.textContent = 'Showing initial circulars (index failed to load).';
+        }
+      };
+
+      const hasQuery = [...params.keys()].length > 0;
+      const onInput = () => {
+        if (!items.length) loadIndex();
+        else render(true);
+      };
       const onReset = () => {
         if (q) q.value = '';
         if (dept) dept.value = '';
+        if (topic) topic.value = '';
         if (status) status.value = '';
         if (year) year.value = '';
         if (lang) lang.value = '';
-        apply(true);
+        if (tier) tier.value = '';
+        render(true);
       };
-      const onPrev = () => { if (page > 1) { page--; apply(false); window.scrollTo({ top: 0, behavior: 'smooth' }); } };
-      const onNext = () => { page++; apply(false); window.scrollTo({ top: 0, behavior: 'smooth' }); };
+      const onPrev = () => {
+        if (page > 1) {
+          page--;
+          render(false);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      };
+      const onNext = () => {
+        page++;
+        render(false);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
 
       q?.addEventListener('input', onInput);
       dept?.addEventListener('change', onInput);
+      topic?.addEventListener('change', onInput);
       status?.addEventListener('change', onInput);
       year?.addEventListener('change', onInput);
       lang?.addEventListener('change', onInput);
+      tier?.addEventListener('change', onInput);
       reset?.addEventListener('click', onReset);
       prevBtn?.addEventListener('click', onPrev);
       nextBtn?.addEventListener('click', onNext);
 
+      if (hasQuery || cachedItems) {
+        loadIndex();
+      } else {
+        // Hydrate lazily in background so first filter click is instant
+        const trigger = () => loadIndex();
+        if ('requestIdleCallback' in window) {
+          (window as unknown as { requestIdleCallback: (cb: () => void) => void }).requestIdleCallback(trigger);
+        } else {
+          setTimeout(trigger, 300);
+        }
+      }
+
       return () => {
+        disposed = true;
         q?.removeEventListener('input', onInput);
         dept?.removeEventListener('change', onInput);
+        topic?.removeEventListener('change', onInput);
         status?.removeEventListener('change', onInput);
         year?.removeEventListener('change', onInput);
         lang?.removeEventListener('change', onInput);
+        tier?.removeEventListener('change', onInput);
         reset?.removeEventListener('click', onReset);
         prevBtn?.removeEventListener('click', onPrev);
         nextBtn?.removeEventListener('click', onNext);

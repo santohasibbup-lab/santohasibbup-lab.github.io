@@ -103,13 +103,61 @@ export function sha256Buffer(buffer: Buffer): string {
   return crypto.createHash('sha256').update(buffer).digest('hex');
 }
 
+export function getCatalogDirFromCirculars(circularsDir: string): string {
+  return path.join(path.dirname(circularsDir), 'catalog');
+}
+
+function keyTuple(c: Circular): string {
+  return `${c.key.family}:${c.key.type}:${c.key.number}:${c.key.year}`;
+}
+
+export type CircularOrigin = 'individual' | 'bfiu-catalog' | 'bb-catalog';
+
+export function loadAllCircularsWithOrigin(
+  circularsDir: string
+): Array<{ circular: Circular; origin: CircularOrigin }> {
+  const result: Array<{ circular: Circular; origin: CircularOrigin }> = [];
+  const seenSlugs = new Set<string>();
+  const seenKeys = new Set<string>();
+
+  if (fs.existsSync(circularsDir)) {
+    for (const f of fs.readdirSync(circularsDir).filter((f) => f.endsWith('.json')).sort()) {
+      const c = CircularSchema.parse(JSON.parse(fs.readFileSync(path.join(circularsDir, f), 'utf-8')));
+      result.push({ circular: c, origin: 'individual' });
+      seenSlugs.add(c.slug);
+      seenKeys.add(keyTuple(c));
+    }
+  }
+
+  const catalogDir = getCatalogDirFromCirculars(circularsDir);
+  const catalogSources: Array<{ file: string; origin: CircularOrigin }> = [
+    { file: 'bfiu-official-catalog.json', origin: 'bfiu-catalog' },
+    { file: 'bb-official-catalog.json', origin: 'bb-catalog' },
+  ];
+
+  for (const src of catalogSources) {
+    const full = path.join(catalogDir, src.file);
+    if (!fs.existsSync(full)) continue;
+    const arr = JSON.parse(fs.readFileSync(full, 'utf-8')) as unknown[];
+    if (!Array.isArray(arr)) continue;
+    const thisLayerKeys: string[] = [];
+    for (const raw of arr) {
+      const c = CircularSchema.parse(raw);
+      const k = keyTuple(c);
+      // Deduplicate only against higher-priority sources (never drop distinct-slug entries within the same catalog)
+      if (seenSlugs.has(c.slug) || seenKeys.has(k)) continue;
+      result.push({ circular: c, origin: src.origin });
+      seenSlugs.add(c.slug);
+      thisLayerKeys.push(k);
+    }
+    for (const k of thisLayerKeys) seenKeys.add(k);
+  }
+
+  return result;
+}
+
 export function loadAllCirculars(circularsDir: string): Circular[] {
-  if (!fs.existsSync(circularsDir)) return [];
-  return fs
-    .readdirSync(circularsDir)
-    .filter((f) => f.endsWith('.json'))
-    .sort()
-    .map((f) => CircularSchema.parse(JSON.parse(fs.readFileSync(path.join(circularsDir, f), 'utf-8'))));
+  return loadAllCircularsWithOrigin(circularsDir).map((x) => x.circular);
 }
 
 export interface DryRunSummary {
@@ -166,7 +214,9 @@ export async function runDryRun(
 
 export function rebuildDerivedData(paths: PipelinePaths) {
   const departments = loadDepartments(paths);
-  const rawCirculars = loadAllCirculars(paths.circularsDir);
+  const loaded = loadAllCircularsWithOrigin(paths.circularsDir);
+  const originBySlug = new Map(loaded.map((item) => [item.circular.slug, item.origin]));
+  const rawCirculars = loaded.map((item) => item.circular);
   const explicitStatuses = new Map<string, StatusType>();
 
   const overridden = rawCirculars.map((c) => {
@@ -191,9 +241,30 @@ export function rebuildDerivedData(paths: PipelinePaths) {
   }));
 
   fs.mkdirSync(paths.circularsDir, { recursive: true });
+  const bfiuCatalogOut: Circular[] = [];
+  const bbCatalogOut: Circular[] = [];
+
   for (const c of finalizedCirculars) {
-    writeJsonFile(path.join(paths.circularsDir, `${c.slug}.json`), c);
+    const origin = originBySlug.get(c.slug) ?? 'individual';
+    if (origin === 'bfiu-catalog') {
+      bfiuCatalogOut.push(c);
+    } else if (origin === 'bb-catalog') {
+      bbCatalogOut.push(c);
+    } else {
+      writeJsonFile(path.join(paths.circularsDir, `${c.slug}.json`), c);
+    }
   }
+
+  const catalogDir = getCatalogDirFromCirculars(paths.circularsDir);
+  const bfiuPath = path.join(catalogDir, 'bfiu-official-catalog.json');
+  const bbPath = path.join(catalogDir, 'bb-official-catalog.json');
+  if (fs.existsSync(bfiuPath) || bfiuCatalogOut.length > 0) {
+    writeJsonFile(bfiuPath, bfiuCatalogOut);
+  }
+  if (fs.existsSync(bbPath) || bbCatalogOut.length > 0) {
+    writeJsonFile(bbPath, bbCatalogOut);
+  }
+
   writeJsonFile(paths.graphPath, graph);
   writeJsonFile(paths.unresolvedPath, {
     generated_at: new Date().toISOString(),
@@ -212,6 +283,91 @@ export interface IngestSummary {
   totalCirculars: number;
   totalStubs: number;
   totalWarnings: number;
+}
+
+export interface AttachPdfResult {
+  slug: string;
+  sha256: string;
+  pdfPath: string;
+  pages: number;
+  originalFilename: string;
+}
+
+export async function attachOfficialPdf(
+  paths: PipelinePaths,
+  slug: string,
+  pdfFilePath: string
+): Promise<AttachPdfResult> {
+  const circularPath = path.join(paths.circularsDir, `${slug}.json`);
+  let existing: Circular | null = null;
+  if (fs.existsSync(circularPath)) {
+    existing = CircularSchema.parse(JSON.parse(fs.readFileSync(circularPath, 'utf-8')));
+  } else {
+    // Support promoting an official catalog record into data/circulars/<slug>.json
+    const found = loadAllCirculars(paths.circularsDir).find((c) => c.slug === slug);
+    if (!found) {
+      throw new Error(`Circular record not found: ${circularPath}`);
+    }
+    existing = found;
+  }
+
+  const resolvedPdf = path.resolve(pdfFilePath);
+  if (!fs.existsSync(resolvedPdf) || !fs.statSync(resolvedPdf).isFile()) {
+    throw new Error(`PDF file not found: ${resolvedPdf}`);
+  }
+
+  const buffer = fs.readFileSync(resolvedPdf);
+  if (!buffer.subarray(0, 5).toString('ascii').startsWith('%PDF-')) {
+    throw new Error(`File does not appear to be a valid PDF (%PDF- header missing): ${resolvedPdf}`);
+  }
+
+  const sha256 = sha256Buffer(buffer);
+  const pages = await countPdfPages(buffer);
+  const archivedName = `${sha256}.pdf`;
+  fs.mkdirSync(paths.publicPdfsDir, { recursive: true });
+  fs.writeFileSync(path.join(paths.publicPdfsDir, archivedName), buffer);
+
+  const originalFilename = path.basename(resolvedPdf);
+  const nextModel =
+    existing.pipeline.model === 'sample-fixture' ||
+    existing.pipeline.model === 'official-bb-catalog' ||
+    existing.pipeline.model === 'official-bfiu-catalog'
+      ? 'official-pdf-attached'
+      : existing.pipeline.model;
+  const pdfPath = `/pdfs/${archivedName}`;
+
+  const updated: Circular = {
+    ...existing,
+    source: {
+      ...existing.source,
+      sha256,
+      pdf_path: pdfPath,
+      original_filename: originalFilename,
+      pages,
+      provenance_tier: 'official-pdf-vaulted',
+    },
+    pipeline: {
+      ...existing.pipeline,
+      model: nextModel,
+    },
+  };
+
+  writeJsonFile(circularPath, updated);
+
+  const manifest = readJsonFile<Record<string, ManifestEntry>>(paths.manifestPath, {});
+  manifest[sha256] = {
+    sha256,
+    slug: updated.slug,
+    original_filename: originalFilename,
+    pdf_path: pdfPath,
+    pages,
+    processed_at: new Date().toISOString(),
+    model: nextModel,
+  };
+  writeJsonFile(paths.manifestPath, manifest);
+
+  rebuildDerivedData(paths);
+  return { slug: updated.slug, sha256, pdfPath, pages, originalFilename };
 }
 
 export async function runIngest(

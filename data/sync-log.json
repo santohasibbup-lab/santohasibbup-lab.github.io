@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-23T06:27:15.963Z",
+  "updated_at": "2026-12-23T06:41:43.309Z",
   "total_runs": 8,
   "runs": [
     {
-      "run_id": "sync-2026-12-23-062715",
-      "ran_at": "2026-12-23T06:27:15.963Z",
+      "run_id": "sync-2026-12-23-064143",
+      "ran_at": "2026-12-23T06:41:43.309Z",
       "date": "2026-12-23",
       "status": "ok",
       "watch_folder": {
-        "configured": false,
-        "dir": null,
-        "status": "skipped",
+        "configured": true,
+        "dir": "C:\\Users\\20240197\\Downloads\\BB-Circulars",
+        "status": "ok",
         "imported": [],
         "skipped": 0
       },
@@ -26,12 +26,12 @@
       "pending_pdfs": 0,
       "failed_pdfs": 0,
       "archive": {
-        "total_circulars": 68,
+        "total_circulars": 104,
         "active_departments": 18,
         "total_departments": 18,
         "covered_subtopics": 27,
         "total_subtopics": 27,
-        "total_edges": 44,
+        "total_edges": 75,
         "total_stubs": 3,
         "qa_warnings": 0
       },
@@ -39,7 +39,8 @@
       "link_check_status": "ok",
       "report_path": "reports/daily-sync-2026-12-23.md",
       "notes": [
-        "No new unprocessed PDFs found in inbox/; citation graph and QA report verified."
+        "No new unprocessed PDFs found in inbox/; citation graph and QA report verified.",
+        "Storage vault synced: 104 circulars, 0 official / 104 specimen PDFs, integrity=OK."
       ]
     },
     {

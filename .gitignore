@@ -8,6 +8,8 @@ dist/
 .shots/
 .jury/
 logs/
+storage/vault/
+scripts/sources/
 *.log
 .DS_Store
 Thumbs.db

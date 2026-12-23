@@ -1,0 +1,78 @@
+{
+  "slug": "ictd-circular-02-2026",
+  "key": {
+    "family": "ICTD",
+    "issuer": "ICTD",
+    "type": "circular",
+    "number": 2,
+    "year": 2026
+  },
+  "memo_no": "BB/ICTD(ZT)/2026-0218",
+  "title_en": "Zero-Trust API Authentication and Annual Red-Team Cyber Exercise Mandate",
+  "title_bn": null,
+  "date_issued": "2026-07-23",
+  "date_effective": "2026-08-01",
+  "original_language": "en",
+  "addressees": [
+    "CISOs and Managing Directors of All Scheduled Banks and NBFIs"
+  ],
+  "signatory": {
+    "name": "Md. Abdul Wadud",
+    "designation": "Director (ICTD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Zero-Trust API Authentication and Annual Red-Team Cyber Exercise Mandate.**\n\n1. Complementing disaster recovery standards in **ICTD Circular No. 01, dated 27 August 2025**, banks must implement zero-trust mutual TLS across internal microservices and third-party banking APIs.\n\n2. At least **1** independent red-team adversary simulation exercise must be executed annually with executive findings shared with BB CIRT within **15 days**.\n\nYours faithfully,\n**Md. Abdul Wadud**\nDirector (ICTD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Zero-Trust API Authentication and Annual Red-Team Cyber Exercise Mandate.**\n\n1. Complementing disaster recovery standards in **ICTD Circular No. 01, dated 27 August 2025**, banks must implement zero-trust mutual TLS across internal microservices and third-party banking APIs.\n\n2. At least **1** independent red-team adversary simulation exercise must be executed annually with executive findings shared with BB CIRT within **15 days**.\n\nYours faithfully,\n**Md. Abdul Wadud**\nDirector (ICTD)",
+  "summary_en": "Mandates zero-trust mTLS API authentication and annual independent red-team cyber exercises reported to BB CIRT within 15 days.",
+  "key_points_en": [
+    "Zero-trust mTLS across internal and partner APIs.",
+    "Annual red-team exercise filed with BB CIRT within 15 days."
+  ],
+  "annexures": [],
+  "topics": [
+    "payments-digital/cybersecurity"
+  ],
+  "tags": [
+    "zero-trust",
+    "red-team",
+    "API security",
+    "ICTD",
+    "2026"
+  ],
+  "applies_to": [
+    "Scheduled Banks",
+    "Finance Companies"
+  ],
+  "references": [
+    {
+      "raw_text": "ICTD Circular No. 01, dated 27 August 2025",
+      "raw_text_en": "ICTD Circular No. 01, dated 27 August 2025",
+      "relation": "refers_to",
+      "target": {
+        "family": "ICTD",
+        "issuer": "ICTD",
+        "type": "circular",
+        "number": 1,
+        "year": 2025,
+        "date": "2025-08-27"
+      },
+      "context_en": "Complementing disaster recovery standards in ICTD Circular No. 01, dated 27 August 2025.",
+      "resolved_slug": "ictd-circular-01-2025",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "da4e6b09fa984a27217c3339b340653a0a94793024b1133c6baa93ae93153df2",
+    "pdf_path": "/pdfs/da4e6b09fa984a27217c3339b340653a0a94793024b1133c6baa93ae93153df2.pdf",
+    "original_filename": "ictd-circular-02-2026-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

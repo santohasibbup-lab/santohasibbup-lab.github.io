@@ -1,0 +1,77 @@
+{
+  "slug": "dbi-circular-03-2026",
+  "key": {
+    "family": "DBI",
+    "issuer": "DBI",
+    "type": "circular",
+    "number": 3,
+    "year": 2026
+  },
+  "memo_no": "BB/DBI(CBS)/2026-0306",
+  "title_en": "Continuous Off-Site and On-Site CBS Exception Audit Integration for 2026",
+  "title_bn": null,
+  "date_issued": "2026-11-26",
+  "date_effective": "2026-12-15",
+  "original_language": "en",
+  "addressees": [
+    "Heads of Internal Control and Compliance of All Scheduled Banks"
+  ],
+  "signatory": {
+    "name": "Md. Monirul Islam",
+    "designation": "Director (DBI)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Continuous Off-Site and On-Site CBS Exception Audit Integration for 2026.**\n\n1. Strengthening audit trail standards under **DBI-2 Circular No. 03, dated 06 May 2024**, banks must grant read-only encrypted supervisory feeds for automated CBS override exceptions above **BDT 1 crore**.\n\n2. Alerts must be logged within **15 minutes** and preserved immutably for **7 years**.\n\nYours faithfully,\n**Md. Monirul Islam**\nDirector (DBI)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Continuous Off-Site and On-Site CBS Exception Audit Integration for 2026.**\n\n1. Strengthening audit trail standards under **DBI-2 Circular No. 03, dated 06 May 2024**, banks must grant read-only encrypted supervisory feeds for automated CBS override exceptions above **BDT 1 crore**.\n\n2. Alerts must be logged within **15 minutes** and preserved immutably for **7 years**.\n\nYours faithfully,\n**Md. Monirul Islam**\nDirector (DBI)",
+  "summary_en": "Requires encrypted read-only supervisory CBS override feeds above BDT 1 crore, 15-minute alert logging, and 7-year immutable retention.",
+  "key_points_en": [
+    "Read-only supervisory feeds for CBS overrides above BDT 1 crore.",
+    "15-minute alert logging and 7-year retention."
+  ],
+  "annexures": [],
+  "topics": [
+    "prudential-regulation/corporate-governance",
+    "general-admin/regulatory-returns"
+  ],
+  "tags": [
+    "CBS exception",
+    "continuous audit",
+    "DBI",
+    "2026"
+  ],
+  "applies_to": [
+    "Scheduled Banks"
+  ],
+  "references": [
+    {
+      "raw_text": "DBI-2 Circular No. 03, dated 06 May 2024",
+      "raw_text_en": "DBI-2 Circular No. 03, dated 06 May 2024",
+      "relation": "refers_to",
+      "target": {
+        "family": "DBI",
+        "issuer": "DBI-2",
+        "type": "circular",
+        "number": 3,
+        "year": 2024,
+        "date": "2024-05-06"
+      },
+      "context_en": "Strengthening audit trail standards under DBI-2 Circular No. 03, dated 06 May 2024.",
+      "resolved_slug": "dbi-circular-03-2024",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "8a2f79907d49207a60fe2cb3108cd53bb406f4fea1fe0f50ce5efec6c585195f",
+    "pdf_path": "/pdfs/8a2f79907d49207a60fe2cb3108cd53bb406f4fea1fe0f50ce5efec6c585195f.pdf",
+    "original_filename": "dbi-circular-03-2026-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

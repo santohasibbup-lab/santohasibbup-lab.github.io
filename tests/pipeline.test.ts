@@ -4,7 +4,7 @@ import path from 'node:path';
 import { PDFDocument } from 'pdf-lib';
 import { describe, expect, it } from 'vitest';
 import type { ExtractionRequest, ExtractorClient } from '../pipeline/src/gemini.js';
-import { getDefaultPaths, runDryRun, runIngest, writeJsonFile } from '../pipeline/src/ingest.js';
+import { attachOfficialPdf, getDefaultPaths, runDryRun, runIngest, sha256Buffer, writeJsonFile } from '../pipeline/src/ingest.js';
 import type { GeminiExtraction } from '../pipeline/src/schema.js';
 
 async function createMinimalPdf(label: string): Promise<Buffer> {
@@ -150,6 +150,75 @@ describe('end-to-end mocked pipeline', () => {
       expect(second.processed).toHaveLength(0);
       expect(second.skipped).toHaveLength(2);
       expect(calls).toBe(2);
+    } finally {
+      fs.rmSync(tmpRoot, { recursive: true, force: true });
+    }
+  });
+
+  it('attaches an official PDF byte-for-byte and promotes sample-fixture records', async () => {
+    const tmpRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'bb-attach-test-'));
+    try {
+      const paths = getDefaultPaths(tmpRoot);
+      fs.mkdirSync(paths.circularsDir, { recursive: true });
+      for (const f of ['departments.json', 'taxonomy.json', 'glossary.json']) {
+        fs.copyFileSync(path.resolve(process.cwd(), 'data', f), path.join(paths.dataDir, f));
+      }
+
+      const samplePdf = await createMinimalPdf('Synthetic specimen');
+      const officialPdf = await createMinimalPdf('Authentic Bangladesh Bank Official PDF');
+      const officialPath = path.join(tmpRoot, 'official-fepd-44.pdf');
+      fs.writeFileSync(officialPath, officialPdf);
+
+      writeJsonFile(path.join(paths.circularsDir, 'fepd-1-circular-44-2026.json'), {
+        slug: 'fepd-1-circular-44-2026',
+        key: { family: 'FEPD', issuer: 'FEPD-1', type: 'circular', number: 44, year: 2026 },
+        memo_no: 'BB/FEPD-1/2026-44',
+        title_en: 'Export subsidy for software',
+        title_bn: null,
+        date_issued: '2026-10-15',
+        date_effective: null,
+        original_language: 'en',
+        addressees: ['All Authorized Dealers'],
+        signatory: null,
+        body_en: 'Export subsidy at 6% applies to software and ITES.',
+        body_original: 'Export subsidy at 6% applies to software and ITES.',
+        summary_en: 'Software subsidy circular.',
+        key_points_en: ['6% rate'],
+        annexures: [],
+        topics: ['export/cash-incentive'],
+        tags: ['software'],
+        applies_to: ['Authorized Dealers'],
+        references: [],
+        status: 'active',
+        source: {
+          sha256: sha256Buffer(samplePdf),
+          pdf_path: '/pdfs/old-sample.pdf',
+          original_filename: 'fepd-1-circular-44-2026-sample.pdf',
+          pages: 1,
+        },
+        pipeline: {
+          model: 'sample-fixture',
+          prompt_version: '1.0.0',
+          extracted_at: '2026-12-19T00:00:00.000Z',
+          qa_warnings: [],
+          human_reviewed: false,
+        },
+      });
+
+      const res = await attachOfficialPdf(paths, 'fepd-1-circular-44-2026', officialPath);
+      const expectedSha = sha256Buffer(officialPdf);
+      expect(res.sha256).toBe(expectedSha);
+      expect(res.originalFilename).toBe('official-fepd-44.pdf');
+
+      const archivedBuf = fs.readFileSync(path.join(paths.publicPdfsDir, `${expectedSha}.pdf`));
+      expect(archivedBuf.equals(officialPdf)).toBe(true);
+
+      const updated = JSON.parse(fs.readFileSync(path.join(paths.circularsDir, 'fepd-1-circular-44-2026.json'), 'utf-8'));
+      expect(updated.pipeline.model).toBe('official-pdf-attached');
+      expect(updated.source.pdf_path).toBe(`/pdfs/${expectedSha}.pdf`);
+
+      const manifest = JSON.parse(fs.readFileSync(paths.manifestPath, 'utf-8'));
+      expect(manifest[expectedSha].slug).toBe('fepd-1-circular-44-2026');
     } finally {
       fs.rmSync(tmpRoot, { recursive: true, force: true });
     }

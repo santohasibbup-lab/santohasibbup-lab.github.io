@@ -1,0 +1,78 @@
+{
+  "slug": "fsd-circular-02-2026",
+  "key": {
+    "family": "FSD",
+    "issuer": "FSD",
+    "type": "circular",
+    "number": 2,
+    "year": 2026
+  },
+  "memo_no": "BB/FSD(FSR)/2026-0226",
+  "title_en": "2026 Bank-NBFI Interconnectedness and Contagion Stress Test Scenario",
+  "title_bn": null,
+  "date_issued": "2026-10-07",
+  "date_effective": "2026-10-15",
+  "original_language": "en",
+  "addressees": [
+    "All Scheduled Banks and Finance Companies"
+  ],
+  "signatory": {
+    "name": "A. K. M. Fazlul Haque",
+    "designation": "Director (FSD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: 2026 Bank-NBFI Interconnectedness and Contagion Stress Test Scenario.**\n\n1. Clarifying **FSD Circular No. 01, dated 26 January 2025**, banks and NBFIs must report bilateral interbank money market placements exceeding **BDT 25 crore** within quarterly contagion submissions.\n\n2. Reverse stress tests simulating **30%** rapid wholesale deposit withdrawal must be presented to boards semi-annually.\n\nYours faithfully,\n**A. K. M. Fazlul Haque**\nDirector (FSD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: 2026 Bank-NBFI Interconnectedness and Contagion Stress Test Scenario.**\n\n1. Clarifying **FSD Circular No. 01, dated 26 January 2025**, banks and NBFIs must report bilateral interbank money market placements exceeding **BDT 25 crore** within quarterly contagion submissions.\n\n2. Reverse stress tests simulating **30%** rapid wholesale deposit withdrawal must be presented to boards semi-annually.\n\nYours faithfully,\n**A. K. M. Fazlul Haque**\nDirector (FSD)",
+  "summary_en": "Clarifies FSD Circular No. 01 (2025), requiring disclosure of bilateral placements above BDT 25 crore and semi-annual 30% wholesale run stress tests.",
+  "key_points_en": [
+    "Quarterly disclosure of bilateral placements above BDT 25 crore.",
+    "Semi-annual 30% wholesale deposit run reverse stress test."
+  ],
+  "annexures": [],
+  "topics": [
+    "general-admin/regulatory-returns",
+    "prudential-regulation/liquidity-crr-slr"
+  ],
+  "tags": [
+    "interconnectedness",
+    "stress test",
+    "FSD",
+    "2026"
+  ],
+  "applies_to": [
+    "Scheduled Banks",
+    "Finance Companies"
+  ],
+  "references": [
+    {
+      "raw_text": "FSD Circular No. 01, dated 26 January 2025",
+      "raw_text_en": "FSD Circular No. 01, dated 26 January 2025",
+      "relation": "clarifies",
+      "target": {
+        "family": "FSD",
+        "issuer": "FSD",
+        "type": "circular",
+        "number": 1,
+        "year": 2025,
+        "date": "2025-01-26"
+      },
+      "context_en": "Clarifying FSD Circular No. 01, dated 26 January 2025, banks must report bilateral placements above BDT 25 crore.",
+      "resolved_slug": "fsd-circular-01-2025",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "dadab842618ca52f7a20337832c9d2d3755cd8dbfa33aec51c08f68dc3b614a4",
+    "pdf_path": "/pdfs/dadab842618ca52f7a20337832c9d2d3755cd8dbfa33aec51c08f68dc3b614a4.pdf",
+    "original_filename": "fsd-circular-02-2026-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

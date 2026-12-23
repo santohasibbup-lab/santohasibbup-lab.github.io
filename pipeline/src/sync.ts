@@ -15,6 +15,8 @@ import {
   writeJsonFile,
   type PipelinePaths,
 } from './ingest.js';
+import { syncLiveBfiuPortal } from './catalog.js';
+import { syncStorageVault } from './storage.js';
 import type { ManifestEntry } from './schema.js';
 
 export interface WatchFolderResult {
@@ -40,6 +42,14 @@ export interface FeedCheckResult {
   notices: FeedNotice[];
 }
 
+export interface BfiuChannelResult {
+  status: 'ok' | 'skipped' | 'blocked' | 'error';
+  total_listed: number;
+  added: number;
+  pdfs_vaulted: number;
+  reason: string | null;
+}
+
 export interface SyncRunRecord {
   run_id: string;
   ran_at: string;
@@ -47,11 +57,15 @@ export interface SyncRunRecord {
   status: 'ok' | 'partial' | 'blocked' | 'error';
   watch_folder: WatchFolderResult;
   feed: FeedCheckResult;
+  bfiu?: BfiuChannelResult;
   ingested: string[];
   pending_pdfs: number;
   failed_pdfs: number;
   archive: {
     total_circulars: number;
+    official_vaulted?: number;
+    official_portal_linked?: number;
+    specimen_pdfs?: number;
     active_departments: number;
     total_departments: number;
     covered_subtopics: number;
@@ -76,6 +90,7 @@ export interface DailySyncOptions {
   watchDir?: string | null;
   watchPattern?: string | null;
   feedUrl?: string | null;
+  syncBfiu?: boolean;
   build?: boolean;
   forceBuild?: boolean;
   apiKey?: string | null;
@@ -363,6 +378,7 @@ export function renderDailyReportMarkdown(record: SyncRunRecord): string {
     '',
     '## Channel Results',
     '',
+    `- **Live BFIU portal:** ${record.bfiu ? `${record.bfiu.status} (${record.bfiu.total_listed} listed, ${record.bfiu.added} added, ${record.bfiu.pdfs_vaulted} PDFs vaulted)${record.bfiu.reason ? ` - ${record.bfiu.reason}` : ''}` : 'Skipped'}`,
     `- **Watch folder:** ${record.watch_folder.configured ? `${record.watch_folder.status} (${record.watch_folder.imported.length} imported, ${record.watch_folder.skipped} skipped)` : 'Not configured (`CIRCULAR_WATCH_DIR` unset)'}`,
     `- **Optional feed:** ${record.feed.configured ? `${record.feed.status} (${record.feed.downloaded.length} PDFs downloaded, ${record.feed.notices.length} notices)${record.feed.reason ? ` - ${record.feed.reason}` : ''}` : 'Not configured (`CIRCULAR_FEED_URL` unset)'}`,
     `- **Newly ingested circulars:** ${record.ingested.length}`,
@@ -372,6 +388,11 @@ export function renderDailyReportMarkdown(record: SyncRunRecord): string {
     '## Archive Ecosystem Totals',
     '',
     `- **Indexed circulars:** ${record.archive.total_circulars}`,
+    ...(record.archive.official_vaulted !== undefined
+      ? [
+          `- **Provenance breakdown:** ${record.archive.official_vaulted} vaulted official PDFs, ${record.archive.official_portal_linked ?? 0} portal-linked official records, ${record.archive.specimen_pdfs ?? 0} bilingual specimens`,
+        ]
+      : []),
     `- **Departments active:** ${record.archive.active_departments} / ${record.archive.total_departments}`,
     `- **Subtopics covered:** ${record.archive.covered_subtopics} / ${record.archive.total_subtopics}`,
     `- **Verified citation edges:** ${record.archive.total_edges}`,
@@ -441,6 +462,36 @@ export async function runDailySync(
     notes.push(`Downloaded ${feedRes.downloaded.length} new PDF(s) from configured feed.`);
   }
 
+  // 2b. Live official BFIU portal sync (publicly open, robots.txt checked)
+  let bfiuRes: BfiuChannelResult = {
+    status: 'skipped',
+    total_listed: 0,
+    added: 0,
+    pdfs_vaulted: 0,
+    reason: null,
+  };
+  let bfiuChanged = false;
+  if (options.syncBfiu) {
+    const live = await syncLiveBfiuPortal(paths, { fetchImpl: options.fetchImpl, now });
+    bfiuRes = {
+      status: live.status,
+      total_listed: live.totalListed,
+      added: live.addedCount,
+      pdfs_vaulted: live.pdfsVaulted,
+      reason: live.reason,
+    };
+    if (live.addedCount > 0 || live.updatedCount > 0 || live.pdfsVaulted > 0) {
+      bfiuChanged = true;
+    }
+    if (live.status === 'ok') {
+      notes.push(
+        `Live BFIU portal synced: ${live.totalListed} listed, ${live.addedCount} added, ${live.pdfsVaulted} new PDF(s) vaulted.`
+      );
+    } else if (live.reason) {
+      notes.push(`Live BFIU portal (${live.status}): ${live.reason}`);
+    }
+  }
+
   // 3. Check pending PDFs in inbox/
   const dry = await runDryRun(paths);
   let ingested: string[] = [];
@@ -472,6 +523,12 @@ export async function runDailySync(
     notes.push('No new unprocessed PDFs found in inbox/; citation graph and QA report verified.');
   }
 
+  // Keep immutable storage vault, public exports, and daily snapshot up to date
+  const storageHealth = syncStorageVault(paths, { now });
+  notes.push(
+    `Storage vault synced: ${storageHealth.total_circulars} circulars, ${storageHealth.official_pdf_count} vaulted official / ${storageHealth.official_portal_linked_count} portal-linked official / ${storageHealth.specimen_pdf_count} specimen, integrity=${storageHealth.verified_ok ? 'OK' : 'ISSUES'}.`
+  );
+
   // Persist initial log & report BEFORE optional build so /sync renders the latest run in the built site
   const syncLogPath = getSyncLogPath(paths);
   const existingLog = readJsonFile<SyncLogFile>(syncLogPath, {
@@ -498,11 +555,15 @@ export async function runDailySync(
     status: baseStatus,
     watch_folder: watchRes,
     feed: feedRes,
+    bfiu: bfiuRes,
     ingested,
     pending_pdfs: pendingPdfs,
     failed_pdfs: failedPdfs,
     archive: {
       total_circulars: rebuilt.circulars.length,
+      official_vaulted: storageHealth.official_pdf_count,
+      official_portal_linked: storageHealth.official_portal_linked_count,
+      specimen_pdfs: storageHealth.specimen_pdf_count,
       active_departments: activeDepartments,
       total_departments: allDepts.length,
       covered_subtopics: coveredSubtopics,
@@ -511,8 +572,8 @@ export async function runDailySync(
       total_stubs: rebuilt.stubs.length,
       qa_warnings: rebuilt.qaReport.total_warnings,
     },
-    build_status: options.build && (ingested.length > 0 || options.forceBuild) ? 'ok' : 'skipped',
-    link_check_status: options.build && (ingested.length > 0 || options.forceBuild) ? 'ok' : 'skipped',
+    build_status: options.build && (ingested.length > 0 || bfiuChanged || options.forceBuild) ? 'ok' : 'skipped',
+    link_check_status: options.build && (ingested.length > 0 || bfiuChanged || options.forceBuild) ? 'ok' : 'skipped',
     report_path: reportRelPath,
     notes,
   };
@@ -528,7 +589,7 @@ export async function runDailySync(
   // 4. Optional build + link check
   let buildStatus: SyncRunRecord['build_status'] = 'skipped';
   let linkCheckStatus: SyncRunRecord['link_check_status'] = 'skipped';
-  const shouldBuild = Boolean(options.build && (ingested.length > 0 || options.forceBuild));
+  const shouldBuild = Boolean(options.build && (ingested.length > 0 || bfiuChanged || options.forceBuild));
 
   if (shouldBuild) {
     try {

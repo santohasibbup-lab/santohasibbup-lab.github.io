@@ -82,10 +82,17 @@
   ],
   "status": "active",
   "source": {
-    "sha256": "7eee00c796bc96eaf5d297936c0cc76069dc5510ddb64a34ef695c8573dc906e",
-    "pdf_path": "/pdfs/7eee00c796bc96eaf5d297936c0cc76069dc5510ddb64a34ef695c8573dc906e.pdf",
+    "sha256": "c340da62438920f48b286768b67f057af633b37bb6083d0775351f5160f48103",
+    "pdf_path": "/pdfs/c340da62438920f48b286768b67f057af633b37bb6083d0775351f5160f48103.pdf",
     "original_filename": "fepd-circular-18-2025-sample.pdf",
-    "pages": 1
+    "pages": 1,
+    "official_pdf_urls": {
+      "english": "https://www.bb.org.bd/mediaroom/circulars/fepd/may142025fepd18e.pdf",
+      "bangla": null,
+      "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circulars"
+    },
+    "provenance_tier": "bilingual-specimen",
+    "catalog_source": "Bangladesh Bank Official Circular Catalog (MIT: NayemHasanLoLMan/Download-and-Read-Scripts)"
   },
   "pipeline": {
     "model": "sample-fixture",

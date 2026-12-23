@@ -65,10 +65,17 @@
   ],
   "status": "active",
   "source": {
-    "sha256": "a1ec4caf35921f64d8f8c50c51f060654847347435837ba038a017d5d6527517",
-    "pdf_path": "/pdfs/a1ec4caf35921f64d8f8c50c51f060654847347435837ba038a017d5d6527517.pdf",
+    "sha256": "d2a9a8e0d622dc3610ecc8b110266eb0a836484e29411b08ca6464dbf8690352",
+    "pdf_path": "/pdfs/d2a9a8e0d622dc3610ecc8b110266eb0a836484e29411b08ca6464dbf8690352.pdf",
     "original_filename": "fe-circular-09-2017-sample.pdf",
-    "pages": 1
+    "pages": 1,
+    "official_pdf_urls": {
+      "english": "https://www.bb.org.bd/mediaroom/circulars/fepd/mar192017fepd09e.pdf",
+      "bangla": null,
+      "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circulars"
+    },
+    "provenance_tier": "bilingual-specimen",
+    "catalog_source": "Bangladesh Bank Official Circular Catalog (MIT: NayemHasanLoLMan/Download-and-Read-Scripts)"
   },
   "pipeline": {
     "model": "sample-fixture",

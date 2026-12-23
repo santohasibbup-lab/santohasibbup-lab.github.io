@@ -1,0 +1,668 @@
+{
+  "02199a2df9f9412aa7f1e2f062ab9da571d61f451c09ce6654ff42a494b7dd06": {
+    "sha256": "02199a2df9f9412aa7f1e2f062ab9da571d61f451c09ce6654ff42a494b7dd06",
+    "slug": "bfiu-circular-letter-05-2026",
+    "original_filename": "aug192026bfiul5b.pdf",
+    "pdf_path": "/pdfs/02199a2df9f9412aa7f1e2f062ab9da571d61f451c09ce6654ff42a494b7dd06.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "aa1d72305ad8a687e6e9e80b2e020fed6c9b1654985dbab476c462b0cc47f23c": {
+    "sha256": "aa1d72305ad8a687e6e9e80b2e020fed6c9b1654985dbab476c462b0cc47f23c",
+    "slug": "bfiu-circular-letter-04-2026",
+    "original_filename": "feb262026bfiul04.pdf",
+    "pdf_path": "/pdfs/aa1d72305ad8a687e6e9e80b2e020fed6c9b1654985dbab476c462b0cc47f23c.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "6842ec2b3bca7c6be17ea3dbdc436b195a245247c6650420f3a8047fa4a70ed9": {
+    "sha256": "6842ec2b3bca7c6be17ea3dbdc436b195a245247c6650420f3a8047fa4a70ed9",
+    "slug": "bfiu-circular-letter-03-2026",
+    "original_filename": "feb052026bfiul03.pdf",
+    "pdf_path": "/pdfs/6842ec2b3bca7c6be17ea3dbdc436b195a245247c6650420f3a8047fa4a70ed9.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "705ee1bca36591c305399595fe37b17e599ea1bb0de4cd72cd60b2d4e15a458f": {
+    "sha256": "705ee1bca36591c305399595fe37b17e599ea1bb0de4cd72cd60b2d4e15a458f",
+    "slug": "bfiu-circular-letter-02-2026",
+    "original_filename": "feb052026bfiul02.pdf",
+    "pdf_path": "/pdfs/705ee1bca36591c305399595fe37b17e599ea1bb0de4cd72cd60b2d4e15a458f.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "d6e59b32063eac4b1ddd565c973b6af646fc58bfb7d57ef02f6613b20dd1aad2": {
+    "sha256": "d6e59b32063eac4b1ddd565c973b6af646fc58bfb7d57ef02f6613b20dd1aad2",
+    "slug": "bfiu-circular-letter-01-2026",
+    "original_filename": "jan082026bfiul01.pdf",
+    "pdf_path": "/pdfs/d6e59b32063eac4b1ddd565c973b6af646fc58bfb7d57ef02f6613b20dd1aad2.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "a8e4fb39aff3de7b64a7e45982c4ad7836a13a18cb8a0e1d65e836da577394dc": {
+    "sha256": "a8e4fb39aff3de7b64a7e45982c4ad7836a13a18cb8a0e1d65e836da577394dc",
+    "slug": "bfiu-circular-letter-02-2024",
+    "original_filename": "oct242024bfiul02.pdf",
+    "pdf_path": "/pdfs/a8e4fb39aff3de7b64a7e45982c4ad7836a13a18cb8a0e1d65e836da577394dc.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "8f81058d4210a935918244e0409089b47f0c25ac05e100f800dc62f7c036bf61": {
+    "sha256": "8f81058d4210a935918244e0409089b47f0c25ac05e100f800dc62f7c036bf61",
+    "slug": "bfiu-circular-letter-01-2024",
+    "original_filename": "aug152024bfiul01.pdf",
+    "pdf_path": "/pdfs/8f81058d4210a935918244e0409089b47f0c25ac05e100f800dc62f7c036bf61.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "e350463e18047e75506c4102db9d5eeea3fcb8942fe3752ad4ded19915950192": {
+    "sha256": "e350463e18047e75506c4102db9d5eeea3fcb8942fe3752ad4ded19915950192",
+    "slug": "bfiu-circular-letter-01-2023",
+    "original_filename": "aug212023bfiul01.pdf",
+    "pdf_path": "/pdfs/e350463e18047e75506c4102db9d5eeea3fcb8942fe3752ad4ded19915950192.pdf",
+    "pages": 2,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "ac464155e22d3740d348e6a06acc0d16af7ae8e7aba21d8e682fa5f85ff23158": {
+    "sha256": "ac464155e22d3740d348e6a06acc0d16af7ae8e7aba21d8e682fa5f85ff23158",
+    "slug": "bfiu-circular-letter-01-2022",
+    "original_filename": "jul272022bfiul01.pdf",
+    "pdf_path": "/pdfs/ac464155e22d3740d348e6a06acc0d16af7ae8e7aba21d8e682fa5f85ff23158.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "5fa5967035e0d033a18f54a0c3dc816a9ac1c3940915a94f8868cbbb9d98238c": {
+    "sha256": "5fa5967035e0d033a18f54a0c3dc816a9ac1c3940915a94f8868cbbb9d98238c",
+    "slug": "bfiu-circular-letter-01-2021",
+    "original_filename": "mar082021bfiul01.pdf",
+    "pdf_path": "/pdfs/5fa5967035e0d033a18f54a0c3dc816a9ac1c3940915a94f8868cbbb9d98238c.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "9b5bb1699499e402e47b85ccc6581aa87ac66c72083996b018e7c265fcf8aeb1": {
+    "sha256": "9b5bb1699499e402e47b85ccc6581aa87ac66c72083996b018e7c265fcf8aeb1",
+    "slug": "bfiu-circular-24-2019",
+    "original_filename": "dec102019bfiu24.pdf",
+    "pdf_path": "/pdfs/9b5bb1699499e402e47b85ccc6581aa87ac66c72083996b018e7c265fcf8aeb1.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "08ef03962a69a6c58ec604b3187bfd34f3887a65c05957355595a3d64aa2fc9f": {
+    "sha256": "08ef03962a69a6c58ec604b3187bfd34f3887a65c05957355595a3d64aa2fc9f",
+    "slug": "bfiu-circular-letter-01-2019",
+    "original_filename": "feb242019bfiul01.pdf",
+    "pdf_path": "/pdfs/08ef03962a69a6c58ec604b3187bfd34f3887a65c05957355595a3d64aa2fc9f.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "79c85b39643fcea04b9cdc92d8dd593f75fe985f311a4a80e612662ef1ef4d7a": {
+    "sha256": "79c85b39643fcea04b9cdc92d8dd593f75fe985f311a4a80e612662ef1ef4d7a",
+    "slug": "bfiu-circular-23-2019",
+    "original_filename": "jan312019bfiu23.pdf",
+    "pdf_path": "/pdfs/79c85b39643fcea04b9cdc92d8dd593f75fe985f311a4a80e612662ef1ef4d7a.pdf",
+    "pages": 2,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "0e276c6ada6b1609a1b8195703379d1fab14f956bfc23d979eb1d78825448c5f": {
+    "sha256": "0e276c6ada6b1609a1b8195703379d1fab14f956bfc23d979eb1d78825448c5f",
+    "slug": "bfiu-circular-22-2019",
+    "original_filename": "jan312019bfiu22.pdf",
+    "pdf_path": "/pdfs/0e276c6ada6b1609a1b8195703379d1fab14f956bfc23d979eb1d78825448c5f.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "36f221a6d62fb3ba4493898324f09274aaa6c525b18d7c04201a38a2c98d7186": {
+    "sha256": "36f221a6d62fb3ba4493898324f09274aaa6c525b18d7c04201a38a2c98d7186",
+    "slug": "bfiu-circular-21-2019",
+    "original_filename": "jan302019bfiu21.pdf",
+    "pdf_path": "/pdfs/36f221a6d62fb3ba4493898324f09274aaa6c525b18d7c04201a38a2c98d7186.pdf",
+    "pages": 3,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "dfc6358bb516868bac7e19efdf24736d3d6c3ddb89882a2afee48a376c70a8a9": {
+    "sha256": "dfc6358bb516868bac7e19efdf24736d3d6c3ddb89882a2afee48a376c70a8a9",
+    "slug": "bfiu-circular-letter-02-2018",
+    "original_filename": "apr222018bfiul02.pdf",
+    "pdf_path": "/pdfs/dfc6358bb516868bac7e19efdf24736d3d6c3ddb89882a2afee48a376c70a8a9.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "fcdecf6943fe49e23f8a7fb6315a63d044c10277335f37d220e38bcb5293f7b8": {
+    "sha256": "fcdecf6943fe49e23f8a7fb6315a63d044c10277335f37d220e38bcb5293f7b8",
+    "slug": "bfiu-circular-letter-01-2018",
+    "original_filename": "apr222018bfiul01.pdf",
+    "pdf_path": "/pdfs/fcdecf6943fe49e23f8a7fb6315a63d044c10277335f37d220e38bcb5293f7b8.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "7d9c1cd0548d3d6f37bc37feedea6f8dccd36f1b4e032acb8625c5b21ba0ca31": {
+    "sha256": "7d9c1cd0548d3d6f37bc37feedea6f8dccd36f1b4e032acb8625c5b21ba0ca31",
+    "slug": "bfiu-circular-letter-04-2017",
+    "original_filename": "sep202017bfiul04.pdf",
+    "pdf_path": "/pdfs/7d9c1cd0548d3d6f37bc37feedea6f8dccd36f1b4e032acb8625c5b21ba0ca31.pdf",
+    "pages": 9,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "239b035fe171147d5d4c71c0fb02a15e57237d640054cf90fc739d26a1b23a20": {
+    "sha256": "239b035fe171147d5d4c71c0fb02a15e57237d640054cf90fc739d26a1b23a20",
+    "slug": "bfiu-circular-20-2017",
+    "original_filename": "sep172017bfiu20.pdf",
+    "pdf_path": "/pdfs/239b035fe171147d5d4c71c0fb02a15e57237d640054cf90fc739d26a1b23a20.pdf",
+    "pages": 13,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "f225a27aa4c9386f6ade3584df7acc452d305997d13bd1a6cb72514392f565d2": {
+    "sha256": "f225a27aa4c9386f6ade3584df7acc452d305997d13bd1a6cb72514392f565d2",
+    "slug": "bfiu-circular-letter-03-2017",
+    "original_filename": "jan302017bfiul03.pdf",
+    "pdf_path": "/pdfs/f225a27aa4c9386f6ade3584df7acc452d305997d13bd1a6cb72514392f565d2.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "abb4ae16ff2f346b87a5c36d7cf7208088602d10935ffdfc61109b5a277089ed": {
+    "sha256": "abb4ae16ff2f346b87a5c36d7cf7208088602d10935ffdfc61109b5a277089ed",
+    "slug": "bfiu-circular-letter-02-2017",
+    "original_filename": "jan192017bfiul02.pdf",
+    "pdf_path": "/pdfs/abb4ae16ff2f346b87a5c36d7cf7208088602d10935ffdfc61109b5a277089ed.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "778acbf30464ffb2f887b6ff512cb04635f920b20ce235346e6d412316bf8a9e": {
+    "sha256": "778acbf30464ffb2f887b6ff512cb04635f920b20ce235346e6d412316bf8a9e",
+    "slug": "bfiu-circular-letter-01-2017",
+    "original_filename": "jan162017bfiul01.pdf",
+    "pdf_path": "/pdfs/778acbf30464ffb2f887b6ff512cb04635f920b20ce235346e6d412316bf8a9e.pdf",
+    "pages": 35,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "19f440261bf669c963853f97018fcda931deac13f2fbdffb141b1084ad2e2d2e": {
+    "sha256": "19f440261bf669c963853f97018fcda931deac13f2fbdffb141b1084ad2e2d2e",
+    "slug": "bfiu-circular-letter-01-2016",
+    "original_filename": "feb112016bfiul01.pdf",
+    "pdf_path": "/pdfs/19f440261bf669c963853f97018fcda931deac13f2fbdffb141b1084ad2e2d2e.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "7f04a6488633c73f70f6abe82cc12cc2cdf942a57596caca18aee72f63e338f1": {
+    "sha256": "7f04a6488633c73f70f6abe82cc12cc2cdf942a57596caca18aee72f63e338f1",
+    "slug": "bfiu-circular-letter-06-2015",
+    "original_filename": "dec092015bfiul06.pdf",
+    "pdf_path": "/pdfs/7f04a6488633c73f70f6abe82cc12cc2cdf942a57596caca18aee72f63e338f1.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "1b32c6fabc634f08ae3c71314c7c8fad7b17f7e58974a8f5f9cdfaeaa6c1b610": {
+    "sha256": "1b32c6fabc634f08ae3c71314c7c8fad7b17f7e58974a8f5f9cdfaeaa6c1b610",
+    "slug": "bfiu-master-circular-18-2015",
+    "original_filename": "oct192015bfiu18.pdf",
+    "pdf_path": "/pdfs/1b32c6fabc634f08ae3c71314c7c8fad7b17f7e58974a8f5f9cdfaeaa6c1b610.pdf",
+    "pages": 21,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "f04ea371adf8abe2ab748f47416c67d1f1b1c037f562c9e516aff27d16c170ae": {
+    "sha256": "f04ea371adf8abe2ab748f47416c67d1f1b1c037f562c9e516aff27d16c170ae",
+    "slug": "bfiu-circular-17-2015",
+    "original_filename": "oct072015bfiu17.pdf",
+    "pdf_path": "/pdfs/f04ea371adf8abe2ab748f47416c67d1f1b1c037f562c9e516aff27d16c170ae.pdf",
+    "pages": 7,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "d35efba791dd12c579e0e85cb622996b087c298b44422e9dcc3178586ee5be55": {
+    "sha256": "d35efba791dd12c579e0e85cb622996b087c298b44422e9dcc3178586ee5be55",
+    "slug": "bfiu-master-circular-16-2015",
+    "original_filename": "sep102015bfiu16.pdf",
+    "pdf_path": "/pdfs/d35efba791dd12c579e0e85cb622996b087c298b44422e9dcc3178586ee5be55.pdf",
+    "pages": 20,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "dc14b085771d874ecd5b5daac5736c6d2c0eaf096e5d2f0643ec71268da9fa06": {
+    "sha256": "dc14b085771d874ecd5b5daac5736c6d2c0eaf096e5d2f0643ec71268da9fa06",
+    "slug": "bfiu-circular-letter-05-2015",
+    "original_filename": "sep102015bfiul05.pdf",
+    "pdf_path": "/pdfs/dc14b085771d874ecd5b5daac5736c6d2c0eaf096e5d2f0643ec71268da9fa06.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "8cb987e354388405fc0550e56418894afc64a520e003569ac8c8759a23983653": {
+    "sha256": "8cb987e354388405fc0550e56418894afc64a520e003569ac8c8759a23983653",
+    "slug": "bfiu-circular-15-2015",
+    "original_filename": "sep092015bfiu15.pdf",
+    "pdf_path": "/pdfs/8cb987e354388405fc0550e56418894afc64a520e003569ac8c8759a23983653.pdf",
+    "pages": 8,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "9e8f86d4c8bb95988ad45b747013e8964ddb84ef4a34d57f65ef0b58e2ae6275": {
+    "sha256": "9e8f86d4c8bb95988ad45b747013e8964ddb84ef4a34d57f65ef0b58e2ae6275",
+    "slug": "bfiu-circular-14-2015",
+    "original_filename": "sep022015bfiu14.pdf",
+    "pdf_path": "/pdfs/9e8f86d4c8bb95988ad45b747013e8964ddb84ef4a34d57f65ef0b58e2ae6275.pdf",
+    "pages": 8,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "b34f78225830d16e1f7a1a49a2adfa485ce8af44cfbfd2eae0cd7aa3fe7b0550": {
+    "sha256": "b34f78225830d16e1f7a1a49a2adfa485ce8af44cfbfd2eae0cd7aa3fe7b0550",
+    "slug": "bfiu-circular-letter-04-2015",
+    "original_filename": "jul302015bfiul04.pdf",
+    "pdf_path": "/pdfs/b34f78225830d16e1f7a1a49a2adfa485ce8af44cfbfd2eae0cd7aa3fe7b0550.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "d4ac7cee9eb3cc0bf953181570e9b79c55b8ffb39d792c2734d2ac74697268c2": {
+    "sha256": "d4ac7cee9eb3cc0bf953181570e9b79c55b8ffb39d792c2734d2ac74697268c2",
+    "slug": "bfiu-circular-13-2015",
+    "original_filename": "jul092015bfiu13.pdf",
+    "pdf_path": "/pdfs/d4ac7cee9eb3cc0bf953181570e9b79c55b8ffb39d792c2734d2ac74697268c2.pdf",
+    "pages": 10,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "79a3a9e74e9eafbc337d469b9ff4972f9401afab00284bf29444b4d5c4c2d3ac": {
+    "sha256": "79a3a9e74e9eafbc337d469b9ff4972f9401afab00284bf29444b4d5c4c2d3ac",
+    "slug": "bfiu-master-circular-12-2015",
+    "original_filename": "jun292015bfiu12.pdf",
+    "pdf_path": "/pdfs/79a3a9e74e9eafbc337d469b9ff4972f9401afab00284bf29444b4d5c4c2d3ac.pdf",
+    "pages": 32,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "bc21ab73345de645b6dc4e78f9f064ed65a1292e9313749b3915c8eb9e604e60": {
+    "sha256": "bc21ab73345de645b6dc4e78f9f064ed65a1292e9313749b3915c8eb9e604e60",
+    "slug": "bfiu-circular-11-2015",
+    "original_filename": "may252015bfiu11.pdf",
+    "pdf_path": "/pdfs/bc21ab73345de645b6dc4e78f9f064ed65a1292e9313749b3915c8eb9e604e60.pdf",
+    "pages": 2,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "953320c9dc7890ba6fb536eb1154ea942c2bc9adc1c8b2c25f86f34b3976029c": {
+    "sha256": "953320c9dc7890ba6fb536eb1154ea942c2bc9adc1c8b2c25f86f34b3976029c",
+    "slug": "bfiu-circular-letter-03-2015",
+    "original_filename": "apr092015bfiul03.pdf",
+    "pdf_path": "/pdfs/953320c9dc7890ba6fb536eb1154ea942c2bc9adc1c8b2c25f86f34b3976029c.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "2002f2dc196cae5655d7d49c3825f07f9e92367e6922f44d4b76d0dc8873d993": {
+    "sha256": "2002f2dc196cae5655d7d49c3825f07f9e92367e6922f44d4b76d0dc8873d993",
+    "slug": "bfiu-circular-letter-02-2015",
+    "original_filename": "mar152015bfiul2.pdf",
+    "pdf_path": "/pdfs/2002f2dc196cae5655d7d49c3825f07f9e92367e6922f44d4b76d0dc8873d993.pdf",
+    "pages": 9,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "fef215c24c447d23f65eba1a3d0ba21c83fc03edcdd8302706ab738c90580a32": {
+    "sha256": "fef215c24c447d23f65eba1a3d0ba21c83fc03edcdd8302706ab738c90580a32",
+    "slug": "bfiu-circular-letter-01-2015",
+    "original_filename": "jan082015bfiul01.pdf",
+    "pdf_path": "/pdfs/fef215c24c447d23f65eba1a3d0ba21c83fc03edcdd8302706ab738c90580a32.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "c008a95d832ee29b05f1a2c9c88dc7911398236405cbb429a0c085cc2d6f48de": {
+    "sha256": "c008a95d832ee29b05f1a2c9c88dc7911398236405cbb429a0c085cc2d6f48de",
+    "slug": "bfiu-master-circular-10-2014",
+    "original_filename": "dec282014bfiu10nn_new.pdf",
+    "pdf_path": "/pdfs/c008a95d832ee29b05f1a2c9c88dc7911398236405cbb429a0c085cc2d6f48de.pdf",
+    "pages": 57,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "a0ec4b9e84705f592e3224a7db5c0d1ce21d89d1d33fa3bf9a68f1da821cabb3": {
+    "sha256": "a0ec4b9e84705f592e3224a7db5c0d1ce21d89d1d33fa3bf9a68f1da821cabb3",
+    "slug": "bfiu-circular-letter-05-2014",
+    "original_filename": "dec282014bfiul05.pdf",
+    "pdf_path": "/pdfs/a0ec4b9e84705f592e3224a7db5c0d1ce21d89d1d33fa3bf9a68f1da821cabb3.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "0d2c73b001900c18b8ef72fbe5c4326084f338d86d7dd1f5cfd91aec07eb606f": {
+    "sha256": "0d2c73b001900c18b8ef72fbe5c4326084f338d86d7dd1f5cfd91aec07eb606f",
+    "slug": "bfiu-circular-09-2013",
+    "original_filename": "nov202013bfiue09.pdf",
+    "pdf_path": "/pdfs/0d2c73b001900c18b8ef72fbe5c4326084f338d86d7dd1f5cfd91aec07eb606f.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "fae3f6c35df415e29c718f7ee011afc2567d93d37374d0d371dff6b7676bdfc7": {
+    "sha256": "fae3f6c35df415e29c718f7ee011afc2567d93d37374d0d371dff6b7676bdfc7",
+    "slug": "bfiu-circular-08-2013",
+    "original_filename": "oct292013bfiu08.pdf",
+    "pdf_path": "/pdfs/fae3f6c35df415e29c718f7ee011afc2567d93d37374d0d371dff6b7676bdfc7.pdf",
+    "pages": 82,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "b8998efa294bcf6b485ba34be718a1ea6edd3d34487fa0566e86dee5af551695": {
+    "sha256": "b8998efa294bcf6b485ba34be718a1ea6edd3d34487fa0566e86dee5af551695",
+    "slug": "bfiu-circular-07-2013",
+    "original_filename": "jul142013bfiu07.pdf",
+    "pdf_path": "/pdfs/b8998efa294bcf6b485ba34be718a1ea6edd3d34487fa0566e86dee5af551695.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "20a5a5b7bb6e555d50977796d26e7894627a4559c9976c5250afc93c3da5e4df": {
+    "sha256": "20a5a5b7bb6e555d50977796d26e7894627a4559c9976c5250afc93c3da5e4df",
+    "slug": "bfiu-circular-06-2012",
+    "original_filename": "dec302012bfiu06e.pdf",
+    "pdf_path": "/pdfs/20a5a5b7bb6e555d50977796d26e7894627a4559c9976c5250afc93c3da5e4df.pdf",
+    "pages": 3,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "ef319c5f18ad4208101dee3c47d5a19162368f0712767a53a9326ef9001e17d3": {
+    "sha256": "ef319c5f18ad4208101dee3c47d5a19162368f0712767a53a9326ef9001e17d3",
+    "slug": "bfiu-circular-05-2012",
+    "original_filename": "dec172012bfiu05.pdf",
+    "pdf_path": "/pdfs/ef319c5f18ad4208101dee3c47d5a19162368f0712767a53a9326ef9001e17d3.pdf",
+    "pages": 6,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "fa97f8819552f943f5f840354a447088e83008c75cf0303425c2bd918aeaa377": {
+    "sha256": "fa97f8819552f943f5f840354a447088e83008c75cf0303425c2bd918aeaa377",
+    "slug": "bfiu-circular-letter-03-2012",
+    "original_filename": "oct102012bfiul03e.pdf",
+    "pdf_path": "/pdfs/fa97f8819552f943f5f840354a447088e83008c75cf0303425c2bd918aeaa377.pdf",
+    "pages": 2,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "37760cbdd003afdbec88221ecf5e3d8e182dd8977bf4f62f514d546d41d6fc93": {
+    "sha256": "37760cbdd003afdbec88221ecf5e3d8e182dd8977bf4f62f514d546d41d6fc93",
+    "slug": "bfiu-circular-02-2012",
+    "original_filename": "mar152012aml02.pdf",
+    "pdf_path": "/pdfs/37760cbdd003afdbec88221ecf5e3d8e182dd8977bf4f62f514d546d41d6fc93.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "3cfb6116cf34bd870466aee37092158ad190c4fdd58398a2e8cd6d8acf705a7a": {
+    "sha256": "3cfb6116cf34bd870466aee37092158ad190c4fdd58398a2e8cd6d8acf705a7a",
+    "slug": "aml-circular-29-2011",
+    "original_filename": "sep272011aml29.pdf",
+    "pdf_path": "/pdfs/3cfb6116cf34bd870466aee37092158ad190c4fdd58398a2e8cd6d8acf705a7a.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "e5072f8e784bdcdca1b11d53fa08cc410210280cd9cda6198a0fb392ceceef56": {
+    "sha256": "e5072f8e784bdcdca1b11d53fa08cc410210280cd9cda6198a0fb392ceceef56",
+    "slug": "aml-circular-28-2011",
+    "original_filename": "jul052011aml28.pdf",
+    "pdf_path": "/pdfs/e5072f8e784bdcdca1b11d53fa08cc410210280cd9cda6198a0fb392ceceef56.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "d0d9dd3235ec4ce1101bc6597a90b37054d531235562470091f1d506222a4360": {
+    "sha256": "d0d9dd3235ec4ce1101bc6597a90b37054d531235562470091f1d506222a4360",
+    "slug": "aml-circular-27-2011",
+    "original_filename": "jun152011aml27e.pdf",
+    "pdf_path": "/pdfs/d0d9dd3235ec4ce1101bc6597a90b37054d531235562470091f1d506222a4360.pdf",
+    "pages": 3,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "d53563a353348e4a76dd983e286213ace0b6bc6d2a699c034f6a241dbb18f985": {
+    "sha256": "d53563a353348e4a76dd983e286213ace0b6bc6d2a699c034f6a241dbb18f985",
+    "slug": "aml-circular-26-2010",
+    "original_filename": "sep302010aml26e.pdf",
+    "pdf_path": "/pdfs/d53563a353348e4a76dd983e286213ace0b6bc6d2a699c034f6a241dbb18f985.pdf",
+    "pages": 2,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "a85051829a53493b6fa767ff368b3e7f178c1e0c625c1fa88e5aa1f29aea31fa": {
+    "sha256": "a85051829a53493b6fa767ff368b3e7f178c1e0c625c1fa88e5aa1f29aea31fa",
+    "slug": "aml-circular-24-2010",
+    "original_filename": "mar032010aml24e.pdf",
+    "pdf_path": "/pdfs/a85051829a53493b6fa767ff368b3e7f178c1e0c625c1fa88e5aa1f29aea31fa.pdf",
+    "pages": 6,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "e11e7255cdde61825ab7d7ee20690ec1b8e1df63f93bddc4d002e15a72633eda": {
+    "sha256": "e11e7255cdde61825ab7d7ee20690ec1b8e1df63f93bddc4d002e15a72633eda",
+    "slug": "aml-circular-23-2010",
+    "original_filename": "feb232010aml23e.pdf",
+    "pdf_path": "/pdfs/e11e7255cdde61825ab7d7ee20690ec1b8e1df63f93bddc4d002e15a72633eda.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "581c8e1ad43e21c5ab8346b1a5dac4fa1f6b4ccccffb19973a64e8fb1e79fc82": {
+    "sha256": "581c8e1ad43e21c5ab8346b1a5dac4fa1f6b4ccccffb19973a64e8fb1e79fc82",
+    "slug": "aml-circular-22-2009",
+    "original_filename": "apr2109aml22.pdf",
+    "pdf_path": "/pdfs/581c8e1ad43e21c5ab8346b1a5dac4fa1f6b4ccccffb19973a64e8fb1e79fc82.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "528d782ee834d232d750faef86b5957e4290200dbab6efd036b87d192e542dc2": {
+    "sha256": "528d782ee834d232d750faef86b5957e4290200dbab6efd036b87d192e542dc2",
+    "slug": "aml-circular-21-2009",
+    "original_filename": "apr2109aml21.pdf",
+    "pdf_path": "/pdfs/528d782ee834d232d750faef86b5957e4290200dbab6efd036b87d192e542dc2.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "96ab6d8b4347c221b71389b1320b98957b67adabd1a824bb06aef594fbda915d": {
+    "sha256": "96ab6d8b4347c221b71389b1320b98957b67adabd1a824bb06aef594fbda915d",
+    "slug": "aml-circular-20-2008",
+    "original_filename": "aug142008aml20e.pdf",
+    "pdf_path": "/pdfs/96ab6d8b4347c221b71389b1320b98957b67adabd1a824bb06aef594fbda915d.pdf",
+    "pages": 2,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "1acd69ca9eb0a52709f0309bdc16b888309d6fd2e864ea6a5a660257e9e40b3b": {
+    "sha256": "1acd69ca9eb0a52709f0309bdc16b888309d6fd2e864ea6a5a660257e9e40b3b",
+    "slug": "aml-circular-19-2008",
+    "original_filename": "aug142008aml19e.pdf",
+    "pdf_path": "/pdfs/1acd69ca9eb0a52709f0309bdc16b888309d6fd2e864ea6a5a660257e9e40b3b.pdf",
+    "pages": 3,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "88c8285b5c88696c17eda0b0c9b157fc78e74dccdeb44bf3b8fe11c2a9450343": {
+    "sha256": "88c8285b5c88696c17eda0b0c9b157fc78e74dccdeb44bf3b8fe11c2a9450343",
+    "slug": "aml-circular-18-2008",
+    "original_filename": "aug102008aml18e.pdf",
+    "pdf_path": "/pdfs/88c8285b5c88696c17eda0b0c9b157fc78e74dccdeb44bf3b8fe11c2a9450343.pdf",
+    "pages": 2,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "9a232cadc3c0946224c16eb9ea9d2bd92e4cc30714cdba74c81e773e5e8dd88d": {
+    "sha256": "9a232cadc3c0946224c16eb9ea9d2bd92e4cc30714cdba74c81e773e5e8dd88d",
+    "slug": "aml-circular-17-2008",
+    "original_filename": "jun292008aml17.pdf",
+    "pdf_path": "/pdfs/9a232cadc3c0946224c16eb9ea9d2bd92e4cc30714cdba74c81e773e5e8dd88d.pdf",
+    "pages": 9,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "438f11ed8dca10ff9fa8db79c875cf808b720dee0374563200ec9291484b19aa": {
+    "sha256": "438f11ed8dca10ff9fa8db79c875cf808b720dee0374563200ec9291484b19aa",
+    "slug": "aml-circular-16-2008",
+    "original_filename": "apr1508aml16.pdf",
+    "pdf_path": "/pdfs/438f11ed8dca10ff9fa8db79c875cf808b720dee0374563200ec9291484b19aa.pdf",
+    "pages": 10,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "5298529ecbcec0d684209e8f42398428b3a33a757ca32e4678246d3a41ea601c": {
+    "sha256": "5298529ecbcec0d684209e8f42398428b3a33a757ca32e4678246d3a41ea601c",
+    "slug": "aml-circular-15-2008",
+    "original_filename": "mar2408aml15.pdf",
+    "pdf_path": "/pdfs/5298529ecbcec0d684209e8f42398428b3a33a757ca32e4678246d3a41ea601c.pdf",
+    "pages": 7,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "1f1a65c8ac8576b53cfdec2a421993b56274e5c1a82bb10ee201795545028c00": {
+    "sha256": "1f1a65c8ac8576b53cfdec2a421993b56274e5c1a82bb10ee201795545028c00",
+    "slug": "aml-circular-14-2007",
+    "original_filename": "sep2507aml14e.pdf",
+    "pdf_path": "/pdfs/1f1a65c8ac8576b53cfdec2a421993b56274e5c1a82bb10ee201795545028c00.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "4b980aecdf7d4b81fed77563b8597419f7831b33999b3adb6c1ce4ff98662418": {
+    "sha256": "4b980aecdf7d4b81fed77563b8597419f7831b33999b3adb6c1ce4ff98662418",
+    "slug": "aml-circular-13-2007",
+    "original_filename": "sep2407alm13e.pdf",
+    "pdf_path": "/pdfs/4b980aecdf7d4b81fed77563b8597419f7831b33999b3adb6c1ce4ff98662418.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "19b36b2b3f43150e524c5d132e6e2c2749453d5c17cbfbabf3871558a7867eb7": {
+    "sha256": "19b36b2b3f43150e524c5d132e6e2c2749453d5c17cbfbabf3871558a7867eb7",
+    "slug": "aml-circular-12-2007",
+    "original_filename": "sep2007alm12e.pdf",
+    "pdf_path": "/pdfs/19b36b2b3f43150e524c5d132e6e2c2749453d5c17cbfbabf3871558a7867eb7.pdf",
+    "pages": 2,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "640b503b41dce1b065504664b9da29e19c6280154949bd17e01c3b60bac72bc6": {
+    "sha256": "640b503b41dce1b065504664b9da29e19c6280154949bd17e01c3b60bac72bc6",
+    "slug": "aml-circular-11-2007",
+    "original_filename": "feb2007aml11e.pdf",
+    "pdf_path": "/pdfs/640b503b41dce1b065504664b9da29e19c6280154949bd17e01c3b60bac72bc6.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "c5143c26dc500b4a76a00dc14ab58045b0ce65dd021548cab0bed808e49dfcd8": {
+    "sha256": "c5143c26dc500b4a76a00dc14ab58045b0ce65dd021548cab0bed808e49dfcd8",
+    "slug": "aml-circular-10-2006",
+    "original_filename": "feb1606aml10e.pdf",
+    "pdf_path": "/pdfs/c5143c26dc500b4a76a00dc14ab58045b0ce65dd021548cab0bed808e49dfcd8.pdf",
+    "pages": 8,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "09ba4dc5b273daba7037e942862c0978683b4c602a272c0bf259ef6a73262693": {
+    "sha256": "09ba4dc5b273daba7037e942862c0978683b4c602a272c0bf259ef6a73262693",
+    "slug": "aml-circular-09-2005",
+    "original_filename": "dec2905aml09e.pdf",
+    "pdf_path": "/pdfs/09ba4dc5b273daba7037e942862c0978683b4c602a272c0bf259ef6a73262693.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "c0cc1eed1112bae086dd32ce21272470ff508b248004b568b0189ba17f989195": {
+    "sha256": "c0cc1eed1112bae086dd32ce21272470ff508b248004b568b0189ba17f989195",
+    "slug": "aml-circular-08-2005",
+    "original_filename": "dec2105aml08e.pdf",
+    "pdf_path": "/pdfs/c0cc1eed1112bae086dd32ce21272470ff508b248004b568b0189ba17f989195.pdf",
+    "pages": 8,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "8acf9b0bd2b80cf60f024eac7343297c6130f5d1677feec56274988da80c4b0f": {
+    "sha256": "8acf9b0bd2b80cf60f024eac7343297c6130f5d1677feec56274988da80c4b0f",
+    "slug": "aml-circular-07-2005",
+    "original_filename": "aug1405aml07e.pdf",
+    "pdf_path": "/pdfs/8acf9b0bd2b80cf60f024eac7343297c6130f5d1677feec56274988da80c4b0f.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "80ca7a23efa9d30d05f5d76f44bfbe6df13a456ddb68e7437fc444639777b2b1": {
+    "sha256": "80ca7a23efa9d30d05f5d76f44bfbe6df13a456ddb68e7437fc444639777b2b1",
+    "slug": "aml-circular-06-2005",
+    "original_filename": "sep0705aml06e.pdf",
+    "pdf_path": "/pdfs/80ca7a23efa9d30d05f5d76f44bfbe6df13a456ddb68e7437fc444639777b2b1.pdf",
+    "pages": 2,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "1d0d11e5d8c63356297091e4ac64c91dd91f193829dbd0e869410ebbf8688888": {
+    "sha256": "1d0d11e5d8c63356297091e4ac64c91dd91f193829dbd0e869410ebbf8688888",
+    "slug": "aml-circular-05-2003",
+    "original_filename": "may2203aml05e.pdf",
+    "pdf_path": "/pdfs/1d0d11e5d8c63356297091e4ac64c91dd91f193829dbd0e869410ebbf8688888.pdf",
+    "pages": 3,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "66b3d699655c88b03a08219f238eb16e41ba5b4b54f937fdf359896bae808f0c": {
+    "sha256": "66b3d699655c88b03a08219f238eb16e41ba5b4b54f937fdf359896bae808f0c",
+    "slug": "aml-circular-04-2002",
+    "original_filename": "dec2302aml04e.pdf",
+    "pdf_path": "/pdfs/66b3d699655c88b03a08219f238eb16e41ba5b4b54f937fdf359896bae808f0c.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "cd09b37216e6a90e5e703a37d990c0cb15ce93c451e3a9edf9d168a02cf859c9": {
+    "sha256": "cd09b37216e6a90e5e703a37d990c0cb15ce93c451e3a9edf9d168a02cf859c9",
+    "slug": "aml-circular-03-2002",
+    "original_filename": "dec1002aml03e.pdf",
+    "pdf_path": "/pdfs/cd09b37216e6a90e5e703a37d990c0cb15ce93c451e3a9edf9d168a02cf859c9.pdf",
+    "pages": 1,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "7521dd0a46ac791c976ad6e6a0ae74d3e593a9cf5b16a7fd7414c3b54e0af292": {
+    "sha256": "7521dd0a46ac791c976ad6e6a0ae74d3e593a9cf5b16a7fd7414c3b54e0af292",
+    "slug": "aml-circular-02-2002",
+    "original_filename": "jul1702aml02e.pdf",
+    "pdf_path": "/pdfs/7521dd0a46ac791c976ad6e6a0ae74d3e593a9cf5b16a7fd7414c3b54e0af292.pdf",
+    "pages": 6,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  },
+  "ef7c092700108aef40944884c4e94dd10a08b33186da6c10cb4c49f17a4c6a99": {
+    "sha256": "ef7c092700108aef40944884c4e94dd10a08b33186da6c10cb4c49f17a4c6a99",
+    "slug": "aml-circular-01-2002",
+    "original_filename": "may1802aml01e.pdf",
+    "pdf_path": "/pdfs/ef7c092700108aef40944884c4e94dd10a08b33186da6c10cb4c49f17a4c6a99.pdf",
+    "pages": 6,
+    "processed_at": "2026-12-23T07:13:12.897Z",
+    "model": "official-bfiu-portal"
+  }
+}

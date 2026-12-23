@@ -1,0 +1,60 @@
+{
+  "slug": "feod-circular-05-2026",
+  "key": {
+    "family": "FEOD",
+    "issuer": "FEOD",
+    "type": "circular",
+    "number": 5,
+    "year": 2026
+  },
+  "memo_no": "BB/FEOD(Imp)/2026-0512",
+  "title_en": "Automated Online Matching of Import Bills of Entry Against LC Payments",
+  "title_bn": null,
+  "date_issued": "2026-03-19",
+  "date_effective": "2026-04-01",
+  "original_language": "en",
+  "addressees": [
+    "All Authorized Dealers in Foreign Exchange in Bangladesh"
+  ],
+  "signatory": {
+    "name": "Nasreen Akhter",
+    "designation": "Director (FEOD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Automated Online Matching of Import Bills of Entry Against LC Payments.**\n\n1. Authorized Dealer (AD) banks must electronically match customs Bills of Entry against settled LC payments within **120 days** of remittance using the integrated Online Import Monitoring System.\n\n2. Unmatched import payments exceeding **USD 25,000** must be escalated monthly to FEOD compliance officers.\n\nYours faithfully,\n**Nasreen Akhter**\nDirector (FEOD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Automated Online Matching of Import Bills of Entry Against LC Payments.**\n\n1. Authorized Dealer (AD) banks must electronically match customs Bills of Entry against settled LC payments within **120 days** of remittance using the integrated Online Import Monitoring System.\n\n2. Unmatched import payments exceeding **USD 25,000** must be escalated monthly to FEOD compliance officers.\n\nYours faithfully,\n**Nasreen Akhter**\nDirector (FEOD)",
+  "summary_en": "Requires electronic Bill of Entry matching against LC payments within 120 days and monthly escalation of unmatched payments above USD 25,000.",
+  "key_points_en": [
+    "120-day matching SLA for customs Bills of Entry vs LC payments.",
+    "Monthly escalation for unmatched sums above USD 25,000."
+  ],
+  "annexures": [],
+  "topics": [
+    "import/lc",
+    "foreign-exchange/trade-transactions"
+  ],
+  "tags": [
+    "Bill of Entry",
+    "import monitoring",
+    "LC",
+    "FEOD"
+  ],
+  "applies_to": [
+    "Authorized Dealers",
+    "Importers"
+  ],
+  "references": [],
+  "status": "active",
+  "source": {
+    "sha256": "edd81773faec7c1f94d68cc63acbb79fdaa354fc583d36b8980d206758f35c6e",
+    "pdf_path": "/pdfs/edd81773faec7c1f94d68cc63acbb79fdaa354fc583d36b8980d206758f35c6e.pdf",
+    "original_filename": "feod-circular-05-2026-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

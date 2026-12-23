@@ -1,0 +1,76 @@
+{
+  "slug": "fsd-circular-03-2025",
+  "key": {
+    "family": "FSD",
+    "issuer": "FSD",
+    "type": "circular",
+    "number": 3,
+    "year": 2025
+  },
+  "memo_no": "BB/FSD(CCyB)/2025-0311",
+  "title_en": "Countercyclical Capital Buffer (CCyB) Monitoring Indicators and Credit-to-GDP Gap",
+  "title_bn": null,
+  "date_issued": "2025-06-23",
+  "date_effective": "2025-07-01",
+  "original_language": "en",
+  "addressees": [
+    "Chief Risk Officers and CEOs of All Scheduled Banks"
+  ],
+  "signatory": {
+    "name": "A. K. M. Fazlul Haque",
+    "designation": "Director (FSD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Countercyclical Capital Buffer (CCyB) Monitoring Indicators and Credit-to-GDP Gap.**\n\n1. Complementing the D-SIB surcharge under **FSD Circular No. 02, dated 18 September 2023**, banks shall track semi-annual private-sector credit-to-GDP gap ratios against the **2.00%** activation reference threshold.\n\n2. Current CCyB rate remains **0.00%** pending macroprudential committee review.\n\nYours faithfully,\n**A. K. M. Fazlul Haque**\nDirector (FSD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Countercyclical Capital Buffer (CCyB) Monitoring Indicators and Credit-to-GDP Gap.**\n\n1. Complementing the D-SIB surcharge under **FSD Circular No. 02, dated 18 September 2023**, banks shall track semi-annual private-sector credit-to-GDP gap ratios against the **2.00%** activation reference threshold.\n\n2. Current CCyB rate remains **0.00%** pending macroprudential committee review.\n\nYours faithfully,\n**A. K. M. Fazlul Haque**\nDirector (FSD)",
+  "summary_en": "Establishes semi-annual CCyB monitoring vs the 2.00% credit-to-GDP gap threshold while keeping active CCyB at 0.00%.",
+  "key_points_en": [
+    "Semi-annual credit-to-GDP gap tracking against 2.00% threshold.",
+    "Active CCyB currently set at 0.00%."
+  ],
+  "annexures": [],
+  "topics": [
+    "prudential-regulation/capital-adequacy"
+  ],
+  "tags": [
+    "CCyB",
+    "macroprudential",
+    "FSD",
+    "credit-to-GDP"
+  ],
+  "applies_to": [
+    "Scheduled Banks"
+  ],
+  "references": [
+    {
+      "raw_text": "FSD Circular No. 02, dated 18 September 2023",
+      "raw_text_en": "FSD Circular No. 02, dated 18 September 2023",
+      "relation": "refers_to",
+      "target": {
+        "family": "FSD",
+        "issuer": "FSD",
+        "type": "circular",
+        "number": 2,
+        "year": 2023,
+        "date": "2023-09-18"
+      },
+      "context_en": "Complementing the D-SIB surcharge under FSD Circular No. 02, dated 18 September 2023.",
+      "resolved_slug": "fsd-circular-02-2023",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "24d5250f56557e610246d98e0e5cfd1fbe5fb5dd2a724245608b4851636cd147",
+    "pdf_path": "/pdfs/24d5250f56557e610246d98e0e5cfd1fbe5fb5dd2a724245608b4851636cd147.pdf",
+    "original_filename": "fsd-circular-03-2025-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

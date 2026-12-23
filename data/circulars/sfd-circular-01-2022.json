@@ -62,10 +62,17 @@
   ],
   "status": "active",
   "source": {
-    "sha256": "bbe8eb0622e92da514bd5a3698fb0ed2d6f779505a62fb332efd1c428c8e92f7",
-    "pdf_path": "/pdfs/bbe8eb0622e92da514bd5a3698fb0ed2d6f779505a62fb332efd1c428c8e92f7.pdf",
+    "sha256": "79a72cb7120f50148ac9adb3826fc0c078e8b1b880e6288b5bf58416ae69a284",
+    "pdf_path": "/pdfs/79a72cb7120f50148ac9adb3826fc0c078e8b1b880e6288b5bf58416ae69a284.pdf",
     "original_filename": "sfd-circular-01-2022-sample.pdf",
-    "pages": 1
+    "pages": 1,
+    "official_pdf_urls": {
+      "english": "https://www.bb.org.bd/mediaroom/circulars/gbcrd/jan092022sfdl01e.pdf",
+      "bangla": null,
+      "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circulars"
+    },
+    "provenance_tier": "bilingual-specimen",
+    "catalog_source": "Bangladesh Bank Official Circular Catalog (MIT: NayemHasanLoLMan/Download-and-Read-Scripts)"
   },
   "pipeline": {
     "model": "sample-fixture",

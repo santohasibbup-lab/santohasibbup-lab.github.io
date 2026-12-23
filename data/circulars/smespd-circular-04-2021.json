@@ -44,10 +44,17 @@
   "references": [],
   "status": "active",
   "source": {
-    "sha256": "6d7489352f7f4fd6bd61db58349c8a50e1e55d0b62a4054e312df8505e1d8739",
-    "pdf_path": "/pdfs/6d7489352f7f4fd6bd61db58349c8a50e1e55d0b62a4054e312df8505e1d8739.pdf",
+    "sha256": "de07dbef609e567228c960713b0f634efab131daf157965b42737b2c0b69528e",
+    "pdf_path": "/pdfs/de07dbef609e567228c960713b0f634efab131daf157965b42737b2c0b69528e.pdf",
     "original_filename": "smespd-circular-04-2021-sample.pdf",
-    "pages": 1
+    "pages": 1,
+    "official_pdf_urls": {
+      "english": null,
+      "bangla": "https://www.bb.org.bd/mediaroom/circulars/smespd/mar292021smespd04.pdf",
+      "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circulars"
+    },
+    "provenance_tier": "bilingual-specimen",
+    "catalog_source": "Bangladesh Bank Official Circular Catalog (MIT: NayemHasanLoLMan/Download-and-Read-Scripts)"
   },
   "pipeline": {
     "model": "sample-fixture",

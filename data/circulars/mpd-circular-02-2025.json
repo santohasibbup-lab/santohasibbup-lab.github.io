@@ -45,12 +45,19 @@
     "Primary Dealers"
   ],
   "references": [],
-  "status": "active",
+  "status": "superseded",
   "source": {
-    "sha256": "ce79c8abe368c5d07eef4f2dd7cbfa03e9d36f015e601e973463f7fd98690c8c",
-    "pdf_path": "/pdfs/ce79c8abe368c5d07eef4f2dd7cbfa03e9d36f015e601e973463f7fd98690c8c.pdf",
+    "sha256": "07f9c81f712530bc51ec155abc3f0548e22851b2d83436b5bf66980ff96e8fe4",
+    "pdf_path": "/pdfs/07f9c81f712530bc51ec155abc3f0548e22851b2d83436b5bf66980ff96e8fe4.pdf",
     "original_filename": "mpd-circular-02-2025-sample.pdf",
-    "pages": 1
+    "pages": 1,
+    "official_pdf_urls": {
+      "english": null,
+      "bangla": "https://www.bb.org.bd/mediaroom/circulars/mpd/jul152025mpd02.pdf",
+      "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circulars"
+    },
+    "provenance_tier": "bilingual-specimen",
+    "catalog_source": "Bangladesh Bank Official Circular Catalog (MIT: NayemHasanLoLMan/Download-and-Read-Scripts)"
   },
   "pipeline": {
     "model": "sample-fixture",

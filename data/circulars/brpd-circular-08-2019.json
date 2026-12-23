@@ -55,15 +55,15 @@
         "date": "2012-09-23"
       },
       "context_en": "Partially amending BRPD Circular No. 14, dated 23 September 2012, the past-due counting period for term loans shall commence after 6 months.",
-      "resolved_slug": "stub-brpd-circular-14-2012",
-      "is_stub": true,
-      "match_note": "stub"
+      "resolved_slug": "brpd-master-circular-14-2012",
+      "is_stub": false,
+      "match_note": "exact-master-equiv"
     }
   ],
   "status": "active",
   "source": {
-    "sha256": "84a7d3851c2715c9c22cacd991685c6a5f99789d0be6db8350e53d9485fa6aa2",
-    "pdf_path": "/pdfs/84a7d3851c2715c9c22cacd991685c6a5f99789d0be6db8350e53d9485fa6aa2.pdf",
+    "sha256": "dbe69eb37351932a56326456b9317e8e53b04cd3677a4b5253ef04a2cc3023f2",
+    "pdf_path": "/pdfs/dbe69eb37351932a56326456b9317e8e53b04cd3677a4b5253ef04a2cc3023f2.pdf",
     "original_filename": "brpd-circular-08-2019-sample.pdf",
     "pages": 1
   },

@@ -76,11 +76,28 @@ export const SignatorySchema = z.object({
 });
 export type Signatory = z.infer<typeof SignatorySchema>;
 
+export const OfficialPdfUrlsSchema = z.object({
+  english: z.string().nullable().optional(),
+  bangla: z.string().nullable().optional(),
+  portal_page: z.string().nullable().optional(),
+});
+export type OfficialPdfUrls = z.infer<typeof OfficialPdfUrlsSchema>;
+
+export const ProvenanceTierSchema = z.enum([
+  'official-pdf-vaulted',
+  'official-portal-linked',
+  'bilingual-specimen',
+]);
+export type ProvenanceTier = z.infer<typeof ProvenanceTierSchema>;
+
 export const SourceSchema = z.object({
   sha256: z.string(),
   pdf_path: z.string(),
   original_filename: z.string(),
-  pages: z.number().int().positive(),
+  pages: z.number().int().nonnegative(),
+  official_pdf_urls: OfficialPdfUrlsSchema.optional(),
+  provenance_tier: ProvenanceTierSchema.optional(),
+  catalog_source: z.string().optional(),
 });
 export type Source = z.infer<typeof SourceSchema>;
 

@@ -1,0 +1,78 @@
+{
+  "slug": "sfd-circular-02-2026",
+  "key": {
+    "family": "SFD",
+    "issuer": "SFD",
+    "type": "circular",
+    "number": 2,
+    "year": 2026
+  },
+  "memo_no": "BB/SFD(Taxo)/2026-0215",
+  "title_en": "Mandatory Climate Risk Disclosure and Green Taxonomy Mapping for FY 2026-27",
+  "title_bn": null,
+  "date_issued": "2026-06-30",
+  "date_effective": "2026-07-01",
+  "original_language": "en",
+  "addressees": [
+    "All Scheduled Banks and Finance Companies"
+  ],
+  "signatory": {
+    "name": "Chowdhury Liakat Ali",
+    "designation": "Director (SFD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Mandatory Climate Risk Disclosure and Green Taxonomy Mapping for FY 2026-27.**\n\n1. Building on **SFD Circular No. 01, dated 26 June 2022**, all banks and finance companies shall map funded portfolios exceeding **BDT 5 crore** against the Bangladesh Green Taxonomy and publish annual climate-risk disclosures within **90 days** of fiscal year end.\n\n2. Scope **1** and Scope **2** operational emissions must be included starting FY **2026-27**.\n\nYours faithfully,\n**Chowdhury Liakat Ali**\nDirector (SFD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Mandatory Climate Risk Disclosure and Green Taxonomy Mapping for FY 2026-27.**\n\n1. Building on **SFD Circular No. 01, dated 26 June 2022**, all banks and finance companies shall map funded portfolios exceeding **BDT 5 crore** against the Bangladesh Green Taxonomy and publish annual climate-risk disclosures within **90 days** of fiscal year end.\n\n2. Scope **1** and Scope **2** operational emissions must be included starting FY **2026-27**.\n\nYours faithfully,\n**Chowdhury Liakat Ali**\nDirector (SFD)",
+  "summary_en": "Mandates Bangladesh Green Taxonomy mapping for loans above BDT 5 crore and annual climate-risk + Scope 1/2 emissions disclosures within 90 days.",
+  "key_points_en": [
+    "Green Taxonomy mapping for exposures above BDT 5 crore.",
+    "Scope 1 and Scope 2 disclosures within 90 days of fiscal year end."
+  ],
+  "annexures": [],
+  "topics": [
+    "credit-refinance/sustainable-finance",
+    "general-admin/regulatory-returns"
+  ],
+  "tags": [
+    "climate disclosure",
+    "green taxonomy",
+    "ESG",
+    "SFD"
+  ],
+  "applies_to": [
+    "Scheduled Banks",
+    "Finance Companies"
+  ],
+  "references": [
+    {
+      "raw_text": "SFD Circular No. 01, dated 26 June 2022",
+      "raw_text_en": "SFD Circular No. 01, dated 26 June 2022",
+      "relation": "refers_to",
+      "target": {
+        "family": "SFD",
+        "issuer": "SFD",
+        "type": "circular",
+        "number": 1,
+        "year": 2022,
+        "date": "2022-06-26"
+      },
+      "context_en": "Building on SFD Circular No. 01, dated 26 June 2022, banks must map portfolios against the Green Taxonomy.",
+      "resolved_slug": "sfd-circular-01-2022",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "4900b7413d6ba7c61c398ee7ddd1023e392658dfba467a89cd541810764bf7b8",
+    "pdf_path": "/pdfs/4900b7413d6ba7c61c398ee7ddd1023e392658dfba467a89cd541810764bf7b8.pdf",
+    "original_filename": "sfd-circular-02-2026-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

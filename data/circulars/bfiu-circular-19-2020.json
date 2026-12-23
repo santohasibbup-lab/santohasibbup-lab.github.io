@@ -57,15 +57,15 @@
         "date": "2014-06-16"
       },
       "context_en": "In continuation of BFIU Circular No. 10, dated 16 June 2014, institutions may conduct paperless onboarding using NID verification.",
-      "resolved_slug": "stub-bfiu-circular-10-2014",
-      "is_stub": true,
-      "match_note": "stub"
+      "resolved_slug": "bfiu-master-circular-10-2014",
+      "is_stub": false,
+      "match_note": "exact-master-equiv"
     }
   ],
   "status": "superseded",
   "source": {
-    "sha256": "903b505df7187ac445cb4fea4be1800edd3a37a691eb9ea64b18ae77e68f6cc9",
-    "pdf_path": "/pdfs/903b505df7187ac445cb4fea4be1800edd3a37a691eb9ea64b18ae77e68f6cc9.pdf",
+    "sha256": "b276087f76aa943a6bce9291af1e96434cfdf92b941919ffcb8d5793ab2d1eeb",
+    "pdf_path": "/pdfs/b276087f76aa943a6bce9291af1e96434cfdf92b941919ffcb8d5793ab2d1eeb.pdf",
     "original_filename": "bfiu-circular-19-2020-sample.pdf",
     "pages": 1
   },
@@ -73,7 +73,9 @@
     "model": "sample-fixture",
     "prompt_version": "1.0.0",
     "extracted_at": "2026-12-19T00:00:00.000Z",
-    "qa_warnings": [],
+    "qa_warnings": [
+      "Citation date mismatch: \"BFIU Circular No. 10, dated 16 June 2014\" cites 2014-06-16 but bfiu-master-circular-10-2014 is dated 2014-12-28."
+    ],
     "human_reviewed": false
   }
 }

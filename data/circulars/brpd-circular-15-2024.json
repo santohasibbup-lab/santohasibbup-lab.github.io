@@ -56,17 +56,24 @@
         "date": "2012-09-23"
       },
       "context_en": "This Master Circular consolidates earlier directives including BRPD Circular No. 14, dated 23 September 2012.",
-      "resolved_slug": "stub-brpd-circular-14-2012",
-      "is_stub": true,
-      "match_note": "stub"
+      "resolved_slug": "brpd-master-circular-14-2012",
+      "is_stub": false,
+      "match_note": "exact-master-equiv"
     }
   ],
-  "status": "active",
+  "status": "amended",
   "source": {
-    "sha256": "eb8aebf3fb1004aa01b3c0c900f306190c8f2bfbc9671b499c1ba81e21ce790c",
-    "pdf_path": "/pdfs/eb8aebf3fb1004aa01b3c0c900f306190c8f2bfbc9671b499c1ba81e21ce790c.pdf",
+    "sha256": "e45dc29f5f2d8d39d72a550ee72dd2041e1bbf4946837bcba92bded9e432fe74",
+    "pdf_path": "/pdfs/e45dc29f5f2d8d39d72a550ee72dd2041e1bbf4946837bcba92bded9e432fe74.pdf",
     "original_filename": "brpd-master-circular-15-2024-sample.pdf",
-    "pages": 1
+    "pages": 1,
+    "official_pdf_urls": {
+      "english": "https://www.bb.org.bd/mediaroom/circulars/brpd/nov272024brpd15e.pdf",
+      "bangla": null,
+      "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circulars"
+    },
+    "provenance_tier": "bilingual-specimen",
+    "catalog_source": "Bangladesh Bank Official Circular Catalog (MIT: NayemHasanLoLMan/Download-and-Read-Scripts)"
   },
   "pipeline": {
     "model": "sample-fixture",
