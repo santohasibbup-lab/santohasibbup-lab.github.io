@@ -1,0 +1,98 @@
+{
+  "slug": "fe-circular-03-2018",
+  "key": {
+    "family": "FEPD",
+    "issuer": "FE",
+    "type": "circular",
+    "number": 3,
+    "year": 2018
+  },
+  "memo_no": "BB/FEPD/Export/2018-0312",
+  "title_en": "Cash incentive/export subsidy against export of software, ITES and hardware",
+  "title_bn": "সফটওয়্যার, আইটিইএস এবং হার্ডওয়্যার রপ্তানির বিপরীতে নগদ সহায়তা/রপ্তানি ভর্তুকি প্রদান।",
+  "date_issued": "2018-02-08",
+  "date_effective": "2018-02-08",
+  "original_language": "bn",
+  "addressees": [
+    "All Authorized Dealers in Foreign Exchange in Bangladesh"
+  ],
+  "signatory": {
+    "name": "A. K. M. Rezaul Karim",
+    "designation": "General Manager (FEPD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Cash incentive/export subsidy against export of software, ITES and hardware.**\n\n1. In continuation of our **FE Circular No. 09, dated 14 July 2017**, it is hereby notified that the Government has decided to extend export subsidy/cash incentive facilities at the rate of **10%** on net export proceeds realized from the export of software, ITES (Information Technology Enabled Services) and hardware.\n\n2. Eligible applicants must submit Format-A certificate issued by the Authorized Dealer (AD) bank, Proceeds Realization Certificate (PRC), ICT Form-C, SWIFT copy, and certification from BASIS (Bangladesh Association of Software and Information Services) within 180 days of repatriation of export proceeds.\n\n3. Earlier instructions issued via **FE Circular No. 14, dated 12 May 2002** regarding general foreign exchange reporting and retention quotas shall remain unchanged where consistent with this circular.\n\n4. All other instructions outlined in **FE Circular No. 09, dated 14 July 2017** shall remain valid.\n\nYours faithfully,\n**A. K. M. Rezaul Karim**\nGeneral Manager (FEPD)",
+  "body_original": "মহোদয়,\n\n**বিষয়: সফটওয়্যার, আইটিইএস এবং হার্ডওয়্যার রপ্তানির বিপরীতে নগদ সহায়তা/রপ্তানি ভর্তুকি প্রদান।**\n\n১। আমাদের **এফই সার্কুলার নং-০৯, তারিখ: ১৪ জুলাই ২০১৭**-এর ধারাবাহিকতায় জানানো যাচ্ছে যে, সফটওয়্যার, আইটিইএস এবং হার্ডওয়্যার রপ্তানির বিপরীতে আদায়কৃত নিট রপ্তানি আয়ের ওপর **১০%** হারে রপ্তানি ভর্তুকি/নগদ সহায়তা সুবিধা প্রদানের সিদ্ধান্ত সরকার গ্রহণ করেছে।\n\n২। যোগ্য আবেদনকারীদের রপ্তানি আয় প্রত্যাবাসনের ১৮০ দিনের মধ্যে অনুমোদিত ডিলার (এডি) ব্যাংক কর্তৃক প্রদত্ত ফরম্যাট-এ প্রত্যয়নপত্র, প্রত্যাবাসন সনদ (পিআরসি), আইসিটি ফরম-সি, সুইফট কপি এবং বেসিস-এর সনদপত্র দাখিল করতে হবে।\n\n৩। সাধারণ বৈদেশিক মুদ্রা প্রতিবেদন এবং রিটেনশন কোটা সংক্রান্ত **এফই সার্কুলার নং-১৪, তারিখ: ১২ মে ২০০২**-এর মাধ্যমে জারিকৃত পূর্ববর্তী নির্দেশনাসমূহ এই সার্কুলারের সাথে সঙ্গতিপূর্ণ থাকা সাপেক্ষে অপরিবর্তিত থাকবে।\n\n৪। **এফই সার্কুলার নং-০৯, তারিখ: ১৪ জুলাই ২০১৭**-এ উল্লিখিত অন্যান্য সকল নির্দেশনা বহাল থাকবে।\n\nবিনীত,\n**এ. কে. এম. রেজাউল করিম**\nমহাব্যবস্থাপক (এফইপিডি)",
+  "summary_en": "Historical 2018 circular extending a 10% cash incentive on software, ITES, and hardware exports within 180 days of repatriation. Issued in continuation of FE Circular No. 09 (2017) and referencing FE Circular No. 14 (2002). Subsequently amended in 2021 and superseded by FEPD-1 Circular No. 44 (2026).",
+  "key_points_en": [
+    "Set 10% cash incentive rate for software, ITES, and hardware exports in 2018.",
+    "Required submission within 180 days of repatriation with BASIS certification and Format-A.",
+    "Issued in continuation of FE Circular No. 09 (2017)."
+  ],
+  "annexures": [],
+  "topics": [
+    "export/cash-incentive",
+    "export/export-policy"
+  ],
+  "tags": [
+    "software",
+    "ITES",
+    "hardware",
+    "cash incentive",
+    "Format-A",
+    "BASIS"
+  ],
+  "applies_to": [
+    "Authorized Dealers",
+    "Exporters"
+  ],
+  "references": [
+    {
+      "raw_text": "এফই সার্কুলার নং-০৯, তারিখ: ১৪ জুলাই ২০১৭",
+      "raw_text_en": "FE Circular No. 09, dated 14 July 2017",
+      "relation": "in_continuation_of",
+      "target": {
+        "family": "FEPD",
+        "issuer": "FE",
+        "type": "circular",
+        "number": 9,
+        "year": 2017,
+        "date": "2017-07-14"
+      },
+      "context_en": "In continuation of our FE Circular No. 09, dated 14 July 2017, it is hereby notified that the Government has decided to extend export subsidy/cash incentive facilities at 10%.",
+      "resolved_slug": "fe-circular-09-2017",
+      "is_stub": false,
+      "match_note": "exact"
+    },
+    {
+      "raw_text": "এফই সার্কুলার নং-১৪, তারিখ: ১২ মে ২০০২",
+      "raw_text_en": "FE Circular No. 14, dated 12 May 2002",
+      "relation": "refers_to",
+      "target": {
+        "family": "FEPD",
+        "issuer": "FE",
+        "type": "circular",
+        "number": 14,
+        "year": 2002,
+        "date": "2002-05-12"
+      },
+      "context_en": "Earlier instructions issued via FE Circular No. 14, dated 12 May 2002 regarding reporting and retention quotas shall remain unchanged.",
+      "resolved_slug": "stub-fepd-circular-14-2002",
+      "is_stub": true,
+      "match_note": "stub"
+    }
+  ],
+  "status": "superseded",
+  "source": {
+    "sha256": "36d3c0af0a9792de335416a077c7b580b36fd3e006dd3add03bf38cb3b363baa",
+    "pdf_path": "/pdfs/36d3c0af0a9792de335416a077c7b580b36fd3e006dd3add03bf38cb3b363baa.pdf",
+    "original_filename": "fe-circular-03-2018-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

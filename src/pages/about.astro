@@ -1,0 +1,83 @@
+---
+import Base from '../layouts/Base.astro';
+import { getGlossary, getQaReport } from '../lib/data.js';
+
+const glossaryEntries = Object.entries(getGlossary());
+const qaReport = getQaReport();
+---
+
+<Base
+  title="Method and glossary"
+  description="Translation fidelity standards, automated QA checks, manual PDF ingestion workflow, and standardized Bangla to English regulatory glossary."
+>
+  <div class="wrap page-main">
+    <nav class="breadcrumbs"><a href="/">Archive</a> / <span>About</span></nav>
+    <header class="page-header">
+      <h1>Method, fidelity, and glossary</h1>
+      <p style="color: var(--c-muted); max-width: 70ch;">
+        How the archive ingests PDFs, translates Bangla clauses literally, checks numbers and citations, and stitches every circular to its predecessors.
+      </p>
+    </header>
+
+    <div style="display: grid; gap: 1.25rem;">
+      <section class="panel">
+        <h2 style="font-size: var(--t-m); margin-bottom: 0.6rem;">Source and legal disclaimer</h2>
+        <p style="font-size: var(--t-s); margin-bottom: 0.6rem;">
+          Official circulars are published by Bangladesh Bank on <a class="inline-link" href="https://www.bb.org.bd/" target="_blank" rel="noopener noreferrer">bb.org.bd</a>. Because that portal blocks automated downloads, PDFs enter this archive via manual archival intake and optional daily sync folders.
+        </p>
+        <p style="font-size: var(--t-s);">
+          <strong>Disclaimer:</strong> All Bangla-to-English translations are unofficial AI-assisted literal renderings built to preserve every clause, figure, date, and reference. The original Bangladesh Bank PDF is always the legally authoritative document.
+        </p>
+      </section>
+
+      <section class="panel">
+        <h2 style="font-size: var(--t-m); margin-bottom: 0.6rem;">Literal translation rules and automated QA</h2>
+        <ul style="padding-left: 1.2rem; font-size: var(--t-s); color: var(--c-muted); display: grid; gap: 0.35rem;">
+          <li>Every sentence, clause, sub-clause, table, footnote, memo number, signature block, and annexure is translated literally without summarizing.</li>
+          <li>Original structure is preserved (ক, খ, গ to (a), (b), (c); ১, ২, ৩ to 1, 2, 3), and Bangla numerals convert to Western digits in English.</li>
+          <li>Automated QA verifies numeral preservation, word-count length ratio, page coverage, and regex citation completeness.</li>
+          <li>Current QA status: <strong>{qaReport.total_circulars}</strong> circular(s), <strong>{qaReport.total_warnings}</strong> warning(s).</li>
+        </ul>
+      </section>
+
+      <section class="panel">
+        <details>
+          <summary style="cursor: pointer; font-weight: 600; font-size: var(--t-m);">Maintainer ingestion guide</summary>
+          <p style="font-size: var(--t-s); color: var(--c-muted); margin-top: 0.65rem; margin-bottom: 0.65rem;">
+            For archive maintainers updating this static site with new Bangladesh Bank PDFs:
+          </p>
+          <pre class="mono" style="background: var(--c-surface); border: 1px solid var(--c-line); padding: 1rem; border-radius: var(--radius); overflow-x: auto; font-size: 0.82rem;"><code># 1. Configure GEMINI_API_KEY in .env
+# 2. Place official Bangladesh Bank PDFs in inbox/
+npm.cmd run pipeline -- --dry-run
+npm.cmd run pipeline
+npm.cmd run build</code></pre>
+        </details>
+      </section>
+
+      <section class="panel">
+        <h2 style="font-size: var(--t-m); margin-bottom: 0.4rem;">Fixed regulatory glossary ({glossaryEntries.length} terms)</h2>
+        <p style="font-size: var(--t-s); color: var(--c-muted); margin-bottom: 0.9rem;">
+          Applied consistently across every English translation so Bangla regulatory terminology stays uniform across the entire archive.
+        </p>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Bangla term</th>
+                <th>Standardized English translation</th>
+              </tr>
+            </thead>
+            <tbody>
+              {glossaryEntries.map(([bn, en]) => (
+                <tr>
+                  <td lang="bn" class="bn">{bn}</td>
+                  <td>{en}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </div>
+</Base>

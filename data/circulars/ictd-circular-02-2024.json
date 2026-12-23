@@ -1,0 +1,77 @@
+{
+  "slug": "ictd-circular-02-2024",
+  "key": {
+    "family": "ICTD",
+    "issuer": "ICTD",
+    "type": "circular",
+    "number": 2,
+    "year": 2024
+  },
+  "memo_no": "BB/ICTD(Cloud)/2024-0211",
+  "title_en": "Cloud Computing Governance and Data Residency Policy for Banks",
+  "title_bn": null,
+  "date_issued": "2024-10-03",
+  "date_effective": "2024-11-01",
+  "original_language": "en",
+  "addressees": [
+    "All Scheduled Banks and Finance Companies"
+  ],
+  "signatory": {
+    "name": "Md. Abdul Wadud",
+    "designation": "Director (ICTD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Cloud Computing Governance and Data Residency Policy for Banks.**\n\n1. Extending **ICTD Circular No. 01, dated 12 April 2023**, primary customer personally identifiable information (PII) and Core Banking System ledgers must reside inside sovereign data centers located within Bangladesh.\n\n2. Non-core analytical workloads hosted on cloud platforms require AES-**256** encryption and documented exit strategies reviewed every **12 months**.\n\nYours faithfully,\n**Md. Abdul Wadud**\nDirector (ICTD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Cloud Computing Governance and Data Residency Policy for Banks.**\n\n1. Extending **ICTD Circular No. 01, dated 12 April 2023**, primary customer personally identifiable information (PII) and Core Banking System ledgers must reside inside sovereign data centers located within Bangladesh.\n\n2. Non-core analytical workloads hosted on cloud platforms require AES-**256** encryption and documented exit strategies reviewed every **12 months**.\n\nYours faithfully,\n**Md. Abdul Wadud**\nDirector (ICTD)",
+  "summary_en": "Mandates domestic data residency for customer PII and CBS ledgers, AES-256 encryption for cloud workloads, and annual exit strategy reviews.",
+  "key_points_en": [
+    "Customer PII and CBS ledgers must reside inside Bangladesh.",
+    "AES-256 encryption and 12-month exit strategy reviews."
+  ],
+  "annexures": [],
+  "topics": [
+    "payments-digital/cybersecurity"
+  ],
+  "tags": [
+    "cloud computing",
+    "data residency",
+    "AES-256",
+    "ICTD"
+  ],
+  "applies_to": [
+    "Scheduled Banks",
+    "Finance Companies"
+  ],
+  "references": [
+    {
+      "raw_text": "ICTD Circular No. 01, dated 12 April 2023",
+      "raw_text_en": "ICTD Circular No. 01, dated 12 April 2023",
+      "relation": "in_continuation_of",
+      "target": {
+        "family": "ICTD",
+        "issuer": "ICTD",
+        "type": "circular",
+        "number": 1,
+        "year": 2023,
+        "date": "2023-04-12"
+      },
+      "context_en": "Extending ICTD Circular No. 01, dated 12 April 2023, customer PII and CBS ledgers must reside inside Bangladesh.",
+      "resolved_slug": "ictd-circular-01-2023",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "f2ccd824e571c8db549ef2b01b00b18cdf1acbd6b01fcc4d9003ee4e89860eae",
+    "pdf_path": "/pdfs/f2ccd824e571c8db549ef2b01b00b18cdf1acbd6b01fcc4d9003ee4e89860eae.pdf",
+    "original_filename": "ictd-circular-02-2024-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

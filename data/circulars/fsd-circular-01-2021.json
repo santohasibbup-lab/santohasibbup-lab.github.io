@@ -1,0 +1,59 @@
+{
+  "slug": "fsd-circular-01-2021",
+  "key": {
+    "family": "FSD",
+    "issuer": "FSD",
+    "type": "circular",
+    "number": 1,
+    "year": 2021
+  },
+  "memo_no": "BB/FSD(ST)/2021-0112",
+  "title_en": "Revised Macroprudential Stress Testing Guidelines for Scheduled Banks",
+  "title_bn": null,
+  "date_issued": "2021-06-14",
+  "date_effective": "2021-07-01",
+  "original_language": "en",
+  "addressees": [
+    "Managing Directors/CEOs and Chief Risk Officers of All Scheduled Banks"
+  ],
+  "signatory": {
+    "name": "A. K. M. Fazlul Haque",
+    "designation": "Director (FSD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Revised Macroprudential Stress Testing Guidelines for Scheduled Banks.**\n\n1. Scheduled banks must conduct quarterly credit, market, and liquidity shock stress tests simulating **3%**, **9%**, and **15%** increases in non-performing loans against their **10.00%** CRAR floor.\n\n2. Results must be approved by the Board Risk Management Committee and filed with FSD within **30 days** of quarter end.\n\nYours faithfully,\n**A. K. M. Fazlul Haque**\nDirector (FSD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Revised Macroprudential Stress Testing Guidelines for Scheduled Banks.**\n\n1. Scheduled banks must conduct quarterly credit, market, and liquidity shock stress tests simulating **3%**, **9%**, and **15%** increases in non-performing loans against their **10.00%** CRAR floor.\n\n2. Results must be approved by the Board Risk Management Committee and filed with FSD within **30 days** of quarter end.\n\nYours faithfully,\n**A. K. M. Fazlul Haque**\nDirector (FSD)",
+  "summary_en": "Mandates quarterly stress tests covering 3%, 9%, and 15% NPL shocks against the 10.00% CRAR floor with filing within 30 days.",
+  "key_points_en": [
+    "Quarterly NPL shock scenarios of 3%, 9%, and 15%.",
+    "Board Risk Management Committee sign-off and 30-day filing."
+  ],
+  "annexures": [],
+  "topics": [
+    "prudential-regulation/capital-adequacy",
+    "general-admin/regulatory-returns"
+  ],
+  "tags": [
+    "stress testing",
+    "macroprudential",
+    "FSD",
+    "risk management"
+  ],
+  "applies_to": [
+    "Scheduled Banks"
+  ],
+  "references": [],
+  "status": "active",
+  "source": {
+    "sha256": "13ec55c69afe0e7a49cdb842cf8bcc7f4da52e3cbdc35c2dafad347d9a077a61",
+    "pdf_path": "/pdfs/13ec55c69afe0e7a49cdb842cf8bcc7f4da52e3cbdc35c2dafad347d9a077a61.pdf",
+    "original_filename": "fsd-circular-01-2021-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

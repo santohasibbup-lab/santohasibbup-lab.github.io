@@ -1,0 +1,394 @@
+---
+import Base from '../layouts/Base.astro';
+import { getGraph } from '../lib/data.js';
+
+const graph = getGraph();
+const graphJson = JSON.stringify({
+  nodes: graph.nodes,
+  edges: graph.edges,
+  outgoing: graph.outgoing,
+  incoming: graph.incoming,
+});
+const families = [...new Set(Object.values(graph.nodes).map((n) => n.family))].sort();
+---
+
+<Base
+  title="Citation lineage graph"
+  description="Interactive graph visualizing how Bangladesh Bank circulars supersede, amend, continue, consolidate, or cite earlier directives."
+>
+  <div class="wrap page-main">
+    <nav class="breadcrumbs"><a href="/">Archive</a> / <span>Lineage graph</span></nav>
+
+    <header class="page-header">
+      <h1>Citation lineage graph</h1>
+      <p style="color: var(--c-muted); max-width: 68ch;">
+        Inspect every supersession, amendment, continuation, and cross-reference across the archive. Select any node to open its literal translation.
+      </p>
+    </header>
+
+    <section class="panel" data-graph-payload={graphJson}>
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem; align-items: center; margin-bottom: 1rem;">
+        <div class="pill-row" style="margin-bottom: 0;" id="graph-filters">
+          <button type="button" class="filter-pill" data-fam="ALL">All departments</button>
+          {families.map((fam) => (
+            <button type="button" class={`filter-pill ${fam === 'FEPD' ? 'is-active' : ''}`} data-fam={fam}>{fam}</button>
+          ))}
+        </div>
+        <div style="display:flex; align-items:center; gap:0.65rem; flex-wrap:wrap;">
+          <button type="button" class="ctrl-btn" id="graph-fit-toggle" aria-pressed="false">Fit width</button>
+          <span class="mono" style="font-size: var(--t-xs); color: var(--c-muted);">
+            {graph.stats.total_circulars} filed / {graph.stats.total_stubs} stubs / {graph.stats.total_edges} links
+          </span>
+        </div>
+      </div>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 1rem; font-family: var(--f-mono); font-size: var(--t-xs); color: var(--c-muted); margin-bottom: 0.9rem;">
+        <span><strong style="color: var(--c-signal);">━━</strong> Supersedes / repeals</span>
+        <span><strong style="color: var(--c-amber);">━━</strong> Amends</span>
+        <span><strong style="color: var(--c-accent);">━━</strong> Continues / consolidates</span>
+        <span><strong style="color: var(--c-slate);">━━</strong> Refers to</span>
+        <span><strong>┄┄</strong> Unfiled stub</span>
+      </div>
+
+  <!-- Desktop wide collision-free SVG (no role="img" so nested links stay valid!) -->
+      <div class="graph-canvas-wrap" style="min-height: 520px;">
+        <svg id="bb-lineage-svg" aria-label="Bangladesh Bank circular citation lineage network"></svg>
+      </div>
+
+      <!-- Mobile readable vertical card stack (SSR pre-rendered to eliminate mobile CLS) -->
+      <div class="graph-mobile-list" id="bb-graph-mobile" aria-label="Mobile citation lineage list">
+        {Object.values(graph.nodes)
+          .sort((a, b) => a.family.localeCompare(b.family) || (b.year ?? 0) - (a.year ?? 0))
+          .map((n) => {
+            const outEdges = graph.outgoing[n.slug] ?? [];
+            const cls = n.is_stub
+              ? 'is-stub'
+              : n.status === 'superseded' || n.status === 'repealed'
+                ? 'is-superseded'
+                : n.status === 'amended'
+                  ? 'is-amended'
+                  : '';
+            const linksText = outEdges
+              .map((e) => `${e.relation.replace(/_/g, ' ')} ${graph.nodes[e.to]?.label ?? e.to}`)
+              .join(' · ');
+            return (
+              <a href={`/circulars/${n.slug}`} class={`graph-mobile-card ${cls}`}>
+                <div style="display:flex;justify-content:space-between;gap:0.5rem;align-items:center;flex-wrap:wrap;margin-bottom:0.25rem;">
+                  <strong style="font-size:0.94rem;">{n.label}</strong>
+                  <span class={`stamp stamp--${n.status}`}>{n.is_stub ? 'stub' : n.status}</span>
+                </div>
+                <div class="mono" style="font-size:0.75rem;color:var(--c-muted);">{n.date_issued ?? n.year ?? ''}</div>
+                {linksText && <div style="font-size:0.8rem;color:var(--c-accent);margin-top:0.35rem;">{linksText}</div>}
+              </a>
+            );
+          })}
+      </div>
+
+      <div class="graph-inspector" id="bb-graph-inspector">
+        Hover or focus any circular node above to inspect its references, or select it to open its full folio.
+      </div>
+    </section>
+  </div>
+
+  <script>
+    import { onPage } from '../engine';
+    onPage(() => {
+      const host = document.querySelector<HTMLElement>('[data-graph-payload]');
+      const svg = document.getElementById('bb-lineage-svg');
+      const mobileList = document.getElementById('bb-graph-mobile');
+      const inspector = document.getElementById('bb-graph-inspector');
+      const filterButtons = document.querySelectorAll<HTMLButtonElement>('#graph-filters .filter-pill');
+      if (!host || !svg || !inspector) return;
+
+      const data = JSON.parse(host.getAttribute('data-graph-payload') || '{}');
+      let currentFamily = data.nodes && Object.values(data.nodes).some((n: unknown) => (n as { family?: string }).family === 'FEPD') ? 'FEPD' : 'ALL';
+      const fitBtn = document.getElementById('graph-fit-toggle');
+      const wrap = host.querySelector<HTMLElement>('.graph-canvas-wrap');
+
+      const relLabels: Record<string, string> = {
+        supersedes: 'Supersedes',
+        repeals: 'Repeals',
+        amends: 'Amends',
+        partially_amends: 'Partially amends',
+        in_continuation_of: 'Continues',
+        consolidates: 'Consolidates',
+        clarifies: 'Clarifies',
+        refers_to: 'Refers to',
+      };
+
+      const esc = (s: unknown) =>
+        String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+      const colorForRel = (rel: string) => {
+        if (rel === 'supersedes' || rel === 'repeals') return 'var(--c-signal)';
+        if (rel === 'amends' || rel === 'partially_amends') return 'var(--c-amber)';
+        if (rel === 'in_continuation_of' || rel === 'consolidates') return 'var(--c-accent)';
+        return 'var(--c-slate)';
+      };
+
+      // Split node label cleanly into 2 lines with zero truncation
+      const splitLabel = (label: string): [string, string] => {
+        const m = label.match(/^(.+?)\s+(No\.\s+\d+.*)$/);
+        if (m) return [m[1], m[2]];
+        if (label.length <= 24) return [label, ''];
+        const words = label.split(' ');
+        const mid = Math.ceil(words.length / 2);
+        return [words.slice(0, mid).join(' '), words.slice(mid).join(' ')];
+      };
+
+      const computeLayout = (nodesList: Array<Record<string, unknown>>, edgesList: Array<Record<string, unknown>>) => {
+        const byFam = new Map<string, Array<Record<string, unknown>>>();
+        for (const n of nodesList) {
+          const fam = String(n.family);
+          const arr = byFam.get(fam) || [];
+          arr.push(n);
+          byFam.set(fam, arr);
+        }
+        const cardW = 240;
+        const cardH = 88;
+        const colGap = 132;
+        const rowGap = 104;
+        const padX = 28;
+        const sortedGroups = [...byFam.entries()].sort((a, b) => b[1].length - a[1].length);
+
+        // Compute dynamic headroom so skip-column rails on the top row never clip
+        let topRowSkipCount = 0;
+        if (sortedGroups.length > 0) {
+          const topList = [...sortedGroups[0][1]].sort(
+            (a, b) =>
+              (Number(b.year) || 0) - (Number(a.year) || 0) ||
+              (Number(b.number) || 0) - (Number(a.number) || 0)
+          );
+          const colIdx = new Map(topList.map((n, i) => [String(n.slug), i]));
+          for (const e of edgesList) {
+            const ci = colIdx.get(String(e.from));
+            const cj = colIdx.get(String(e.to));
+            if (ci !== undefined && cj !== undefined && Math.abs(cj - ci) > 1) topRowSkipCount++;
+          }
+        }
+        const padY = Math.max(96, topRowSkipCount * 34 + 62);
+
+        const pos: Record<string, { x: number; y: number }> = {};
+        let rowY = padY;
+        let maxW = 760;
+
+        for (const [, list] of sortedGroups) {
+          list.sort(
+            (a, b) =>
+              (Number(b.year) || 0) - (Number(a.year) || 0) ||
+              (Number(b.number) || 0) - (Number(a.number) || 0)
+          );
+          list.forEach((n, idx) => {
+            const x = padX + idx * (cardW + colGap);
+            pos[String(n.slug)] = { x, y: rowY };
+            maxW = Math.max(maxW, x + cardW + padX);
+          });
+          rowY += cardH + rowGap;
+        }
+        return { pos, width: maxW, height: Math.max(240, rowY + 18), cardW, cardH };
+      };
+
+      const render = () => {
+        const allNodes = Object.values(data.nodes) as Array<Record<string, unknown>>;
+        const nodesList = allNodes.filter((n) => currentFamily === 'ALL' || n.family === currentFamily);
+        const visibleSet = new Set(nodesList.map((n) => String(n.slug)));
+        const edgesList = (data.edges as Array<Record<string, unknown>>).filter(
+          (e) => visibleSet.has(String(e.from)) && visibleSet.has(String(e.to))
+        );
+
+        const layout = computeLayout(nodesList, edgesList);
+        svg.setAttribute('width', String(layout.width));
+        svg.setAttribute('height', String(layout.height));
+        svg.setAttribute('viewBox', `0 0 ${layout.width} ${layout.height}`);
+
+        const defs = `
+          <defs>
+            <marker id="m-signal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="var(--c-signal)"/></marker>
+            <marker id="m-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="var(--c-amber)"/></marker>
+            <marker id="m-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="var(--c-accent)"/></marker>
+            <marker id="m-slate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="var(--c-slate)"/></marker>
+          </defs>
+        `;
+
+        const markerFor = (rel: string) =>
+          rel === 'supersedes' || rel === 'repeals'
+            ? 'url(#m-signal)'
+            : rel === 'amends' || rel === 'partially_amends'
+              ? 'url(#m-amber)'
+              : rel === 'in_continuation_of' || rel === 'consolidates'
+                ? 'url(#m-accent)'
+                : 'url(#m-slate)';
+
+        const rowSkipLanes = new Map<number, number>();
+        const edgesMarkup = edgesList
+          .map((e) => {
+            const a = layout.pos[String(e.from)];
+            const b = layout.pos[String(e.to)];
+            if (!a || !b) return '';
+            const rel = String(e.relation);
+            const label = relLabels[rel] || rel;
+            const color = colorForRel(rel);
+            const sameRow = Math.abs(a.y - b.y) < 5;
+            const skipCols = Math.abs(b.x - a.x) > layout.cardW + 180;
+
+            let d: string;
+            let lx: number;
+            let ly: number;
+
+            if (!sameRow) {
+              // Smooth cross-row cubic bezier with collision-aware anchoring
+              const goingDown = b.y > a.y;
+              const sameCol = Math.abs(a.x - b.x) < 10;
+              if (sameCol) {
+                const sx = a.x + layout.cardW * 0.5;
+                const sy = goingDown ? a.y + layout.cardH : a.y;
+                const ex = b.x + layout.cardW * 0.5;
+                const ey = goingDown ? b.y : b.y + layout.cardH;
+                const bow = 92;
+                d = `M ${sx} ${sy} C ${sx + bow} ${sy}, ${ex + bow} ${ey}, ${ex} ${ey}`;
+                lx = sx + bow * 0.72;
+                ly = (sy + ey) / 2;
+              } else {
+                const aRight = b.x > a.x;
+                const sx = aRight ? a.x + layout.cardW : a.x;
+                const sy = a.y + layout.cardH / 2;
+                const ex = aRight ? b.x : b.x + layout.cardW;
+                const ey = b.y + layout.cardH / 2;
+                const dx = Math.max(70, Math.abs(ex - sx) * 0.48);
+                const cx1 = aRight ? sx + dx : sx - dx;
+                const cx2 = aRight ? ex - dx : ex + dx;
+                d = `M ${sx} ${sy} C ${cx1} ${sy}, ${cx2} ${ey}, ${ex} ${ey}`;
+                lx = (sx + cx1 + cx2 + ex) / 4;
+                ly = (sy + sy + ey + ey) / 4;
+              }
+            } else if (skipCols) {
+              // Give every skip-column edge on the same row its own distinct rail height and staggered anchors
+              const laneIdx = rowSkipLanes.get(a.y) ?? 0;
+              rowSkipLanes.set(a.y, laneIdx + 1);
+              const railY = a.y - 34 - laneIdx * 34;
+              const startOffset = 0.24 + ((laneIdx * 0.19) % 0.54);
+              const endOffset = 0.76 - ((laneIdx * 0.17) % 0.54);
+              const startX = a.x + layout.cardW * startOffset;
+              const endX = b.x + layout.cardW * endOffset;
+              const startY = a.y;
+              const endY = b.y;
+              d = `M ${startX} ${startY} L ${startX} ${railY} L ${endX} ${railY} L ${endX} ${endY}`;
+              lx = (startX + endX) / 2;
+              ly = railY;
+            } else {
+              const goingRight = b.x >= a.x;
+              const x1 = goingRight ? a.x + layout.cardW : a.x;
+              const y1 = a.y + layout.cardH / 2;
+              const x2 = goingRight ? b.x : b.x + layout.cardW;
+              const y2 = b.y + layout.cardH / 2;
+              d = `M ${x1} ${y1} L ${x2} ${y2}`;
+              lx = (x1 + x2) / 2;
+              ly = (y1 + y2) / 2;
+            }
+
+            const pillW = Math.max(74, label.length * 7.2 + 16);
+            return (
+              `<g><path d="${d}" fill="none" stroke="${color}" stroke-width="2" ${!sameRow ? 'stroke-opacity="0.82"' : ''} marker-end="${markerFor(rel)}"/>` +
+              `<rect x="${lx - pillW / 2}" y="${ly - 11}" width="${pillW}" height="22" rx="2" fill="var(--c-surface)" stroke="${color}" stroke-width="1"/>` +
+              `<text x="${lx}" y="${ly + 4}" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="500" fill="${color}">${esc(label)}</text></g>`
+            );
+          })
+          .join('');
+
+        const nodesMarkup = nodesList
+          .map((n) => {
+            const slug = String(n.slug);
+            const p = layout.pos[slug];
+            const isStub = Boolean(n.is_stub);
+            const status = String(n.status);
+            const stroke = isStub
+              ? 'var(--c-slate)'
+              : status === 'superseded' || status === 'repealed'
+                ? 'var(--c-signal)'
+                : status === 'amended'
+                  ? 'var(--c-amber)'
+                  : 'var(--c-accent)';
+            const dash = isStub ? 'stroke-dasharray="5 4"' : '';
+            const [line1, line2] = splitLabel(String(n.label));
+            const sub = isStub ? 'Unfiled stub' : `${String(n.date_issued || n.year || '')} · ${status.toUpperCase()}`;
+            return `<a href="/circulars/${esc(slug)}" class="bb-graph-node" data-slug="${esc(slug)}" transform="translate(${p.x}, ${p.y})">
+              <rect width="${layout.cardW}" height="${layout.cardH}" rx="2" fill="var(--c-card)" stroke="${stroke}" stroke-width="2" ${dash} />
+              <text x="14" y="26" font-family="Switzer, sans-serif" font-size="13" font-weight="600" fill="var(--c-fg)">${esc(line1)}</text>
+              ${line2 ? `<text x="14" y="45" font-family="Switzer, sans-serif" font-size="13" font-weight="600" fill="var(--c-fg)">${esc(line2)}</text>` : ''}
+              <text x="14" y="${line2 ? 68 : 50}" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--c-muted)">${esc(sub)}</text>
+            </a>`;
+          })
+          .join('');
+
+        svg.innerHTML = defs + edgesMarkup + nodesMarkup;
+
+        // Render mobile readable vertical stack
+        if (mobileList) {
+          const sorted = [...nodesList].sort(
+            (a, b) =>
+              String(a.family).localeCompare(String(b.family)) ||
+              (Number(b.year) || 0) - (Number(a.year) || 0)
+          );
+          mobileList.innerHTML = sorted
+            .map((n) => {
+              const slug = String(n.slug);
+              const outEdges = (data.outgoing[slug] || []) as Array<Record<string, unknown>>;
+              const status = String(n.status);
+              const cls = n.is_stub ? 'is-stub' : status === 'superseded' || status === 'repealed' ? 'is-superseded' : status === 'amended' ? 'is-amended' : '';
+              const linksText = outEdges
+                .map((e) => `${relLabels[String(e.relation)] || String(e.relation)} ${data.nodes[String(e.to)]?.label || String(e.to)}`)
+                .join(' · ');
+              return `<a href="/circulars/${esc(slug)}" class="graph-mobile-card ${cls}">
+                <div style="display:flex;justify-content:space-between;gap:0.5rem;align-items:center;flex-wrap:wrap;margin-bottom:0.25rem;">
+                  <strong style="font-size:0.94rem;">${esc(n.label)}</strong>
+                  <span class="stamp stamp--${esc(status)}">${esc(n.is_stub ? 'stub' : status)}</span>
+                </div>
+                <div class="mono" style="font-size:0.75rem;color:var(--c-muted);">${esc(n.date_issued || n.year || '')}</div>
+                ${linksText ? `<div style="font-size:0.8rem;color:var(--c-accent);margin-top:0.35rem;">${esc(linksText)}</div>` : ''}
+              </a>`;
+            })
+            .join('');
+        }
+
+        svg.querySelectorAll<SVGElement>('.bb-graph-node').forEach((el) => {
+          const show = () => {
+            const slug = el.getAttribute('data-slug') || '';
+            const n = data.nodes[slug];
+            if (!n) return;
+            const out = (data.outgoing[slug] || []).length;
+            const inc = (data.incoming[slug] || []).length;
+            inspector.innerHTML =
+              `<strong>${esc(n.label)}</strong>: ${esc(n.title_en)} ` +
+              `<span class="mono" style="display:block;color:var(--c-accent);margin-top:0.25rem;">Cites ${out} / Cited by ${inc}</span>`;
+          };
+          el.addEventListener('mouseenter', show);
+          el.addEventListener('focus', show);
+        });
+      };
+
+      const cleanups: Array<() => void> = [];
+      filterButtons.forEach((btn) => {
+        const handler = () => {
+          currentFamily = btn.getAttribute('data-fam') || 'ALL';
+          filterButtons.forEach((b) => b.classList.toggle('is-active', b === btn));
+          render();
+        };
+        btn.addEventListener('click', handler);
+        cleanups.push(() => btn.removeEventListener('click', handler));
+      });
+
+      if (fitBtn && wrap) {
+        const onFit = () => {
+          const on = wrap.classList.toggle('is-fit');
+          fitBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+          fitBtn.textContent = on ? '100% zoom' : 'Fit width';
+        };
+        fitBtn.addEventListener('click', onFit);
+        cleanups.push(() => fitBtn.removeEventListener('click', onFit));
+      }
+
+      render();
+      return () => cleanups.forEach((fn) => fn());
+    });
+  </script>
+</Base>

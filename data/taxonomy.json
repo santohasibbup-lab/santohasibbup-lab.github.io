@@ -1,0 +1,99 @@
+[
+  {
+    "id": "export",
+    "label": "Export",
+    "description": "Export policy, proceeds repatriation, incentives, and documentation.",
+    "subtopics": [
+      { "id": "export/cash-incentive", "label": "Cash Incentive & Export Subsidy", "description": "Cash assistance, export subsidies, IT/ITES/hardware incentives, CMA audit rules, and disbursement guidelines." },
+      { "id": "export/export-proceeds", "label": "Export Proceeds & Realization", "description": "Repatriation timelines, PRC issuance, OPGSP channels, and retention quotas." },
+      { "id": "export/export-policy", "label": "Export Policy & Procedures", "description": "General export trade regulations, EXP forms, and back-to-back export LCs." }
+    ]
+  },
+  {
+    "id": "import",
+    "label": "Import",
+    "description": "Import procedures, letters of credit, and trade financing.",
+    "subtopics": [
+      { "id": "import/lc", "label": "Letters of Credit (LC)", "description": "LC opening margins, inland LCs, back-to-back LCs, and deferred payment rules." },
+      { "id": "import/import-financing", "label": "Import Financing", "description": "Supplier's credit, buyer's credit, EDF facilities, and UPAS financing." }
+    ]
+  },
+  {
+    "id": "remittance",
+    "label": "Remittance",
+    "description": "Cross-border inward and outward remittance rules, service inflows, and travel quotas.",
+    "subtopics": [
+      { "id": "remittance/inward", "label": "Inward Remittance", "description": "Wage earners' remittances, service export inflows, and remittance incentives." },
+      { "id": "remittance/outward", "label": "Outward Remittance", "description": "Travel quotas, medical and education remittances, royalty/software payments, and service fees." }
+    ]
+  },
+  {
+    "id": "foreign-exchange",
+    "label": "Foreign Exchange",
+    "description": "Foreign currency accounts, external borrowing, and FDI.",
+    "subtopics": [
+      { "id": "foreign-exchange/fc-accounts", "label": "Foreign Currency Accounts", "description": "ERQ, RFCD, NFCD, and resident foreign currency account operations." },
+      { "id": "foreign-exchange/fdi-external-borrowing", "label": "FDI & External Borrowing", "description": "Foreign direct investment inflows, repatriation of dividends, and private-sector external loans." },
+      { "id": "foreign-exchange/trade-transactions", "label": "FE Trade Transactions", "description": "General FER Act compliance, authorized dealer operations, and virtual asset restrictions." }
+    ]
+  },
+  {
+    "id": "prudential-regulation",
+    "label": "Prudential Regulation",
+    "description": "Bank safety, soundness, capital, liquidity, and governance.",
+    "subtopics": [
+      { "id": "prudential-regulation/loan-classification", "label": "Loan Classification & Provisioning", "description": "SMA/SS/DF/BL classification rules, rescheduling, write-offs, and provisioning percentages." },
+      { "id": "prudential-regulation/capital-adequacy", "label": "Capital Adequacy", "description": "Basel III rules, CET1/Tier 1/CRAR minimums, and capital conservation buffers." },
+      { "id": "prudential-regulation/liquidity-crr-slr", "label": "Liquidity, CRR & SLR", "description": "Cash Reserve Ratio, Statutory Liquidity Ratio, LCR, NSFR, ADR/IDR, and weekly returns." },
+      { "id": "prudential-regulation/corporate-governance", "label": "Corporate Governance", "description": "Board composition, MD/CEO appointments, fit-and-proper criteria, and internal control." },
+      { "id": "prudential-regulation/interest-rate", "label": "Interest Rates & Charges", "description": "Lending/deposit rates, schedule of charges, and interest calculation methods." }
+    ]
+  },
+  {
+    "id": "credit-refinance",
+    "label": "Credit & Refinance",
+    "description": "Priority sector lending, stimulus, and refinance funds.",
+    "subtopics": [
+      { "id": "credit-refinance/cmsme", "label": "CMSME Refinance & Policy", "description": "Cottage, Micro, Small and Medium Enterprise financing, women entrepreneurs, and startups." },
+      { "id": "credit-refinance/agricultural-credit", "label": "Agricultural & Rural Credit", "description": "Crop, livestock, fisheries, agro-processing loans, and farm refinance schemes." },
+      { "id": "credit-refinance/sustainable-finance", "label": "Sustainable & Green Finance", "description": "Green transformation funds, ESRM guidelines, and climate finance." }
+    ]
+  },
+  {
+    "id": "payments-digital",
+    "label": "Payments & Digital",
+    "description": "Payment systems, mobile financial services, and IT security.",
+    "subtopics": [
+      { "id": "payments-digital/mfs-psp", "label": "MFS, PSP & Interoperability", "description": "Mobile Financial Services, digital wallets, QR interoperability, and merchant settlement." },
+      { "id": "payments-digital/rtgs-clearing", "label": "RTGS, BEFTN & Clearing", "description": "Real-time gross settlement, electronic funds transfer, cheque clearing, and NPSB." },
+      { "id": "payments-digital/cybersecurity", "label": "IT & Cybersecurity", "description": "Information security standards, incident reporting, and cloud/API controls." }
+    ]
+  },
+  {
+    "id": "aml-cft",
+    "label": "AML / CFT",
+    "description": "Anti-money laundering and counter-terrorism financing compliance.",
+    "subtopics": [
+      { "id": "aml-cft/kyc-cdd", "label": "KYC, e-KYC & CDD", "description": "Customer due diligence, beneficial ownership, and risk-based onboarding." },
+      { "id": "aml-cft/reporting-sanctions", "label": "STR/CTR & Sanctions", "description": "Suspicious/cash transaction reporting and UN/targeted financial sanctions." }
+    ]
+  },
+  {
+    "id": "debt-monetary",
+    "label": "Debt & Monetary Policy",
+    "description": "Sovereign debt instruments and policy interest rates.",
+    "subtopics": [
+      { "id": "debt-monetary/govt-securities", "label": "Treasury Bills, Bonds & Sukuk", "description": "Auction schedules, primary dealer operations, and government securities." },
+      { "id": "debt-monetary/policy-rates", "label": "Monetary Policy & Rates", "description": "Repo, reverse repo, bank rate, and standing liquidity facilities." }
+    ]
+  },
+  {
+    "id": "general-admin",
+    "label": "General & Administration",
+    "description": "Bank hours, holidays, currency handling, and reporting.",
+    "subtopics": [
+      { "id": "general-admin/operations-holidays", "label": "Banking Hours & Holidays", "description": "Branch operating hours, Ramadan schedules, and emergency directives." },
+      { "id": "general-admin/regulatory-returns", "label": "Regulatory Returns & Reporting", "description": "Statutory statements, periodic filings, and CIB reporting." }
+    ]
+  }
+]

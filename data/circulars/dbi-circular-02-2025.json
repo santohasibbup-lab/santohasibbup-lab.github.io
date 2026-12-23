@@ -1,0 +1,75 @@
+{
+  "slug": "dbi-circular-02-2025",
+  "key": {
+    "family": "DBI",
+    "issuer": "DBI",
+    "type": "circular",
+    "number": 2,
+    "year": 2025
+  },
+  "memo_no": "BB/DBI/2025-0214",
+  "title_en": "Digital Inspection Evidence Submission Portal for Scheduled Banks",
+  "title_bn": "তফসিলি ব্যাংকের জন্য ডিজিটাল পরিদর্শন প্রমাণপত্র দাখিল পোর্টাল প্রসঙ্গে।",
+  "date_issued": "2025-04-22",
+  "date_effective": "2025-05-01",
+  "original_language": "bn",
+  "addressees": [
+    "Managing Directors/CEOs of All Scheduled Banks"
+  ],
+  "signatory": {
+    "name": "Md. Monirul Islam",
+    "designation": "Director (DBI)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Digital Inspection Evidence Submission Portal for Scheduled Banks.**\n\n1. Continuing **DBI-1 Circular No. 01, dated 14 March 2022**, all rectification evidence packages must be uploaded digitally to the DBI Supervisory Portal within **30 days** of board sign-off.\n\n2. Paper-only compliance binders shall be phased out starting **01 July 2025**.\n\nYours faithfully,\n**Md. Monirul Islam**\nDirector (DBI)",
+  "body_original": "মহোদয়,\n\n**বিষয়: তফসিলি ব্যাংকের জন্য ডিজিটাল পরিদর্শন প্রমাণপত্র দাখিল পোর্টাল প্রসঙ্গে।**\n\n১। **ডিবিআই-১ সার্কুলার নং-০১, তারিখ: ১৪ মার্চ ২০২২**-এর ধারাবাহিকতায় পর্ষদের অনুমোদনের **৩০ দিনের** মধ্যে সকল সংশোধনী প্রমাণপত্র ডিবিআই সুপারভাইজরি পোর্টালে ডিজিটালভাবে আপলোড করতে হবে।\n\n২। **০১ জুলাই ২০২৫** তারিখ হতে শুধুমাত্র কাগজভিত্তিক কমপ্লায়েন্স ফাইল পর্যায়ক্রমে বন্ধ করা হবে।\n\nবিনীত,\n**মো. মনিরুল ইসলাম**\nপরিচালক (ডিবিআই)",
+  "summary_en": "Continues DBI-1 Circular No. 01 (2022), transitioning inspection rectification submissions to a digital portal within 30 days of board sign-off.",
+  "key_points_en": [
+    "30-day upload window after board sign-off.",
+    "Paper-only compliance binders phased out from 01 July 2025."
+  ],
+  "annexures": [],
+  "topics": [
+    "general-admin/regulatory-returns"
+  ],
+  "tags": [
+    "digital inspection",
+    "DBI",
+    "supervisory portal"
+  ],
+  "applies_to": [
+    "Scheduled Banks"
+  ],
+  "references": [
+    {
+      "raw_text": "ডিবিআই-১ সার্কুলার নং-০১, তারিখ: ১৪ মার্চ ২০২২",
+      "raw_text_en": "DBI-1 Circular No. 01, dated 14 March 2022",
+      "relation": "in_continuation_of",
+      "target": {
+        "family": "DBI",
+        "issuer": "DBI-1",
+        "type": "circular",
+        "number": 1,
+        "year": 2022,
+        "date": "2022-03-14"
+      },
+      "context_en": "Continuing DBI-1 Circular No. 01, dated 14 March 2022, rectification evidence must be uploaded digitally within 30 days.",
+      "resolved_slug": "dbi-circular-01-2022",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "bb7e682fe528f75a72ed31e51a61fd3b1a1372d33b404f3512588da4eda3f96c",
+    "pdf_path": "/pdfs/bb7e682fe528f75a72ed31e51a61fd3b1a1372d33b404f3512588da4eda3f96c.pdf",
+    "original_filename": "dbi-circular-02-2025-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

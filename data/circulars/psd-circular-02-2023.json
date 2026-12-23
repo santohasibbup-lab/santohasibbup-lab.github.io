@@ -1,0 +1,76 @@
+{
+  "slug": "psd-circular-02-2023",
+  "key": {
+    "family": "PSD",
+    "issuer": "PSD",
+    "type": "circular",
+    "number": 2,
+    "year": 2023
+  },
+  "memo_no": "BB/PSD(BEFTN)/2023-0215",
+  "title_en": "Same-Day BEFTN Settlement Cycles and Automated Cheque Clearing (BACPS)",
+  "title_bn": "একই দিনে বিইএফটিএন নিষ্পত্তি চক্র ও স্বয়ংক্রিয় চেক ক্লিয়ারিং (বিএসিপিএস) প্রসঙ্গে।",
+  "date_issued": "2023-03-20",
+  "date_effective": "2023-04-02",
+  "original_language": "bn",
+  "addressees": [
+    "All Scheduled Banks Participating in BEFTN and BACPS"
+  ],
+  "signatory": {
+    "name": "Md. Mezbaul Haque",
+    "designation": "Director (PSD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Same-Day BEFTN Settlement Cycles and Automated Cheque Clearing (BACPS).**\n\n1. Continuing **PSD Circular No. 03, dated 19 May 2019**, BEFTN shall operate **2** daily settlement sessions at **10:30 AM** and **1:30 PM** to enable same-day payroll and vendor transfers.\n\n2. High-value BACPS cheques above **BDT 500,000** must be cleared within **T+0**, while regular cheques settle within **T+1**.\n\nYours faithfully,\n**Md. Mezbaul Haque**\nDirector (PSD)",
+  "body_original": "মহোদয়,\n\n**বিষয়: একই দিনে বিইএফটিএন নিষ্পত্তি চক্র ও স্বয়ংক্রিয় চেক ক্লিয়ারিং (বিএসিপিএস) প্রসঙ্গে।**\n\n১। **পিএসডি সার্কুলার নং-০৩, তারিখ: ১৯ মে ২০১৯**-এর ধারাবাহিকতায় একই দিনে বেতন ও সরবরাহকারী লেনদেন নিষ্পত্তির জন্য বিইএফটিএন প্রতিদিন **২**টি সেশনে সকাল **১০:৩০** ও দুপুর **১:৩০** ঘটিকায় পরিচালিত হবে।\n\n২। **৫০০,০০০ টাকার** অধিক মূল্যের বিএসিপিএস চেক **টি+০** এবং সাধারণ চেক **টি+১** সময়ের মধ্যে নিষ্পত্তি করতে হবে।\n\nবিনীত,\n**মো. মেজবাউল হক**\nপরিচালক (পিএসডি)",
+  "summary_en": "Adds two daily BEFTN settlement cycles (10:30 AM and 1:30 PM) and sets T+0 clearing for BACPS cheques above BDT 500,000.",
+  "key_points_en": [
+    "2 daily BEFTN settlement sessions (10:30 AM, 1:30 PM).",
+    "T+0 high-value BACPS (> BDT 500,000); T+1 regular cheques."
+  ],
+  "annexures": [],
+  "topics": [
+    "payments-digital/rtgs-clearing"
+  ],
+  "tags": [
+    "BEFTN",
+    "BACPS",
+    "cheque clearing",
+    "PSD"
+  ],
+  "applies_to": [
+    "Scheduled Banks"
+  ],
+  "references": [
+    {
+      "raw_text": "পিএসডি সার্কুলার নং-০৩, তারিখ: ১৯ মে ২০১৯",
+      "raw_text_en": "PSD Circular No. 03, dated 19 May 2019",
+      "relation": "in_continuation_of",
+      "target": {
+        "family": "PSD",
+        "issuer": "PSD",
+        "type": "circular",
+        "number": 3,
+        "year": 2019,
+        "date": "2019-05-19"
+      },
+      "context_en": "Continuing PSD Circular No. 03, dated 19 May 2019, BEFTN shall operate 2 daily settlement sessions.",
+      "resolved_slug": "psd-circular-03-2019",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "a5b7500085b14a7cc341fe44e2df6b951bd976011d9107dad5552888b32185b0",
+    "pdf_path": "/pdfs/a5b7500085b14a7cc341fe44e2df6b951bd976011d9107dad5552888b32185b0.pdf",
+    "original_filename": "psd-circular-02-2023-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

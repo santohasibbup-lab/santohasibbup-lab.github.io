@@ -1,0 +1,60 @@
+{
+  "slug": "mpd-circular-01-2023",
+  "key": {
+    "family": "MPD",
+    "issuer": "MPD",
+    "type": "circular",
+    "number": 1,
+    "year": 2023
+  },
+  "memo_no": "BB/MPD(Policy)/2023-0108",
+  "title_en": "Introduction of Interest Rate Corridor and Policy Repo Rate at 6.50%",
+  "title_bn": null,
+  "date_issued": "2023-06-18",
+  "date_effective": "2023-07-01",
+  "original_language": "en",
+  "addressees": [
+    "All Scheduled Banks and Primary Dealers"
+  ],
+  "signatory": {
+    "name": "Dr. Mahmudur Rahman",
+    "designation": "Director (MPD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Introduction of Interest Rate Corridor and Policy Repo Rate at 6.50%.**\n\n1. Transitioning to an interest rate targeting framework, the overnight Policy Repo Rate is fixed at **6.50%** per annum, with the Standing Lending Facility (SLF) at **8.50%** and Standing Deposit Facility (SDF) at **4.50%**.\n\n2. This establishes an initial symmetrical corridor of **200 basis points** around the policy rate.\n\nYours faithfully,\n**Dr. Mahmudur Rahman**\nDirector (MPD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Introduction of Interest Rate Corridor and Policy Repo Rate at 6.50%.**\n\n1. Transitioning to an interest rate targeting framework, the overnight Policy Repo Rate is fixed at **6.50%** per annum, with the Standing Lending Facility (SLF) at **8.50%** and Standing Deposit Facility (SDF) at **4.50%**.\n\n2. This establishes an initial symmetrical corridor of **200 basis points** around the policy rate.\n\nYours faithfully,\n**Dr. Mahmudur Rahman**\nDirector (MPD)",
+  "summary_en": "Introduced Bangladesh Bank interest rate corridor framework with Repo at 6.50%, SLF at 8.50%, and SDF at 4.50% (200 bps corridor).",
+  "key_points_en": [
+    "Initial Repo Rate 6.50%, SLF 8.50%, SDF 4.50%.",
+    "200 basis point symmetrical corridor."
+  ],
+  "annexures": [],
+  "topics": [
+    "debt-monetary/policy-rates"
+  ],
+  "tags": [
+    "repo rate",
+    "interest rate corridor",
+    "MPD",
+    "SLF",
+    "SDF"
+  ],
+  "applies_to": [
+    "Scheduled Banks",
+    "Primary Dealers"
+  ],
+  "references": [],
+  "status": "superseded",
+  "source": {
+    "sha256": "b7dd74b5271549512ba31bf282c1fe98db5057d3483dae853586dc3440539524",
+    "pdf_path": "/pdfs/b7dd74b5271549512ba31bf282c1fe98db5057d3483dae853586dc3440539524.pdf",
+    "original_filename": "mpd-circular-01-2023-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

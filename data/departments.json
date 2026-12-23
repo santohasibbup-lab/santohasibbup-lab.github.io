@@ -1,0 +1,272 @@
+[
+  {
+    "family": "FEPD",
+    "name_en": "Foreign Exchange Policy Department",
+    "name_bn": "বৈদেশিক মুদ্রা নীতি বিভাগ",
+    "description": "Foreign exchange transactions, export/import policies, letters of credit, inward and outward remittances, export subsidies/cash incentives, and foreign currency accounts.",
+    "aliases": [
+      "FE",
+      "F.E.",
+      "F.E",
+      "FEPD",
+      "FEPD-1",
+      "FEPD-2",
+      "FEPD (1)",
+      "FEPD (2)",
+      "FEID",
+      "Foreign Exchange Policy Department",
+      "Foreign Exchange Department",
+      "এফই",
+      "এফ.ই.",
+      "এফইপিডি",
+      "এফইপিডি-১",
+      "এফইপিডি-২",
+      "এফইপিডি-1",
+      "এফইপিডি-2",
+      "বৈদেশিক মুদ্রা নীতি বিভাগ",
+      "বৈদেশিক মুদ্রা বিভাগ"
+    ]
+  },
+  {
+    "family": "BRPD",
+    "name_en": "Banking Regulation and Policy Department",
+    "name_bn": "ব্যাংকিং প্রবিধি ও নীতি বিভাগ",
+    "description": "Core prudential banking regulations, Basel capital adequacy, loan classification and provisioning, corporate governance, risk management, and bank operating directives.",
+    "aliases": [
+      "BRPD",
+      "B.R.P.D.",
+      "BRPD-1",
+      "BRPD-2",
+      "BCD",
+      "B.C.D.",
+      "Banking Regulation and Policy Department",
+      "Banking Control Department",
+      "বিআরপিডি",
+      "বি.আর.পি.ডি.",
+      "বিসিডি",
+      "ব্যাংকিং প্রবিধি ও নীতি বিভাগ",
+      "ব্যাংকিং নিয়ন্ত্রণ বিভাগ"
+    ]
+  },
+  {
+    "family": "DOS",
+    "name_en": "Department of Off-Site Supervision",
+    "name_bn": "অফ-সাইট সুপারভিশন বিভাগ",
+    "description": "Remote monitoring of banks' financial health, CRR/SLR compliance, ADR/IDR limits, liquidity indicators, and periodic regulatory returns.",
+    "aliases": [
+      "DOS",
+      "D.O.S.",
+      "Department of Off-Site Supervision",
+      "Off-Site Supervision Department",
+      "ডিওএস",
+      "অফ-সাইট সুপারভিশন বিভাগ"
+    ]
+  },
+  {
+    "family": "DFIM",
+    "name_en": "Department of Financial Institutions and Markets",
+    "name_bn": "আর্থিক প্রতিষ্ঠান ও বাজার বিভাগ",
+    "description": "Regulation, licensing, prudential standards, and supervision of non-bank financial institutions (NBFIs / finance companies).",
+    "aliases": [
+      "DFIM",
+      "D.F.I.M.",
+      "Department of Financial Institutions and Markets",
+      "ডিএফআইএম",
+      "আর্থিক প্রতিষ্ঠান ও বাজার বিভাগ"
+    ]
+  },
+  {
+    "family": "SMESPD",
+    "name_en": "SME & Special Programmes Department",
+    "name_bn": "এসএমই এন্ড স্পেশাল প্রোগ্রামস বিভাগ",
+    "description": "CMSME financing policies, refinance schemes, women entrepreneur credit facilities, startup funds, and cluster financing guidelines.",
+    "aliases": [
+      "SMESPD",
+      "SME&SPD",
+      "SME",
+      "SME & Special Programmes Department",
+      "এসএমইএসপিডি",
+      "এসএমই এন্ড স্পেশাল প্রোগ্রামস বিভাগ"
+    ]
+  },
+  {
+    "family": "ACD",
+    "name_en": "Agricultural Credit Department",
+    "name_bn": "কৃষি ঋণ বিভাগ",
+    "description": "Annual agricultural and rural credit policy, crop/livestock/fisheries refinance schemes, and subsidized farm credit programs.",
+    "aliases": [
+      "ACD",
+      "A.C.D.",
+      "ACFID",
+      "Agricultural Credit Department",
+      "এসিডি",
+      "কৃষি ঋণ বিভাগ"
+    ]
+  },
+  {
+    "family": "MPD",
+    "name_en": "Monetary Policy Department",
+    "name_bn": "মুদ্রানীতি বিভাগ",
+    "description": "Monetary policy statements, policy interest rates (repo/reverse repo/SLF/SDF), interest rate corridors, and reserve management.",
+    "aliases": [
+      "MPD",
+      "M.P.D.",
+      "Monetary Policy Department",
+      "এমপিডি",
+      "মুদ্রানীতি বিভাগ"
+    ]
+  },
+  {
+    "family": "PSD",
+    "name_en": "Payment Systems Department",
+    "name_bn": "পেমেন্ট সিস্টেমস বিভাগ",
+    "description": "Mobile Financial Services (MFS), PSP/PSO licensing, RTGS, BEFTN, BACPS, NPSB, QR interoperability, and digital payment governance.",
+    "aliases": [
+      "PSD",
+      "P.S.D.",
+      "PSSD",
+      "Payment Systems Department",
+      "Payment Systems Supervision Department",
+      "পিএসডি",
+      "পেমেন্ট সিস্টেমস বিভাগ"
+    ]
+  },
+  {
+    "family": "BFIU",
+    "name_en": "Bangladesh Financial Intelligence Unit",
+    "name_bn": "বাংলাদেশ ফিন্যান্সিয়াল ইন্টেলিজেন্স ইউনিট",
+    "description": "Anti-Money Laundering (AML), Combating Financing of Terrorism (CFT), KYC/e-KYC directives, and suspicious transaction reporting (STR/CTR).",
+    "aliases": [
+      "BFIU",
+      "B.F.I.U.",
+      "AML",
+      "Bangladesh Financial Intelligence Unit",
+      "বিএফআইইউ",
+      "বাংলাদেশ ফিন্যান্সিয়াল ইন্টেলিজেন্স ইউনিট"
+    ]
+  },
+  {
+    "family": "DMD",
+    "name_en": "Debt Management Department",
+    "name_bn": "ডেট ম্যানেজমেন্ট বিভাগ",
+    "description": "Treasury bills, treasury bonds, Islamic Sukuk, primary dealer operations, and domestic public debt auction schedules.",
+    "aliases": [
+      "DMD",
+      "D.M.D.",
+      "Debt Management Department",
+      "ডিএমডি",
+      "ডেট ম্যানেজমেন্ট বিভাগ"
+    ]
+  },
+  {
+    "family": "SFD",
+    "name_en": "Sustainable Finance Department",
+    "name_bn": "সাসটেইনেবল ফাইন্যান্স বিভাগ",
+    "description": "Green banking, environmental and social risk management (ESRM), green refinance schemes, and sustainable finance disclosures.",
+    "aliases": [
+      "SFD",
+      "S.F.D.",
+      "GBCSRD",
+      "Sustainable Finance Department",
+      "Green Banking and CSR Department",
+      "এসএফডি",
+      "সাসটেইনেবল ফাইন্যান্স বিভাগ"
+    ]
+  },
+  {
+    "family": "FEOD",
+    "name_en": "Foreign Exchange Operation Department",
+    "name_bn": "বৈদেশিক মুদ্রা পরিদর্শন ও অপারেশন বিভাগ",
+    "description": "Operational reporting, online export/import monitoring systems, PRC tracking, and foreign exchange compliance checks.",
+    "aliases": [
+      "FEOD",
+      "FEID-O",
+      "Foreign Exchange Operation Department",
+      "এফইওডি",
+      "বৈদেশিক মুদ্রা অপারেশন বিভাগ"
+    ]
+  },
+  {
+    "family": "FID",
+    "name_en": "Financial Inclusion Department",
+    "name_bn": "আর্থিক অন্তর্ভুক্তি বিভাগ",
+    "description": "No-frill bank accounts, school banking, agent banking, financial literacy, and underserved population outreach programs.",
+    "aliases": [
+      "FID",
+      "F.I.D.",
+      "Financial Inclusion Department",
+      "এফআইডি",
+      "আর্থিক অন্তর্ভুক্তি বিভাগ"
+    ]
+  },
+  {
+    "family": "DCM",
+    "name_en": "Department of Currency Management",
+    "name_bn": "কারেন্সি ম্যানেজমেন্ট বিভাগ",
+    "description": "Cash handling, banknote circulation, soiled/mutilated note exchange, counterfeit detection, and vault security guidelines.",
+    "aliases": [
+      "DCM",
+      "DCMPS",
+      "DCMPD",
+      "Department of Currency Management",
+      "ডিসিএম",
+      "কারেন্সি ম্যানেজমেন্ট বিভাগ"
+    ]
+  },
+  {
+    "family": "FSD",
+    "name_en": "Financial Stability Department",
+    "name_bn": "ফিন্যান্সিয়াল স্ট্যাবিলিটি বিভাগ",
+    "description": "Macroprudential policies, systemic risk assessment, stress testing, and financial stability reporting.",
+    "aliases": [
+      "FSD",
+      "F.S.D.",
+      "Financial Stability Department",
+      "এফএসডি",
+      "ফিন্যান্সিয়াল স্ট্যাবিলিটি বিভাগ"
+    ]
+  },
+  {
+    "family": "CIB",
+    "name_en": "Credit Information Bureau",
+    "name_bn": "ক্রেডিট ইনফরমেশন ব্যুরো",
+    "description": "Credit reporting standards, borrower data submission, CIB online inquiry rules, and default status corrections.",
+    "aliases": [
+      "CIB",
+      "C.I.B.",
+      "Credit Information Bureau",
+      "সিআইবি",
+      "ক্রেডিট ইনফরমেশন ব্যুরো"
+    ]
+  },
+  {
+    "family": "ICTD",
+    "name_en": "Information and Communication Technology Department",
+    "name_bn": "তথ্য ও যোগাযোগ প্রযুক্তি বিভাগ",
+    "description": "IT governance, core banking system security, cybersecurity guidelines, cloud computing policy, and business continuity.",
+    "aliases": [
+      "ICTD",
+      "ITOD",
+      "Information Systems Development Department",
+      "Information and Communication Technology Department",
+      "আইসিটিডি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি বিভাগ"
+    ]
+  },
+  {
+    "family": "DBI",
+    "name_en": "Department of Banking Inspection",
+    "name_bn": "ব্যাংক পরিদর্শন বিভাগ",
+    "description": "On-site inspection directives, compliance rectification instructions, and audit trail standards for scheduled banks.",
+    "aliases": [
+      "DBI",
+      "DBI-1",
+      "DBI-2",
+      "DBI-3",
+      "DBI-4",
+      "Department of Banking Inspection",
+      "ডিবিআই",
+      "ব্যাংক পরিদর্শন বিভাগ"
+    ]
+  }
+]

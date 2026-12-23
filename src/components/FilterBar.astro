@@ -1,0 +1,148 @@
+---
+interface Props {
+  types: string[];
+  years: number[];
+  topics: Array<{ id: string; label: string }>;
+  statuses: string[];
+  showType?: boolean;
+  showYear?: boolean;
+  showTopic?: boolean;
+  showStatus?: boolean;
+  containerId?: string;
+}
+
+const {
+  types,
+  years,
+  topics,
+  statuses,
+  showType = true,
+  showYear = true,
+  showTopic = true,
+  showStatus = true,
+  containerId = 'circular-list',
+} = Astro.props;
+---
+
+<div class="filter-bar" data-filter-bar={containerId}>
+  <div class="filter-field" style="flex: 2 1 200px;">
+    <label for={`${containerId}-q`}>Keyword</label>
+    <input id={`${containerId}-q`} type="search" placeholder="Title, number, tag..." data-filter-q />
+  </div>
+
+  {showType && types.length > 1 && (
+    <div class="filter-field">
+      <label for={`${containerId}-type`}>Type</label>
+      <select id={`${containerId}-type`} data-filter-type>
+        <option value="">All types</option>
+        {types.map((t) => <option value={t}>{t.replace(/-/g, ' ')}</option>)}
+      </select>
+    </div>
+  )}
+
+  {showYear && years.length > 1 && (
+    <div class="filter-field">
+      <label for={`${containerId}-year`}>Year</label>
+      <select id={`${containerId}-year`} data-filter-year>
+        <option value="">All years</option>
+        {years.map((y) => <option value={String(y)}>{y}</option>)}
+      </select>
+    </div>
+  )}
+
+  {showTopic && topics.length > 1 && (
+    <div class="filter-field">
+      <label for={`${containerId}-topic`}>Topic</label>
+      <select id={`${containerId}-topic`} data-filter-topic>
+        <option value="">All topics</option>
+        {topics.map((t) => <option value={t.id}>{t.label}</option>)}
+      </select>
+    </div>
+  )}
+
+  {showStatus && statuses.length > 1 && (
+    <div class="filter-field">
+      <label for={`${containerId}-status`}>Status</label>
+      <select id={`${containerId}-status`} data-filter-status>
+        <option value="">All statuses</option>
+        {statuses.map((s) => <option value={s}>{s}</option>)}
+      </select>
+    </div>
+  )}
+
+  <button type="button" class="btn-ink btn-ink--sm" data-fill data-filter-reset style="min-height: 40px;">
+    <span class="btn-fill" aria-hidden="true"></span>
+    <span>Reset</span>
+  </button>
+</div>
+
+<p data-filter-count={containerId} class="mono" style="font-size: var(--t-xs); color: var(--c-muted); margin-bottom: 1rem;"></p>
+
+<script>
+  import { onPage } from '../engine';
+  onPage(() => {
+    const cleanups: Array<() => void> = [];
+    document.querySelectorAll<HTMLElement>('[data-filter-bar]').forEach((bar) => {
+      const id = bar.getAttribute('data-filter-bar');
+      if (!id) return;
+      const container = document.getElementById(id);
+      if (!container) return;
+      const items = [...container.querySelectorAll<HTMLElement>('[data-filter-item]')];
+      const countEl = document.querySelector(`[data-filter-count="${id}"]`);
+
+      const qEl = bar.querySelector<HTMLInputElement>('[data-filter-q]');
+      const typeEl = bar.querySelector<HTMLSelectElement>('[data-filter-type]');
+      const yearEl = bar.querySelector<HTMLSelectElement>('[data-filter-year]');
+      const topicEl = bar.querySelector<HTMLSelectElement>('[data-filter-topic]');
+      const statusEl = bar.querySelector<HTMLSelectElement>('[data-filter-status]');
+      const resetEl = bar.querySelector<HTMLButtonElement>('[data-filter-reset]');
+
+      const apply = () => {
+        const q = (qEl?.value || '').trim().toLowerCase();
+        const type = typeEl?.value || '';
+        const year = yearEl?.value || '';
+        const topic = topicEl?.value || '';
+        const status = statusEl?.value || '';
+        let visible = 0;
+
+        for (const el of items) {
+          const okQ = !q || (el.getAttribute('data-search') || '').includes(q);
+          const okType = !type || el.getAttribute('data-type') === type;
+          const okYear = !year || el.getAttribute('data-year') === year;
+          const okTopic = !topic || (el.getAttribute('data-topics') || '').split(',').includes(topic);
+          const okStatus = !status || el.getAttribute('data-status') === status;
+          const show = okQ && okType && okYear && okTopic && okStatus;
+          el.style.display = show ? '' : 'none';
+          if (show) visible++;
+        }
+        if (countEl) countEl.textContent = `Showing ${visible} of ${items.length} circular(s)`;
+      };
+
+      [qEl, typeEl, yearEl, topicEl, statusEl].forEach((el) => {
+        if (!el) return;
+        el.addEventListener('input', apply);
+        el.addEventListener('change', apply);
+        cleanups.push(() => {
+          el.removeEventListener('input', apply);
+          el.removeEventListener('change', apply);
+        });
+      });
+
+      if (resetEl) {
+        const onReset = () => {
+          if (qEl) qEl.value = '';
+          if (typeEl) typeEl.value = '';
+          if (yearEl) yearEl.value = '';
+          if (topicEl) topicEl.value = '';
+          if (statusEl) statusEl.value = '';
+          apply();
+        };
+        resetEl.addEventListener('click', onReset);
+        cleanups.push(() => resetEl.removeEventListener('click', onReset));
+      }
+
+      apply();
+    });
+    return () => cleanups.forEach((fn) => fn());
+  });
+</script>

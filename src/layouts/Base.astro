@@ -1,0 +1,433 @@
+---
+import { ClientRouter } from 'astro:transitions';
+import { site } from '../data/site';
+import '../styles/tokens.css';
+import '../styles/engine.css';
+import '../styles/site.css';
+
+interface Props {
+  title: string;
+  description?: string;
+  image?: string;
+  theme?: string;
+}
+
+const {
+  title,
+  description = site.description,
+  image = '/og.png',
+  theme,
+} = Astro.props;
+
+const baseTitle = title.includes(site.name) ? title : `${title} | ${site.shortName}`;
+const fullTitle = baseTitle.length > 70 ? title.slice(0, 68) : baseTitle;
+const canonical = new URL(Astro.url.pathname, Astro.site ?? site.url).href;
+const ogImage = new URL(image, Astro.site ?? site.url).href;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: site.name,
+  description: site.description,
+  url: site.url,
+  inLanguage: ['en', 'bn'],
+};
+
+const pathname = Astro.url.pathname;
+function isActive(href: string): boolean {
+  if (href === '/') return pathname === '/';
+  return pathname.startsWith(href);
+}
+---
+
+<!doctype html>
+<html lang="en" transition:animate="none" data-theme={theme}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta name="theme-color" content="#0B5D41" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    <link rel="preload" href="/fonts/switzer-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/switzer-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <slot name="head" />
+    <script is:inline>
+      (function () {
+        var h = document.documentElement;
+        h.classList.add('js');
+        if (!matchMedia('(prefers-reduced-motion: reduce)').matches) h.classList.add('motion');
+        try {
+          var saved = localStorage.getItem('bb-archive-theme');
+          if (saved === 'dark' || saved === 'light') h.setAttribute('data-theme', saved);
+          else if (matchMedia('(prefers-color-scheme: dark)').matches) h.setAttribute('data-theme', 'dark');
+        } catch (e) {}
+      })();
+    </script>
+    <ClientRouter fallback="swap" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div id="curtain" transition:persist="curtain" aria-hidden="true">
+      <div class="curtain__panel">
+        <span class="curtain__label" data-curtain-label></span>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="wrap header-bar">
+        <a href="/" class="brand" data-transition-label="Archive">
+          <span class="brand-mark" aria-hidden="true">BB</span>
+          <span>BB Circular Archive</span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary">
+          {site.nav.map((item) => (
+            <a
+              href={item.href}
+              class="nav-roll"
+              aria-current={isActive(item.href) ? 'page' : undefined}
+              data-transition-label={item.label}
+            >
+              <span>{item.label}</span>
+              <span aria-hidden="true">{item.label}</span>
+            </a>
+          ))}
+        </nav>
+
+        <div class="header-controls">
+          <button type="button" class="ctrl-btn cmd-btn-desktop" id="cmd-trigger" aria-label="Open quick search">
+            <span>Quick search</span>
+            <kbd>/</kbd>
+          </button>
+          <button type="button" class="ctrl-btn" id="theme-toggle">
+            Dark
+          </button>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="mobile-menu-open"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" hidden>
+      <div class="mobile-menu__head">
+        <span class="mono" style="font-size: var(--t-xs); color: var(--c-muted);">Index</span>
+        <button type="button" class="ctrl-btn" id="mobile-menu-close" aria-label="Close navigation menu">Close</button>
+      </div>
+      <div class="mobile-menu__links">
+        {site.nav.map((item) => (
+          <a href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}>
+            <span>{item.label}</span>
+            <span class="mono" style="font-size: var(--t-xs); color: var(--c-muted);">Open</span>
+          </a>
+        ))}
+        <a href="/about" aria-current={isActive('/about') ? 'page' : undefined}>
+          <span>About</span>
+          <span class="mono" style="font-size: var(--t-xs); color: var(--c-muted);">Open</span>
+        </a>
+      </div>
+      <div class="mobile-menu__foot">
+        <span>Literal English translations</span>
+        <a href={site.officialPortal} target="_blank" rel="noopener noreferrer" class="inline-link">Official bb.org.bd</a>
+      </div>
+    </nav>
+
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-wordmark">Bangladesh Bank Circular Archive</div>
+            <p style="font-size: var(--t-s); color: var(--c-muted); max-width: 52ch;">
+              {site.disclaimer}
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 0.25rem;">
+              <a href="/search" class="btn-ink btn-ink--primary btn-ink--sm" data-fill>
+                <span class="btn-fill" aria-hidden="true"></span>
+                <span>Search archive</span>
+              </a>
+              <a href={site.officialPortal} target="_blank" rel="noopener noreferrer" class="btn-ink btn-ink--sm" data-fill>
+                <span class="btn-fill" aria-hidden="true"></span>
+                <span>Official bb.org.bd</span>
+              </a>
+            </div>
+          </div>
+
+          {site.footerCols.map((col) => (
+            <div class="footer-col">
+              <h2>{col.heading}</h2>
+              {col.links.map((l) => (
+                <a href={l.href} data-transition-label={l.label}>{l.label}</a>
+              ))}
+            </div>
+          ))}
+        </div>
+
+        <div class="footer-bottom">
+          <span>Schema v1.0 · Regulatory glossary: 59 standardized Bangla to English terms · Unofficial public-interest archive.</span>
+          <span class="mono">Source: official bb.org.bd archive</span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="cmd-overlay" id="cmd-overlay" role="dialog" aria-modal="true" aria-label="Quick circular search">
+      <div class="cmd-dialog">
+        <div class="cmd-input-row">
+          <label for="cmd-input" class="sr-only">Quick search circulars</label>
+          <input
+            type="search"
+            id="cmd-input"
+            placeholder="Jump to circular (44, FE 03, নগদ, BRPD)..."
+            autocomplete="off"
+          />
+          <button type="button" class="ctrl-btn" id="cmd-close">Esc</button>
+        </div>
+        <div class="cmd-results" id="cmd-results"></div>
+        <div class="cmd-footer">
+          <span>Arrows to move, Enter to open</span>
+          <a href="/search" class="inline-link">Full-text search</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="site-toast" id="site-toast" role="status" aria-live="polite"></div>
+
+    <script>
+      import { start } from '../engine/astro';
+      import { onPage, stopScroll, startScroll } from '../engine';
+      import { setupMotion } from '../motion/setup';
+
+      // Global persistent UI wired safely across ClientRouter page swaps
+      let indexCache: Array<Record<string, unknown>> | null = null;
+      let activeIdx = 0;
+
+      function esc(s: unknown) {
+        return String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      }
+
+      async function loadIndex() {
+        if (indexCache) return indexCache;
+        try {
+          const r = await fetch('/search-index.json');
+          indexCache = await r.json();
+          return indexCache ?? [];
+        } catch {
+          return [];
+        }
+      }
+
+      onPage(() => {
+        const cleanups: Array<() => void> = [];
+
+        // Toast helper
+        (window as unknown as { __showToast?: (m: string) => void }).__showToast = (msg: string) => {
+          const el = document.getElementById('site-toast');
+          if (!el) return;
+          el.textContent = msg;
+          el.classList.add('is-visible');
+          window.setTimeout(() => el.classList.remove('is-visible'), 2200);
+        };
+
+        // Sync single active nav underline after every navigation / back-forward swap
+        const syncNav = () => {
+          const curPath = window.location.pathname;
+          document.querySelectorAll<HTMLAnchorElement>('.primary-nav a, .mobile-menu__links a').forEach((a) => {
+            const href = a.getAttribute('href') || '';
+            const active = href === '/' ? curPath === '/' : curPath.startsWith(href);
+            if (active) a.setAttribute('aria-current', 'page');
+            else a.removeAttribute('aria-current');
+          });
+          const ae = document.activeElement;
+          if (ae instanceof HTMLElement && ae.closest('.primary-nav')) ae.blur();
+        };
+        syncNav();
+        window.addEventListener('popstate', syncNav);
+        document.addEventListener('astro:after-swap', syncNav);
+        cleanups.push(() => {
+          window.removeEventListener('popstate', syncNav);
+          document.removeEventListener('astro:after-swap', syncNav);
+        });
+
+        // Theme toggle
+        const themeBtn = document.getElementById('theme-toggle');
+        const syncTheme = () => {
+          if (!themeBtn) return;
+          const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+          themeBtn.textContent = dark ? 'Light' : 'Dark';
+        };
+        syncTheme();
+        const onThemeClick = () => {
+          const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try {
+            localStorage.setItem('bb-archive-theme', next);
+          } catch {
+            // ignore
+          }
+          syncTheme();
+        };
+        themeBtn?.addEventListener('click', onThemeClick);
+        cleanups.push(() => themeBtn?.removeEventListener('click', onThemeClick));
+
+        // Mobile menu
+        const menuOpen = document.getElementById('mobile-menu-open');
+        const menuClose = document.getElementById('mobile-menu-close');
+        const menu = document.getElementById('mobile-menu');
+        const openMenu = () => {
+          if (!menu || !menuOpen) return;
+          menu.hidden = false;
+          menuOpen.setAttribute('aria-expanded', 'true');
+          stopScroll();
+          menu.querySelector<HTMLElement>('a')?.focus();
+        };
+        const closeMenu = () => {
+          if (!menu || !menuOpen || menu.hidden) return;
+          menu.hidden = true;
+          menuOpen.setAttribute('aria-expanded', 'false');
+          startScroll();
+          menuOpen.focus();
+        };
+        menuOpen?.addEventListener('click', openMenu);
+        menuClose?.addEventListener('click', closeMenu);
+        cleanups.push(() => {
+          menuOpen?.removeEventListener('click', openMenu);
+          menuClose?.removeEventListener('click', closeMenu);
+        });
+
+        // Quick Search Command Palette
+        const overlay = document.getElementById('cmd-overlay');
+        const input = document.getElementById('cmd-input') as HTMLInputElement | null;
+        const results = document.getElementById('cmd-results');
+        const trigger = document.getElementById('cmd-trigger');
+        const closeBtn = document.getElementById('cmd-close');
+
+        const renderResults = (q: string) => {
+          if (!results || !indexCache) return;
+          const term = q.trim().toLowerCase();
+          const matches = indexCache
+            .filter((item) => {
+              if (!term) return true;
+              const hay = [
+                item.label,
+                item.title_en,
+                item.title_bn,
+                item.family,
+                item.year,
+                Array.isArray(item.tags) ? item.tags.join(' ') : '',
+              ]
+                .join(' ')
+                .toLowerCase();
+              return hay.includes(term);
+            })
+            .slice(0, 12);
+
+          if (matches.length === 0) {
+            results.innerHTML =
+              '<div style="padding:1rem;font-size:0.875rem;color:var(--c-muted);text-align:center;">No matching circulars found.</div>';
+            return;
+          }
+          if (activeIdx >= matches.length) activeIdx = 0;
+          results.innerHTML = matches
+            .map(
+              (item, i) =>
+                `<a class="cmd-item ${i === activeIdx ? 'is-active' : ''}" href="/circulars/${esc(item.slug)}">` +
+                `<span><span class="cmd-item-title">${esc(item.label)}${item.is_stub ? ' (Stub)' : ''}</span>` +
+                `<span class="cmd-item-sub">${esc(item.title_en)}</span></span>` +
+                `<span class="stamp stamp--${esc(item.status)}">${esc(item.status)}</span></a>`
+            )
+            .join('');
+        };
+
+        const openCmd = () => {
+          if (!overlay || !input) return;
+          overlay.classList.add('is-open');
+          activeIdx = 0;
+          input.value = '';
+          loadIndex().then(() => renderResults(''));
+          window.setTimeout(() => input.focus(), 20);
+        };
+        const closeCmd = () => overlay?.classList.remove('is-open');
+
+        const onOverlayClick = (e: MouseEvent) => {
+          if (e.target === overlay) closeCmd();
+        };
+        const onInput = () => {
+          activeIdx = 0;
+          renderResults(input?.value ?? '');
+        };
+        const onInputKey = (e: KeyboardEvent) => {
+          const items = results?.querySelectorAll<HTMLAnchorElement>('.cmd-item');
+          if (!items || items.length === 0) return;
+          if (e.key === 'ArrowDown') {
+            e.preventDefault();
+            activeIdx = (activeIdx + 1) % items.length;
+            renderResults(input?.value ?? '');
+          } else if (e.key === 'ArrowUp') {
+            e.preventDefault();
+            activeIdx = (activeIdx - 1 + items.length) % items.length;
+            renderResults(input?.value ?? '');
+          } else if (e.key === 'Enter') {
+            e.preventDefault();
+            items[activeIdx]?.click();
+            closeCmd();
+          }
+        };
+        const onDocKey = (e: KeyboardEvent) => {
+          const tag = (document.activeElement?.tagName || '').toUpperCase();
+          if ((e.key === 'k' || e.key === 'K') && (e.ctrlKey || e.metaKey)) {
+            e.preventDefault();
+            openCmd();
+          } else if (e.key === '/' && tag !== 'INPUT' && tag !== 'TEXTAREA' && tag !== 'SELECT') {
+            e.preventDefault();
+            openCmd();
+          } else if (e.key === 'Escape') {
+            closeCmd();
+            closeMenu();
+          }
+        };
+
+        trigger?.addEventListener('click', openCmd);
+        closeBtn?.addEventListener('click', closeCmd);
+        overlay?.addEventListener('click', onOverlayClick);
+        input?.addEventListener('input', onInput);
+        input?.addEventListener('keydown', onInputKey);
+        document.addEventListener('keydown', onDocKey);
+
+        cleanups.push(() => {
+          trigger?.removeEventListener('click', openCmd);
+          closeBtn?.removeEventListener('click', closeCmd);
+          overlay?.removeEventListener('click', onOverlayClick);
+          input?.removeEventListener('input', onInput);
+          input?.removeEventListener('keydown', onInputKey);
+          document.removeEventListener('keydown', onDocKey);
+        });
+
+        return () => cleanups.forEach((fn) => fn());
+      });
+
+      start(setupMotion);
+    </script>
+  </body>
+</html>

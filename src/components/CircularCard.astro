@@ -1,0 +1,45 @@
+---
+import type { Circular } from '../../pipeline/src/schema.js';
+import { formatTypeLabel, getCircularLabel, getTopicLabel } from '../lib/data.js';
+import StatusBadge from './StatusBadge.astro';
+
+interface Props {
+  circular: Circular;
+  showSummary?: boolean;
+}
+
+const { circular, showSummary = true } = Astro.props;
+const label = getCircularLabel(circular);
+---
+
+<article
+  class="circular-card"
+  data-filter-item
+  data-family={circular.key.family.toLowerCase()}
+  data-type={circular.key.type}
+  data-year={String(circular.key.year)}
+  data-status={circular.status}
+  data-topics={circular.topics.join(',')}
+  data-search={`${label} ${circular.title_en} ${circular.title_bn ?? ''} ${circular.tags.join(' ')} ${circular.summary_en}`.toLowerCase()}
+>
+  <div class="circular-card__top">
+    <span class="circular-card__id">{label}</span>
+    <StatusBadge status={circular.status} />
+  </div>
+
+  <h2 class="circular-card__title">
+    <a class="inline-link" href={`/circulars/${circular.slug}`}>{circular.title_en}</a>
+  </h2>
+
+  {circular.title_bn && <p class="circular-card__bn" lang="bn">{circular.title_bn}</p>}
+  {showSummary && <p class="circular-card__summary">{circular.summary_en}</p>}
+
+  <div class="circular-card__meta">
+    <a href={`/departments/${circular.key.family.toLowerCase()}`} class="dept-code">{circular.key.family}</a>
+    <span class="tag-chip">{formatTypeLabel(circular.key.type)}</span>
+    <a href={`/years/${circular.key.year}`} class="tag-chip mono">{circular.date_issued}</a>
+    {circular.topics.slice(0, 1).map((t) => (
+      <a href={`/topics/${t}`} class="tag-chip">{getTopicLabel(t)}</a>
+    ))}
+  </div>
+</article>

@@ -1,0 +1,77 @@
+{
+  "slug": "smespd-circular-letter-05-2025",
+  "key": {
+    "family": "SMESPD",
+    "issuer": "SMESPD",
+    "type": "circular-letter",
+    "number": 5,
+    "year": 2025
+  },
+  "memo_no": "BB/SMESPD/2025-0511",
+  "title_en": "Enhancement of Women Entrepreneur Quota under CMSME Refinance Scheme",
+  "title_bn": "সিএমএসএমই পুনঃঅর্থায়ন স্কিমে নারী উদ্যোক্তা কোটা বৃদ্ধি প্রসঙ্গে।",
+  "date_issued": "2025-06-11",
+  "date_effective": "2025-07-01",
+  "original_language": "bn",
+  "addressees": [
+    "Managing Directors/CEOs of All Scheduled Banks and Finance Companies"
+  ],
+  "signatory": {
+    "name": "Rokeya Sultana",
+    "designation": "Director (SMESPD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Enhancement of Women Entrepreneur Quota under CMSME Refinance Scheme.**\n\n1. Paragraph 3 of **SMESPD Circular No. 02, dated 18 May 2023** is hereby amended to raise the minimum allocation for women entrepreneurs from **15%** to **20%** of each participating institution's total annual refinance utilization.\n\n2. All other terms, interest caps, and eligibility conditions of **SMESPD Circular No. 02, dated 18 May 2023** shall remain unchanged.\n\nYours faithfully,\n**Rokeya Sultana**\nDirector (SMESPD)",
+  "body_original": "মহোদয়,\n\n**বিষয়: সিএমএসএমই পুনঃঅর্থায়ন স্কিমে নারী উদ্যোক্তা কোটা বৃদ্ধি প্রসঙ্গে।**\n\n১। **এসএমইএসপিডি সার্কুলার নং-০২, তারিখ: ১৮ মে ২০২৩**-এর অনুচ্ছেদ ৩ সংশোধন করে প্রত্যেক অংশগ্রহণকারী প্রতিষ্ঠানের মোট বার্ষিক পুনঃঅর্থায়ন ব্যবহারের মধ্যে নারী উদ্যোক্তাদের জন্য ন্যূনতম বরাদ্দ **১৫%** হতে বৃদ্ধি করে **২০%** নির্ধারণ করা হলো।\n\n২। **এসএমইএসপিডি সার্কুলার নং-০২, তারিখ: ১৮ মে ২০২৩**-এর অন্যান্য সকল শর্ত, সুদের সর্বোচ্চ সীমা এবং যোগ্যতার নিয়মাবলী অপরিবর্তিত থাকবে।\n\nবিনীত,\n**রোকেয়া সুলতানা**\nপরিচালক (এসএমইএসপিডি)",
+  "summary_en": "Amends SMESPD Circular No. 02 (2023) to increase the minimum women entrepreneur quota under the CMSME refinance scheme from 15% to 20%, effective 01 July 2025.",
+  "key_points_en": [
+    "Amends paragraph 3 of SMESPD Circular No. 02 (2023).",
+    "Women entrepreneur quota raised from 15% to 20%.",
+    "All other terms and 7% rate cap remain unchanged."
+  ],
+  "annexures": [],
+  "topics": [
+    "credit-refinance/cmsme"
+  ],
+  "tags": [
+    "CMSME",
+    "women entrepreneurs",
+    "amendment"
+  ],
+  "applies_to": [
+    "Scheduled Banks",
+    "Finance Companies"
+  ],
+  "references": [
+    {
+      "raw_text": "এসএমইএসপিডি সার্কুলার নং-০২, তারিখ: ১৮ মে ২০২৩",
+      "raw_text_en": "SMESPD Circular No. 02, dated 18 May 2023",
+      "relation": "amends",
+      "target": {
+        "family": "SMESPD",
+        "issuer": "SMESPD",
+        "type": "circular",
+        "number": 2,
+        "year": 2023,
+        "date": "2023-05-18"
+      },
+      "context_en": "Paragraph 3 of SMESPD Circular No. 02, dated 18 May 2023 is hereby amended to raise the minimum allocation for women entrepreneurs from 15% to 20%.",
+      "resolved_slug": "smespd-circular-02-2023",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "4026eac9a5d6bd1147f67b78469ac3671d0cba608cfaf02fc340fde9190969a5",
+    "pdf_path": "/pdfs/4026eac9a5d6bd1147f67b78469ac3671d0cba608cfaf02fc340fde9190969a5.pdf",
+    "original_filename": "smespd-circular-letter-05-2025-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

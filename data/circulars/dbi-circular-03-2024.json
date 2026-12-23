@@ -1,0 +1,58 @@
+{
+  "slug": "dbi-circular-03-2024",
+  "key": {
+    "family": "DBI",
+    "issuer": "DBI-2",
+    "type": "circular",
+    "number": 3,
+    "year": 2024
+  },
+  "memo_no": "BB/DBI-2/2024-0327",
+  "title_en": "Audit Trail Integrity and Core Banking System Exception Review Standards",
+  "title_bn": null,
+  "date_issued": "2024-05-06",
+  "date_effective": "2024-06-01",
+  "original_language": "en",
+  "addressees": [
+    "Heads of Internal Control and Compliance of All Scheduled Banks"
+  ],
+  "signatory": {
+    "name": "Md. Monirul Islam",
+    "designation": "Director (DBI-2)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Audit Trail Integrity and Core Banking System Exception Review Standards.**\n\n1. Banks must preserve immutable maker-checker audit logs inside Core Banking Systems (CBS) for at least **7 years** and generate daily exception reports for manual ledger overrides.\n\n2. Surprise branch vault and cash balance verifications must occur at least **2 times** per calendar year for every branch.\n\nYours faithfully,\n**Md. Monirul Islam**\nDirector (DBI-2)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Audit Trail Integrity and Core Banking System Exception Review Standards.**\n\n1. Banks must preserve immutable maker-checker audit logs inside Core Banking Systems (CBS) for at least **7 years** and generate daily exception reports for manual ledger overrides.\n\n2. Surprise branch vault and cash balance verifications must occur at least **2 times** per calendar year for every branch.\n\nYours faithfully,\n**Md. Monirul Islam**\nDirector (DBI-2)",
+  "summary_en": "Requires 7-year immutable CBS maker-checker logs, daily override reviews, and at least 2 surprise branch vault inspections annually.",
+  "key_points_en": [
+    "7-year immutable CBS audit log retention.",
+    "2 surprise branch cash inspections per year."
+  ],
+  "annexures": [],
+  "topics": [
+    "prudential-regulation/corporate-governance"
+  ],
+  "tags": [
+    "CBS",
+    "audit trail",
+    "DBI",
+    "internal control"
+  ],
+  "applies_to": [
+    "Scheduled Banks"
+  ],
+  "references": [],
+  "status": "active",
+  "source": {
+    "sha256": "08baa0146547831b1bfe11b1b95b3e806f14c5abd4f76905866996cdc77b2414",
+    "pdf_path": "/pdfs/08baa0146547831b1bfe11b1b95b3e806f14c5abd4f76905866996cdc77b2414.pdf",
+    "original_filename": "dbi-circular-03-2024-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

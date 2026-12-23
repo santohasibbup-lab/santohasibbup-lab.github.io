@@ -1,0 +1,93 @@
+{
+  "slug": "cib-circular-01-2026",
+  "key": {
+    "family": "CIB",
+    "issuer": "CIB",
+    "type": "circular",
+    "number": 1,
+    "year": 2026
+  },
+  "memo_no": "BB/CIB(API)/2026-0118",
+  "title_en": "Real-Time API Synchronization of Defaulted Borrower Status Updates",
+  "title_bn": null,
+  "date_issued": "2026-03-11",
+  "date_effective": "2026-04-01",
+  "original_language": "en",
+  "addressees": [
+    "All Scheduled Banks and Finance Companies"
+  ],
+  "signatory": {
+    "name": "Md. Anisur Rahman",
+    "designation": "Director (CIB)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Real-Time API Synchronization of Defaulted Borrower Status Updates.**\n\n1. Continuing **CIB Circular No. 02, dated 15 April 2024**, institutions must integrate real-time APIs to reflect full loan settlements and status upgrades within **24 hours**.\n\n2. Director fitness verification remains aligned with **BRPD Circular No. 03, dated 11 February 2024**.\n\nYours faithfully,\n**Md. Anisur Rahman**\nDirector (CIB)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Real-Time API Synchronization of Defaulted Borrower Status Updates.**\n\n1. Continuing **CIB Circular No. 02, dated 15 April 2024**, institutions must integrate real-time APIs to reflect full loan settlements and status upgrades within **24 hours**.\n\n2. Director fitness verification remains aligned with **BRPD Circular No. 03, dated 11 February 2024**.\n\nYours faithfully,\n**Md. Anisur Rahman**\nDirector (CIB)",
+  "summary_en": "Mandates real-time API updates to CIB within 24 hours of loan settlement or upgrade, referencing BRPD Circular No. 03 (2024).",
+  "key_points_en": [
+    "24-hour API sync for loan settlements and upgrades.",
+    "Links to CIB Circular No. 02 (2024) and BRPD Circular No. 03 (2024)."
+  ],
+  "annexures": [],
+  "topics": [
+    "general-admin/regulatory-returns"
+  ],
+  "tags": [
+    "CIB",
+    "API",
+    "real-time credit data"
+  ],
+  "applies_to": [
+    "Scheduled Banks",
+    "Finance Companies"
+  ],
+  "references": [
+    {
+      "raw_text": "CIB Circular No. 02, dated 15 April 2024",
+      "raw_text_en": "CIB Circular No. 02, dated 15 April 2024",
+      "relation": "in_continuation_of",
+      "target": {
+        "family": "CIB",
+        "issuer": "CIB",
+        "type": "circular",
+        "number": 2,
+        "year": 2024,
+        "date": "2024-04-15"
+      },
+      "context_en": "Continuing CIB Circular No. 02, dated 15 April 2024, institutions must sync loan settlements within 24 hours via API.",
+      "resolved_slug": "cib-circular-02-2024",
+      "is_stub": false,
+      "match_note": "exact"
+    },
+    {
+      "raw_text": "BRPD Circular No. 03, dated 11 February 2024",
+      "raw_text_en": "BRPD Circular No. 03, dated 11 February 2024",
+      "relation": "refers_to",
+      "target": {
+        "family": "BRPD",
+        "issuer": "BRPD",
+        "type": "circular",
+        "number": 3,
+        "year": 2024,
+        "date": "2024-02-11"
+      },
+      "context_en": "Director fitness verification remains aligned with BRPD Circular No. 03, dated 11 February 2024.",
+      "resolved_slug": "brpd-circular-03-2024",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "97fcdea3988dacb059aacd7d3252de938409eb5d3f9db71f4f793552ac99df6e",
+    "pdf_path": "/pdfs/97fcdea3988dacb059aacd7d3252de938409eb5d3f9db71f4f793552ac99df6e.pdf",
+    "original_filename": "cib-circular-01-2026-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

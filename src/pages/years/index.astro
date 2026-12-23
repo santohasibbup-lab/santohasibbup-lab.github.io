@@ -1,0 +1,31 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getAllCirculars, getAllYears } from '../../lib/data.js';
+
+const circulars = getAllCirculars();
+const years = getAllYears(circulars);
+const counts = new Map<number, number>();
+for (const c of circulars) counts.set(c.key.year, (counts.get(c.key.year) ?? 0) + 1);
+---
+
+<Base
+  title="Years"
+  description="Browse Bangladesh Bank circulars chronologically by year of issue."
+>
+  <div class="wrap page-main">
+    <nav class="breadcrumbs"><a href="/">Archive</a> / <span>Years</span></nav>
+    <header class="page-header">
+      <h1>Circulars by year</h1>
+      <p style="color: var(--c-muted);">Select an issue year to view all indexed Bangladesh Bank directives.</p>
+    </header>
+
+    <div class="tile-grid">
+      {years.map((y) => (
+        <a href={`/years/${y}`} class="matrix-cell">
+          <div class="fact-num" style="font-size: 1.75rem;">{y}</div>
+          <div class="matrix-cell__meta">{counts.get(y) ?? 0} filed</div>
+        </a>
+      ))}
+    </div>
+  </div>
+</Base>

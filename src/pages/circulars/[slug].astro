@@ -1,0 +1,386 @@
+---
+import Base from '../../layouts/Base.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+import MetaCard from '../../components/MetaCard.astro';
+import BilingualView from '../../components/BilingualView.astro';
+import ReferencePanel from '../../components/ReferencePanel.astro';
+import LineageTimeline from '../../components/LineageTimeline.astro';
+import StatusBadge from '../../components/StatusBadge.astro';
+import {
+  formatRelationIncoming,
+  formatRelationOutgoing,
+  formatTypeLabel,
+  getAllCirculars,
+  getCircularBySlug,
+  getCircularLabel,
+  getGraph,
+  getTopicLabel,
+  getUnresolved,
+  renderMarkdownSafe,
+} from '../../lib/data.js';
+import type { Circular, StubRecord } from '../../../pipeline/src/schema.js';
+
+export function getStaticPaths() {
+  const circulars = getAllCirculars();
+  const unresolved = getUnresolved();
+
+  const realPaths = circulars.map((circular) => ({
+    params: { slug: circular.slug },
+    props: { kind: 'circular' as const, circular, stub: null as StubRecord | null },
+  }));
+
+  const stubPaths = unresolved.stubs.map((stub) => ({
+    params: { slug: stub.slug },
+    props: { kind: 'stub' as const, circular: null as Circular | null, stub },
+  }));
+
+  return [...realPaths, ...stubPaths];
+}
+
+const { kind, circular, stub } = Astro.props;
+const graph = getGraph();
+---
+
+{kind === 'circular' && circular && (() => {
+  const label = getCircularLabel(circular);
+  const outgoing = graph.outgoing[circular.slug] ?? [];
+  const incoming = graph.incoming[circular.slug] ?? [];
+  const lineageEntries = graph.lineage[circular.slug] ?? [];
+  const isSample = circular.pipeline.model === 'sample-fixture';
+  const downloadName = circular.source.original_filename?.toLowerCase().endsWith('.pdf')
+    ? circular.source.original_filename
+    : `${circular.slug}.pdf`;
+  const primaryTopic = circular.topics[0] ? getTopicLabel(circular.topics[0]) : 'Uncategorized';
+  const langFilter = circular.original_language === 'bn' ? 'Bangla' : circular.original_language === 'mixed' ? 'Mixed' : 'English';
+  const compareEdge = outgoing.find(
+    (e) =>
+      ['supersedes', 'amends', 'partially_amends', 'in_continuation_of', 'consolidates'].includes(e.relation) &&
+      !e.is_stub
+  );
+  const compareTarget = compareEdge ? getCircularBySlug(compareEdge.to) : null;
+  const compareLabel = compareTarget ? getCircularLabel(compareTarget) : '';
+  const compareBodyHtml = compareTarget ? renderMarkdownSafe(compareTarget.body_en) : '';
+  const currentBodyHtml = renderMarkdownSafe(circular.body_en);
+  const citationText = `${label}${circular.memo_no ? ` (Memo: ${circular.memo_no})` : ''}, dated ${circular.date_issued}: ${circular.title_en}`;
+  const metaDesc = circular.summary_en.length > 155
+    ? `${circular.summary_en.slice(0, 152).replace(/\s+\S*$/, '')}...`
+    : circular.summary_en;
+  const comparePayload = compareTarget && compareEdge
+    ? JSON.stringify({
+        newerLabel: label,
+        newerDate: circular.date_issued,
+        newerStatus: circular.status,
+        newerHtml: currentBodyHtml,
+        olderLabel: compareLabel,
+        olderSlug: compareTarget.slug,
+        olderDate: compareTarget.date_issued,
+        olderStatus: compareTarget.status,
+        olderHtml: compareBodyHtml,
+        rel: formatRelationOutgoing(compareEdge.relation).toLowerCase(),
+      })
+    : '';
+
+  return (
+    <Base title={`${label}: ${circular.title_en.slice(0, 42)}`} description={metaDesc}>
+      <div class="wrap page-main">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">Archive</a> /
+          <a href={`/departments/${circular.key.family.toLowerCase()}`}>{circular.key.family}</a> /
+          <span>{label}</span>
+        </nav>
+
+        <div class="detail-layout">
+          <article data-pagefind-body data-pagefind-meta={`title:${label}: ${circular.title_en}`}>
+            <span style="display:none;" data-pagefind-filter="Department">{circular.key.family}</span>
+            <span style="display:none;" data-pagefind-filter="Type">{formatTypeLabel(circular.key.type)}</span>
+            <span style="display:none;" data-pagefind-filter="Year">{String(circular.key.year)}</span>
+            <span style="display:none;" data-pagefind-filter="Status">{circular.status}</span>
+            <span style="display:none;" data-pagefind-filter="Language">{langFilter}</span>
+            <span style="display:none;" data-pagefind-filter="Topic">{primaryTopic}</span>
+
+            <header class="page-header">
+              <div style="display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;">
+                <span class="dept-code">{label}</span>
+                <StatusBadge status={circular.status} />
+                <span class="tag-chip">{formatTypeLabel(circular.key.type)}</span>
+                <span class="tag-chip mono">Issued {circular.date_issued}</span>
+              </div>
+              <h1 style="font-size: clamp(1.55rem, 2.8vw, 2.35rem);">{circular.title_en}</h1>
+              {circular.title_bn && (
+                <p lang="bn" class="bn" style="font-size: 1.05rem; color: var(--c-muted);">{circular.title_bn}</p>
+              )}
+              <div class="action-row" data-pagefind-ignore>
+                <button type="button" class="btn-ink btn-ink--sm" data-fill id="btn-copy-citation" data-citation={citationText}>
+                  <span class="btn-fill" aria-hidden="true"></span>
+                  <span>Copy citation</span>
+                </button>
+                <button type="button" class="btn-ink btn-ink--sm" data-fill id="btn-print-circular">
+                  <span class="btn-fill" aria-hidden="true"></span>
+                  <span>Print folio</span>
+                </button>
+                {compareTarget && compareEdge && (
+                  <button type="button" class="btn-ink btn-ink--primary btn-ink--sm" data-fill id="btn-open-compare">
+                    <span class="btn-fill" aria-hidden="true"></span>
+                    <span>Compare vs {compareLabel}</span>
+                  </button>
+                )}
+                <a href="/graph" class="btn-ink btn-ink--sm" data-fill>
+                  <span class="btn-fill" aria-hidden="true"></span>
+                  <span>Lineage graph</span>
+                </a>
+              </div>
+            </header>
+
+            <Disclaimer
+              originalLanguage={circular.original_language}
+              isSample={isSample}
+              pdfPath={circular.source.pdf_path}
+            />
+
+            <section class="panel panel--muted" style="margin-bottom: 1.25rem;">
+              <h2 class="mono" style="font-size: var(--t-xs); text-transform: uppercase; letter-spacing: 0.04em; color: var(--c-muted); margin-bottom: 0.5rem;">
+                Executive summary (separate from literal translation)
+              </h2>
+              <p style="font-size: var(--t-s); margin-bottom: 0.65rem;">{circular.summary_en}</p>
+              {circular.key_points_en.length > 0 && (
+                <ul style="padding-left: 1.2rem; font-size: var(--t-s); color: var(--c-muted); display: grid; gap: 0.25rem;">
+                  {circular.key_points_en.map((pt) => <li>{pt}</li>)}
+                </ul>
+              )}
+            </section>
+
+            <section class="panel" style="margin-bottom: 1.25rem;">
+              <BilingualView
+                bodyEn={circular.body_en}
+                bodyOriginal={circular.body_original}
+                originalLanguage={circular.original_language}
+                idPrefix="body"
+              />
+            </section>
+
+            {circular.annexures.length > 0 && (
+              <section class="panel" style="margin-bottom: 1.25rem;">
+                <h2 style="font-size: var(--t-m); margin-bottom: 0.85rem;">Annexures ({circular.annexures.length})</h2>
+                {circular.annexures.map((ann, idx) => (
+                  <div>
+                    <h3 style="font-size: 0.96rem; margin-bottom: 0.55rem;">{ann.title_en}</h3>
+                    <BilingualView
+                      bodyEn={ann.body_en}
+                      bodyOriginal={ann.body_original}
+                      originalLanguage={circular.original_language}
+                      idPrefix={`annex-${idx}`}
+                    />
+                  </div>
+                ))}
+              </section>
+            )}
+
+            <div style="display: grid; gap: 1.25rem; margin-bottom: 1.25rem;">
+              <ReferencePanel
+                title="This circular cites"
+                direction="outgoing"
+                edges={outgoing}
+                nodes={graph.nodes}
+                emptyText="No earlier circulars are cited by this document."
+              />
+              <ReferencePanel
+                title="Cited by"
+                direction="incoming"
+                edges={incoming}
+                nodes={graph.nodes}
+                emptyText="No newer circular in the archive cites this document yet."
+              />
+            </div>
+
+            <section class="panel" data-pagefind-ignore>
+              <h2 style="font-size: var(--t-m); margin-bottom: 0.45rem;">Original PDF document</h2>
+              <p style="font-size: var(--t-xs); color: var(--c-muted); margin-bottom: 0.8rem;">
+                Source file: <span class="mono">{circular.source.original_filename}</span> ({circular.source.pages} page)
+              </p>
+              <div class="action-row" style="margin-bottom:0.8rem;">
+                <a href={circular.source.pdf_path} download={downloadName} class="btn-ink btn-ink--sm" data-fill>
+                  <span class="btn-fill" aria-hidden="true"></span>
+                  <span>Download PDF</span>
+                </a>
+                <a href={circular.source.pdf_path} class="btn-ink btn-ink--sm" data-fill target="_blank" rel="noopener noreferrer">
+                  <span class="btn-fill" aria-hidden="true"></span>
+                  <span>Open in new tab</span>
+                </a>
+              </div>
+              <object
+                data={circular.source.pdf_path}
+                type="application/pdf"
+                width="100%"
+                height="480"
+                style="border: 1px solid var(--c-line); border-radius: var(--radius); background: var(--c-surface);"
+              >
+                <p style="padding: 1rem; font-size: var(--t-s);">
+                  Inline PDF preview is unavailable.{' '}
+                  <a class="inline-link" href={circular.source.pdf_path} target="_blank" rel="noopener noreferrer">Open PDF in new tab</a>.
+                </p>
+              </object>
+            </section>
+          </article>
+
+          <div style="display: grid; gap: 1.25rem;" data-pagefind-ignore>
+            <MetaCard circular={circular} />
+            <LineageTimeline entries={lineageEntries} nodes={graph.nodes} />
+          </div>
+        </div>
+      </div>
+
+      {compareTarget && compareEdge && (
+        <div class="compare-overlay" id="compare-overlay" role="dialog" aria-modal="true" aria-label={`Compare ${label} vs ${compareLabel}`}>
+          <div class="compare-dialog">
+            <div class="compare-header">
+              <div>
+                <h2 style="font-size: var(--t-m);">{label} vs {compareLabel}</h2>
+                <p style="font-size: var(--t-xs); color: var(--c-muted);" id="compare-subtitle"></p>
+              </div>
+              <button type="button" class="ctrl-btn" id="btn-close-compare">Close</button>
+            </div>
+            <div class="compare-body" id="compare-body"></div>
+          </div>
+          <script type="application/json" id="compare-data" set:html={comparePayload.replace(/</g, '\\u003c')} />
+        </div>
+      )}
+
+      <script>
+        import { onPage } from '../../engine';
+        onPage(() => {
+          const cleanups: Array<() => void> = [];
+          const copyBtn = document.getElementById('btn-copy-citation');
+          if (copyBtn) {
+            const onCopy = () => {
+              const text = copyBtn.getAttribute('data-citation') || '';
+              if (navigator.clipboard?.writeText) navigator.clipboard.writeText(text).catch(() => {});
+              (window as unknown as { __showToast?: (m: string) => void }).__showToast?.('Citation copied to clipboard');
+            };
+            copyBtn.addEventListener('click', onCopy);
+            cleanups.push(() => copyBtn.removeEventListener('click', onCopy));
+          }
+
+          const printBtn = document.getElementById('btn-print-circular');
+          if (printBtn) {
+            const onPrint = () => window.print();
+            printBtn.addEventListener('click', onPrint);
+            cleanups.push(() => printBtn.removeEventListener('click', onPrint));
+          }
+
+          const cmpOpen = document.getElementById('btn-open-compare');
+          const cmpClose = document.getElementById('btn-close-compare');
+          const cmpOverlay = document.getElementById('compare-overlay');
+          const cmpBody = document.getElementById('compare-body');
+          const cmpSub = document.getElementById('compare-subtitle');
+
+          const openCmp = () => {
+            if (!cmpOverlay) return;
+            if (cmpBody && !cmpBody.innerHTML.trim()) {
+              const raw = document.getElementById('compare-data')?.textContent;
+              if (raw) {
+                const d = JSON.parse(raw);
+                if (cmpSub) cmpSub.textContent = `Relationship: ${d.newerLabel} ${d.rel} ${d.olderLabel}`;
+                cmpBody.innerHTML =
+                  `<div class="compare-grid">` +
+                  `<div class="compare-col"><div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:0.4rem;"><strong class="mono" style="color:var(--c-accent);font-size:0.84rem;">${d.newerLabel} (current)</strong><span class="stamp stamp--${d.newerStatus}">${d.newerStatus}</span></div><div class="mono" style="font-size:var(--t-xs);color:var(--c-muted);margin-bottom:0.65rem;">Issued ${d.newerDate}</div><div class="prose" style="font-size:0.88rem;">${d.newerHtml}</div></div>` +
+                  `<div class="compare-col"><div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:0.4rem;"><strong class="mono" style="font-size:0.84rem;"><a class="inline-link" href="/circulars/${d.olderSlug}">${d.olderLabel}</a> (previous)</strong><span class="stamp stamp--${d.olderStatus}">${d.olderStatus}</span></div><div class="mono" style="font-size:var(--t-xs);color:var(--c-muted);margin-bottom:0.65rem;">Issued ${d.olderDate}</div><div class="prose" style="font-size:0.88rem;">${d.olderHtml}</div></div>` +
+                  `</div>`;
+              }
+            }
+            cmpOverlay.classList.add('is-open');
+          };
+          const closeCmp = () => cmpOverlay?.classList.remove('is-open');
+          const onOverlay = (e: MouseEvent) => { if (e.target === cmpOverlay) closeCmp(); };
+          const onEsc = (e: KeyboardEvent) => { if (e.key === 'Escape') closeCmp(); };
+
+          cmpOpen?.addEventListener('click', openCmp);
+          cmpClose?.addEventListener('click', closeCmp);
+          cmpOverlay?.addEventListener('click', onOverlay);
+          document.addEventListener('keydown', onEsc);
+          cleanups.push(() => {
+            cmpOpen?.removeEventListener('click', openCmp);
+            cmpClose?.removeEventListener('click', closeCmp);
+            cmpOverlay?.removeEventListener('click', onOverlay);
+            document.removeEventListener('keydown', onEsc);
+          });
+          return () => cleanups.forEach((fn) => fn());
+        });
+      </script>
+    </Base>
+  );
+})()}
+
+{kind === 'stub' && stub && (() => {
+  const node = graph.nodes[stub.slug];
+  const label = node?.label ?? stub.slug;
+
+  return (
+    <Base
+      title={`${label} (Unfiled stub)`}
+      description={`Cited by ${stub.citation_count} archived circular(s). Awaiting the official source PDF from Bangladesh Bank to publish its literal English translation.`}
+    >
+      <div class="wrap page-main">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">Archive</a> /
+          <a href="/missing">Missing</a> /
+          <span>{label}</span>
+        </nav>
+
+        <header class="page-header">
+          <div style="display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;">
+            <span class="dept-code">{stub.family}</span>
+            <StatusBadge status="unknown" />
+          </div>
+          <h1>{label}</h1>
+          <p style="color: var(--c-muted);">
+            Cited by <strong>{stub.citation_count}</strong> circular(s), awaiting the archival PDF source copy.
+          </p>
+        </header>
+
+        <div class="notice-box">
+          <strong>Unfiled reference stub:</strong> Once the official PDF for <strong>{label}</strong> from{' '}
+          <a class="inline-link" href="https://www.bb.org.bd/" target="_blank" rel="noopener noreferrer">bb.org.bd</a>
+          is added to the archive, every citing circular below will link directly to its full literal translation.
+        </div>
+
+        <section class="panel" style="margin-bottom: 1.25rem;">
+          <h2 style="font-size: var(--t-m); margin-bottom: 0.7rem;">Citation variants observed</h2>
+          <table class="meta-table">
+            <tbody>
+              <tr>
+                <th>English citation</th>
+                <td>{stub.raw_texts_en.join(' / ')}</td>
+              </tr>
+              <tr>
+                <th>Original citation</th>
+                <td lang="bn" class="bn">{stub.raw_texts.join(' / ')}</td>
+              </tr>
+              {stub.date && (
+                <tr>
+                  <th>Cited date</th>
+                  <td class="mono">{stub.date}</td>
+                </tr>
+              )}
+            </tbody>
+          </table>
+        </section>
+
+        <section class="panel">
+          <h2 style="font-size: var(--t-m); margin-bottom: 0.85rem;">Cited by ({stub.cited_by.length})</h2>
+          {stub.cited_by.map((cite) => (
+            <div class="ref-item">
+              <div class="ref-item-title">
+                <a href={`/circulars/${cite.slug}`}>{cite.label}</a>
+                <span class="tag-chip">{formatRelationIncoming(cite.relation)}</span>
+              </div>
+              <div class="ref-item-context">{cite.context_en}</div>
+              <div class="mono" style="font-size: var(--t-xs); color: var(--c-muted); margin-top: 0.25rem;">
+                Issued {cite.date_issued}
+              </div>
+            </div>
+          ))}
+        </section>
+      </div>
+    </Base>
+  );
+})()}

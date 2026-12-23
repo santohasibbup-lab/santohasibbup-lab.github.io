@@ -1,0 +1,287 @@
+{
+  "updated_at": "2026-12-23T04:12:28.449Z",
+  "total_runs": 7,
+  "runs": [
+    {
+      "run_id": "sync-2026-12-23-041228",
+      "ran_at": "2026-12-23T04:12:28.449Z",
+      "date": "2026-12-23",
+      "status": "ok",
+      "watch_folder": {
+        "configured": true,
+        "dir": "C:\\Users\\20240197\\Downloads\\BB-Circulars",
+        "status": "ok",
+        "imported": [],
+        "skipped": 0
+      },
+      "feed": {
+        "configured": false,
+        "url": null,
+        "status": "skipped",
+        "reason": null,
+        "downloaded": [],
+        "notices": []
+      },
+      "ingested": [],
+      "pending_pdfs": 0,
+      "failed_pdfs": 0,
+      "archive": {
+        "total_circulars": 68,
+        "active_departments": 18,
+        "total_departments": 18,
+        "covered_subtopics": 27,
+        "total_subtopics": 27,
+        "total_edges": 44,
+        "total_stubs": 3,
+        "qa_warnings": 0
+      },
+      "build_status": "skipped",
+      "link_check_status": "skipped",
+      "report_path": "reports/daily-sync-2026-12-23.md",
+      "notes": [
+        "No new unprocessed PDFs found in inbox/; citation graph and QA report verified."
+      ]
+    },
+    {
+      "run_id": "sync-2026-12-23-040656",
+      "ran_at": "2026-12-23T04:06:56.853Z",
+      "date": "2026-12-23",
+      "status": "partial",
+      "watch_folder": {
+        "configured": true,
+        "dir": "C:\\Users\\20240197\\Downloads\\BB-Circulars",
+        "status": "missing",
+        "imported": [],
+        "skipped": 0
+      },
+      "feed": {
+        "configured": false,
+        "url": null,
+        "status": "skipped",
+        "reason": null,
+        "downloaded": [],
+        "notices": []
+      },
+      "ingested": [],
+      "pending_pdfs": 0,
+      "failed_pdfs": 0,
+      "archive": {
+        "total_circulars": 68,
+        "active_departments": 18,
+        "total_departments": 18,
+        "covered_subtopics": 27,
+        "total_subtopics": 27,
+        "total_edges": 44,
+        "total_stubs": 3,
+        "qa_warnings": 0
+      },
+      "build_status": "skipped",
+      "link_check_status": "skipped",
+      "report_path": "reports/daily-sync-2026-12-23.md",
+      "notes": [
+        "Configured watch folder does not exist: C:\\Users\\20240197\\Downloads\\BB-Circulars",
+        "No new unprocessed PDFs found in inbox/; citation graph and QA report verified."
+      ]
+    },
+    {
+      "run_id": "sync-2026-12-22-104555",
+      "ran_at": "2026-12-22T10:45:55.584Z",
+      "date": "2026-12-22",
+      "status": "ok",
+      "watch_folder": {
+        "configured": true,
+        "dir": "C:\\Users\\20240197\\Downloads\\BB-Circulars",
+        "status": "ok",
+        "imported": [],
+        "skipped": 0
+      },
+      "feed": {
+        "configured": false,
+        "url": null,
+        "status": "skipped",
+        "reason": null,
+        "downloaded": [],
+        "notices": []
+      },
+      "ingested": [],
+      "pending_pdfs": 0,
+      "failed_pdfs": 0,
+      "archive": {
+        "total_circulars": 68,
+        "active_departments": 18,
+        "total_departments": 18,
+        "covered_subtopics": 27,
+        "total_subtopics": 27,
+        "total_edges": 44,
+        "total_stubs": 3,
+        "qa_warnings": 0
+      },
+      "build_status": "skipped",
+      "link_check_status": "skipped",
+      "report_path": "reports/daily-sync-2026-12-22.md",
+      "notes": [
+        "No new unprocessed PDFs found in inbox/; citation graph and QA report verified."
+      ]
+    },
+    {
+      "run_id": "sync-2026-12-22-083543",
+      "ran_at": "2026-12-22T08:35:43.330Z",
+      "date": "2026-12-22",
+      "status": "ok",
+      "watch_folder": {
+        "configured": false,
+        "dir": null,
+        "status": "skipped",
+        "imported": [],
+        "skipped": 0
+      },
+      "feed": {
+        "configured": false,
+        "url": null,
+        "status": "skipped",
+        "reason": null,
+        "downloaded": [],
+        "notices": []
+      },
+      "ingested": [],
+      "pending_pdfs": 0,
+      "failed_pdfs": 0,
+      "archive": {
+        "total_circulars": 68,
+        "active_departments": 18,
+        "total_departments": 18,
+        "covered_subtopics": 27,
+        "total_subtopics": 27,
+        "total_edges": 44,
+        "total_stubs": 3,
+        "qa_warnings": 0
+      },
+      "build_status": "skipped",
+      "link_check_status": "skipped",
+      "report_path": "reports/daily-sync-2026-12-22.md",
+      "notes": [
+        "No new unprocessed PDFs found in inbox/; citation graph and QA report verified."
+      ]
+    },
+    {
+      "run_id": "sync-2026-12-21-055543",
+      "ran_at": "2026-12-21T05:55:43.287Z",
+      "date": "2026-12-21",
+      "status": "ok",
+      "watch_folder": {
+        "configured": false,
+        "dir": null,
+        "status": "skipped",
+        "imported": [],
+        "skipped": 0
+      },
+      "feed": {
+        "configured": false,
+        "url": null,
+        "status": "skipped",
+        "reason": null,
+        "downloaded": [],
+        "notices": []
+      },
+      "ingested": [],
+      "pending_pdfs": 0,
+      "failed_pdfs": 0,
+      "archive": {
+        "total_circulars": 68,
+        "active_departments": 18,
+        "total_departments": 18,
+        "covered_subtopics": 27,
+        "total_subtopics": 27,
+        "total_edges": 44,
+        "total_stubs": 3,
+        "qa_warnings": 0
+      },
+      "build_status": "skipped",
+      "link_check_status": "skipped",
+      "report_path": "reports/daily-sync-2026-12-21.md",
+      "notes": [
+        "No new unprocessed PDFs found in inbox/; citation graph and QA report verified."
+      ]
+    },
+    {
+      "run_id": "sync-2026-12-20-070414",
+      "ran_at": "2026-12-20T07:04:14.874Z",
+      "date": "2026-12-20",
+      "status": "ok",
+      "watch_folder": {
+        "configured": false,
+        "dir": null,
+        "status": "skipped",
+        "imported": [],
+        "skipped": 0
+      },
+      "feed": {
+        "configured": false,
+        "url": null,
+        "status": "skipped",
+        "reason": null,
+        "downloaded": [],
+        "notices": []
+      },
+      "ingested": [],
+      "pending_pdfs": 0,
+      "failed_pdfs": 0,
+      "archive": {
+        "total_circulars": 68,
+        "active_departments": 18,
+        "total_departments": 18,
+        "covered_subtopics": 27,
+        "total_subtopics": 27,
+        "total_edges": 44,
+        "total_stubs": 3,
+        "qa_warnings": 0
+      },
+      "build_status": "skipped",
+      "link_check_status": "skipped",
+      "report_path": "reports/daily-sync-2026-12-20.md",
+      "notes": [
+        "No new unprocessed PDFs found in inbox/; citation graph and QA report verified."
+      ]
+    },
+    {
+      "run_id": "sync-2026-12-19-134222",
+      "ran_at": "2026-12-19T13:42:22.302Z",
+      "date": "2026-12-19",
+      "status": "ok",
+      "watch_folder": {
+        "configured": false,
+        "dir": null,
+        "status": "skipped",
+        "imported": [],
+        "skipped": 0
+      },
+      "feed": {
+        "configured": false,
+        "url": null,
+        "status": "skipped",
+        "reason": null,
+        "downloaded": [],
+        "notices": []
+      },
+      "ingested": [],
+      "pending_pdfs": 0,
+      "failed_pdfs": 0,
+      "archive": {
+        "total_circulars": 68,
+        "active_departments": 18,
+        "total_departments": 18,
+        "covered_subtopics": 27,
+        "total_subtopics": 27,
+        "total_edges": 44,
+        "total_stubs": 3,
+        "qa_warnings": 0
+      },
+      "build_status": "ok",
+      "link_check_status": "ok",
+      "report_path": "reports/daily-sync-2026-12-19.md",
+      "notes": [
+        "No new unprocessed PDFs found in inbox/; citation graph and QA report verified."
+      ]
+    }
+  ]
+}

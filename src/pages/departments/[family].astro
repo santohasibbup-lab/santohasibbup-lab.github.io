@@ -1,0 +1,57 @@
+---
+import Base from '../../layouts/Base.astro';
+import CircularCard from '../../components/CircularCard.astro';
+import FilterBar from '../../components/FilterBar.astro';
+import { getAllCirculars, getDepartments, getTopicLabel } from '../../lib/data.js';
+
+export function getStaticPaths() {
+  return getDepartments().map((dept) => ({
+    params: { family: dept.family.toLowerCase() },
+    props: { dept },
+  }));
+}
+
+const { dept } = Astro.props;
+const circulars = getAllCirculars().filter((c) => c.key.family === dept.family);
+const types = [...new Set(circulars.map((c) => c.key.type))];
+const years = [...new Set(circulars.map((c) => c.key.year))].sort((a, b) => b - a);
+const topicIds = [...new Set(circulars.flatMap((c) => c.topics))];
+const topics = topicIds.map((id) => ({ id, label: getTopicLabel(id) }));
+const statuses = [...new Set(circulars.map((c) => c.status))];
+---
+
+<Base
+  title={`${dept.family}: ${dept.name_en}`}
+  description={`Archived Bangladesh Bank circulars issued by ${dept.name_en} (${dept.family}) with literal English translations.`}
+>
+  <div class="wrap page-main">
+    <nav class="breadcrumbs">
+      <a href="/">Archive</a> / <a href="/departments">Departments</a> / <span>{dept.family}</span>
+    </nav>
+
+    <header class="page-header">
+      <span class="dept-code" style="align-self: flex-start;">{dept.family}</span>
+      <h1>{dept.name_en}</h1>
+      <p lang="bn" class="bn" style="color: var(--c-muted);">{dept.name_bn}</p>
+      <p style="color: var(--c-muted); max-width: 70ch;">{dept.description}</p>
+      <p style="font-size: var(--t-xs); color: var(--c-muted);">
+        <strong>Recognized aliases:</strong> {dept.aliases.join(', ')}
+      </p>
+    </header>
+
+    {circulars.length === 0 ? (
+      <div class="panel">
+        <p style="color: var(--c-muted);">
+          No {dept.family} circulars are currently indexed. Drop {dept.family} PDFs into <code>inbox/</code> and run <code>npm run pipeline</code>.
+        </p>
+      </div>
+    ) : (
+      <>
+        <FilterBar types={types} years={years} topics={topics} statuses={statuses} containerId="dept-list" />
+        <div class="card-grid" id="dept-list">
+          {circulars.map((c) => <CircularCard circular={c} />)}
+        </div>
+      </>
+    )}
+  </div>
+</Base>

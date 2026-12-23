@@ -1,0 +1,78 @@
+{
+  "slug": "brpd-circular-15-2024",
+  "key": {
+    "family": "BRPD",
+    "issuer": "BRPD",
+    "type": "master-circular",
+    "number": 15,
+    "year": 2024
+  },
+  "memo_no": "BB/BRPD(P-1)/2024-1508",
+  "title_en": "Master Circular: Loan Classification and Provisioning",
+  "title_bn": null,
+  "date_issued": "2024-11-27",
+  "date_effective": "2025-04-01",
+  "original_language": "en",
+  "addressees": [
+    "Managing Directors/Chief Executive Officers of All Scheduled Banks in Bangladesh"
+  ],
+  "signatory": {
+    "name": "Mohammad Shahriar Siddiqui",
+    "designation": "Director (BRPD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Master Circular: Loan Classification and Provisioning.**\n\n1. In order to align asset classification practices with international standards, Bangladesh Bank hereby issues this Master Circular consolidating loan classification timelines and provisioning rates for all scheduled banks.\n\n2. **Classification Criteria:**\n\n| Category | Past-Due Duration | Specific Provision Rate |\n|---|---|---|\n| Sub-standard (SS) | 3 months or more but less than 6 months | 20% |\n| Doubtful (DF) | 6 months or more but less than 12 months | 50% |\n| Bad/Loss (BL) | 12 months or more | 100% |\n\n3. This Master Circular consolidates earlier directives including **BRPD Circular No. 14, dated 23 September 2012**.\n\n4. Instructions contained herein shall take effect from 01 April 2025.\n\nYours faithfully,\n**Mohammad Shahriar Siddiqui**\nDirector (BRPD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Master Circular: Loan Classification and Provisioning.**\n\n1. In order to align asset classification practices with international standards, Bangladesh Bank hereby issues this Master Circular consolidating loan classification timelines and provisioning rates for all scheduled banks.\n\n2. **Classification Criteria:**\n\n| Category | Past-Due Duration | Specific Provision Rate |\n|---|---|---|\n| Sub-standard (SS) | 3 months or more but less than 6 months | 20% |\n| Doubtful (DF) | 6 months or more but less than 12 months | 50% |\n| Bad/Loss (BL) | 12 months or more | 100% |\n\n3. This Master Circular consolidates earlier directives including **BRPD Circular No. 14, dated 23 September 2012**.\n\n4. Instructions contained herein shall take effect from 01 April 2025.\n\nYours faithfully,\n**Mohammad Shahriar Siddiqui**\nDirector (BRPD)",
+  "summary_en": "Consolidated Master Circular updating loan classification buckets (SS at 3 months, DF at 6 months, BL at 12 months) and provisioning rates (20%, 50%, 100%) effective 01 April 2025. Consolidates BRPD Circular No. 14 (2012).",
+  "key_points_en": [
+    "Updates past-due classification thresholds to 3 / 6 / 12 months.",
+    "Sets specific provisions at 20% (SS), 50% (DF), and 100% (BL).",
+    "Consolidates BRPD Circular No. 14 (2012)."
+  ],
+  "annexures": [],
+  "topics": [
+    "prudential-regulation/loan-classification",
+    "prudential-regulation/capital-adequacy"
+  ],
+  "tags": [
+    "NPL",
+    "provisioning",
+    "Basel",
+    "loan classification"
+  ],
+  "applies_to": [
+    "Scheduled Banks"
+  ],
+  "references": [
+    {
+      "raw_text": "BRPD Circular No. 14, dated 23 September 2012",
+      "raw_text_en": "BRPD Circular No. 14, dated 23 September 2012",
+      "relation": "consolidates",
+      "target": {
+        "family": "BRPD",
+        "issuer": "BRPD",
+        "type": "circular",
+        "number": 14,
+        "year": 2012,
+        "date": "2012-09-23"
+      },
+      "context_en": "This Master Circular consolidates earlier directives including BRPD Circular No. 14, dated 23 September 2012.",
+      "resolved_slug": "stub-brpd-circular-14-2012",
+      "is_stub": true,
+      "match_note": "stub"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "eb8aebf3fb1004aa01b3c0c900f306190c8f2bfbc9671b499c1ba81e21ce790c",
+    "pdf_path": "/pdfs/eb8aebf3fb1004aa01b3c0c900f306190c8f2bfbc9671b499c1ba81e21ce790c.pdf",
+    "original_filename": "brpd-master-circular-15-2024-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

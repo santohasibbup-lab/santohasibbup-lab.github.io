@@ -1,0 +1,78 @@
+{
+  "slug": "fepd-circular-09-2026",
+  "key": {
+    "family": "FEPD",
+    "issuer": "FEPD",
+    "type": "circular",
+    "number": 9,
+    "year": 2026
+  },
+  "memo_no": "BB/FEPD(FDI)/2026-0903",
+  "title_en": "Streamlined dividend repatriation and private-sector external borrowing reporting",
+  "title_bn": null,
+  "date_issued": "2026-02-16",
+  "date_effective": "2026-03-01",
+  "original_language": "en",
+  "addressees": [
+    "All Authorized Dealers in Foreign Exchange in Bangladesh"
+  ],
+  "signatory": {
+    "name": "Kazi Md. Shafiqul Islam",
+    "designation": "Director (FEPD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Streamlined dividend repatriation and private-sector external borrowing reporting.**\n\n1. Authorized Dealer (AD) banks may process post-tax dividend remittances to non-resident equity investors within **30 days** of submission of audited financial statements and tax clearance certificates.\n\n2. Private-sector medium- and long-term external borrowings exceeding **USD 5 million** require registration on the Bangladesh Bank online External Debt Portal with semi-annual repayment schedules.\n\n3. This directive complements foreign currency account operations set out in **FEPD Circular No. 21, dated 20 June 2024**.\n\nYours faithfully,\n**Kazi Md. Shafiqul Islam**\nDirector (FEPD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Streamlined dividend repatriation and private-sector external borrowing reporting.**\n\n1. Authorized Dealer (AD) banks may process post-tax dividend remittances to non-resident equity investors within **30 days** of submission of audited financial statements and tax clearance certificates.\n\n2. Private-sector medium- and long-term external borrowings exceeding **USD 5 million** require registration on the Bangladesh Bank online External Debt Portal with semi-annual repayment schedules.\n\n3. This directive complements foreign currency account operations set out in **FEPD Circular No. 21, dated 20 June 2024**.\n\nYours faithfully,\n**Kazi Md. Shafiqul Islam**\nDirector (FEPD)",
+  "summary_en": "Sets a 30-day turnaround for post-tax FDI dividend repatriation and requires External Debt Portal registration for private external loans above USD 5 million.",
+  "key_points_en": [
+    "30-day AD bank processing target for post-tax FDI dividends.",
+    "External Debt Portal registration required above USD 5 million.",
+    "References FEPD Circular No. 21 (2024)."
+  ],
+  "annexures": [],
+  "topics": [
+    "foreign-exchange/fdi-external-borrowing"
+  ],
+  "tags": [
+    "FDI",
+    "dividend repatriation",
+    "external borrowing",
+    "debt portal"
+  ],
+  "applies_to": [
+    "Authorized Dealers",
+    "Scheduled Banks"
+  ],
+  "references": [
+    {
+      "raw_text": "FEPD Circular No. 21, dated 20 June 2024",
+      "raw_text_en": "FEPD Circular No. 21, dated 20 June 2024",
+      "relation": "refers_to",
+      "target": {
+        "family": "FEPD",
+        "issuer": "FEPD",
+        "type": "circular",
+        "number": 21,
+        "year": 2024,
+        "date": "2024-06-20"
+      },
+      "context_en": "This directive complements foreign currency account operations set out in FEPD Circular No. 21, dated 20 June 2024.",
+      "resolved_slug": "fepd-circular-21-2024",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "7a0e0eff4a8d024663b937fed52ccd6c9c0c396f3f550cc4c67150cd2d8acdda",
+    "pdf_path": "/pdfs/7a0e0eff4a8d024663b937fed52ccd6c9c0c396f3f550cc4c67150cd2d8acdda.pdf",
+    "original_filename": "fepd-circular-09-2026-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

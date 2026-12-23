@@ -1,0 +1,1162 @@
+[
+  {
+    "slug": "acd-circular-01-2025",
+    "key": {
+      "family": "ACD",
+      "issuer": "ACD",
+      "type": "circular",
+      "number": 1,
+      "year": 2025
+    },
+    "memo_no": "BB/ACD(Policy)/2025-0102",
+    "title_en": "Annual Agricultural and Rural Credit Policy and Programme for FY 2025-26",
+    "title_bn": "২০২৫-২৬ অর্থবছরের বার্ষিক কৃষি ও পল্লী ঋণ নীতিমালা ও কর্মসূচি প্রসঙ্গে।",
+    "date_issued": "2025-08-03",
+    "date_effective": "2025-08-03",
+    "original_language": "bn",
+    "addressees": [
+      "Managing Directors/CEOs of all Scheduled Banks in Bangladesh"
+    ],
+    "signatory": {
+      "name": "Md. Golam Moula",
+      "designation": "Director (ACD)"
+    },
+    "body_en": "Dear Sir/Madam,\n\n**Subject: Annual Agricultural and Rural Credit Policy and Programme for FY 2025-26.**\n\n1. The national agricultural and rural credit disbursement target for FY **2025-26** is fixed at **BDT 39,000 crore** across crop, livestock, fisheries, and rural micro-enterprise sectors.\n\n2. At least **60%** of the annual target must be disbursed to the crop sector, and banks shall ensure collateral-free concessional loans for sharecroppers and marginal farmers.\n\n3. Rural agro-processing enterprises coordinated with CMSME clusters may align refinance applications with eligibility principles outlined in **SMESPD Circular No. 02, dated 18 May 2023**.\n\nYours faithfully,\n**Md. Golam Moula**\nDirector (ACD)",
+    "body_original": "মহোদয়,\n\n**বিষয়: ২০২৫-২৬ অর্থবছরের বার্ষিক কৃষি ও পল্লী ঋণ নীতিমালা ও কর্মসূচি প্রসঙ্গে।**\n\n১। **২০২৫-২৬** অর্থবছরের জন্য শস্য, প্রাণিসম্পদ, মৎস্য এবং গ্রামীণ ক্ষুদ্র উদ্যোগ খাতে জাতীয় কৃষি ও পল্লী ঋণ বিতরণের লক্ষ্যমাত্রা **৩৯,০০০ কোটি টাকা** নির্ধারণ করা হলো।\n\n২। বার্ষিক লক্ষ্যমাত্রার ন্যূনতম **৬০%** শস্য খাতে বিতরণ করতে হবে এবং বর্গাচাষী ও প্রান্তিক কৃষকদের জন্য জামানতবিহীন রেয়াতি ঋণ নিশ্চিত করতে হবে।\n\n৩। সিএমএসএমই ক্লাস্টারের সাথে সমন্বিত গ্রামীণ কৃষি-প্রক্রিয়াজাতকরণ প্রতিষ্ঠানসমূহ পুনঃঅর্থায়ন আবেদনের ক্ষেত্রে **এসএমইএসপিডি সার্কুলার নং-০২, তারিখ: ১৮ মে ২০২৩**-এর যোগ্যতার নীতিমালা অনুসরণ করতে পারবে।\n\nবিনীত,\n**মো. গোলাম মাওলা**\nপরিচালক (এসিডি)",
+    "summary_en": "Fixes the FY 2025-26 agricultural and rural credit disbursement target at BDT 39,000 crore with a 60% minimum share for crops, referencing SMESPD Circular No. 02 (2023) for agro-processing clusters.",
+    "key_points_en": [
+      "Annual agricultural credit target set at BDT 39,000 crore for FY 2025-26.",
+      "Minimum 60% allocation reserved for crop production.",
+      "Aligns rural agro-processing clusters with SMESPD Circular No. 02 (2023)."
+    ],
+    "annexures": [],
+    "topics": [
+      "credit-refinance/agricultural-credit"
+    ],
+    "tags": [
+      "agricultural credit",
+      "rural finance",
+      "crop loan",
+      "sharecroppers"
+    ],
+    "applies_to": [
+      "Scheduled Banks"
+    ],
+    "references": [
+      {
+        "raw_text": "এসএমইএসপিডি সার্কুলার নং-০২, তারিখ: ১৮ মে ২০২৩",
+        "raw_text_en": "SMESPD Circular No. 02, dated 18 May 2023",
+        "relation": "refers_to",
+        "target": {
+          "family": "SMESPD",
+          "issuer": "SMESPD",
+          "type": "circular",
+          "number": 2,
+          "year": 2023,
+          "date": "2023-05-18"
+        },
+        "context_en": "Rural agro-processing enterprises may align refinance applications with SMESPD Circular No. 02, dated 18 May 2023."
+      }
+    ],
+    "original_filename": "acd-circular-01-2025-sample.pdf"
+  },
+  {
+    "slug": "bfiu-circular-19-2020",
+    "key": {
+      "family": "BFIU",
+      "issuer": "BFIU",
+      "type": "circular",
+      "number": 19,
+      "year": 2020
+    },
+    "memo_no": "BB/BFIU(eKYC)/2020-1904",
+    "title_en": "Guidelines on Electronic Know Your Customer (e-KYC) onboarding for scheduled banks and MFS providers",
+    "title_bn": null,
+    "date_issued": "2020-01-08",
+    "date_effective": "2020-01-08",
+    "original_language": "en",
+    "addressees": [
+      "Chief Anti-Money Laundering Compliance Officers of all Scheduled Banks and MFS Providers"
+    ],
+    "signatory": {
+      "name": "Abu Hena Mohd. Razee Hassan",
+      "designation": "Head of BFIU"
+    },
+    "body_en": "Dear Sir/Madam,\n\n**Subject: Guidelines on Electronic Know Your Customer (e-KYC) onboarding for scheduled banks and MFS providers.**\n\n1. In continuation of **BFIU Circular No. 10, dated 16 June 2014**, financial institutions may conduct paperless customer onboarding using real-time National ID (NID) verification and biometric liveness checks.\n\n2. Simplified e-KYC accounts shall be capped at a monthly transaction limit of **BDT 1,00,000** unless full Customer Due Diligence (CDD) is completed.\n\n3. Institutions must archive digital onboarding logs securely for at least **5 years** following account closure.\n\nYours faithfully,\n**Abu Hena Mohd. Razee Hassan**\nHead of BFIU",
+    "body_original": "Dear Sir/Madam,\n\n**Subject: Guidelines on Electronic Know Your Customer (e-KYC) onboarding for scheduled banks and MFS providers.**\n\n1. In continuation of **BFIU Circular No. 10, dated 16 June 2014**, financial institutions may conduct paperless customer onboarding using real-time National ID (NID) verification and biometric liveness checks.\n\n2. Simplified e-KYC accounts shall be capped at a monthly transaction limit of **BDT 1,00,000** unless full Customer Due Diligence (CDD) is completed.\n\n3. Institutions must archive digital onboarding logs securely for at least **5 years** following account closure.\n\nYours faithfully,\n**Abu Hena Mohd. Razee Hassan**\nHead of BFIU",
+    "summary_en": "Continues BFIU Circular No. 10 (2014) by introducing NID-based e-KYC onboarding with BDT 1,00,000 monthly simplified transaction caps and 5-year record retention.",
+    "key_points_en": [
+      "Enables NID-verified paperless e-KYC onboarding for banks and MFS.",
+      "Sets BDT 1,00,000 monthly cap for simplified e-KYC accounts.",
+      "Requires 5-year digital audit log retention after account closure."
+    ],
+    "annexures": [],
+    "topics": [
+      "aml-cft/kyc-cdd"
+    ],
+    "tags": [
+      "e-KYC",
+      "NID",
+      "CDD",
+      "AML",
+      "onboarding"
+    ],
+    "applies_to": [
+      "Scheduled Banks",
+      "MFS Providers"
+    ],
+    "references": [
+      {
+        "raw_text": "BFIU Circular No. 10, dated 16 June 2014",
+        "raw_text_en": "BFIU Circular No. 10, dated 16 June 2014",
+        "relation": "in_continuation_of",
+        "target": {
+          "family": "BFIU",
+          "issuer": "BFIU",
+          "type": "circular",
+          "number": 10,
+          "year": 2014,
+          "date": "2014-06-16"
+        },
+        "context_en": "In continuation of BFIU Circular No. 10, dated 16 June 2014, institutions may conduct paperless onboarding using NID verification."
+      }
+    ],
+    "original_filename": "bfiu-circular-19-2020-sample.pdf"
+  },
+  {
+    "slug": "bfiu-circular-26-2025",
+    "key": {
+      "family": "BFIU",
+      "issuer": "BFIU",
+      "type": "circular",
+      "number": 26,
+      "year": 2025
+    },
+    "memo_no": "BB/BFIU(AML)/2025-2612",
+    "title_en": "Updated e-KYC standards, beneficial ownership verification, and STR/CTR reporting thresholds",
+    "title_bn": "হালনাগাদ ই-কেওয়াইসি মানদণ্ড, প্রকৃত মালিকানা যাচাই এবং এসটিআর/সিটিআর প্রতিবেদন সীমা প্রসঙ্গে।",
+    "date_issued": "2025-07-21",
+    "date_effective": "2025-08-01",
+    "original_language": "bn",
+    "addressees": [
+      "All Scheduled Banks, Finance Companies, and MFS Providers"
+    ],
+    "signatory": {
+      "name": "Md. Rafiqul Islam",
+      "designation": "Head of BFIU"
+    },
+    "body_en": "Dear Sir/Madam,\n\n**Subject: Updated e-KYC standards, beneficial ownership verification, and STR/CTR reporting thresholds.**\n\n1. To align domestic AML/CFT controls with updated international standards, **BFIU Circular No. 19, dated 08 January 2020** is hereby superseded.\n\n2. Reporting organizations must verify ultimate beneficial ownership for any corporate shareholder holding **20%** or more voting rights and submit Cash Transaction Reports (CTRs) for transactions equal to or exceeding **BDT 10,00,000** in a single day.\n\n3. Baseline record-keeping instructions issued under **BFIU Circular No. 10, dated 16 June 2014** remain enforceable alongside this directive.\n\n4. This circular takes effect from 01 August 2025.\n\nYours faithfully,\n**Md. Rafiqul Islam**\nHead of BFIU",
+    "body_original": "মহোদয়,\n\n**বিষয়: হালনাগাদ ই-কেওয়াইসি মানদণ্ড, প্রকৃত মালিকানা যাচাই এবং এসটিআর/সিটিআর প্রতিবেদন সীমা প্রসঙ্গে।**\n\n১। দেশীয় এএমএল/সিএফটি নিয়ন্ত্রণ ব্যবস্থা হালনাগাদ আন্তর্জাতিক মানদণ্ডের সাথে সামঞ্জস্যপূর্ণ করার লক্ষ্যে **বিএফআইইউ সার্কুলার নং-১৯, তারিখ: ০৮ জানুয়ারি ২০২০** এতদ্বারা প্রতিস্থাপিত হলো।\n\n২। প্রতিবেদনকারী সংস্থাসমূহকে যেকোনো প্রাতিষ্ঠানিক শেয়ারহোল্ডারের **২০%** বা তদূর্ধ্ব ভোটাধিকারের ক্ষেত্রে প্রকৃত মালিকানা যাচাই করতে হবে এবং একক দিনে **১০,০০,০০০ টাকা** বা তার বেশি নগদ লেনদেনের জন্য ক্যাশ ট্রানজেকশন রিপোর্ট (সিটিআর) দাখিল করতে হবে।\n\n৩। এই নির্দেশনার পাশাপাশি **বিএফআইইউ সার্কুলার নং-১০, তারিখ: ১৬ জুন ২০১৪**-এর অধীনে জারিকৃত মৌলিক নথি সংরক্ষণ নির্দেশাবলী বলবৎ থাকবে।\n\n৪। এই সার্কুলার ০১ আগস্ট ২০২৫ তারিখ হতে কার্যকর হবে।\n\nবিনীত,\n**মো. রফিকুল ইসলাম**\nপ্রধান (বিএফআইইউ)",
+    "summary_en": "Supersedes BFIU Circular No. 19 (2020), establishing a 20% beneficial ownership verification threshold and BDT 10,00,000 single-day CTR reporting limit while retaining baseline rules from BFIU Circular No. 10 (2014).",
+    "key_points_en": [
+      "Supersedes BFIU Circular No. 19 dated 08 January 2020.",
+      "Requires beneficial ownership verification at 20% or higher voting share.",
+      "Mandates CTR filings for single-day cash transactions of BDT 10,00,000 or more."
+    ],
+    "annexures": [],
+    "topics": [
+      "aml-cft/kyc-cdd",
+      "aml-cft/reporting-sanctions"
+    ],
+    "tags": [
+      "AML",
+      "CFT",
+      "e-KYC",
+      "beneficial ownership",
+      "CTR",
+      "STR"
+    ],
+    "applies_to": [
+      "Scheduled Banks",
+      "Finance Companies",
+      "MFS Providers"
+    ],
+    "references": [
+      {
+        "raw_text": "বিএফআইইউ সার্কুলার নং-১৯, তারিখ: ০৮ জানুয়ারি ২০২০",
+        "raw_text_en": "BFIU Circular No. 19, dated 08 January 2020",
+        "relation": "supersedes",
+        "target": {
+          "family": "BFIU",
+          "issuer": "BFIU",
+          "type": "circular",
+          "number": 19,
+          "year": 2020,
+          "date": "2020-01-08"
+        },
+        "context_en": "BFIU Circular No. 19, dated 08 January 2020 is hereby superseded."
+      },
+      {
+        "raw_text": "বিএফআইইউ সার্কুলার নং-১০, তারিখ: ১৬ জুন ২০১৪",
+        "raw_text_en": "BFIU Circular No. 10, dated 16 June 2014",
+        "relation": "refers_to",
+        "target": {
+          "family": "BFIU",
+          "issuer": "BFIU",
+          "type": "circular",
+          "number": 10,
+          "year": 2014,
+          "date": "2014-06-16"
+        },
+        "context_en": "Baseline record-keeping instructions issued under BFIU Circular No. 10, dated 16 June 2014 remain enforceable alongside this directive."
+      }
+    ],
+    "original_filename": "bfiu-circular-26-2025-sample.pdf"
+  },
+  {
+    "slug": "brpd-circular-15-2024",
+    "key": {
+      "family": "BRPD",
+      "issuer": "BRPD",
+      "type": "master-circular",
+      "number": 15,
+      "year": 2024
+    },
+    "memo_no": "BB/BRPD(P-1)/2024-1508",
+    "title_en": "Master Circular: Loan Classification and Provisioning",
+    "title_bn": null,
+    "date_issued": "2024-11-27",
+    "date_effective": "2025-04-01",
+    "original_language": "en",
+    "addressees": [
+      "Managing Directors/Chief Executive Officers of All Scheduled Banks in Bangladesh"
+    ],
+    "signatory": {
+      "name": "Mohammad Shahriar Siddiqui",
+      "designation": "Director (BRPD)"
+    },
+    "body_en": "Dear Sir/Madam,\n\n**Subject: Master Circular: Loan Classification and Provisioning.**\n\n1. In order to align asset classification practices with international standards, Bangladesh Bank hereby issues this Master Circular consolidating loan classification timelines and provisioning rates for all scheduled banks.\n\n2. **Classification Criteria:**\n\n| Category | Past-Due Duration | Specific Provision Rate |\n|---|---|---|\n| Sub-standard (SS) | 3 months or more but less than 6 months | 20% |\n| Doubtful (DF) | 6 months or more but less than 12 months | 50% |\n| Bad/Loss (BL) | 12 months or more | 100% |\n\n3. This Master Circular consolidates earlier directives including **BRPD Circular No. 14, dated 23 September 2012**.\n\n4. Instructions contained herein shall take effect from 01 April 2025.\n\nYours faithfully,\n**Mohammad Shahriar Siddiqui**\nDirector (BRPD)",
+    "body_original": "Dear Sir/Madam,\n\n**Subject: Master Circular: Loan Classification and Provisioning.**\n\n1. In order to align asset classification practices with international standards, Bangladesh Bank hereby issues this Master Circular consolidating loan classification timelines and provisioning rates for all scheduled banks.\n\n2. **Classification Criteria:**\n\n| Category | Past-Due Duration | Specific Provision Rate |\n|---|---|---|\n| Sub-standard (SS) | 3 months or more but less than 6 months | 20% |\n| Doubtful (DF) | 6 months or more but less than 12 months | 50% |\n| Bad/Loss (BL) | 12 months or more | 100% |\n\n3. This Master Circular consolidates earlier directives including **BRPD Circular No. 14, dated 23 September 2012**.\n\n4. Instructions contained herein shall take effect from 01 April 2025.\n\nYours faithfully,\n**Mohammad Shahriar Siddiqui**\nDirector (BRPD)",
+    "summary_en": "Consolidated Master Circular updating loan classification buckets (SS at 3 months, DF at 6 months, BL at 12 months) and provisioning rates (20%, 50%, 100%) effective 01 April 2025. Consolidates BRPD Circular No. 14 (2012).",
+    "key_points_en": [
+      "Updates past-due classification thresholds to 3 / 6 / 12 months.",
+      "Sets specific provisions at 20% (SS), 50% (DF), and 100% (BL).",
+      "Consolidates BRPD Circular No. 14 (2012)."
+    ],
+    "annexures": [],
+    "topics": [
+      "prudential-regulation/loan-classification",
+      "prudential-regulation/capital-adequacy"
+    ],
+    "tags": [
+      "NPL",
+      "provisioning",
+      "Basel",
+      "loan classification"
+    ],
+    "applies_to": [
+      "Scheduled Banks"
+    ],
+    "references": [
+      {
+        "raw_text": "BRPD Circular No. 14, dated 23 September 2012",
+        "raw_text_en": "BRPD Circular No. 14, dated 23 September 2012",
+        "relation": "consolidates",
+        "target": {
+          "family": "BRPD",
+          "issuer": "BRPD",
+          "type": "circular",
+          "number": 14,
+          "year": 2012,
+          "date": "2012-09-23"
+        },
+        "context_en": "This Master Circular consolidates earlier directives including BRPD Circular No. 14, dated 23 September 2012."
+      }
+    ],
+    "original_filename": "brpd-master-circular-15-2024-sample.pdf"
+  },
+  {
+    "slug": "dmd-circular-04-2025",
+    "key": {
+      "family": "DMD",
+      "issuer": "DMD",
+      "type": "circular",
+      "number": 4,
+      "year": 2025
+    },
+    "memo_no": "BB/DMD(Auction)/2025-0411",
+    "title_en": "Quarterly auction calendar for Treasury Bills, Treasury Bonds, and Islamic Sukuk",
+    "title_bn": null,
+    "date_issued": "2025-03-25",
+    "date_effective": "2025-04-01",
+    "original_language": "en",
+    "addressees": [
+      "All Primary Dealers, Scheduled Banks, and Financial Institutions"
+    ],
+    "signatory": {
+      "name": "Shahina Begum",
+      "designation": "Director (DMD)"
+    },
+    "body_en": "Dear Sir/Madam,\n\n**Subject: Quarterly auction calendar for Treasury Bills, Treasury Bonds, and Islamic Sukuk.**\n\n1. The auction calendar for Government Treasury Bills (**91-day, 182-day, and 364-day**) and Treasury Bonds (**2-year to 20-year**) for Q4 FY2024-25 is issued with indicative gross issuance of **BDT 1,20,000 crore**.\n\n2. Primary Dealers shall submit competitive bids via the Market Infrastructure (MI) Module before **12:30 PM** on scheduled auction dates, keeping yields aligned with the policy rate corridor announced in **MPD Circular No. 02, dated 18 February 2025**.\n\n3. Dedicated Shariah-compliant Bangladesh Government Investment Sukuk auctions will be notified separately.\n\nYours faithfully,\n**Shahina Begum**\nDirector (DMD)",
+    "body_original": "Dear Sir/Madam,\n\n**Subject: Quarterly auction calendar for Treasury Bills, Treasury Bonds, and Islamic Sukuk.**\n\n1. The auction calendar for Government Treasury Bills (**91-day, 182-day, and 364-day**) and Treasury Bonds (**2-year to 20-year**) for Q4 FY2024-25 is issued with indicative gross issuance of **BDT 1,20,000 crore**.\n\n2. Primary Dealers shall submit competitive bids via the Market Infrastructure (MI) Module before **12:30 PM** on scheduled auction dates, keeping yields aligned with the policy rate corridor announced in **MPD Circular No. 02, dated 18 February 2025**.\n\n3. Dedicated Shariah-compliant Bangladesh Government Investment Sukuk auctions will be notified separately.\n\nYours faithfully,\n**Shahina Begum**\nDirector (DMD)",
+    "summary_en": "Publishes the Q4 FY2024-25 auction calendar for T-Bills and T-Bonds totaling BDT 1,20,000 crore, referencing the policy rate corridor in MPD Circular No. 02 (2025).",
+    "key_points_en": [
+      "Indicative gross issuance of BDT 1,20,000 crore across T-Bills and T-Bonds.",
+      "Competitive MI Module bids close at 12:30 PM on auction dates.",
+      "References the interest rate corridor from MPD Circular No. 02 (2025)."
+    ],
+    "annexures": [],
+    "topics": [
+      "debt-monetary/govt-securities"
+    ],
+    "tags": [
+      "Treasury Bills",
+      "Treasury Bonds",
+      "Sukuk",
+      "Primary Dealers",
+      "auction"
+    ],
+    "applies_to": [
+      "Primary Dealers",
+      "Scheduled Banks",
+      "NBFIs"
+    ],
+    "references": [
+      {
+        "raw_text": "MPD Circular No. 02, dated 18 February 2025",
+        "raw_text_en": "MPD Circular No. 02, dated 18 February 2025",
+        "relation": "refers_to",
+        "target": {
+          "family": "MPD",
+          "issuer": "MPD",
+          "type": "circular",
+          "number": 2,
+          "year": 2025,
+          "date": "2025-02-18"
+        },
+        "context_en": "Keeping yields aligned with the policy rate corridor announced in MPD Circular No. 02, dated 18 February 2025."
+      }
+    ],
+    "original_filename": "dmd-circular-04-2025-sample.pdf"
+  },
+  {
+    "slug": "dos-circular-letter-04-2025",
+    "key": {
+      "family": "DOS",
+      "issuer": "DOS",
+      "type": "circular-letter",
+      "number": 4,
+      "year": 2025
+    },
+    "memo_no": "BB/DOS/2025-0419",
+    "title_en": "Submission of Weekly Liquidity, CRR and SLR Statements",
+    "title_bn": "সাপ্তাহিক তারল্য, সিআরআর এবং এসএলআর বিবরণী দাখিল প্রসঙ্গে।",
+    "date_issued": "2025-03-10",
+    "date_effective": "2025-04-01",
+    "original_language": "bn",
+    "addressees": [
+      "Managing Directors/Chief Executive Officers of All Scheduled Banks"
+    ],
+    "signatory": {
+      "name": "Shamsul Arafin",
+      "designation": "Director (DOS)"
+    },
+    "body_en": "Dear Sir/Madam,\n\n**Subject: Submission of Weekly Liquidity, CRR and SLR Statements.**\n\n1. All scheduled banks are hereby instructed to submit weekly Cash Reserve Ratio (CRR) and Statutory Liquidity Ratio (SLR) maintenance statements electronically through the Bangladesh Bank Enterprise Data Warehouse portal by every Tuesday at 5:00 PM.\n\n2. Current minimum CRR remains **4%** on a bi-weekly average basis (**3.5%** daily minimum), while SLR remains **13%** for conventional banks and **5.5%** for Shariah-based Islamic banks.\n\n3. Non-submission within the stipulated timeline may attract penalties under the Bank Company Act, 1991.\n\nYours faithfully,\n**Shamsul Arafin**\nDirector (DOS)",
+    "body_original": "মহোদয়,\n\n**বিষয়: সাপ্তাহিক তারল্য, সিআরআর এবং এসএলআর বিবরণী দাখিল প্রসঙ্গে।**\n\n১। সকল তফসিলি ব্যাংককে প্রতি মঙ্গলবার বিকাল ৫:০০ ঘটিকার মধ্যে বাংলাদেশ ব্যাংক এন্টারপ্রাইজ ডেটা ওয়্যারহাউস পোর্টালের মাধ্যমে ইলেকট্রনিকভাবে সাপ্তাহিক নগদ জমার হার (সিআরআর) এবং সংবিধিবদ্ধ তারল্য অনুপাত (এসএলআর) সংরক্ষণ বিবরণী দাখিলের নির্দেশ প্রদান করা হলো।\n\n২। বর্তমান ন্যূনতম সিআরআর পাক্ষিক গড় ভিত্তিতে **৪%** (দৈনিক ন্যূনতম **৩.৫%**) অপরিবর্তিত রয়েছে এবং এসএলআর প্রচলিত ব্যাংকের জন্য **১৩%** ও শরিয়াহভিত্তিক ইসলামী ব্যাংকের জন্য **৫.৫%** নির্ধারিত রয়েছে।\n\n৩। নির্ধারিত সময়সীমার মধ্যে দাখিলে ব্যর্থ হলে ব্যাংক কোম্পানি আইন, ১৯৯১-এর অধীনে জরিমানা আরোপ করা হতে পারে।\n\nবিনীত,\n**শামসুল আরেফীন**\nপরিচালক (ডিওএস)",
+    "summary_en": "Mandates electronic submission of weekly CRR and SLR statements every Tuesday by 5:00 PM via Bangladesh Bank EDW, reiterating CRR (4% bi-weekly / 3.5% daily) and SLR (13% conventional / 5.5% Islamic) ratios.",
+    "key_points_en": [
+      "Weekly electronic filing due every Tuesday at 5:00 PM via EDW.",
+      "Reiterates CRR 4% (3.5% daily min) and SLR 13% / 5.5%.",
+      "Late filings subject to Bank Company Act, 1991 penalties."
+    ],
+    "annexures": [],
+    "topics": [
+      "prudential-regulation/liquidity-crr-slr",
+      "general-admin/regulatory-returns"
+    ],
+    "tags": [
+      "CRR",
+      "SLR",
+      "EDW",
+      "liquidity",
+      "returns"
+    ],
+    "applies_to": [
+      "Scheduled Banks"
+    ],
+    "references": [],
+    "original_filename": "dos-circular-letter-04-2025-sample.pdf"
+  },
+  {
+    "slug": "fe-circular-03-2018",
+    "key": {
+      "family": "FEPD",
+      "issuer": "FE",
+      "type": "circular",
+      "number": 3,
+      "year": 2018
+    },
+    "memo_no": "BB/FEPD/Export/2018-0312",
+    "title_en": "Cash incentive/export subsidy against export of software, ITES and hardware",
+    "title_bn": "সফটওয়্যার, আইটিইএস এবং হার্ডওয়্যার রপ্তানির বিপরীতে নগদ সহায়তা/রপ্তানি ভর্তুকি প্রদান।",
+    "date_issued": "2018-02-08",
+    "date_effective": "2018-02-08",
+    "original_language": "bn",
+    "addressees": [
+      "All Authorized Dealers in Foreign Exchange in Bangladesh"
+    ],
+    "signatory": {
+      "name": "A. K. M. Rezaul Karim",
+      "designation": "General Manager (FEPD)"
+    },
+    "body_en": "Dear Sir/Madam,\n\n**Subject: Cash incentive/export subsidy against export of software, ITES and hardware.**\n\n1. In continuation of our **FE Circular No. 09, dated 14 July 2017**, it is hereby notified that the Government has decided to extend export subsidy/cash incentive facilities at the rate of **10%** on net export proceeds realized from the export of software, ITES (Information Technology Enabled Services) and hardware.\n\n2. Eligible applicants must submit Format-A certificate issued by the Authorized Dealer (AD) bank, Proceeds Realization Certificate (PRC), ICT Form-C, SWIFT copy, and certification from BASIS (Bangladesh Association of Software and Information Services) within 180 days of repatriation of export proceeds.\n\n3. Earlier instructions issued via **FE Circular No. 14, dated 12 May 2002** regarding general foreign exchange reporting and retention quotas shall remain unchanged where consistent with this circular.\n\n4. All other instructions outlined in **FE Circular No. 09, dated 14 July 2017** shall remain valid.\n\nYours faithfully,\n**A. K. M. Rezaul Karim**\nGeneral Manager (FEPD)",
+    "body_original": "মহোদয়,\n\n**বিষয়: সফটওয়্যার, আইটিইএস এবং হার্ডওয়্যার রপ্তানির বিপরীতে নগদ সহায়তা/রপ্তানি ভর্তুকি প্রদান।**\n\n১। আমাদের **এফই সার্কুলার নং-০৯, তারিখ: ১৪ জুলাই ২০১৭**-এর ধারাবাহিকতায় জানানো যাচ্ছে যে, সফটওয়্যার, আইটিইএস এবং হার্ডওয়্যার রপ্তানির বিপরীতে আদায়কৃত নিট রপ্তানি আয়ের ওপর **১০%** হারে রপ্তানি ভর্তুকি/নগদ সহায়তা সুবিধা প্রদানের সিদ্ধান্ত সরকার গ্রহণ করেছে।\n\n২। যোগ্য আবেদনকারীদের রপ্তানি আয় প্রত্যাবাসনের ১৮০ দিনের মধ্যে অনুমোদিত ডিলার (এডি) ব্যাংক কর্তৃক প্রদত্ত ফরম্যাট-এ প্রত্যয়নপত্র, প্রত্যাবাসন সনদ (পিআরসি), আইসিটি ফরম-সি, সুইফট কপি এবং বেসিস-এর সনদপত্র দাখিল করতে হবে।\n\n৩। সাধারণ বৈদেশিক মুদ্রা প্রতিবেদন এবং রিটেনশন কোটা সংক্রান্ত **এফই সার্কুলার নং-১৪, তারিখ: ১২ মে ২০০২**-এর মাধ্যমে জারিকৃত পূর্ববর্তী নির্দেশনাসমূহ এই সার্কুলারের সাথে সঙ্গতিপূর্ণ থাকা সাপেক্ষে অপরিবর্তিত থাকবে।\n\n৪। **এফই সার্কুলার নং-০৯, তারিখ: ১৪ জুলাই ২০১৭**-এ উল্লিখিত অন্যান্য সকল নির্দেশনা বহাল থাকবে।\n\nবিনীত,\n**এ. কে. এম. রেজাউল করিম**\nমহাব্যবস্থাপক (এফইপিডি)",
+    "summary_en": "Historical 2018 circular extending a 10% cash incentive on software, ITES, and hardware exports within 180 days of repatriation. Issued in continuation of FE Circular No. 09 (2017) and referencing FE Circular No. 14 (2002). Subsequently amended in 2021 and superseded by FEPD-1 Circular No. 44 (2026).",
+    "key_points_en": [
+      "Set 10% cash incentive rate for software, ITES, and hardware exports in 2018.",
+      "Required submission within 180 days of repatriation with BASIS certification and Format-A.",
+      "Issued in continuation of FE Circular No. 09 (2017)."
+    ],
+    "annexures": [],
+    "topics": [
+      "export/cash-incentive",
+      "export/export-policy"
+    ],
+    "tags": [
+      "software",
+      "ITES",
+      "hardware",
+      "cash incentive",
+      "Format-A",
+      "BASIS"
+    ],
+    "applies_to": [
+      "Authorized Dealers",
+      "Exporters"
+    ],
+    "references": [
+      {
+        "raw_text": "এফই সার্কুলার নং-০৯, তারিখ: ১৪ জুলাই ২০১৭",
+        "raw_text_en": "FE Circular No. 09, dated 14 July 2017",
+        "relation": "in_continuation_of",
+        "target": {
+          "family": "FEPD",
+          "issuer": "FE",
+          "type": "circular",
+          "number": 9,
+          "year": 2017,
+          "date": "2017-07-14"
+        },
+        "context_en": "In continuation of our FE Circular No. 09, dated 14 July 2017, it is hereby notified that the Government has decided to extend export subsidy/cash incentive facilities at 10%."
+      },
+      {
+        "raw_text": "এফই সার্কুলার নং-১৪, তারিখ: ১২ মে ২০০২",
+        "raw_text_en": "FE Circular No. 14, dated 12 May 2002",
+        "relation": "refers_to",
+        "target": {
+          "family": "FEPD",
+          "issuer": "FE",
+          "type": "circular",
+          "number": 14,
+          "year": 2002,
+          "date": "2002-05-12"
+        },
+        "context_en": "Earlier instructions issued via FE Circular No. 14, dated 12 May 2002 regarding reporting and retention quotas shall remain unchanged."
+      }
+    ],
+    "original_filename": "fe-circular-03-2018-sample.pdf"
+  },
+  {
+    "slug": "fe-circular-09-2017",
+    "key": {
+      "family": "FEPD",
+      "issuer": "FE",
+      "type": "circular",
+      "number": 9,
+      "year": 2017
+    },
+    "memo_no": "BB/FEPD/Export/2017-0914",
+    "title_en": "Operational Guidelines for Cash Incentive on Export of Software and ITES",
+    "title_bn": "সফটওয়্যার ও আইটিইএস রপ্তানির ওপর নগদ সহায়তার পরিচালন নির্দেশিকা।",
+    "date_issued": "2017-07-14",
+    "date_effective": "2017-07-01",
+    "original_language": "bn",
+    "addressees": [
+      "All Authorized Dealers in Foreign Exchange in Bangladesh"
+    ],
+    "signatory": {
+      "name": "Md. Nazrul Islam",
+      "designation": "General Manager (FEPD)"
+    },
+    "body_en": "Dear Sir/Madam,\n\n**Subject: Operational Guidelines for Cash Incentive on Export of Software and ITES.**\n\n1. With reference to **FE Circular No. 14, dated 12 May 2002**, Authorized Dealer (AD) banks are hereby advised to follow standardized documentary verification when processing cash incentive applications for software and ITES exports.\n\n2. Banks must verify that inward remittances originate from bona fide overseas clients through SWIFT, bank drafts, or approved Online Payment Gateway Service Providers (OPGSPs) and reconcile them against PRC records before forwarding claims for disbursement.\n\n3. Applications must be accompanied by an undertaking (Form Ka, Kha, Ga, Gha) confirming that no duplicate claim has been submitted to any other Authorized Dealer bank.\n\n4. These instructions shall take effect from 01 July 2017.\n\nYours faithfully,\n**Md. Nazrul Islam**\nGeneral Manager (FEPD)",
+    "body_original": "মহোদয়,\n\n**বিষয়: সফটওয়্যার ও আইটিইএস রপ্তানির ওপর নগদ সহায়তার পরিচালন নির্দেশিকা।**\n\n১। **এফই সার্কুলার নং-১৪, তারিখ: ১২ মে ২০০২**-এর সূত্র ধরে অনুমোদিত ডিলার (এডি) ব্যাংকসমূহকে সফটওয়্যার ও আইটিইএস রপ্তানির নগদ সহায়তা আবেদন প্রক্রিয়াকরণের সময় মানসম্মত নথিপত্র যাচাইকরণ অনুসরণের পরামর্শ দেওয়া হলো।\n\n২। ব্যাংকসমূহকে নিশ্চিত করতে হবে যে আগত রেমিট্যান্স সুইফট, ব্যাংক ড্রাফট অথবা অনুমোদিত অনলাইন পেমেন্ট গেটওয়ে সার্ভিস প্রোভাইডার (ওপিজিএসপি)-এর মাধ্যমে প্রকৃত বিদেশি গ্রাহকের নিকট হতে এসেছে এবং অর্থ ছাড়ের পূর্বে পিআরসি তথ্যের সাথে মিলিয়ে নিতে হবে।\n\n৩। আবেদনের সাথে অঙ্গীকারনামা (ফরম ক, খ, গ, ঘ) সংযুক্ত করতে হবে যে অন্য কোনো অনুমোদিত ডিলার ব্যাংকে দ্বৈত দাবি দাখিল করা হয়নি।\n\n৪। এই নির্দেশনাসমূহ ০১ জুলাই ২০১৭ তারিখ হতে কার্যকর হবে।\n\nবিনীত,\n**মো. নজরুল ইসলাম**\nমহাব্যবস্থাপক (এফইপিডি)",
+    "summary_en": "Baseline 2017 operational guidelines detailing SWIFT/OPGSP verification, PRC reconciliation, and non-duplication undertakings (Form Ka-Gha) for software and ITES export cash incentives. References FE Circular No. 14 (2002).",
+    "key_points_en": [
+      "Mandates SWIFT or approved OPGSP channel verification against PRC records.",
+      "Requires non-duplication undertaking using Forms Ka, Kha, Ga, and Gha.",
+      "Effective 01 July 2017."
+    ],
+    "annexures": [],
+    "topics": [
+      "export/cash-incentive",
+      "export/export-proceeds"
+    ],
+    "tags": [
+      "software",
+      "ITES",
+      "OPGSP",
+      "PRC",
+      "Forms Ka-Gha"
+    ],
+    "applies_to": [
+      "Authorized Dealers",
+      "Exporters"
+    ],
+    "references": [
+      {
+        "raw_text": "এফই সার্কুলার নং-১৪, তারিখ: ১২ মে ২০০২",
+        "raw_text_en": "FE Circular No. 14, dated 12 May 2002",
+        "relation": "refers_to",
+        "target": {
+          "family": "FEPD",
+          "issuer": "FE",
+          "type": "circular",
+          "number": 14,
+          "year": 2002,
+          "date": "2002-05-12"
+        },
+        "context_en": "With reference to FE Circular No. 14, dated 12 May 2002, AD banks are advised to follow standardized documentary verification."
+      }
+    ],
+    "original_filename": "fe-circular-09-2017-sample.pdf"
+  },
+  {
+    "slug": "feod-circular-03-2024",
+    "key": {
+      "family": "FEOD",
+      "issuer": "FEOD",
+      "type": "circular",
+      "number": 3,
+      "year": 2024
+    },
+    "memo_no": "BB/FEOD(OEMS)/2024-0315",
+    "title_en": "Online Export Monitoring System (OEMS) and PRC verification workflow for inward service remittances",
+    "title_bn": null,
+    "date_issued": "2024-09-12",
+    "date_effective": "2024-10-01",
+    "original_language": "en",
+    "addressees": [
+      "All Authorized Dealers in Foreign Exchange in Bangladesh"
+    ],
+    "signatory": {
+      "name": "Nasreen Akhter",
+      "designation": "Director (FEOD)"
+    },
+    "body_en": "Dear Sir/Madam,\n\n**Subject: Online Export Monitoring System (OEMS) and PRC verification workflow for inward service remittances.**\n\n1. To clarify operational procedures set out in **FE Circular No. 09, dated 14 July 2017**, Authorized Dealer (AD) banks must upload electronic Proceeds Realization Certificates (e-PRCs) for inward software, ITES, and freelance service remittances within **7 working days** of realization.\n\n2. Cross-referenced CMA audit files required under **FEPD Circular Letter No. 12, dated 22 September 2021** shall be reconciled directly against unique OEMS transaction reference numbers to eliminate duplicate incentive claims.\n\n3. This directive takes effect from 01 October 2024.\n\nYours faithfully,\n**Nasreen Akhter**\nDirector (FEOD)",
+    "body_original": "Dear Sir/Madam,\n\n**Subject: Online Export Monitoring System (OEMS) and PRC verification workflow for inward service remittances.**\n\n1. To clarify operational procedures set out in **FE Circular No. 09, dated 14 July 2017**, Authorized Dealer (AD) banks must upload electronic Proceeds Realization Certificates (e-PRCs) for inward software, ITES, and freelance service remittances within **7 working days** of realization.\n\n2. Cross-referenced CMA audit files required under **FEPD Circular Letter No. 12, dated 22 September 2021** shall be reconciled directly against unique OEMS transaction reference numbers to eliminate duplicate incentive claims.\n\n3. This directive takes effect from 01 October 2024.\n\nYours faithfully,\n**Nasreen Akhter**\nDirector (FEOD)",
+    "summary_en": "Clarifies FE Circular No. 09 (2017) by requiring e-PRC uploads to OEMS within 7 working days for inward ICT service remittances and reconciliation with CMA audits per FEPD Circular Letter No. 12 (2021).",
+    "key_points_en": [
+      "Clarifies FE Circular No. 09 (2017) operational reporting workflow.",
+      "Mandates e-PRC upload to OEMS within 7 working days.",
+      "Links CMA audit records from FEPD Circular Letter No. 12 (2021) to OEMS IDs."
+    ],
+    "annexures": [],
+    "topics": [
+      "remittance/inward",
+      "export/export-proceeds"
+    ],
+    "tags": [
+      "OEMS",
+      "e-PRC",
+      "inward remittance",
+      "ITES",
+      "reconciliation"
+    ],
+    "applies_to": [
+      "Authorized Dealers",
+      "Scheduled Banks"
+    ],
+    "references": [
+      {
+        "raw_text": "FE Circular No. 09, dated 14 July 2017",
+        "raw_text_en": "FE Circular No. 09, dated 14 July 2017",
+        "relation": "clarifies",
+        "target": {
+          "family": "FEPD",
+          "issuer": "FE",
+          "type": "circular",
+          "number": 9,
+          "year": 2017,
+          "date": "2017-07-14"
+        },
+        "context_en": "To clarify operational procedures set out in FE Circular No. 09, dated 14 July 2017, AD banks must upload e-PRCs within 7 working days."
+      },
+      {
+        "raw_text": "FEPD Circular Letter No. 12, dated 22 September 2021",
+        "raw_text_en": "FEPD Circular Letter No. 12, dated 22 September 2021",
+        "relation": "refers_to",
+        "target": {
+          "family": "FEPD",
+          "issuer": "FEPD",
+          "type": "circular-letter",
+          "number": 12,
+          "year": 2021,
+          "date": "2021-09-22"
+        },
+        "context_en": "Cross-referenced CMA audit files required under FEPD Circular Letter No. 12, dated 22 September 2021 shall be reconciled against OEMS IDs."
+      }
+    ],
+    "original_filename": "feod-circular-03-2024-sample.pdf"
+  },
+  {
+    "slug": "fepd-1-circular-44-2026",
+    "key": {
+      "family": "FEPD",
+      "issuer": "FEPD-1",
+      "type": "circular",
+      "number": 44,
+      "year": 2026
+    },
+    "memo_no": "BB/FEPD-1(Export)/2026-4418",
+    "title_en": "Export subsidy/cash incentive against export of software, ITES (Information Technology Enabled Services) and hardware from Bangladesh",
+    "title_bn": "বাংলাদেশ হতে সফটওয়্যার, আইটিইএস (ইনফরমেশন টেকনোলজি এনাবল্ড সার্ভিসেস) এবং হার্ডওয়্যার রপ্তানির বিপরীতে রপ্তানি ভর্তুকি/নগদ সহায়তা প্রদান প্রসঙ্গে।",
+    "date_issued": "2026-10-15",
+    "date_effective": "2026-07-01",
+    "original_language": "bn",
+    "addressees": [
+      "All Authorized Dealers in Foreign Exchange in Bangladesh"
+    ],
+    "signatory": {
+      "name": "Kazi Md. Shafiqul Islam",
+      "designation": "Director (FEPD-1)"
+    },
+    "body_en": "Dear Sir/Madam,\n\n**Subject: Export subsidy/cash incentive against export of software, ITES (Information Technology Enabled Services) and hardware from Bangladesh.**\n\n1. In order to encourage growth in the ICT sector and strengthen foreign exchange inflows, the Government has decided to continue providing export subsidy/cash incentive against net export proceeds repatriated through legitimate banking channels from the export of software, ITES (Information Technology Enabled Services) and hardware manufactured or developed in Bangladesh.\n\n2. **Rates of Cash Incentive (Effective from 01 July 2026):**\n\n| Sl. | Export Category | Eligible Exporter | Incentive Rate |\n|---|---|---|---|\n| (a) | Software and ITES | Local company / BASIS member | 6% |\n| (b) | IT Hardware | Domestic manufacturing exporter | 6% |\n| (c) | Individual IT/ITES Freelancers | Registered freelancers via OPGSP/Bank | 2.5% |\n\n3. **Supersession:** Hereby **FE Circular No. 03, dated 08 February 2018** is superseded with respect to incentive rates and consolidated eligibility criteria.\n\n4. **Audit and Documentation:** Applications submitted to Authorized Dealer (AD) banks must comply with the external CMA audit requirements issued under **FEPD Circular Letter No. 12, dated 22 September 2021** and retain verified Proceeds Realization Certificates (PRCs), ICT Form-C, SWIFT advices, and association certification.\n\n5. **Earlier Reference:** General export declaration and retention procedures prescribed under **FE Circular No. 14, dated 12 May 2002** shall remain applicable to the extent not inconsistent with this circular.\n\n6. This circular takes effect from 01 July 2026. You are requested to bring the contents of this circular to the notice of all your concerned constituents.\n\nYours faithfully,\n**Kazi Md. Shafiqul Islam**\nDirector (FEPD-1)\nPhone: 9530123",
+    "body_original": "মহোদয়,\n\n**বিষয়: বাংলাদেশ হতে সফটওয়্যার, আইটিইএস (ইনফরমেশন টেকনোলজি এনাবল্ড সার্ভিসেস) এবং হার্ডওয়্যার রপ্তানির বিপরীতে রপ্তানি ভর্তুকি/নগদ সহায়তা প্রদান প্রসঙ্গে।**\n\n১। আইসিটি খাতের প্রবৃদ্ধি উৎসাহিত করা এবং বৈদেশিক মুদ্রা প্রবাহ শক্তিশালী করার লক্ষ্যে, বাংলাদেশ হতে উৎপাদিত বা উন্নীত সফটওয়্যার, আইটিইএস (ইনফরমেশন টেকনোলজি এনাবল্ড সার্ভিসেস) এবং হার্ডওয়্যার রপ্তানির বিপরীতে বৈধ ব্যাংকিং চ্যানেলের মাধ্যমে প্রত্যাবাসিত নিট রপ্তানি আয়ের ওপর রপ্তানি ভর্তুকি/নগদ সহায়তা প্রদান অব্যাহত রাখার সিদ্ধান্ত সরকার গ্রহণ করেছে।\n\n২। **নগদ সহায়তার হার (০১ জুলাই ২০২৬ তারিখ হতে কার্যকর):**\n\n| ক্রম | রপ্তানি খাত | যোগ্য রপ্তানিকারক | সহায়তার হার |\n|---|---|---|---|\n| (ক) | সফটওয়্যার ও আইটিইএস | দেশীয় প্রতিষ্ঠান / বেসিস সদস্য | ৬% |\n| (খ) | আইটি হার্ডওয়্যার | দেশীয় উৎপাদনকারী রপ্তানিকারক | ৬% |\n| (গ) | স্বতন্ত্র আইটি/আইটিইএস ফ্রিল্যান্সার | ওপিজিএসপি/ব্যাংকের মাধ্যমে নিবন্ধিত ফ্রিল্যান্সার | ২.৫% |\n\n৩। **প্রতিস্থাপন:** এতদ্বারা প্রণোদনার হার এবং সমন্বিত যোগ্যতার শর্তাবলীর ক্ষেত্রে **এফই সার্কুলার নং-০৩, তারিখ: ০৮ ফেব্রুয়ারি ২০১৮** প্রতিস্থাপিত হলো।\n\n৪। **নিরীক্ষা ও নথিপত্র:** অনুমোদিত ডিলার (এডি) ব্যাংকে দাখিলকৃত আবেদনসমূহে **এফইপিডি সার্কুলার লেটার নং-১২, তারিখ: ২২ সেপ্টেম্বর ২০২১**-এর অধীনে জারিকৃত বাহ্যিক সিএমএ নিরীক্ষা প্রয়োজনীয়তা অনুসরণ করতে হবে এবং যাচাইকৃত প্রত্যাবাসন সনদ (পিআরসি), আইসিটি ফরম-সি, সুইফট কপি এবং সমিতির সনদ সংরক্ষণ করতে হবে।\n\n৫। **পূর্ববর্তী সূত্র:** সাধারণ রপ্তানি ঘোষণা এবং রিটেনশন পদ্ধতি সংক্রান্ত **এফই সার্কুলার নং-১৪, তারিখ: ১২ মে ২০০২**-এর নির্দেশনাসমূহ এই সার্কুলারের সাথে অসঙ্গতিপূর্ণ না হওয়া সাপেক্ষে প্রযোজ্য থাকবে।\n\n৬। এই সার্কুলার ০১ জুলাই ২০২৬ তারিখ হতে কার্যকর হবে। অনুগ্রহপূর্বক এই সার্কুলারের বিষয়বস্তু আপনাদের সংশ্লিষ্ট সকল গ্রাহকের অবগতির জন্য পৌঁছে দেবেন।\n\nবিনীত,\n**কাজী মো. শফিকুল ইসলাম**\nপরিচালক (এফইপিডি-১)\nফোন: ৯৫৩০১২৩",
+    "summary_en": "Consolidated directive continuing cash incentives/export subsidies for software, ITES (6%), hardware (6%), and individual IT freelancers (2.5%) effective 01 July 2026. It supersedes FE Circular No. 03 (2018), incorporates CMA audit compliance from FEPD Circular Letter No. 12 (2021), and retains consistent baseline procedures from FE Circular No. 14 (2002).",
+    "key_points_en": [
+      "6% cash incentive for software, ITES, and domestic IT hardware exporters; 2.5% for individual freelancers.",
+      "Supersedes FE Circular No. 03 dated 08 February 2018.",
+      "Mandates external CMA audit compliance per FEPD Circular Letter No. 12 (2021).",
+      "Effective retroactively from 01 July 2026 on net repatriated proceeds."
+    ],
+    "annexures": [
+      {
+        "title_en": "Annexure-A: Certificate of Authorized Dealer Bank (Format-A)",
+        "body_en": "We hereby certify that the net export proceeds amounting to USD [amount] have been duly repatriated through our branch and verified against Online Export Monitoring System records, and no duplicate cash incentive claim has been processed against the said PRC.",
+        "body_original": "আমরা এতদ্বারা প্রত্যয়ন করছি যে, [পরিমাণ] মার্কিন ডলার সমপরিমাণ নিট রপ্তানি আয় আমাদের শাখার মাধ্যমে যথাযথভাবে প্রত্যাবাসিত হয়েছে এবং অনলাইন এক্সপোর্ট মনিটরিং সিস্টেমে যাচাই করা হয়েছে; উক্ত পিআরসি-র বিপরীতে কোনো দ্বৈত নগদ সহায়তা দাবি নিষ্পত্তি করা হয়নি।"
+      }
+    ],
+    "topics": [
+      "export/cash-incentive",
+      "export/export-proceeds"
+    ],
+    "tags": [
+      "software",
+      "ITES",
+      "hardware",
+      "cash incentive",
+      "BASIS",
+      "freelancer",
+      "OPGSP"
+    ],
+    "applies_to": [
+      "Authorized Dealers",
+      "Scheduled Banks",
+      "Exporters"
+    ],
+    "references": [
+      {
+        "raw_text": "এফই সার্কুলার নং-০৩, তারিখ: ০৮ ফেব্রুয়ারি ২০১৮",
+        "raw_text_en": "FE Circular No. 03, dated 08 February 2018",
+        "relation": "supersedes",
+        "target": {
+          "family": "FEPD",
+          "issuer": "FE",
+          "type": "circular",
+          "number": 3,
+          "year": 2018,
+          "date": "2018-02-08"
+        },
+        "context_en": "Hereby FE Circular No. 03, dated 08 February 2018 is superseded with respect to incentive rates and consolidated eligibility criteria."
+      },
+      {
+        "raw_text": "এফইপিডি সার্কুলার লেটার নং-১২, তারিখ: ২২ সেপ্টেম্বর ২০২১",
+        "raw_text_en": "FEPD Circular Letter No. 12, dated 22 September 2021",
+        "relation": "refers_to",
+        "target": {
+          "family": "FEPD",
+          "issuer": "FEPD",
+          "type": "circular-letter",
+          "number": 12,
+          "year": 2021,
+          "date": "2021-09-22"
+        },
+        "context_en": "Applications must comply with external CMA audit requirements issued under FEPD Circular Letter No. 12, dated 22 September 2021."
+      },
+      {
+        "raw_text": "এফই সার্কুলার নং-১৪, তারিখ: ১২ মে ২০০২",
+        "raw_text_en": "FE Circular No. 14, dated 12 May 2002",
+        "relation": "refers_to",
+        "target": {
+          "family": "FEPD",
+          "issuer": "FE",
+          "type": "circular",
+          "number": 14,
+          "year": 2002,
+          "date": "2002-05-12"
+        },
+        "context_en": "General export declaration and retention procedures under FE Circular No. 14, dated 12 May 2002 shall remain applicable."
+      }
+    ],
+    "original_filename": "fepd-1-circular-44-2026-sample.pdf"
+  },
+  {
+    "slug": "fepd-circular-07-2022",
+    "key": {
+      "family": "FEPD",
+      "issuer": "FE",
+      "type": "circular",
+      "number": 7,
+      "year": 2022
+    },
+    "memo_no": "BB/FEPD(Import)/2022-0742",
+    "title_en": "Cash LC margin requirement on luxury and non-essential import commodities",
+    "title_bn": null,
+    "date_issued": "2022-05-10",
+    "date_effective": "2022-05-10",
+    "original_language": "en",
+    "addressees": [
+      "All Authorized Dealers in Foreign Exchange in Bangladesh"
+    ],
+    "signatory": {
+      "name": "Md. Abdul Mannan",
+      "designation": "General Manager (FEPD)"
+    },
+    "body_en": "Dear Sir/Madam,\n\n**Subject: Cash LC margin requirement on luxury and non-essential import commodities.**\n\n1. To safeguard foreign exchange reserves and prioritize essential imports, Authorized Dealer (AD) banks are hereby advised to retain a **100% cash margin** prior to opening Letters of Credit (LCs) for luxury motor vehicles, high-end electronics, cosmetics, and selected non-essential consumer items.\n\n2. Financing of such LC margins through internal bank credit or overdraft facilities shall remain strictly prohibited until further notice.\n\n3. For essential food grains, baby food, fuel, life-saving medicines, and capital machinery, normal banker-customer relationship margins shall continue to apply.\n\nYours faithfully,\n**Md. Abdul Mannan**\nGeneral Manager (FEPD)",
+    "body_original": "Dear Sir/Madam,\n\n**Subject: Cash LC margin requirement on luxury and non-essential import commodities.**\n\n1. To safeguard foreign exchange reserves and prioritize essential imports, Authorized Dealer (AD) banks are hereby advised to retain a **100% cash margin** prior to opening Letters of Credit (LCs) for luxury motor vehicles, high-end electronics, cosmetics, and selected non-essential consumer items.\n\n2. Financing of such LC margins through internal bank credit or overdraft facilities shall remain strictly prohibited until further notice.\n\n3. For essential food grains, baby food, fuel, life-saving medicines, and capital machinery, normal banker-customer relationship margins shall continue to apply.\n\nYours faithfully,\n**Md. Abdul Mannan**\nGeneral Manager (FEPD)",
+    "summary_en": "Imposes a mandatory 100% cash LC margin on luxury and non-essential imports while prohibiting bank-financed margin coverage. Essential foods, fuel, medicines, and capital machinery remain exempt.",
+    "key_points_en": [
+      "100% cash margin required before opening LCs for luxury and non-essential items.",
+      "Prohibits internal bank credit or overdrafts to fund the cash margin.",
+      "Exempts food grains, baby food, fuel, life-saving medicines, and capital machinery."
+    ],
+    "annexures": [],
+    "topics": [
+      "import/lc",
+      "import/import-financing"
+    ],
+    "tags": [
+      "LC margin",
+      "import restriction",
+      "foreign exchange reserve",
+      "non-essential goods"
+    ],
+    "applies_to": [
+      "Authorized Dealers",
+      "Scheduled Banks"
+    ],
+    "references": [],
+    "original_filename": "fepd-circular-07-2022-sample.pdf"
+  },
+  {
+    "slug": "fepd-circular-18-2025",
+    "key": {
+      "family": "FEPD",
+      "issuer": "FEPD",
+      "type": "circular",
+      "number": 18,
+      "year": 2025
+    },
+    "memo_no": "BB/FEPD(Import)/2025-1834",
+    "title_en": "Relaxation of import LC cash margin requirements for essential commodities and industrial raw materials",
+    "title_bn": "নিত্যপ্রয়োজনীয় পণ্য ও শিল্পের কাঁচামাল আমদানিতে এলসি নগদ মার্জিনের শর্ত শিথিলকরণ প্রসঙ্গে।",
+    "date_issued": "2025-04-06",
+    "date_effective": "2025-04-06",
+    "original_language": "bn",
+    "addressees": [
+      "All Authorized Dealers in Foreign Exchange in Bangladesh"
+    ],
+    "signatory": {
+      "name": "Kazi Md. Shafiqul Islam",
+      "designation": "Director (FEPD)"
+    },
+    "body_en": "Dear Sir/Madam,\n\n**Subject: Relaxation of import LC cash margin requirements for essential commodities and industrial raw materials.**\n\n1. In light of improved foreign exchange liquidity and to support domestic price stability, the blanket **100%** cash margin requirement imposed under **FE Circular No. 07, dated 10 May 2022** is hereby repealed.\n\n2. Authorized Dealer (AD) banks may determine LC margins based on the banker-customer relationship for essential food commodities, agricultural inputs, pharmaceutical raw materials, and export-oriented industrial raw materials.\n\n3. For luxury passenger vehicles and selected non-essential finished goods, banks shall maintain prudent internal risk margins of not less than **50%** pending further review.\n\n4. General foreign exchange import reporting procedures under **FE Circular No. 14, dated 12 May 2002** shall continue to be followed strictly.\n\n5. This circular takes immediate effect from 06 April 2025.\n\nYours faithfully,\n**Kazi Md. Shafiqul Islam**\nDirector (FEPD)",
+    "body_original": "মহোদয়,\n\n**বিষয়: নিত্যপ্রয়োজনীয় পণ্য ও শিল্পের কাঁচামাল আমদানিতে এলসি নগদ মার্জিনের শর্ত শিথিলকরণ প্রসঙ্গে।**\n\n১। বৈদেশিক মুদ্রার তারল্য পরিস্থিতির উন্নতি এবং অভ্যন্তরীণ মূল্যস্থিতিশীলতা সহায়তার লক্ষ্যে **এফই সার্কুলার নং-০৭, তারিখ: ১০ মে ২০২২**-এর অধীনে আরোপিত **১০০%** নগদ মার্জিনের বাধ্যতামূলক শর্ত এতদ্বারা বাতিল করা হলো।\n\n২। নিত্যপ্রয়োজনীয় খাদ্যপণ্য, কৃষি উপকরণ, ওষুধ শিল্পের কাঁচামাল এবং রপ্তানিমুখী শিল্পের কাঁচামাল আমদানির ক্ষেত্রে অনুমোদিত ডিলার (এডি) ব্যাংকসমূহ ব্যাংকার-গ্রাহক সম্পর্কের ভিত্তিতে এলসি মার্জিন নির্ধারণ করতে পারবে।\n\n৩। বিলাসবহুল যাত্রীবাহী গাড়ি এবং নির্বাচিত অপ্রয়োজনীয় চূড়ান্ত পণ্যের ক্ষেত্রে পরবর্তী পর্যালোচনা না হওয়া পর্যন্ত ব্যাংকসমূহ ন্যূনতম **৫০%** বিচক্ষণ অভ্যন্তরীণ ঝুঁকি মার্জিন সংরক্ষণ করবে।\n\n৪। সাধারণ বৈদেশিক মুদ্রা আমদানি প্রতিবেদন দাখিলের ক্ষেত্রে **এফই সার্কুলার নং-১৪, তারিখ: ১২ মে ২০০২**-এর নির্দেশনাসমূহ যথাযথভাবে অনুসরণ করতে হবে।\n\n৫। এই সার্কুলার ০৬ এপ্রিল ২০২৫ তারিখ হতে তাৎক্ষণিকভাবে কার্যকর হবে।\n\nবিনীত,\n**কাজী মো. শফিকুল ইসলাম**\nপরিচালক (এফইপিডি)",
+    "summary_en": "Repeals the 100% blanket LC cash margin of FE Circular No. 07 (2022), restoring banker-customer margins for essentials and industrial raw materials while keeping a minimum 50% prudent margin on luxury goods.",
+    "key_points_en": [
+      "Repeals FE Circular No. 07 dated 10 May 2022.",
+      "Restores banker-customer LC margins for essentials and industrial raw materials.",
+      "Retains a minimum 50% margin for luxury vehicles and selected non-essential goods."
+    ],
+    "annexures": [],
+    "topics": [
+      "import/lc",
+      "foreign-exchange/trade-transactions"
+    ],
+    "tags": [
+      "LC margin",
+      "import policy",
+      "raw materials",
+      "repeal"
+    ],
+    "applies_to": [
+      "Authorized Dealers",
+      "Scheduled Banks",
+      "Importers"
+    ],
+    "references": [
+      {
+        "raw_text": "এফই সার্কুলার নং-০৭, তারিখ: ১০ মে ২০২২",
+        "raw_text_en": "FE Circular No. 07, dated 10 May 2022",
+        "relation": "repeals",
+        "target": {
+          "family": "FEPD",
+          "issuer": "FE",
+          "type": "circular",
+          "number": 7,
+          "year": 2022,
+          "date": "2022-05-10"
+        },
+        "context_en": "The blanket 100% cash margin requirement imposed under FE Circular No. 07, dated 10 May 2022 is hereby repealed."
+      },
+      {
+        "raw_text": "এফই সার্কুলার নং-১৪, তারিখ: ১২ মে ২০০২",
+        "raw_text_en": "FE Circular No. 14, dated 12 May 2002",
+        "relation": "refers_to",
+        "target": {
+          "family": "FEPD",
+          "issuer": "FE",
+          "type": "circular",
+          "number": 14,
+          "year": 2002,
+          "date": "2002-05-12"
+        },
+        "context_en": "General foreign exchange import reporting procedures under FE Circular No. 14, dated 12 May 2002 shall continue to be followed strictly."
+      }
+    ],
+    "original_filename": "fepd-circular-18-2025-sample.pdf"
+  },
+  {
+    "slug": "fepd-circular-letter-12-2021",
+    "key": {
+      "family": "FEPD",
+      "issuer": "FEPD",
+      "type": "circular-letter",
+      "number": 12,
+      "year": 2021
+    },
+    "memo_no": "BB/FEPD(Export)/2021-1222",
+    "title_en": "Audit by Bangladesh Bank-enlisted CMA Firms for Export Cash Incentive Disbursement",
+    "title_bn": "রপ্তানি নগদ সহায়তা ছাড়ের ক্ষেত্রে বাংলাদেশ ব্যাংক তালিকাভুক্ত সিএমএ ফার্ম কর্তৃক নিরীক্ষা প্রসঙ্গে।",
+    "date_issued": "2021-09-22",
+    "date_effective": "2021-10-01",
+    "original_language": "en",
+    "addressees": [
+      "All Authorized Dealers in Foreign Exchange in Bangladesh"
+    ],
+    "signatory": {
+      "name": "Farida Yeasmin",
+      "designation": "Deputy General Manager (FEPD)"
+    },
+    "body_en": "Dear Sir/Madam,\n\n**Subject: Audit by Bangladesh Bank-enlisted CMA Firms for Export Cash Incentive Disbursement.**\n\n1. Paragraph 2 of **FE Circular No. 03, dated 08 February 2018** is hereby partially amended to introduce mandatory pre-disbursement external audit for cash incentive claims exceeding BDT 500,000.\n\n2. Audit reports must be prepared exclusively by Cost and Management Accountant (CMA) firms enlisted by Bangladesh Bank and completed within 45 days of receipt of a complete application.\n\n3. All other instructions of **FE Circular No. 03, dated 08 February 2018** shall remain unchanged.\n\nYours faithfully,\n**Farida Yeasmin**\nDeputy General Manager (FEPD)",
+    "body_original": "Dear Sir/Madam,\n\n**Subject: Audit by Bangladesh Bank-enlisted CMA Firms for Export Cash Incentive Disbursement.**\n\n1. Paragraph 2 of **FE Circular No. 03, dated 08 February 2018** is hereby partially amended to introduce mandatory pre-disbursement external audit for cash incentive claims exceeding BDT 500,000.\n\n2. Audit reports must be prepared exclusively by Cost and Management Accountant (CMA) firms enlisted by Bangladesh Bank and completed within 45 days of receipt of a complete application.\n\n3. All other instructions of **FE Circular No. 03, dated 08 February 2018** shall remain unchanged.\n\nYours faithfully,\n**Farida Yeasmin**\nDeputy General Manager (FEPD)",
+    "summary_en": "Partially amends FE Circular No. 03 (2018) to require Bangladesh Bank-enlisted CMA firm audits within 45 days for export cash incentive claims above BDT 500,000.",
+    "key_points_en": [
+      "Partially amends paragraph 2 of FE Circular No. 03 (2018).",
+      "Mandatory CMA audit for claims exceeding BDT 500,000.",
+      "45-day audit turnaround from complete application receipt."
+    ],
+    "annexures": [],
+    "topics": [
+      "export/cash-incentive"
+    ],
+    "tags": [
+      "CMA audit",
+      "cash incentive",
+      "BDT 500000",
+      "compliance"
+    ],
+    "applies_to": [
+      "Authorized Dealers",
+      "Scheduled Banks"
+    ],
+    "references": [
+      {
+        "raw_text": "FE Circular No. 03, dated 08 February 2018",
+        "raw_text_en": "FE Circular No. 03, dated 08 February 2018",
+        "relation": "partially_amends",
+        "target": {
+          "family": "FEPD",
+          "issuer": "FE",
+          "type": "circular",
+          "number": 3,
+          "year": 2018,
+          "date": "2018-02-08"
+        },
+        "context_en": "Paragraph 2 of FE Circular No. 03, dated 08 February 2018 is hereby partially amended to introduce mandatory pre-disbursement external audit."
+      }
+    ],
+    "original_filename": "fepd-circular-letter-12-2021-sample.pdf"
+  },
+  {
+    "slug": "mpd-circular-02-2025",
+    "key": {
+      "family": "MPD",
+      "issuer": "MPD",
+      "type": "circular",
+      "number": 2,
+      "year": 2025
+    },
+    "memo_no": "BB/MPD(Policy)/2025-0209",
+    "title_en": "Revision of Policy Repo Rate, Standing Lending Facility (SLF), and Standing Deposit Facility (SDF) corridor",
+    "title_bn": null,
+    "date_issued": "2025-02-18",
+    "date_effective": "2025-02-19",
+    "original_language": "en",
+    "addressees": [
+      "All Scheduled Banks and Primary Dealers in Bangladesh"
+    ],
+    "signatory": {
+      "name": "Dr. Mahmudur Rahman",
+      "designation": "Executive Director (MPD)"
+    },
+    "body_en": "Dear Sir/Madam,\n\n**Subject: Revision of Policy Repo Rate, Standing Lending Facility (SLF), and Standing Deposit Facility (SDF) corridor.**\n\n1. Pursuant to the decision of the Monetary Policy Committee (MPC), the overnight **Policy Repo Rate** is set at **10.00%** per annum with effect from 19 February 2025.\n\n2. Accordingly, the upper bound **Standing Lending Facility (SLF)** rate stands at **11.50%** and the lower bound **Standing Deposit Facility (SDF)** rate stands at **8.50%**, maintaining a symmetrical **150 basis point** interest rate corridor.\n\n3. Scheduled banks shall price short-term interbank call money and money market instruments prudently within this policy stance.\n\nYours faithfully,\n**Dr. Mahmudur Rahman**\nExecutive Director (MPD)",
+    "body_original": "Dear Sir/Madam,\n\n**Subject: Revision of Policy Repo Rate, Standing Lending Facility (SLF), and Standing Deposit Facility (SDF) corridor.**\n\n1. Pursuant to the decision of the Monetary Policy Committee (MPC), the overnight **Policy Repo Rate** is set at **10.00%** per annum with effect from 19 February 2025.\n\n2. Accordingly, the upper bound **Standing Lending Facility (SLF)** rate stands at **11.50%** and the lower bound **Standing Deposit Facility (SDF)** rate stands at **8.50%**, maintaining a symmetrical **150 basis point** interest rate corridor.\n\n3. Scheduled banks shall price short-term interbank call money and money market instruments prudently within this policy stance.\n\nYours faithfully,\n**Dr. Mahmudur Rahman**\nExecutive Director (MPD)",
+    "summary_en": "Sets the Policy Repo Rate at 10.00% with SLF at 11.50% and SDF at 8.50% (150 bps corridor), effective 19 February 2025.",
+    "key_points_en": [
+      "Policy Repo Rate set at 10.00% per annum.",
+      "SLF upper bound set at 11.50%; SDF lower bound at 8.50%.",
+      "Symmetrical 150 basis point corridor effective 19 February 2025."
+    ],
+    "annexures": [],
+    "topics": [
+      "debt-monetary/policy-rates",
+      "prudential-regulation/interest-rate"
+    ],
+    "tags": [
+      "repo rate",
+      "SLF",
+      "SDF",
+      "MPC",
+      "monetary policy"
+    ],
+    "applies_to": [
+      "Scheduled Banks",
+      "Primary Dealers"
+    ],
+    "references": [],
+    "original_filename": "mpd-circular-02-2025-sample.pdf"
+  },
+  {
+    "slug": "psd-circular-06-2025",
+    "key": {
+      "family": "PSD",
+      "issuer": "PSD",
+      "type": "circular",
+      "number": 6,
+      "year": 2025
+    },
+    "memo_no": "BB/PSD/2025-0629",
+    "title_en": "Interoperability Guidelines for Mobile Financial Services (MFS) and Payment Service Providers",
+    "title_bn": null,
+    "date_issued": "2025-09-29",
+    "date_effective": "2025-11-01",
+    "original_language": "en",
+    "addressees": [
+      "All Scheduled Banks, MFS Providers, PSPs and PSOs"
+    ],
+    "signatory": {
+      "name": "Md. Mezbaul Haque",
+      "designation": "Director (PSD)"
+    },
+    "body_en": "Dear Sir/Madam,\n\n**Subject: Interoperability Guidelines for Mobile Financial Services (MFS) and Payment Service Providers.**\n\n1. To foster cashless transactions across Bangladesh, all licensed Mobile Financial Services (MFS) providers, Payment Service Providers (PSPs), and scheduled banks must support Bangla QR interoperability and real-time account-to-wallet settlement via NPSB by 01 November 2025.\n\n2. Merchant Discount Rate (MDR) for interoperable Bangla QR retail payments shall not exceed **0.80%** for small and micro merchants, settled within **T+1** business days.\n\n3. Institutions must maintain PCI-DSS compliance and report any payment security incidents to Bangladesh Bank within **2 hours** of detection.\n\nYours faithfully,\n**Md. Mezbaul Haque**\nDirector (PSD)",
+    "body_original": "Dear Sir/Madam,\n\n**Subject: Interoperability Guidelines for Mobile Financial Services (MFS) and Payment Service Providers.**\n\n1. To foster cashless transactions across Bangladesh, all licensed Mobile Financial Services (MFS) providers, Payment Service Providers (PSPs), and scheduled banks must support Bangla QR interoperability and real-time account-to-wallet settlement via NPSB by 01 November 2025.\n\n2. Merchant Discount Rate (MDR) for interoperable Bangla QR retail payments shall not exceed **0.80%** for small and micro merchants, settled within **T+1** business days.\n\n3. Institutions must maintain PCI-DSS compliance and report any payment security incidents to Bangladesh Bank within **2 hours** of detection.\n\nYours faithfully,\n**Md. Mezbaul Haque**\nDirector (PSD)",
+    "summary_en": "Requires MFS providers, PSPs, and scheduled banks to enable Bangla QR interoperability and NPSB account-to-wallet settlement by 01 November 2025, capping small-merchant MDR at 0.80% with T+1 settlement.",
+    "key_points_en": [
+      "Mandatory Bangla QR and NPSB interoperability by 01 November 2025.",
+      "MDR capped at 0.80% for small/micro merchants with T+1 settlement.",
+      "2-hour incident reporting requirement and PCI-DSS compliance."
+    ],
+    "annexures": [],
+    "topics": [
+      "payments-digital/mfs-psp",
+      "payments-digital/cybersecurity"
+    ],
+    "tags": [
+      "MFS",
+      "Bangla QR",
+      "NPSB",
+      "interoperability",
+      "MDR"
+    ],
+    "applies_to": [
+      "Scheduled Banks",
+      "MFS Providers",
+      "PSPs"
+    ],
+    "references": [],
+    "original_filename": "psd-circular-06-2025-sample.pdf"
+  },
+  {
+    "slug": "sfd-circular-03-2024",
+    "key": {
+      "family": "SFD",
+      "issuer": "SFD",
+      "type": "circular",
+      "number": 3,
+      "year": 2024
+    },
+    "memo_no": "BB/SFD(GTF)/2024-0322",
+    "title_en": "Green Transformation Fund (GTF) refinance eligibility and ESRM quarterly reporting",
+    "title_bn": "গ্রিন ট্রান্সফরমেশন ফান্ড (জিটিএফ) পুনঃঅর্থায়ন যোগ্যতা ও ইএসআরএম ত্রৈমাসিক প্রতিবেদন প্রসঙ্গে।",
+    "date_issued": "2024-12-09",
+    "date_effective": "2025-01-01",
+    "original_language": "bn",
+    "addressees": [
+      "All Scheduled Banks and Finance Companies in Bangladesh"
+    ],
+    "signatory": {
+      "name": "Chowdhury Liakat Ali",
+      "designation": "Director (SFD)"
+    },
+    "body_en": "Dear Sir/Madam,\n\n**Subject: Green Transformation Fund (GTF) refinance eligibility and ESRM quarterly reporting.**\n\n1. Export-oriented and domestic manufacturing entities investing in water efficiency, solar rooftop power, and waste heat recovery may access Green Transformation Fund (GTF) refinancing at **5%** interest to end-borrowers with tenors up to **10 years**.\n\n2. Participating banks must submit quarterly Environmental and Social Risk Management (ESRM) disclosure returns within **15 days** after the end of each quarter.\n\n3. Loan classification and provisioning treatment for GTF facilities shall conform to **BRPD Master Circular No. 15, dated 27 November 2024**.\n\nYours faithfully,\n**Chowdhury Liakat Ali**\nDirector (SFD)",
+    "body_original": "মহোদয়,\n\n**বিষয়: গ্রিন ট্রান্সফরমেশন ফান্ড (জিটিএফ) পুনঃঅর্থায়ন যোগ্যতা ও ইএসআরএম ত্রৈমাসিক প্রতিবেদন প্রসঙ্গে।**\n\n১। পানি সাশ্রয়, রুফটপ সৌরবিদ্যুৎ এবং বর্জ্য তাপ পুনরুদ্ধার প্রকল্পে বিনিয়োগকারী রপ্তানিমুখী ও দেশীয় উৎপাদনকারী প্রতিষ্ঠানসমূহ গ্রাহক পর্যায়ে **৫%** সুদে সর্বোচ্চ **১০ বছর** মেয়াদে গ্রিন ট্রান্সফরমেশন ফান্ড (জিটিএফ) পুনঃঅর্থায়ন সুবিধা গ্রহণ করতে পারবে।\n\n২। অংশগ্রহণকারী ব্যাংকসমূহকে প্রতিটি প্রান্তিক সমাপ্তির **১৫ দিনের** মধ্যে ত্রৈমাসিক পরিবেশগত ও সামাজিক ঝুঁকি ব্যবস্থাপনা (ইএসআরএম) প্রতিবেদন দাখিল করতে হবে।\n\n৩। জিটিএফ সুবিধার ঋণ শ্রেণিকরণ এবং প্রভিশনিং ব্যবস্থা **বিআরপিডি মাস্টার সার্কুলার নং-১৫, তারিখ: ২৭ নভেম্বর ২০২৪** অনুযায়ী পরিচালিত হবে।\n\nবিনীত,\n**চৌধুরী লিয়াকত আলী**\nপরিচালক (এসএফডি)",
+    "summary_en": "Opens GTF refinancing at 5% end-borrower interest for up to 10 years, requires quarterly ESRM returns within 15 days, and aligns loan classification with BRPD Master Circular No. 15 (2024).",
+    "key_points_en": [
+      "5% end-borrower rate and up to 10-year tenor for green manufacturing upgrades.",
+      "Quarterly ESRM disclosure returns due within 15 days of quarter end.",
+      "Loan classification governed by BRPD Master Circular No. 15 (2024)."
+    ],
+    "annexures": [],
+    "topics": [
+      "credit-refinance/sustainable-finance",
+      "general-admin/regulatory-returns"
+    ],
+    "tags": [
+      "GTF",
+      "ESRM",
+      "green finance",
+      "solar",
+      "sustainable finance"
+    ],
+    "applies_to": [
+      "Scheduled Banks",
+      "Finance Companies"
+    ],
+    "references": [
+      {
+        "raw_text": "বিআরপিডি মাস্টার সার্কুলার নং-১৫, তারিখ: ২৭ নভেম্বর ২০২৪",
+        "raw_text_en": "BRPD Master Circular No. 15, dated 27 November 2024",
+        "relation": "refers_to",
+        "target": {
+          "family": "BRPD",
+          "issuer": "BRPD",
+          "type": "master-circular",
+          "number": 15,
+          "year": 2024,
+          "date": "2024-11-27"
+        },
+        "context_en": "Loan classification and provisioning treatment for GTF facilities shall conform to BRPD Master Circular No. 15, dated 27 November 2024."
+      }
+    ],
+    "original_filename": "sfd-circular-03-2024-sample.pdf"
+  },
+  {
+    "slug": "smespd-circular-02-2023",
+    "key": {
+      "family": "SMESPD",
+      "issuer": "SMESPD",
+      "type": "circular",
+      "number": 2,
+      "year": 2023
+    },
+    "memo_no": "BB/SMESPD/2023-0205",
+    "title_en": "Refinance Scheme for Cottage, Micro, Small and Medium Enterprises (CMSME)",
+    "title_bn": "কুটির, মাইক্রো, ক্ষুদ্র ও মাঝারি উদ্যোক্তাদের (সিএমএসএমই) জন্য পুনঃঅর্থায়ন স্কিম।",
+    "date_issued": "2023-05-18",
+    "date_effective": "2023-05-18",
+    "original_language": "bn",
+    "addressees": [
+      "Managing Directors/CEOs of All Scheduled Banks and Finance Companies"
+    ],
+    "signatory": {
+      "name": "Rokeya Sultana",
+      "designation": "Director (SMESPD)"
+    },
+    "body_en": "Dear Sir/Madam,\n\n**Subject: Refinance Scheme for Cottage, Micro, Small and Medium Enterprises (CMSME).**\n\n1. Bangladesh Bank has established a revolving refinance fund of **BDT 25,000 crore** to provide affordable term loans and working capital financing to CMSME entrepreneurs across Bangladesh.\n\n2. Participating banks and finance companies may obtain refinance at **2%** interest per annum and disburse loans to eligible CMSME borrowers at a maximum rate of **7%** per annum.\n\n3. At least **15%** of the total portfolio under this scheme must be allocated to women entrepreneurs, and **25%** to cottage, micro, and rural cluster enterprises.\n\nYours faithfully,\n**Rokeya Sultana**\nDirector (SMESPD)",
+    "body_original": "মহোদয়,\n\n**বিষয়: কুটির, মাইক্রো, ক্ষুদ্র ও মাঝারি উদ্যোক্তাদের (সিএমএসএমই) জন্য পুনঃঅর্থায়ন স্কিম।**\n\n১। বাংলাদেশের সকল অঞ্চলের সিএমএসএমই উদ্যোক্তাদের সাশ্রয়ী মেয়াদী ঋণ ও চলতি মূলধন অর্থায়ন প্রদানের লক্ষ্যে বাংলাদেশ ব্যাংক **২৫,০০০ কোটি টাকার** একটি ঘূর্ণায়মান পুনঃঅর্থায়ন তহবিল গঠন করেছে।\n\n২। অংশগ্রহণকারী ব্যাংক ও আর্থিক প্রতিষ্ঠানসমূহ বার্ষিক **২%** সুদে পুনঃঅর্থায়ন গ্রহণ করে যোগ্য সিএমএসএমই ঋণগ্রহীতাদের বার্ষিক সর্বোচ্চ **৭%** সুদে ঋণ বিতরণ করতে পারবে।\n\n৩। এই স্কিমের মোট পোর্টফোলিওর ন্যূনতম **১৫%** নারী উদ্যোক্তাদের জন্য এবং **২৫%** কুটির, মাইক্রো ও গ্রামীণ ক্লাস্টার উদ্যোগের জন্য বরাদ্দ রাখতে হবে।\n\nবিনীত,\n**রোকেয়া সুলতানা**\nপরিচালক (এসএমইএসপিডি)",
+    "summary_en": "Establishes a BDT 25,000 crore revolving CMSME refinance scheme at 2% bank cost and 7% borrower cap, reserving 15% for women entrepreneurs and 25% for cottage/micro/cluster enterprises.",
+    "key_points_en": [
+      "BDT 25,000 crore revolving fund for scheduled banks and finance companies.",
+      "2% refinance rate; 7% maximum end-borrower rate.",
+      "15% quota for women entrepreneurs; 25% for cottage/micro/rural clusters."
+    ],
+    "annexures": [],
+    "topics": [
+      "credit-refinance/cmsme"
+    ],
+    "tags": [
+      "CMSME",
+      "refinance",
+      "women entrepreneurs",
+      "BDT 25000 crore"
+    ],
+    "applies_to": [
+      "Scheduled Banks",
+      "Finance Companies"
+    ],
+    "references": [],
+    "original_filename": "smespd-circular-02-2023-sample.pdf"
+  },
+  {
+    "slug": "smespd-circular-letter-05-2025",
+    "key": {
+      "family": "SMESPD",
+      "issuer": "SMESPD",
+      "type": "circular-letter",
+      "number": 5,
+      "year": 2025
+    },
+    "memo_no": "BB/SMESPD/2025-0511",
+    "title_en": "Enhancement of Women Entrepreneur Quota under CMSME Refinance Scheme",
+    "title_bn": "সিএমএসএমই পুনঃঅর্থায়ন স্কিমে নারী উদ্যোক্তা কোটা বৃদ্ধি প্রসঙ্গে।",
+    "date_issued": "2025-06-11",
+    "date_effective": "2025-07-01",
+    "original_language": "bn",
+    "addressees": [
+      "Managing Directors/CEOs of All Scheduled Banks and Finance Companies"
+    ],
+    "signatory": {
+      "name": "Rokeya Sultana",
+      "designation": "Director (SMESPD)"
+    },
+    "body_en": "Dear Sir/Madam,\n\n**Subject: Enhancement of Women Entrepreneur Quota under CMSME Refinance Scheme.**\n\n1. Paragraph 3 of **SMESPD Circular No. 02, dated 18 May 2023** is hereby amended to raise the minimum allocation for women entrepreneurs from **15%** to **20%** of each participating institution's total annual refinance utilization.\n\n2. All other terms, interest caps, and eligibility conditions of **SMESPD Circular No. 02, dated 18 May 2023** shall remain unchanged.\n\nYours faithfully,\n**Rokeya Sultana**\nDirector (SMESPD)",
+    "body_original": "মহোদয়,\n\n**বিষয়: সিএমএসএমই পুনঃঅর্থায়ন স্কিমে নারী উদ্যোক্তা কোটা বৃদ্ধি প্রসঙ্গে।**\n\n১। **এসএমইএসপিডি সার্কুলার নং-০২, তারিখ: ১৮ মে ২০২৩**-এর অনুচ্ছেদ ৩ সংশোধন করে প্রত্যেক অংশগ্রহণকারী প্রতিষ্ঠানের মোট বার্ষিক পুনঃঅর্থায়ন ব্যবহারের মধ্যে নারী উদ্যোক্তাদের জন্য ন্যূনতম বরাদ্দ **১৫%** হতে বৃদ্ধি করে **২০%** নির্ধারণ করা হলো।\n\n২। **এসএমইএসপিডি সার্কুলার নং-০২, তারিখ: ১৮ মে ২০২৩**-এর অন্যান্য সকল শর্ত, সুদের সর্বোচ্চ সীমা এবং যোগ্যতার নিয়মাবলী অপরিবর্তিত থাকবে।\n\nবিনীত,\n**রোকেয়া সুলতানা**\nপরিচালক (এসএমইএসপিডি)",
+    "summary_en": "Amends SMESPD Circular No. 02 (2023) to increase the minimum women entrepreneur quota under the CMSME refinance scheme from 15% to 20%, effective 01 July 2025.",
+    "key_points_en": [
+      "Amends paragraph 3 of SMESPD Circular No. 02 (2023).",
+      "Women entrepreneur quota raised from 15% to 20%.",
+      "All other terms and 7% rate cap remain unchanged."
+    ],
+    "annexures": [],
+    "topics": [
+      "credit-refinance/cmsme"
+    ],
+    "tags": [
+      "CMSME",
+      "women entrepreneurs",
+      "amendment"
+    ],
+    "applies_to": [
+      "Scheduled Banks",
+      "Finance Companies"
+    ],
+    "references": [
+      {
+        "raw_text": "এসএমইএসপিডি সার্কুলার নং-০২, তারিখ: ১৮ মে ২০২৩",
+        "raw_text_en": "SMESPD Circular No. 02, dated 18 May 2023",
+        "relation": "amends",
+        "target": {
+          "family": "SMESPD",
+          "issuer": "SMESPD",
+          "type": "circular",
+          "number": 2,
+          "year": 2023,
+          "date": "2023-05-18"
+        },
+        "context_en": "Paragraph 3 of SMESPD Circular No. 02, dated 18 May 2023 is hereby amended to raise the minimum allocation for women entrepreneurs from 15% to 20%."
+      }
+    ],
+    "original_filename": "smespd-circular-letter-05-2025-sample.pdf"
+  }
+]

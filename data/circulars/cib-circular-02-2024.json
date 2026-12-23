@@ -1,0 +1,58 @@
+{
+  "slug": "cib-circular-02-2024",
+  "key": {
+    "family": "CIB",
+    "issuer": "CIB",
+    "type": "circular",
+    "number": 2,
+    "year": 2024
+  },
+  "memo_no": "BB/CIB(Data)/2024-0220",
+  "title_en": "Monthly Borrower Credit Data Upload Deadline and Error Correction SLA",
+  "title_bn": "মাসিক ঋণগ্রহীতার তথ্য আপলোডের সময়সীমা ও ত্রুটি সংশোধন নীতিমালা প্রসঙ্গে।",
+  "date_issued": "2024-04-15",
+  "date_effective": "2024-05-01",
+  "original_language": "bn",
+  "addressees": [
+    "All Scheduled Banks and Finance Companies"
+  ],
+  "signatory": {
+    "name": "Md. Anisur Rahman",
+    "designation": "Director (CIB)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Monthly Borrower Credit Data Upload Deadline and Error Correction SLA.**\n\n1. Banks and finance companies must upload complete monthly borrower repayment and classification records to the CIB portal by the **15th day** of the following month.\n\n2. Confirmed borrower data reporting errors must be corrected within **3 working days** after verification with supporting documentation.\n\nYours faithfully,\n**Md. Anisur Rahman**\nDirector (CIB)",
+  "body_original": "মহোদয়,\n\n**বিষয়: মাসিক ঋণগ্রহীতার তথ্য আপলোডের সময়সীমা ও ত্রুটি সংশোধন নীতিমালা প্রসঙ্গে।**\n\n১। ব্যাংক ও ফাইন্যান্স কোম্পানিসমূহকে পরবর্তী মাসের **১৫ তারিখের** মধ্যে সিআইবি পোর্টালে সম্পূর্ণ মাসিক ঋণ পরিশোধ ও শ্রেণিকরণ তথ্য আপলোড করতে হবে।\n\n২। নিশ্চিতকৃত তথ্যগত ত্রুটিসমূহ সহায়ক নথিপত্র যাচাইয়ের পর **৩ কার্যদিবসের** মধ্যে সংশোধন করতে হবে।\n\nবিনীত,\n**মো. আনিসুর রহমান**\nপরিচালক (সিআইবি)",
+  "summary_en": "Sets the monthly CIB borrower upload deadline at the 15th day of the next month and mandates error correction within 3 working days.",
+  "key_points_en": [
+    "Monthly upload due by the 15th of the next month.",
+    "3 working days SLA for verified error corrections."
+  ],
+  "annexures": [],
+  "topics": [
+    "general-admin/regulatory-returns"
+  ],
+  "tags": [
+    "CIB",
+    "borrower data",
+    "error correction"
+  ],
+  "applies_to": [
+    "Scheduled Banks",
+    "Finance Companies"
+  ],
+  "references": [],
+  "status": "active",
+  "source": {
+    "sha256": "125ab05b77a9d3298fc27d5940b294882df38f914ef8f6c19d6959cb3a7a2afd",
+    "pdf_path": "/pdfs/125ab05b77a9d3298fc27d5940b294882df38f914ef8f6c19d6959cb3a7a2afd.pdf",
+    "original_filename": "cib-circular-02-2024-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

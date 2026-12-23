@@ -1,0 +1,82 @@
+name: Daily Bangladesh Bank Circular Sync & Deploy
+
+on:
+  schedule:
+    # 04:00 UTC == 10:00 AM Asia/Dhaka (BST, UTC+6)
+    - cron: '0 4 * * *'
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-and-sync
+  cancel-in-progress: false
+
+jobs:
+  daily-sync:
+    if: github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'chore(sync):')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run daily circular sync and site build
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CIRCULAR_FEED_URL: ${{ secrets.CIRCULAR_FEED_URL }}
+          CIRCULAR_WATCH_DIR: ${{ vars.CIRCULAR_WATCH_DIR }}
+          CIRCULAR_WATCH_PATTERN: ${{ vars.CIRCULAR_WATCH_PATTERN }}
+        run: npx tsx pipeline/src/cli.ts sync --build --force-build
+
+      - name: Verify built links
+        run: npm run check:links
+
+      - name: Run test suite
+        run: npm test
+
+      - name: Commit updated archive data, PDFs, and sync report
+        run: |
+          if [ -n "$(git status --porcelain data reports public/pdfs)" ]; then
+            git config user.name "bb-archive-bot"
+            git config user.email "bb-archive-bot@users.noreply.github.com"
+            git add data reports public/pdfs
+            git commit -m "chore(sync): daily circular sync $(date -u +%Y-%m-%d)"
+            git push
+          else
+            echo "No archive changes to commit."
+          fi
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: daily-sync
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

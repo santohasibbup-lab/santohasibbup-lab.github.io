@@ -1,0 +1,43 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getAllCirculars, getDepartments } from '../../lib/data.js';
+
+const departments = getDepartments();
+const circulars = getAllCirculars();
+const counts = new Map<string, number>();
+for (const c of circulars) {
+  counts.set(c.key.family, (counts.get(c.key.family) ?? 0) + 1);
+}
+---
+
+<Base
+  title="Departments"
+  description="Browse all 18 Bangladesh Bank circular-issuing department families with historical and Bangla alias normalization."
+>
+  <div class="wrap page-main">
+    <nav class="breadcrumbs"><a href="/">Archive</a> / <span>Departments</span></nav>
+    <header class="page-header">
+      <h1>Departments</h1>
+      <p style="color: var(--c-muted); max-width: 68ch;">
+        Historical and bilingual department aliases (such as FE, FEPD, FEPD-1, and এফইপিডি) normalize into stable department families so predecessor links stay intact.
+      </p>
+    </header>
+
+    <div class="dept-tile-grid">
+      {departments.map((dept) => {
+        const count = counts.get(dept.family) ?? 0;
+        return (
+          <a href={`/departments/${dept.family.toLowerCase()}`} class="matrix-cell">
+            <div class="matrix-cell__top">
+              <span class="dept-code">{dept.family}</span>
+              <span class="matrix-cell__meta">{count} filed</span>
+            </div>
+            <h2 class="matrix-cell__title" style="font-size: 0.98rem;">{dept.name_en}</h2>
+            <div class="bn" style="font-size: var(--t-xs); color: var(--c-muted);">{dept.name_bn}</div>
+            <p style="font-size: var(--t-xs); color: var(--c-muted);">{dept.description}</p>
+          </a>
+        );
+      })}
+    </div>
+  </div>
+</Base>

@@ -1,0 +1,40 @@
+---
+import Base from '../../layouts/Base.astro';
+import CircularCard from '../../components/CircularCard.astro';
+import FilterBar from '../../components/FilterBar.astro';
+import { getAllCirculars, getAllYears, getTopicLabel } from '../../lib/data.js';
+
+export function getStaticPaths() {
+  const circulars = getAllCirculars();
+  return getAllYears(circulars).map((year) => ({
+    params: { year: String(year) },
+    props: { year },
+  }));
+}
+
+const { year } = Astro.props;
+const circulars = getAllCirculars().filter((c) => c.key.year === year);
+const types = [...new Set(circulars.map((c) => c.key.type))];
+const topics = [...new Set(circulars.flatMap((c) => c.topics))].map((id) => ({ id, label: getTopicLabel(id) }));
+const statuses = [...new Set(circulars.map((c) => c.status))];
+---
+
+<Base
+  title={`Circulars from ${year}`}
+  description={`All ${circulars.length} indexed Bangladesh Bank circular(s) issued in ${year}.`}
+>
+  <div class="wrap page-main">
+    <nav class="breadcrumbs">
+      <a href="/">Archive</a> / <a href="/years">Years</a> / <span>{year}</span>
+    </nav>
+    <header class="page-header">
+      <h1>Issued in {year}</h1>
+      <p style="color: var(--c-muted);">{circulars.length} circular(s) indexed for {year}.</p>
+    </header>
+
+    <FilterBar types={types} years={[year]} topics={topics} statuses={statuses} showYear={false} containerId="year-list" />
+    <div class="card-grid" id="year-list">
+      {circulars.map((c) => <CircularCard circular={c} />)}
+    </div>
+  </div>
+</Base>

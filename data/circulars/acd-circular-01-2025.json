@@ -1,0 +1,77 @@
+{
+  "slug": "acd-circular-01-2025",
+  "key": {
+    "family": "ACD",
+    "issuer": "ACD",
+    "type": "circular",
+    "number": 1,
+    "year": 2025
+  },
+  "memo_no": "BB/ACD(Policy)/2025-0102",
+  "title_en": "Annual Agricultural and Rural Credit Policy and Programme for FY 2025-26",
+  "title_bn": "২০২৫-২৬ অর্থবছরের বার্ষিক কৃষি ও পল্লী ঋণ নীতিমালা ও কর্মসূচি প্রসঙ্গে।",
+  "date_issued": "2025-08-03",
+  "date_effective": "2025-08-03",
+  "original_language": "bn",
+  "addressees": [
+    "Managing Directors/CEOs of all Scheduled Banks in Bangladesh"
+  ],
+  "signatory": {
+    "name": "Md. Golam Moula",
+    "designation": "Director (ACD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Annual Agricultural and Rural Credit Policy and Programme for FY 2025-26.**\n\n1. The national agricultural and rural credit disbursement target for FY **2025-26** is fixed at **BDT 39,000 crore** across crop, livestock, fisheries, and rural micro-enterprise sectors.\n\n2. At least **60%** of the annual target must be disbursed to the crop sector, and banks shall ensure collateral-free concessional loans for sharecroppers and marginal farmers.\n\n3. Rural agro-processing enterprises coordinated with CMSME clusters may align refinance applications with eligibility principles outlined in **SMESPD Circular No. 02, dated 18 May 2023**.\n\nYours faithfully,\n**Md. Golam Moula**\nDirector (ACD)",
+  "body_original": "মহোদয়,\n\n**বিষয়: ২০২৫-২৬ অর্থবছরের বার্ষিক কৃষি ও পল্লী ঋণ নীতিমালা ও কর্মসূচি প্রসঙ্গে।**\n\n১। **২০২৫-২৬** অর্থবছরের জন্য শস্য, প্রাণিসম্পদ, মৎস্য এবং গ্রামীণ ক্ষুদ্র উদ্যোগ খাতে জাতীয় কৃষি ও পল্লী ঋণ বিতরণের লক্ষ্যমাত্রা **৩৯,০০০ কোটি টাকা** নির্ধারণ করা হলো।\n\n২। বার্ষিক লক্ষ্যমাত্রার ন্যূনতম **৬০%** শস্য খাতে বিতরণ করতে হবে এবং বর্গাচাষী ও প্রান্তিক কৃষকদের জন্য জামানতবিহীন রেয়াতি ঋণ নিশ্চিত করতে হবে।\n\n৩। সিএমএসএমই ক্লাস্টারের সাথে সমন্বিত গ্রামীণ কৃষি-প্রক্রিয়াজাতকরণ প্রতিষ্ঠানসমূহ পুনঃঅর্থায়ন আবেদনের ক্ষেত্রে **এসএমইএসপিডি সার্কুলার নং-০২, তারিখ: ১৮ মে ২০২৩**-এর যোগ্যতার নীতিমালা অনুসরণ করতে পারবে।\n\nবিনীত,\n**মো. গোলাম মাওলা**\nপরিচালক (এসিডি)",
+  "summary_en": "Fixes the FY 2025-26 agricultural and rural credit disbursement target at BDT 39,000 crore with a 60% minimum share for crops, referencing SMESPD Circular No. 02 (2023) for agro-processing clusters.",
+  "key_points_en": [
+    "Annual agricultural credit target set at BDT 39,000 crore for FY 2025-26.",
+    "Minimum 60% allocation reserved for crop production.",
+    "Aligns rural agro-processing clusters with SMESPD Circular No. 02 (2023)."
+  ],
+  "annexures": [],
+  "topics": [
+    "credit-refinance/agricultural-credit"
+  ],
+  "tags": [
+    "agricultural credit",
+    "rural finance",
+    "crop loan",
+    "sharecroppers"
+  ],
+  "applies_to": [
+    "Scheduled Banks"
+  ],
+  "references": [
+    {
+      "raw_text": "এসএমইএসপিডি সার্কুলার নং-০২, তারিখ: ১৮ মে ২০২৩",
+      "raw_text_en": "SMESPD Circular No. 02, dated 18 May 2023",
+      "relation": "refers_to",
+      "target": {
+        "family": "SMESPD",
+        "issuer": "SMESPD",
+        "type": "circular",
+        "number": 2,
+        "year": 2023,
+        "date": "2023-05-18"
+      },
+      "context_en": "Rural agro-processing enterprises may align refinance applications with SMESPD Circular No. 02, dated 18 May 2023.",
+      "resolved_slug": "smespd-circular-02-2023",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "b20e2a92fd876121dea5ce83632736bea515054bc785d5ce8d4ed315e9c0dd9a",
+    "pdf_path": "/pdfs/b20e2a92fd876121dea5ce83632736bea515054bc785d5ce8d4ed315e9c0dd9a.pdf",
+    "original_filename": "acd-circular-01-2025-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

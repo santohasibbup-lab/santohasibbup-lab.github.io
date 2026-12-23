@@ -1,0 +1,59 @@
+{
+  "slug": "brpd-circular-18-2014",
+  "key": {
+    "family": "BRPD",
+    "issuer": "BRPD",
+    "type": "circular",
+    "number": 18,
+    "year": 2014
+  },
+  "memo_no": "BB/BRPD(BFIS)/2014-1821",
+  "title_en": "Guidelines on Risk Based Capital Adequacy (Revised Regulatory Capital Framework under Basel III)",
+  "title_bn": null,
+  "date_issued": "2014-12-21",
+  "date_effective": "2015-01-01",
+  "original_language": "en",
+  "addressees": [
+    "Managing Directors/CEOs of All Scheduled Banks in Bangladesh"
+  ],
+  "signatory": {
+    "name": "Md. Shah Alam",
+    "designation": "General Manager (BRPD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Guidelines on Risk Based Capital Adequacy (Basel III Framework).**\n\n1. Scheduled banks in Bangladesh shall maintain a minimum Capital to Risk-Weighted Assets Ratio (CRAR) of **10.00%** of total Risk-Weighted Assets (RWA), plus a Capital Conservation Buffer (CCB) of **2.50%**, bringing total minimum capital to **12.50%**.\n\n2. Common Equity Tier 1 (CET1) capital shall not fall below **4.50%** of RWA, and total Tier 1 capital shall remain at least **6.00%**.\n\n3. Minimum Leverage Ratio is fixed at **3.00%** on Tier 1 capital relative to total exposure.\n\nYours faithfully,\n**Md. Shah Alam**\nGeneral Manager (BRPD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Guidelines on Risk Based Capital Adequacy (Basel III Framework).**\n\n1. Scheduled banks in Bangladesh shall maintain a minimum Capital to Risk-Weighted Assets Ratio (CRAR) of **10.00%** of total Risk-Weighted Assets (RWA), plus a Capital Conservation Buffer (CCB) of **2.50%**, bringing total minimum capital to **12.50%**.\n\n2. Common Equity Tier 1 (CET1) capital shall not fall below **4.50%** of RWA, and total Tier 1 capital shall remain at least **6.00%**.\n\n3. Minimum Leverage Ratio is fixed at **3.00%** on Tier 1 capital relative to total exposure.\n\nYours faithfully,\n**Md. Shah Alam**\nGeneral Manager (BRPD)",
+  "summary_en": "Establishes Basel III capital adequacy thresholds: 10.00% CRAR, 2.50% CCB (12.50% total), 4.50% CET1, 6.00% Tier 1, and 3.00% leverage ratio.",
+  "key_points_en": [
+    "10.00% CRAR plus 2.50% Capital Conservation Buffer (12.50% total).",
+    "Minimum CET1 at 4.50% and Tier 1 at 6.00%.",
+    "Minimum Leverage Ratio fixed at 3.00%."
+  ],
+  "annexures": [],
+  "topics": [
+    "prudential-regulation/capital-adequacy"
+  ],
+  "tags": [
+    "Basel III",
+    "CRAR",
+    "CET1",
+    "capital adequacy"
+  ],
+  "applies_to": [
+    "Scheduled Banks"
+  ],
+  "references": [],
+  "status": "active",
+  "source": {
+    "sha256": "24a01fa4369377d69cb0f133c57df233ba2281fa52a4b4ad96f3ec949d48d2e0",
+    "pdf_path": "/pdfs/24a01fa4369377d69cb0f133c57df233ba2281fa52a4b4ad96f3ec949d48d2e0.pdf",
+    "original_filename": "brpd-circular-18-2014-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

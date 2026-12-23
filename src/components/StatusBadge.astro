@@ -1,0 +1,12 @@
+---
+import type { StatusType } from '../../pipeline/src/schema.js';
+import { formatStatusLabel } from '../lib/data.js';
+
+interface Props {
+  status: StatusType;
+}
+
+const { status } = Astro.props;
+---
+
+<span class={`stamp stamp--${status}`}>{formatStatusLabel(status)}</span>

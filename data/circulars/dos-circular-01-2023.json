@@ -1,0 +1,78 @@
+{
+  "slug": "dos-circular-01-2023",
+  "key": {
+    "family": "DOS",
+    "issuer": "DOS",
+    "type": "circular",
+    "number": 1,
+    "year": 2023
+  },
+  "memo_no": "BB/DOS(LCR)/2023-0122",
+  "title_en": "Liquidity Coverage Ratio (LCR) and Net Stable Funding Ratio (NSFR) Compliance",
+  "title_bn": null,
+  "date_issued": "2023-02-19",
+  "date_effective": "2023-03-01",
+  "original_language": "en",
+  "addressees": [
+    "Managing Directors/CEOs of All Scheduled Banks"
+  ],
+  "signatory": {
+    "name": "Shamsul Arafin",
+    "designation": "Director (DOS)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Liquidity Coverage Ratio (LCR) and Net Stable Funding Ratio (NSFR) Compliance.**\n\n1. In continuation of **DOS Circular No. 02, dated 30 January 2018**, all scheduled banks shall maintain a minimum Liquidity Coverage Ratio (LCR) of **100%** and a Net Stable Funding Ratio (NSFR) exceeding **100%** at all times.\n\n2. High-Quality Liquid Assets (HQLA) eligible for LCR must be unencumbered and reported monthly within **15 days** after month end.\n\nYours faithfully,\n**Shamsul Arafin**\nDirector (DOS)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Liquidity Coverage Ratio (LCR) and Net Stable Funding Ratio (NSFR) Compliance.**\n\n1. In continuation of **DOS Circular No. 02, dated 30 January 2018**, all scheduled banks shall maintain a minimum Liquidity Coverage Ratio (LCR) of **100%** and a Net Stable Funding Ratio (NSFR) exceeding **100%** at all times.\n\n2. High-Quality Liquid Assets (HQLA) eligible for LCR must be unencumbered and reported monthly within **15 days** after month end.\n\nYours faithfully,\n**Shamsul Arafin**\nDirector (DOS)",
+  "summary_en": "Continues DOS Circular No. 02 (2018), mandating LCR >= 100%, NSFR > 100%, and monthly HQLA reporting within 15 days.",
+  "key_points_en": [
+    "LCR minimum 100% and NSFR above 100%.",
+    "Monthly HQLA reporting within 15 days.",
+    "Continues DOS Circular No. 02 (2018)."
+  ],
+  "annexures": [],
+  "topics": [
+    "prudential-regulation/liquidity-crr-slr"
+  ],
+  "tags": [
+    "LCR",
+    "NSFR",
+    "HQLA",
+    "Basel III",
+    "liquidity"
+  ],
+  "applies_to": [
+    "Scheduled Banks"
+  ],
+  "references": [
+    {
+      "raw_text": "DOS Circular No. 02, dated 30 January 2018",
+      "raw_text_en": "DOS Circular No. 02, dated 30 January 2018",
+      "relation": "in_continuation_of",
+      "target": {
+        "family": "DOS",
+        "issuer": "DOS",
+        "type": "circular",
+        "number": 2,
+        "year": 2018,
+        "date": "2018-01-30"
+      },
+      "context_en": "In continuation of DOS Circular No. 02, dated 30 January 2018, banks shall maintain LCR of 100% and NSFR exceeding 100%.",
+      "resolved_slug": "dos-circular-02-2018",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "f4bfc5dde6d67a44a7edf005dabdbbf203f8e2a41d95fa4a89c1c3d644871b46",
+    "pdf_path": "/pdfs/f4bfc5dde6d67a44a7edf005dabdbbf203f8e2a41d95fa4a89c1c3d644871b46.pdf",
+    "original_filename": "dos-circular-01-2023-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

@@ -1,0 +1,202 @@
+---
+import Base from '../layouts/Base.astro';
+import {
+  getAllCirculars,
+  getDepartments,
+  getGraph,
+  getQaReport,
+  getReportDownload,
+  getSyncLog,
+  getTaxonomy,
+  getUnresolved,
+} from '../lib/data.js';
+
+const circulars = getAllCirculars();
+const departments = getDepartments();
+const taxonomy = getTaxonomy();
+const graph = getGraph();
+const qa = getQaReport();
+const unresolved = getUnresolved();
+const syncLog = getSyncLog();
+
+const activeDepts = new Set(circulars.map((c) => c.key.family)).size;
+const totalSubtopics = taxonomy.reduce((s, c) => s + c.subtopics.length, 0);
+const coveredSubtopics = new Set(circulars.flatMap((c) => c.topics)).size;
+const latest = syncLog.runs[0] ?? null;
+const latestReport = latest ? getReportDownload(latest.report_path) : null;
+const runsWithDownload = syncLog.runs.map((run) => ({
+  run,
+  dl: getReportDownload(run.report_path),
+}));
+---
+
+<Base
+  title="Daily sync & ecosystem"
+  description="Daily circular check schedule (10:00 AM Asia/Dhaka), coverage health across all 18 departments, ingestion channels, and recent sync run history."
+>
+  <div class="wrap page-main">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Archive</a> / <span>Daily sync</span>
+    </nav>
+
+    <header class="page-header">
+      <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+        <span class="dept-code">DAILY SYNC</span>
+        <span class="tag-chip mono">10:00 AM Asia/Dhaka</span>
+        {latest && <span class={`stamp stamp--${latest.status === 'ok' ? 'active' : latest.status === 'blocked' ? 'superseded' : 'amended'}`}>{latest.status}</span>}
+      </div>
+      <h1>Daily sync & ecosystem</h1>
+      <p style="color: var(--c-muted); max-width: 72ch;">
+        Monitors configured intake channels every day at 10:00 AM Asia/Dhaka, checks PDF hashes for duplicates, updates bidirectional citation links, writes a dated Markdown report, and rebuilds the static search index when new circulars arrive.
+      </p>
+      {latestReport && (
+        <div class="action-row">
+          <a href={latestReport.href} download={latestReport.filename} class="btn-ink btn-ink--primary btn-ink--sm" data-fill>
+            <span class="btn-fill" aria-hidden="true"></span><span>Download latest report (.md)</span>
+          </a>
+        </div>
+      )}
+    </header>
+
+    <section class="facts-grid" style="margin-bottom: 1.5rem; border: 1px solid var(--c-line); background: var(--c-card);" aria-label="Ecosystem coverage">
+      <div class="fact-cell">
+        <span class="fact-num">{circulars.length}</span>
+        <span class="fact-label">Indexed circulars</span>
+      </div>
+      <div class="fact-cell">
+        <span class="fact-num">{activeDepts}/{departments.length}</span>
+        <span class="fact-label">Departments covered</span>
+      </div>
+      <div class="fact-cell">
+        <span class="fact-num">{coveredSubtopics}/{totalSubtopics}</span>
+        <span class="fact-label">Subtopics covered</span>
+      </div>
+      <div class="fact-cell">
+        <span class="fact-num" style="color: var(--c-accent);">{qa.total_warnings}</span>
+        <span class="fact-label">QA warnings</span>
+      </div>
+    </section>
+
+    <section class="panel" style="margin-bottom: 1.25rem;">
+      <h2 style="font-size: var(--t-m); margin-bottom: 0.75rem;">Configured ingestion channels</h2>
+      <div class="sync-channel-grid">
+        <div class="sync-channel-card">
+          <div class="matrix-cell__top">
+            <span class="dept-code">CHANNEL 1</span>
+            <span class="stamp stamp--active">ready</span>
+          </div>
+          <h3 style="font-size: 0.98rem;">Manual PDF intake</h3>
+          <p style="font-size: var(--t-xs); color: var(--c-muted);">
+            Official Bangladesh Bank PDFs placed in the local intake folder are deduplicated by SHA-256, literally translated, and linked automatically.
+          </p>
+        </div>
+        <div class="sync-channel-card">
+          <div class="matrix-cell__top">
+            <span class="dept-code">CHANNEL 2</span>
+            <span class="stamp stamp--amended">optional</span>
+          </div>
+          <h3 style="font-size: 0.98rem;">Local watch folder</h3>
+          <p style="font-size: var(--t-xs); color: var(--c-muted);">
+            Set <code>CIRCULAR_WATCH_DIR</code> to monitor a browser Downloads or cloud-synced folder and automatically queue new circular PDFs.
+          </p>
+        </div>
+        <div class="sync-channel-card">
+          <div class="matrix-cell__top">
+            <span class="dept-code">CHANNEL 3</span>
+            <span class="stamp stamp--amended">optional</span>
+          </div>
+          <h3 style="font-size: 0.98rem;">JSON / RSS feed</h3>
+          <p style="font-size: var(--t-xs); color: var(--c-muted);">
+            Set <code>CIRCULAR_FEED_URL</code> to poll any open regulatory feed. WAF blocks are logged cleanly without bypassing access controls.
+          </p>
+        </div>
+        <div class="sync-channel-card">
+          <div class="matrix-cell__top">
+            <span class="dept-code">AUTOMATION</span>
+            <span class="stamp stamp--active">10:00 BDT</span>
+          </div>
+          <h3 style="font-size: 0.98rem;">Daily scheduler & CI</h3>
+          <p style="font-size: var(--t-xs); color: var(--c-muted);">
+            Scheduled automation plus GitHub Actions workflow trigger daily at 10:00 AM Asia/Dhaka (04:00 UTC) and publish updated reports.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="section-head" style="margin-bottom: 0.75rem;">
+        <h2 style="font-size: var(--t-m);">Recent sync runs ({syncLog.total_runs})</h2>
+        <span class="mono" style="font-size: var(--t-xs); color: var(--c-muted);">
+          {graph.stats.total_edges} citation links · {unresolved.total_missing} stubs
+        </span>
+      </div>
+
+      {syncLog.runs.length === 0 ? (
+        <p style="color: var(--c-muted); font-size: var(--t-s);">
+          No sync runs recorded yet. Run the daily sync command to generate the first ecosystem report.
+        </p>
+      ) : (
+        <>
+          <div class="table-scroll has-mobile-cards">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Date</th>
+                  <th>Status</th>
+                  <th>Watch</th>
+                  <th>Feed</th>
+                  <th>Ingested</th>
+                  <th>Pending</th>
+                  <th>Build / Links</th>
+                  <th>Report</th>
+                </tr>
+              </thead>
+              <tbody>
+                {runsWithDownload.map(({ run, dl }) => (
+                  <tr>
+                    <td class="mono">{run.date}</td>
+                    <td><span class={`stamp stamp--${run.status === 'ok' ? 'active' : run.status === 'blocked' ? 'superseded' : 'amended'}`}>{run.status}</span></td>
+                    <td class="mono">{run.watch_folder.status} ({run.watch_folder.imported.length})</td>
+                    <td class="mono">{run.feed.status} ({run.feed.downloaded.length})</td>
+                    <td class="mono">{run.ingested.length}</td>
+                    <td class="mono">{run.pending_pdfs}</td>
+                    <td class="mono">{run.build_status} / {run.link_check_status}</td>
+                    <td class="mono" style="font-size: var(--t-xs);">
+                      {dl ? (
+                        <a class="inline-link" href={dl.href} download={dl.filename}>Download {dl.filename}</a>
+                      ) : (
+                        run.report_path
+                      )}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <div class="missing-mobile-list" aria-label="Mobile sync run list">
+            {runsWithDownload.map(({ run, dl }) => (
+              <div class="missing-mobile-card">
+                <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.35rem;">
+                  <strong class="mono">{run.date}</strong>
+                  <span class={`stamp stamp--${run.status === 'ok' ? 'active' : run.status === 'blocked' ? 'superseded' : 'amended'}`}>{run.status}</span>
+                </div>
+                <div class="mono" style="font-size: var(--t-xs); color: var(--c-muted);">
+                  Ingested: {run.ingested.length} · Pending: {run.pending_pdfs} · Watch: {run.watch_folder.status} · Feed: {run.feed.status}
+                </div>
+                <div class="mono" style="font-size: var(--t-xs); color: var(--c-accent); margin-top: 0.25rem;">
+                  Build: {run.build_status} · Links: {run.link_check_status}
+                </div>
+                {dl && (
+                  <div class="mono" style="font-size: var(--t-xs); margin-top: 0.3rem;">
+                    <a class="inline-link" href={dl.href} download={dl.filename}>Download {dl.filename}</a>
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+        </>
+      )}
+    </section>
+  </div>
+</Base>

@@ -1,0 +1,52 @@
+---
+import Base from '../../layouts/Base.astro';
+import CircularCard from '../../components/CircularCard.astro';
+import StatusBadge from '../../components/StatusBadge.astro';
+import { formatStatusLabel, getAllCirculars } from '../../lib/data.js';
+import type { StatusType } from '../../../pipeline/src/schema.js';
+
+export function getStaticPaths() {
+  const statuses: StatusType[] = ['active', 'amended', 'superseded', 'repealed'];
+  return statuses.map((status) => ({ params: { status }, props: { status } }));
+}
+
+const { status } = Astro.props;
+const circulars = getAllCirculars().filter((c) => c.status === status);
+const allStatuses: StatusType[] = ['active', 'amended', 'superseded', 'repealed'];
+---
+
+<Base
+  title={`Status: ${formatStatusLabel(status)}`}
+  description={`Bangladesh Bank circulars with computed status ${formatStatusLabel(status).toLowerCase()}.`}
+>
+  <div class="wrap page-main">
+    <nav class="breadcrumbs"><a href="/">Archive</a> / <span>Status</span> / <span>{formatStatusLabel(status)}</span></nav>
+    <header class="page-header">
+      <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+        <StatusBadge status={status} />
+      </div>
+      <h1>{formatStatusLabel(status)} circulars</h1>
+      <p style="color: var(--c-muted); max-width: 68ch;">
+        Status is computed automatically from incoming supersedes, repeals, consolidates, and amends edges in the citation graph.
+      </p>
+    </header>
+
+    <div class="pill-row">
+      {allStatuses.map((s) => (
+        <a href={`/status/${s}`} class={`filter-pill ${s === status ? 'is-active' : ''}`} style="display: inline-flex; align-items: center;">
+          {formatStatusLabel(s)}
+        </a>
+      ))}
+    </div>
+
+    {circulars.length === 0 ? (
+      <div class="panel">
+        <p style="color: var(--c-muted);">No circulars currently carry status "{formatStatusLabel(status)}".</p>
+      </div>
+    ) : (
+      <div class="card-grid">
+        {circulars.map((c) => <CircularCard circular={c} />)}
+      </div>
+    )}
+  </div>
+</Base>

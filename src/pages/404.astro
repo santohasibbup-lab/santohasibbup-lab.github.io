@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base
+  title="Unindexed folio (404)"
+  description="This circular or page is not yet indexed in the Bangladesh Bank Circular Archive."
+>
+  <div class="wrap folio-404">
+    <div class="folio-404__copy">
+      <span class="mono" style="font-size: var(--t-xs); color: var(--c-signal);">ERROR 404 / SEVERED SUTRA</span>
+      <h1 style="font-size: var(--t-mega); line-height: 0.94; letter-spacing: -0.04em;">
+        Unindexed folio
+      </h1>
+      <p style="font-size: var(--t-m); color: var(--c-muted); max-width: 44ch;">
+        The reference thread you followed does not match an archived circular yet. Browse the missing stubs directory or search all indexed directives.
+      </p>
+      <div class="hero-actions">
+        <a href="/" class="btn-ink btn-ink--primary" data-fill>
+          <span class="btn-fill" aria-hidden="true"></span>
+          <span>Return to archive</span>
+        </a>
+        <a href="/missing" class="btn-ink" data-fill>
+          <span class="btn-fill" aria-hidden="true"></span>
+          <span>View missing stubs</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="folio-404__svg">
+      <svg viewBox="0 0 280 280" role="img" aria-label="Severed vertical sutra line illustrating a missing circular folio">
+        <line x1="140" y1="20" x2="140" y2="112" stroke="var(--c-accent)" stroke-width="3" />
+        <circle cx="140" cy="40" r="8" fill="var(--c-bg)" stroke="var(--c-accent)" stroke-width="2.5" />
+        <circle cx="140" cy="112" r="5" fill="var(--c-signal)" />
+        <line x1="140" y1="126" x2="140" y2="154" stroke="var(--c-signal)" stroke-width="2" stroke-dasharray="4 6" />
+        <circle cx="140" cy="168" r="5" fill="var(--c-bg)" stroke="var(--c-slate)" stroke-width="2" />
+        <line x1="140" y1="168" x2="140" y2="260" stroke="var(--c-line-strong)" stroke-width="2.5" stroke-dasharray="5 5" />
+        <circle cx="140" cy="240" r="8" fill="var(--c-bg)" stroke="var(--c-slate)" stroke-width="2" />
+      </svg>
+    </div>
+  </div>
+</Base>

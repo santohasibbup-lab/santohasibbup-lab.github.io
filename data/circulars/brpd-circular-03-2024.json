@@ -1,0 +1,59 @@
+{
+  "slug": "brpd-circular-03-2024",
+  "key": {
+    "family": "BRPD",
+    "issuer": "BRPD",
+    "type": "circular",
+    "number": 3,
+    "year": 2024
+  },
+  "memo_no": "BB/BRPD(CG)/2024-0311",
+  "title_en": "Corporate Governance, Board Size, and Fit-and-Proper Criteria for Bank Directors",
+  "title_bn": "ব্যাংক পরিচালকদের কর্পোরেট সুশাসন, পর্ষদের আকার এবং ফিট অ্যান্ড প্রপার মানদণ্ড প্রসঙ্গে।",
+  "date_issued": "2024-02-11",
+  "date_effective": "2024-02-11",
+  "original_language": "bn",
+  "addressees": [
+    "Chairmen and Managing Directors of All Scheduled Banks"
+  ],
+  "signatory": {
+    "name": "Mohammad Shahriar Siddiqui",
+    "designation": "Director (BRPD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Corporate Governance, Board Size, and Fit-and-Proper Criteria for Bank Directors.**\n\n1. The Board of Directors of a scheduled bank shall consist of no more than **20** directors, including at least **3** independent directors, with maximum **3** members from any single family.\n\n2. Nominee and sponsor directors must possess at least **10 years** of relevant management or professional experience and clean Credit Information Bureau (CIB) records.\n\n3. Chief Executive Officer appointments require prior Bangladesh Bank approval and minimum **15 years** of banking experience.\n\nYours faithfully,\n**Mohammad Shahriar Siddiqui**\nDirector (BRPD)",
+  "body_original": "মহোদয়,\n\n**বিষয়: ব্যাংক পরিচালকদের কর্পোরেট সুশাসন, পর্ষদের আকার এবং ফিট অ্যান্ড প্রপার মানদণ্ড প্রসঙ্গে।**\n\n১। তফসিলি ব্যাংকের পরিচালনা পর্ষদে সর্বোচ্চ **২০** জন পরিচালক থাকবেন, যার মধ্যে ন্যূনতম **৩** জন স্বতন্ত্র পরিচালক এবং একক পরিবার হতে সর্বোচ্চ **৩** জন সদস্য থাকতে পারবেন।\n\n২। মনোনীত ও উদ্যোক্তা পরিচালকদের ন্যূনতম **১০ বছরের** প্রাসঙ্গিক ব্যবস্থাপনা বা পেশাগত অভিজ্ঞতা এবং পরিচ্ছন্ন ক্রেডিট ইনফরমেশন ব্যুরো (সিআইবি) রেকর্ড থাকতে হবে।\n\n৩। প্রধান নির্বাহী কর্মকর্তা নিয়োগের ক্ষেত্রে বাংলাদেশ ব্যাংকের পূর্বানুমোদন এবং ন্যূনতম **১৫ বছরের** ব্যাংকিং অভিজ্ঞতা আবশ্যক।\n\nবিনীত,\n**মোহাম্মদ শাহরিয়ার সিদ্দিকী**\nপরিচালক (বিআরপিডি)",
+  "summary_en": "Caps scheduled bank boards at 20 directors (min 3 independent, max 3 per family), requires 10 years experience and clean CIB for directors, and 15 years for CEOs.",
+  "key_points_en": [
+    "Max 20 board members, min 3 independent directors, max 3 per family.",
+    "10 years experience and clean CIB record required for directors.",
+    "15 years banking experience and BB approval required for CEOs."
+  ],
+  "annexures": [],
+  "topics": [
+    "prudential-regulation/corporate-governance"
+  ],
+  "tags": [
+    "corporate governance",
+    "board of directors",
+    "fit and proper",
+    "CEO"
+  ],
+  "applies_to": [
+    "Scheduled Banks"
+  ],
+  "references": [],
+  "status": "active",
+  "source": {
+    "sha256": "eff8dae0def4b145b62aa5ee6e01716c3757b9f70acc523004bbb950e6d235b5",
+    "pdf_path": "/pdfs/eff8dae0def4b145b62aa5ee6e01716c3757b9f70acc523004bbb950e6d235b5.pdf",
+    "original_filename": "brpd-circular-03-2024-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

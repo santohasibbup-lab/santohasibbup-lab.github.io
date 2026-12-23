@@ -1,0 +1,119 @@
+---
+import type { Circular } from '../../pipeline/src/schema.js';
+import { formatTypeLabel, getDepartmentByFamily, getTopicLabel } from '../lib/data.js';
+import StatusBadge from './StatusBadge.astro';
+
+interface Props {
+  circular: Circular;
+}
+
+const { circular } = Astro.props;
+const dept = getDepartmentByFamily(circular.key.family);
+const langLabel =
+  circular.original_language === 'bn'
+    ? 'Bangla (translated)'
+    : circular.original_language === 'mixed'
+      ? 'Mixed BN/EN'
+      : 'English';
+const downloadName = circular.source.original_filename?.toLowerCase().endsWith('.pdf')
+  ? circular.source.original_filename
+  : `${circular.slug}.pdf`;
+---
+
+<aside class="panel" aria-label="Circular metadata">
+  <h2 style="font-size: var(--t-m); margin-bottom: 0.75rem;">Circular details</h2>
+  <table class="meta-table">
+    <tbody>
+      <tr>
+        <th>Status</th>
+        <td><StatusBadge status={circular.status} /></td>
+      </tr>
+      <tr>
+        <th>Department</th>
+        <td>
+          <a class="inline-link" href={`/departments/${circular.key.family.toLowerCase()}`}>
+            <strong>{circular.key.family}</strong>{dept ? `: ${dept.name_en}` : ''}
+          </a>
+        </td>
+      </tr>
+      <tr>
+        <th>Issuer</th>
+        <td class="mono" style="font-size: 0.8rem;">{circular.key.issuer}</td>
+      </tr>
+      <tr>
+        <th>Type</th>
+        <td>{formatTypeLabel(circular.key.type)}</td>
+      </tr>
+      <tr>
+        <th>Number / Year</th>
+        <td class="mono" style="font-size: 0.8rem;">No. {String(circular.key.number).padStart(2, '0')} / {circular.key.year}</td>
+      </tr>
+      {circular.memo_no && (
+        <tr>
+          <th>Memo / Sutra</th>
+          <td class="mono" style="font-size: 0.78rem;">{circular.memo_no}</td>
+        </tr>
+      )}
+      <tr>
+        <th>Issued</th>
+        <td class="mono" style="font-size: 0.8rem;">{circular.date_issued}</td>
+      </tr>
+      {circular.date_effective && (
+        <tr>
+          <th>Effective</th>
+          <td class="mono" style="font-size: 0.8rem;">{circular.date_effective}</td>
+        </tr>
+      )}
+      <tr>
+        <th>Language</th>
+        <td>{langLabel}</td>
+      </tr>
+      {circular.signatory && (
+        <tr>
+          <th>Signatory</th>
+          <td>
+            {circular.signatory.name}<br />
+            <span style="color: var(--c-muted); font-size: var(--t-xs);">{circular.signatory.designation}</span>
+          </td>
+        </tr>
+      )}
+      {circular.applies_to.length > 0 && (
+        <tr>
+          <th>Applies to</th>
+          <td>{circular.applies_to.join(', ')}</td>
+        </tr>
+      )}
+      <tr>
+        <th>Topics</th>
+        <td>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.3rem;">
+            {circular.topics.map((t) => (
+              <a href={`/topics/${t}`} class="tag-chip">{getTopicLabel(t)}</a>
+            ))}
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <th>QA check</th>
+        <td>
+          {circular.pipeline.qa_warnings.length === 0 ? (
+            <span style="color: var(--c-accent); font-weight: 600;">Passed (0 warnings)</span>
+          ) : (
+            <span style="color: var(--c-amber); font-weight: 600;">{circular.pipeline.qa_warnings.length} warning(s)</span>
+          )}
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div style="margin-top: 1.1rem; display: flex; flex-direction: column; gap: 0.5rem;">
+    <a href={circular.source.pdf_path} download={downloadName} class="btn-ink btn-ink--primary" data-fill>
+      <span class="btn-fill" aria-hidden="true"></span>
+      <span>Download original PDF</span>
+    </a>
+    <a href="/search" class="btn-ink" data-fill>
+      <span class="btn-fill" aria-hidden="true"></span>
+      <span>Search all circulars</span>
+    </a>
+  </div>
+</aside>

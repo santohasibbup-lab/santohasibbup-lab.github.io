@@ -1,0 +1,95 @@
+---
+import { renderMarkdownSafe } from '../lib/data.js';
+
+interface Props {
+  bodyEn: string;
+  bodyOriginal: string;
+  originalLanguage: 'bn' | 'en' | 'mixed';
+  idPrefix?: string;
+}
+
+const { bodyEn, bodyOriginal, originalLanguage, idPrefix = 'main' } = Astro.props;
+const htmlEn = renderMarkdownSafe(bodyEn);
+const htmlOrig = renderMarkdownSafe(bodyOriginal);
+const showToggle = originalLanguage !== 'en' || bodyEn.trim() !== bodyOriginal.trim();
+---
+
+<div class="bilingual-container" data-bilingual={idPrefix}>
+  {showToggle && (
+    <div class="bilingual-controls" role="group" aria-label="Translation display mode">
+      <button type="button" class="mode-btn" data-set-mode="en" aria-pressed="true">
+        English
+      </button>
+      <button type="button" class="mode-btn" data-set-mode="side-by-side" aria-pressed="false">
+        EN | বাংলা
+      </button>
+      <button type="button" class="mode-btn" data-set-mode="original" aria-pressed="false">
+        {originalLanguage === 'bn' ? 'বাংলা' : 'Source'}
+      </button>
+    </div>
+  )}
+
+  <div class="bilingual-grid" data-mode="en">
+    <div class="pane-en">
+      <div class="pane-label">
+        {originalLanguage === 'en' ? 'Circular text (English)' : 'Literal English translation'}
+      </div>
+      <div class="prose" set:html={htmlEn} />
+    </div>
+
+    {showToggle && (
+      <div class="pane-original" lang={originalLanguage === 'bn' ? 'bn' : undefined}>
+        <div class="pane-label">
+          Original text ({originalLanguage === 'bn' ? 'বাংলা, authoritative' : 'source'})
+        </div>
+        <div class={`prose ${originalLanguage === 'bn' ? 'prose-bn' : ''}`} set:html={htmlOrig} />
+      </div>
+    )}
+  </div>
+</div>
+
+<script>
+  import { onPage } from '../engine';
+  onPage(() => {
+    let savedMode: string | null = null;
+    try {
+      savedMode = localStorage.getItem('bb-archive-read-mode');
+    } catch {
+      savedMode = null;
+    }
+
+    const cleanups: Array<() => void> = [];
+    document.querySelectorAll<HTMLElement>('[data-bilingual]').forEach((container) => {
+      const grid = container.querySelector<HTMLElement>('.bilingual-grid');
+      const buttons = container.querySelectorAll<HTMLButtonElement>('.mode-btn');
+      if (!grid || buttons.length === 0) return;
+
+      const applyMode = (mode: string) => {
+        grid.setAttribute('data-mode', mode);
+        buttons.forEach((b) => {
+          b.setAttribute('aria-pressed', b.getAttribute('data-set-mode') === mode ? 'true' : 'false');
+        });
+      };
+
+      if (savedMode === 'en' || savedMode === 'side-by-side' || savedMode === 'original') {
+        applyMode(savedMode);
+      }
+
+      buttons.forEach((btn) => {
+        const handler = () => {
+          const mode = btn.getAttribute('data-set-mode') || 'en';
+          applyMode(mode);
+          try {
+            localStorage.setItem('bb-archive-read-mode', mode);
+          } catch {
+            // ignore
+          }
+        };
+        btn.addEventListener('click', handler);
+        cleanups.push(() => btn.removeEventListener('click', handler));
+      });
+    });
+
+    return () => cleanups.forEach((fn) => fn());
+  });
+</script>

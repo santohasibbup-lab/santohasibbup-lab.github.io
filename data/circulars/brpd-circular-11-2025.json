@@ -1,0 +1,76 @@
+{
+  "slug": "brpd-circular-11-2025",
+  "key": {
+    "family": "BRPD",
+    "issuer": "BRPD",
+    "type": "circular",
+    "number": 11,
+    "year": 2025
+  },
+  "memo_no": "BB/BRPD(Rates)/2025-1104",
+  "title_en": "Transparency in Interest Rate Disclosure and Schedule of Banking Charges",
+  "title_bn": null,
+  "date_issued": "2025-05-26",
+  "date_effective": "2025-07-01",
+  "original_language": "en",
+  "addressees": [
+    "Managing Directors/CEOs of All Scheduled Banks"
+  ],
+  "signatory": {
+    "name": "Mohammad Shahriar Siddiqui",
+    "designation": "Director (BRPD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Transparency in Interest Rate Disclosure and Schedule of Banking Charges.**\n\n1. All scheduled banks must publish updated lending rates, deposit rates, and complete Schedule of Charges prominently on their public websites and branch notice boards, notifying customers at least **30 days** prior to upward fee revisions.\n\n2. Early settlement fees on cottage, micro, and small enterprise loans shall be waived entirely (**0%**).\n\n3. Banks must align benchmark deposit and lending pricing with the monetary policy stance under **MPD Circular No. 02, dated 18 February 2025**.\n\nYours faithfully,\n**Mohammad Shahriar Siddiqui**\nDirector (BRPD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Transparency in Interest Rate Disclosure and Schedule of Banking Charges.**\n\n1. All scheduled banks must publish updated lending rates, deposit rates, and complete Schedule of Charges prominently on their public websites and branch notice boards, notifying customers at least **30 days** prior to upward fee revisions.\n\n2. Early settlement fees on cottage, micro, and small enterprise loans shall be waived entirely (**0%**).\n\n3. Banks must align benchmark deposit and lending pricing with the monetary policy stance under **MPD Circular No. 02, dated 18 February 2025**.\n\nYours faithfully,\n**Mohammad Shahriar Siddiqui**\nDirector (BRPD)",
+  "summary_en": "Requires public disclosure of interest rates and charges with 30 days advance notice for fee increases, 0% early settlement fee on CMSME loans, and alignment with MPD Circular No. 02 (2025).",
+  "key_points_en": [
+    "30-day advance customer notice before fee revisions.",
+    "0% early settlement fee on CMSME loans.",
+    "References MPD Circular No. 02 (2025)."
+  ],
+  "annexures": [],
+  "topics": [
+    "prudential-regulation/interest-rate"
+  ],
+  "tags": [
+    "interest rate",
+    "schedule of charges",
+    "consumer protection"
+  ],
+  "applies_to": [
+    "Scheduled Banks"
+  ],
+  "references": [
+    {
+      "raw_text": "MPD Circular No. 02, dated 18 February 2025",
+      "raw_text_en": "MPD Circular No. 02, dated 18 February 2025",
+      "relation": "refers_to",
+      "target": {
+        "family": "MPD",
+        "issuer": "MPD",
+        "type": "circular",
+        "number": 2,
+        "year": 2025,
+        "date": "2025-02-18"
+      },
+      "context_en": "Banks must align benchmark deposit and lending pricing with MPD Circular No. 02, dated 18 February 2025.",
+      "resolved_slug": "mpd-circular-02-2025",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "fe28521847918a770bebe197d6be3aa11374cbd3fab076b2ade8f64c50989a40",
+    "pdf_path": "/pdfs/fe28521847918a770bebe197d6be3aa11374cbd3fab076b2ade8f64c50989a40.pdf",
+    "original_filename": "brpd-circular-11-2025-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

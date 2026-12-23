@@ -1,0 +1,59 @@
+{
+  "slug": "dbi-circular-01-2022",
+  "key": {
+    "family": "DBI",
+    "issuer": "DBI-1",
+    "type": "circular",
+    "number": 1,
+    "year": 2022
+  },
+  "memo_no": "BB/DBI-1/2022-0118",
+  "title_en": "Time-Bound Rectification of On-Site Inspection Compliance Observations",
+  "title_bn": null,
+  "date_issued": "2022-03-14",
+  "date_effective": "2022-04-01",
+  "original_language": "en",
+  "addressees": [
+    "Managing Directors/CEOs of All Scheduled Banks"
+  ],
+  "signatory": {
+    "name": "Md. Monirul Islam",
+    "designation": "Director (DBI-1)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Time-Bound Rectification of On-Site Inspection Compliance Observations.**\n\n1. Scheduled banks must submit board-reviewed rectification reports covering all high-risk on-site inspection observations within **45 days** of receiving the inspection report.\n\n2. Unresolved irregular loan accounts exceeding **BDT 10 crore** must include individual recovery action plans with named executive accountability.\n\nYours faithfully,\n**Md. Monirul Islam**\nDirector (DBI-1)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Time-Bound Rectification of On-Site Inspection Compliance Observations.**\n\n1. Scheduled banks must submit board-reviewed rectification reports covering all high-risk on-site inspection observations within **45 days** of receiving the inspection report.\n\n2. Unresolved irregular loan accounts exceeding **BDT 10 crore** must include individual recovery action plans with named executive accountability.\n\nYours faithfully,\n**Md. Monirul Islam**\nDirector (DBI-1)",
+  "summary_en": "Mandates board-reviewed rectification of high-risk on-site inspection findings within 45 days and named recovery plans for irregular loans above BDT 10 crore.",
+  "key_points_en": [
+    "45-day rectification report SLA for high-risk findings.",
+    "Individual recovery plans required above BDT 10 crore."
+  ],
+  "annexures": [],
+  "topics": [
+    "prudential-regulation/corporate-governance",
+    "general-admin/regulatory-returns"
+  ],
+  "tags": [
+    "on-site inspection",
+    "DBI",
+    "rectification",
+    "audit"
+  ],
+  "applies_to": [
+    "Scheduled Banks"
+  ],
+  "references": [],
+  "status": "active",
+  "source": {
+    "sha256": "9ef74f2e2943c8cf6eda6b8c5f8fc46e309af7ec548c435e4d18f8f1916b4327",
+    "pdf_path": "/pdfs/9ef74f2e2943c8cf6eda6b8c5f8fc46e309af7ec548c435e4d18f8f1916b4327.pdf",
+    "original_filename": "dbi-circular-01-2022-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

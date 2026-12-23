@@ -1,0 +1,61 @@
+{
+  "slug": "dos-circular-letter-04-2025",
+  "key": {
+    "family": "DOS",
+    "issuer": "DOS",
+    "type": "circular-letter",
+    "number": 4,
+    "year": 2025
+  },
+  "memo_no": "BB/DOS/2025-0419",
+  "title_en": "Submission of Weekly Liquidity, CRR and SLR Statements",
+  "title_bn": "সাপ্তাহিক তারল্য, সিআরআর এবং এসএলআর বিবরণী দাখিল প্রসঙ্গে।",
+  "date_issued": "2025-03-10",
+  "date_effective": "2025-04-01",
+  "original_language": "bn",
+  "addressees": [
+    "Managing Directors/Chief Executive Officers of All Scheduled Banks"
+  ],
+  "signatory": {
+    "name": "Shamsul Arafin",
+    "designation": "Director (DOS)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Submission of Weekly Liquidity, CRR and SLR Statements.**\n\n1. All scheduled banks are hereby instructed to submit weekly Cash Reserve Ratio (CRR) and Statutory Liquidity Ratio (SLR) maintenance statements electronically through the Bangladesh Bank Enterprise Data Warehouse portal by every Tuesday at 5:00 PM.\n\n2. Current minimum CRR remains **4%** on a bi-weekly average basis (**3.5%** daily minimum), while SLR remains **13%** for conventional banks and **5.5%** for Shariah-based Islamic banks.\n\n3. Non-submission within the stipulated timeline may attract penalties under the Bank Company Act, 1991.\n\nYours faithfully,\n**Shamsul Arafin**\nDirector (DOS)",
+  "body_original": "মহোদয়,\n\n**বিষয়: সাপ্তাহিক তারল্য, সিআরআর এবং এসএলআর বিবরণী দাখিল প্রসঙ্গে।**\n\n১। সকল তফসিলি ব্যাংককে প্রতি মঙ্গলবার বিকাল ৫:০০ ঘটিকার মধ্যে বাংলাদেশ ব্যাংক এন্টারপ্রাইজ ডেটা ওয়্যারহাউস পোর্টালের মাধ্যমে ইলেকট্রনিকভাবে সাপ্তাহিক নগদ জমার হার (সিআরআর) এবং সংবিধিবদ্ধ তারল্য অনুপাত (এসএলআর) সংরক্ষণ বিবরণী দাখিলের নির্দেশ প্রদান করা হলো।\n\n২। বর্তমান ন্যূনতম সিআরআর পাক্ষিক গড় ভিত্তিতে **৪%** (দৈনিক ন্যূনতম **৩.৫%**) অপরিবর্তিত রয়েছে এবং এসএলআর প্রচলিত ব্যাংকের জন্য **১৩%** ও শরিয়াহভিত্তিক ইসলামী ব্যাংকের জন্য **৫.৫%** নির্ধারিত রয়েছে।\n\n৩। নির্ধারিত সময়সীমার মধ্যে দাখিলে ব্যর্থ হলে ব্যাংক কোম্পানি আইন, ১৯৯১-এর অধীনে জরিমানা আরোপ করা হতে পারে।\n\nবিনীত,\n**শামসুল আরেফীন**\nপরিচালক (ডিওএস)",
+  "summary_en": "Mandates electronic submission of weekly CRR and SLR statements every Tuesday by 5:00 PM via Bangladesh Bank EDW, reiterating CRR (4% bi-weekly / 3.5% daily) and SLR (13% conventional / 5.5% Islamic) ratios.",
+  "key_points_en": [
+    "Weekly electronic filing due every Tuesday at 5:00 PM via EDW.",
+    "Reiterates CRR 4% (3.5% daily min) and SLR 13% / 5.5%.",
+    "Late filings subject to Bank Company Act, 1991 penalties."
+  ],
+  "annexures": [],
+  "topics": [
+    "prudential-regulation/liquidity-crr-slr",
+    "general-admin/regulatory-returns"
+  ],
+  "tags": [
+    "CRR",
+    "SLR",
+    "EDW",
+    "liquidity",
+    "returns"
+  ],
+  "applies_to": [
+    "Scheduled Banks"
+  ],
+  "references": [],
+  "status": "active",
+  "source": {
+    "sha256": "6f636d316678d0e203d75edd4ca0fd187b4b19c24b7f41806f099b220c0d88fe",
+    "pdf_path": "/pdfs/6f636d316678d0e203d75edd4ca0fd187b4b19c24b7f41806f099b220c0d88fe.pdf",
+    "original_filename": "dos-circular-letter-04-2025-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

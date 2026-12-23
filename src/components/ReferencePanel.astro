@@ -1,0 +1,58 @@
+---
+import type { GraphEdge, GraphNode, RelationType } from '../../pipeline/src/schema.js';
+import { formatRelationIncoming, formatRelationOutgoing } from '../lib/data.js';
+import StatusBadge from './StatusBadge.astro';
+
+interface Props {
+  title: string;
+  direction: 'outgoing' | 'incoming';
+  edges: GraphEdge[];
+  nodes: Record<string, GraphNode>;
+  emptyText: string;
+}
+
+const { title, direction, edges, nodes, emptyText } = Astro.props;
+const grouped = new Map<RelationType, GraphEdge[]>();
+for (const e of edges) {
+  const list = grouped.get(e.relation) ?? [];
+  list.push(e);
+  grouped.set(e.relation, list);
+}
+---
+
+<section class="panel" aria-label={title}>
+  <h2 style="font-size: var(--t-m); margin-bottom: 0.85rem;">{title}</h2>
+  {edges.length === 0 ? (
+    <p style="font-size: var(--t-s); color: var(--c-muted);">{emptyText}</p>
+  ) : (
+    [...grouped.entries()].map(([relation, groupEdges]) => (
+      <div class="ref-group">
+        <h3 class="ref-group-title">
+          {direction === 'outgoing'
+            ? formatRelationOutgoing(relation)
+            : formatRelationIncoming(relation)}{' '}
+          ({groupEdges.length})
+        </h3>
+        {groupEdges.map((edge) => {
+          const targetSlug = direction === 'outgoing' ? edge.to : edge.from;
+          const node = nodes[targetSlug];
+          return (
+            <div class={`ref-item ${node?.is_stub ? 'is-stub' : ''}`}>
+              <div class="ref-item-title">
+                <a href={`/circulars/${targetSlug}`}>{node ? node.label : targetSlug}</a>
+                {node && <StatusBadge status={node.status} />}
+              </div>
+              {node && !node.is_stub && (
+                <div style="font-size: var(--t-s); margin-top: 0.25rem;">{node.title_en}</div>
+              )}
+              <div class="ref-item-context">{edge.context_en}</div>
+              {edge.raw_text !== edge.raw_text_en && (
+                <p class="ref-item-raw" lang="bn">Original citation: {edge.raw_text}</p>
+              )}
+            </div>
+          );
+        })}
+      </div>
+    ))
+  )}
+</section>

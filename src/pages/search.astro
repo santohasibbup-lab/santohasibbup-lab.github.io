@@ -1,0 +1,100 @@
+---
+import Base from '../layouts/Base.astro';
+import { getAllCirculars, getCircularLabel } from '../lib/data.js';
+
+const circulars = getAllCirculars();
+const quickQueries = ['software', 'cash incentive', 'নগদ সহায়তা', 'CMA', 'CRR', 'CMSME', 'Bangla QR'];
+---
+
+<Base
+  title="Search circulars"
+  description="Full-text Pagefind search across literal English translations and original Bangla text of Bangladesh Bank circulars."
+>
+  <div class="wrap page-main">
+    <nav class="breadcrumbs"><a href="/">Archive</a> / <span>Search</span></nav>
+    <header class="page-header">
+      <h1>Full-text search</h1>
+      <p style="color: var(--c-muted); max-width: 68ch;">
+        Search across literal English translations and original Bangla text with faceted filters for department, type, year, status, topic, and language.
+      </p>
+    </header>
+
+    <div class="pill-row" aria-label="Suggested search queries">
+      {quickQueries.map((q) => (
+        <button type="button" class="filter-pill" data-quick-query={q}>{q}</button>
+      ))}
+    </div>
+
+    <link slot="head" rel="stylesheet" href="/pagefind/pagefind-ui.css" />
+    <div class="panel pagefind-wrapper">
+      <div id="search"></div>
+    </div>
+
+    <section style="margin-top: 2rem;" aria-label="Recently indexed circulars">
+      <div class="section-head" style="margin-bottom: 1rem;">
+        <h2 style="font-size: var(--t-l); letter-spacing: -0.03em;">Latest indexed circulars ({circulars.length} total)</h2>
+        <a href="/circulars" class="btn-ink btn-ink--sm" data-fill>
+          <span class="btn-fill" aria-hidden="true"></span>
+          <span>Browse full catalog</span>
+          <span class="btn-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+      <ul class="registry-list">
+        {circulars.slice(0, 15).map((c) => {
+          const label = getCircularLabel(c);
+          return (
+            <li class="index-row">
+              <a href={`/circulars/${c.slug}`} class="index-row__link">
+                <span class="index-row__code">{label}</span>
+                <span class="index-row__main">
+                  <span class="index-row__title">{c.title_en}</span>
+                  {c.title_bn && <span class="index-row__bn" lang="bn">{c.title_bn}</span>}
+                </span>
+                <span class="index-row__date">{c.date_issued}</span>
+                <span class="index-row__status"><span class={`stamp stamp--${c.status}`}>{c.status}</span></span>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  </div>
+
+  <script is:inline src="/pagefind/pagefind-ui.js"></script>
+  <script>
+    import { onPage } from '../engine';
+    onPage(() => {
+      const el = document.getElementById('search');
+      if (!el) return;
+      el.innerHTML = '';
+      const PagefindCtor = (window as unknown as { PagefindUI?: new (opts: Record<string, unknown>) => { triggerSearch: (q: string) => void } }).PagefindUI;
+      if (!PagefindCtor) {
+        el.innerHTML = '<p style="color: var(--c-muted); font-size: 0.9rem;">Search index is built during <code>npm run build</code>.</p>';
+        return;
+      }
+      const ui = new PagefindCtor({
+        element: '#search',
+        showSubResults: true,
+        showImages: false,
+        excerptLength: 28,
+        translations: {
+          placeholder: 'Search English or বাংলা...',
+        },
+      });
+      const q = new URLSearchParams(window.location.search).get('q');
+      if (q) ui.triggerSearch(q);
+
+      const cleanups: Array<() => void> = [];
+      document.querySelectorAll<HTMLButtonElement>('[data-quick-query]').forEach((btn) => {
+        const handler = () => {
+          const term = btn.getAttribute('data-quick-query') || '';
+          ui.triggerSearch(term);
+          document.querySelector<HTMLInputElement>('.pagefind-ui__search-input')?.focus();
+        };
+        btn.addEventListener('click', handler);
+        cleanups.push(() => btn.removeEventListener('click', handler));
+      });
+      return () => cleanups.forEach((fn) => fn());
+    });
+  </script>
+</Base>

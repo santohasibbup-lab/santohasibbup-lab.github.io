@@ -1,0 +1,59 @@
+{
+  "slug": "fid-circular-03-2023",
+  "key": {
+    "family": "FID",
+    "issuer": "FID",
+    "type": "circular",
+    "number": 3,
+    "year": 2023
+  },
+  "memo_no": "BB/FID(Agent)/2023-0315",
+  "title_en": "Prudential Operational Guidelines for Agent Banking Outlets and Women Agents",
+  "title_bn": null,
+  "date_issued": "2023-10-16",
+  "date_effective": "2023-11-01",
+  "original_language": "en",
+  "addressees": [
+    "All Scheduled Banks Operating Agent Banking"
+  ],
+  "signatory": {
+    "name": "Md. Abul Kalam",
+    "designation": "Director (FID)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Prudential Operational Guidelines for Agent Banking Outlets and Women Agents.**\n\n1. Banks operating agent banking networks shall ensure biometric verification for every cash withdrawal and target at least **50%** female representation among newly onboarded rural agents over **3 years**.\n\n2. Real-time settlement of agent cash deposits must occur within **24 hours**, and daily cash handling limits must be insured **100%** by the parent bank.\n\nYours faithfully,\n**Md. Abul Kalam**\nDirector (FID)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Prudential Operational Guidelines for Agent Banking Outlets and Women Agents.**\n\n1. Banks operating agent banking networks shall ensure biometric verification for every cash withdrawal and target at least **50%** female representation among newly onboarded rural agents over **3 years**.\n\n2. Real-time settlement of agent cash deposits must occur within **24 hours**, and daily cash handling limits must be insured **100%** by the parent bank.\n\nYours faithfully,\n**Md. Abul Kalam**\nDirector (FID)",
+  "summary_en": "Sets biometric verification, 50% rural female agent onboarding target over 3 years, 24-hour settlement, and 100% cash insurance for agent banking.",
+  "key_points_en": [
+    "Biometric authentication on all cash withdrawals.",
+    "50% female rural agent onboarding target over 3 years.",
+    "100% parent bank insurance on daily agent cash limits."
+  ],
+  "annexures": [],
+  "topics": [
+    "payments-digital/mfs-psp"
+  ],
+  "tags": [
+    "agent banking",
+    "financial inclusion",
+    "FID",
+    "women agents"
+  ],
+  "applies_to": [
+    "Scheduled Banks"
+  ],
+  "references": [],
+  "status": "active",
+  "source": {
+    "sha256": "b00a0e35aa8b8d218c6619bebfc3f175a75bd0cc625ffb02605762b0548dbdab",
+    "pdf_path": "/pdfs/b00a0e35aa8b8d218c6619bebfc3f175a75bd0cc625ffb02605762b0548dbdab.pdf",
+    "original_filename": "fid-circular-03-2023-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

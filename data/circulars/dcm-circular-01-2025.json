@@ -1,0 +1,59 @@
+{
+  "slug": "dcm-circular-01-2025",
+  "key": {
+    "family": "DCM",
+    "issuer": "DCM",
+    "type": "circular",
+    "number": 1,
+    "year": 2025
+  },
+  "memo_no": "BB/DCM(Hours)/2025-0122",
+  "title_en": "Bank Branch Operating Hours and Transaction Timings during Holy Ramadan",
+  "title_bn": "পবিত্র রমজান মাসে ব্যাংক শাখার অফিস ও লেনদেন সময়সূচি প্রসঙ্গে।",
+  "date_issued": "2025-02-25",
+  "date_effective": "2025-03-02",
+  "original_language": "bn",
+  "addressees": [
+    "All Scheduled Banks and Financial Institutions"
+  ],
+  "signatory": {
+    "name": "Md. Shamsuddin",
+    "designation": "Director (DCM)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Bank Branch Operating Hours and Transaction Timings during Holy Ramadan.**\n\n1. During the month of Ramadan, scheduled bank customer transactions shall operate from **9:30 AM** to **2:30 PM**, with office hours continuing until **4:00 PM** and a **15-minute** midday prayer break.\n\n2. Automated Teller Machines (ATMs), Point-of-Sale (POS), and digital banking channels must remain operational **24/7** throughout the holiday period.\n\nYours faithfully,\n**Md. Shamsuddin**\nDirector (DCM)",
+  "body_original": "মহোদয়,\n\n**বিষয়: পবিত্র রমজান মাসে ব্যাংক শাখার অফিস ও লেনদেন সময়সূচি প্রসঙ্গে।**\n\n১। পবিত্র রমজান মাসে তফসিলি ব্যাংকের গ্রাহক লেনদেন সকাল **৯:৩০** হতে দুপুর **২:৩০** পর্যন্ত চলবে এবং অফিস সময় বিকেল **৪:০০** পর্যন্ত (**১৫ মিনিটের** নামাজের বিরতিসহ) নির্ধারিত থাকবে।\n\n২। এটিএম, পিওএস এবং ডিজিটাল ব্যাংকিং চ্যানেলসমূহ ছুটির সময় জুড়ে **২৪/৭** সচল রাখতে হবে।\n\nবিনীত,\n**মো. শামসুদ্দিন**\nপরিচালক (ডিসিএম)",
+  "summary_en": "Sets Ramadan banking transaction hours (9:30 AM to 2:30 PM; office until 4:00 PM with 15-min break) and mandates 24/7 ATM/digital availability.",
+  "key_points_en": [
+    "Customer hours 9:30 AM to 2:30 PM during Ramadan.",
+    "24/7 ATM, POS, and digital channel uptime required."
+  ],
+  "annexures": [],
+  "topics": [
+    "general-admin/operations-holidays"
+  ],
+  "tags": [
+    "Ramadan",
+    "banking hours",
+    "ATM",
+    "DCM"
+  ],
+  "applies_to": [
+    "Scheduled Banks",
+    "Finance Companies"
+  ],
+  "references": [],
+  "status": "active",
+  "source": {
+    "sha256": "bd67e52904897369df2f1fac7337e864422524ae1458e5d99379a9cb99fe7383",
+    "pdf_path": "/pdfs/bd67e52904897369df2f1fac7337e864422524ae1458e5d99379a9cb99fe7383.pdf",
+    "original_filename": "dcm-circular-01-2025-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "mpd-circular-02-2025",
+  "key": {
+    "family": "MPD",
+    "issuer": "MPD",
+    "type": "circular",
+    "number": 2,
+    "year": 2025
+  },
+  "memo_no": "BB/MPD(Policy)/2025-0209",
+  "title_en": "Revision of Policy Repo Rate, Standing Lending Facility (SLF), and Standing Deposit Facility (SDF) corridor",
+  "title_bn": null,
+  "date_issued": "2025-02-18",
+  "date_effective": "2025-02-19",
+  "original_language": "en",
+  "addressees": [
+    "All Scheduled Banks and Primary Dealers in Bangladesh"
+  ],
+  "signatory": {
+    "name": "Dr. Mahmudur Rahman",
+    "designation": "Executive Director (MPD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Revision of Policy Repo Rate, Standing Lending Facility (SLF), and Standing Deposit Facility (SDF) corridor.**\n\n1. Pursuant to the decision of the Monetary Policy Committee (MPC), the overnight **Policy Repo Rate** is set at **10.00%** per annum with effect from 19 February 2025.\n\n2. Accordingly, the upper bound **Standing Lending Facility (SLF)** rate stands at **11.50%** and the lower bound **Standing Deposit Facility (SDF)** rate stands at **8.50%**, maintaining a symmetrical **150 basis point** interest rate corridor.\n\n3. Scheduled banks shall price short-term interbank call money and money market instruments prudently within this policy stance.\n\nYours faithfully,\n**Dr. Mahmudur Rahman**\nExecutive Director (MPD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Revision of Policy Repo Rate, Standing Lending Facility (SLF), and Standing Deposit Facility (SDF) corridor.**\n\n1. Pursuant to the decision of the Monetary Policy Committee (MPC), the overnight **Policy Repo Rate** is set at **10.00%** per annum with effect from 19 February 2025.\n\n2. Accordingly, the upper bound **Standing Lending Facility (SLF)** rate stands at **11.50%** and the lower bound **Standing Deposit Facility (SDF)** rate stands at **8.50%**, maintaining a symmetrical **150 basis point** interest rate corridor.\n\n3. Scheduled banks shall price short-term interbank call money and money market instruments prudently within this policy stance.\n\nYours faithfully,\n**Dr. Mahmudur Rahman**\nExecutive Director (MPD)",
+  "summary_en": "Sets the Policy Repo Rate at 10.00% with SLF at 11.50% and SDF at 8.50% (150 bps corridor), effective 19 February 2025.",
+  "key_points_en": [
+    "Policy Repo Rate set at 10.00% per annum.",
+    "SLF upper bound set at 11.50%; SDF lower bound at 8.50%.",
+    "Symmetrical 150 basis point corridor effective 19 February 2025."
+  ],
+  "annexures": [],
+  "topics": [
+    "debt-monetary/policy-rates",
+    "prudential-regulation/interest-rate"
+  ],
+  "tags": [
+    "repo rate",
+    "SLF",
+    "SDF",
+    "MPC",
+    "monetary policy"
+  ],
+  "applies_to": [
+    "Scheduled Banks",
+    "Primary Dealers"
+  ],
+  "references": [],
+  "status": "active",
+  "source": {
+    "sha256": "ce79c8abe368c5d07eef4f2dd7cbfa03e9d36f015e601e973463f7fd98690c8c",
+    "pdf_path": "/pdfs/ce79c8abe368c5d07eef4f2dd7cbfa03e9d36f015e601e973463f7fd98690c8c.pdf",
+    "original_filename": "mpd-circular-02-2025-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

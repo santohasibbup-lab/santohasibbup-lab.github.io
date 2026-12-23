@@ -1,0 +1,143 @@
+/* Self-hosted fonts (zero external font CDN requests) */
+@font-face {
+  font-family: 'Switzer';
+  src: url('/fonts/switzer-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Switzer';
+  src: url('/fonts/switzer-500-normal.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Switzer';
+  src: url('/fonts/switzer-600-normal.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Switzer';
+  src: url('/fonts/switzer-700-normal.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Switzer';
+  src: url('/fonts/switzer-400-italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('/fonts/jetbrains-mono-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('/fonts/jetbrains-mono-500-normal.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Noto Sans Bengali';
+  src: url('/fonts/noto-sans-bengali-400-bengali.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+200C-200D, U+20B9, U+25CC;
+}
+@font-face {
+  font-family: 'Noto Sans Bengali';
+  src: url('/fonts/noto-sans-bengali-600-bengali.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+200C-200D, U+20B9, U+25CC;
+}
+
+:root {
+  /* Archival rag paper + central-bank emerald + stamp crimson */
+  --c-bg: #f4f5f1;
+  --c-surface: #e9ede6;
+  --c-card: #ffffff;
+  --c-fg: #0e1a15;
+  --c-muted: #3d4e46;
+  --c-line: rgb(14 26 21 / 0.14);
+  --c-line-strong: rgb(14 26 21 / 0.28);
+  --c-accent: #0b5d41;
+  --c-accent-soft: #dfece5;
+  --c-accent-ink: #f4f5f1;
+  --c-signal: #b42318;
+  --c-signal-soft: #fce8e6;
+  --c-amber: #8a5200;
+  --c-amber-soft: #faefd9;
+  --c-slate: #43535c;
+  --c-slate-soft: #e7edf0;
+  --c-curtain: #0e1a15;
+  --c-curtain-ink: #f4f5f1;
+
+  /* Typography */
+  --f-display: 'Switzer', 'Noto Sans Bengali', system-ui, -apple-system, sans-serif;
+  --f-body: 'Switzer', 'Noto Sans Bengali', system-ui, -apple-system, sans-serif;
+  --f-bn: 'Noto Sans Bengali', 'Switzer', system-ui, sans-serif;
+  --f-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Fluid scale (390px -> 1440px) */
+  --t-mega: clamp(2.65rem, 1.35rem + 5.2vw, 5.9rem);
+  --t-xl: clamp(2rem, 1.25rem + 3vw, 3.75rem);
+  --t-l: clamp(1.45rem, 1.12rem + 1.4vw, 2.35rem);
+  --t-m: clamp(1.12rem, 1.02rem + 0.45vw, 1.4rem);
+  --t-body: clamp(1rem, 0.96rem + 0.16vw, 1.0625rem);
+  --t-s: 0.875rem;
+  --t-xs: 0.75rem;
+
+  /* Grid and spacing */
+  --u: clamp(0.5rem, 0.38rem + 0.45vw, 0.9rem);
+  --gutter: clamp(1rem, 0.65rem + 1.6vw, 2.5rem);
+  --max-w: 1440px;
+
+  /* Shape: sharp archival folio */
+  --radius: 2px;
+
+  /* Layers */
+  --z-content: 1;
+  --z-header: 50;
+  --z-modal: 85;
+  --z-curtain: 95;
+  --z-skip: 110;
+}
+
+[data-theme='dark'] {
+  --c-bg: #0c1411;
+  --c-surface: #131f1a;
+  --c-card: #16241e;
+  --c-fg: #edf2ee;
+  --c-muted: #b0c3b8;
+  --c-line: rgb(237 242 238 / 0.14);
+  --c-line-strong: rgb(237 242 238 / 0.28);
+  --c-accent: #38b586;
+  --c-accent-soft: rgb(56 181 134 / 0.15);
+  --c-accent-ink: #0c1411;
+  --c-signal: #f26b63;
+  --c-signal-soft: rgb(242 107 99 / 0.16);
+  --c-amber: #e8b14a;
+  --c-amber-soft: rgb(232 177 74 / 0.15);
+  --c-slate: #9eb0ba;
+  --c-slate-soft: rgb(158 176 186 / 0.14);
+  --c-curtain: #080e0c;
+  --c-curtain-ink: #edf2ee;
+}

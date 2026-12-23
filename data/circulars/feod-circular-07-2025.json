@@ -1,0 +1,79 @@
+{
+  "slug": "feod-circular-07-2025",
+  "key": {
+    "family": "FEOD",
+    "issuer": "FEOD",
+    "type": "circular",
+    "number": 7,
+    "year": 2025
+  },
+  "memo_no": "BB/FEOD(PRC)/2025-0710",
+  "title_en": "Automated wage earners and service remittance PRC reporting portal",
+  "title_bn": "প্রবাসী আয় ও সেবা রেমিট্যান্সের স্বয়ংক্রিয় পিআরসি প্রতিবেদন পোর্টাল প্রসঙ্গে।",
+  "date_issued": "2025-10-08",
+  "date_effective": "2025-11-01",
+  "original_language": "bn",
+  "addressees": [
+    "All Authorized Dealers in Foreign Exchange in Bangladesh"
+  ],
+  "signatory": {
+    "name": "Nasreen Akhter",
+    "designation": "Director (FEOD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Automated wage earners and service remittance PRC reporting portal.**\n\n1. Building upon **FEOD Circular No. 03, dated 12 September 2024**, Authorized Dealer (AD) banks shall issue digitally signed QR-verifiable Proceeds Realization Certificates (e-PRCs) for inward wage earners and service export remittances within **48 hours** of credit.\n\n2. Overdue reporting exception alerts exceeding **10 days** shall automatically notify compliance officers via the FEOD dashboard.\n\n3. This directive takes effect from 01 November 2025.\n\nYours faithfully,\n**Nasreen Akhter**\nDirector (FEOD)",
+  "body_original": "মহোদয়,\n\n**বিষয়: প্রবাসী আয় ও সেবা রেমিট্যান্সের স্বয়ংক্রিয় পিআরসি প্রতিবেদন পোর্টাল প্রসঙ্গে।**\n\n১। **এফইওডি সার্কুলার নং-০৩, তারিখ: ১২ সেপ্টেম্বর ২০২৪**-এর ধারাবাহিকতায় অনুমোদিত ডিলার (এডি) ব্যাংকসমূহ আগত প্রবাসী আয় ও সেবা রপ্তানি রেমিট্যান্স জমার **৪৮ ঘণ্টার** মধ্যে ডিজিটালভাবে স্বাক্ষরিত কিউআর যাচাইযোগ্য প্রত্যাবাসন সনদ (ই-পিআরসি) ইস্যু করবে।\n\n২। **১০ দিনের** অধিক বিলম্বিত প্রতিবেদনের ব্যতিক্রম সতর্কবার্তা এফইওডি ড্যাশবোর্ডের মাধ্যমে স্বয়ংক্রিয়ভাবে কমপ্লায়েন্স কর্মকর্তাদের নিকট প্রেরিত হবে।\n\n৩। এই নির্দেশনা ০১ নভেম্বর ২০২৫ তারিখ হতে কার্যকর হবে।\n\nবিনীত,\n**নাসরীন আক্তার**\nপরিচালক (এফইওডি)",
+  "summary_en": "Continues FEOD Circular No. 03 (2024), mandating QR-verifiable e-PRCs within 48 hours for inward wage earner and service export remittances.",
+  "key_points_en": [
+    "Continues FEOD Circular No. 03 (2024).",
+    "48-hour SLA for QR-verifiable e-PRC issuance.",
+    "Automated exception alerts after 10 days of reporting delay."
+  ],
+  "annexures": [],
+  "topics": [
+    "remittance/inward",
+    "export/export-proceeds"
+  ],
+  "tags": [
+    "e-PRC",
+    "QR verification",
+    "inward remittance",
+    "FEOD"
+  ],
+  "applies_to": [
+    "Authorized Dealers",
+    "Scheduled Banks"
+  ],
+  "references": [
+    {
+      "raw_text": "এফইওডি সার্কুলার নং-০৩, তারিখ: ১২ সেপ্টেম্বর ২০২৪",
+      "raw_text_en": "FEOD Circular No. 03, dated 12 September 2024",
+      "relation": "in_continuation_of",
+      "target": {
+        "family": "FEOD",
+        "issuer": "FEOD",
+        "type": "circular",
+        "number": 3,
+        "year": 2024,
+        "date": "2024-09-12"
+      },
+      "context_en": "Building upon FEOD Circular No. 03, dated 12 September 2024, AD banks shall issue QR-verifiable e-PRCs within 48 hours.",
+      "resolved_slug": "feod-circular-03-2024",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "062e28d001256c4d57eee96367ff9db8cd9bf2864fb056e697dc95c4337bac44",
+    "pdf_path": "/pdfs/062e28d001256c4d57eee96367ff9db8cd9bf2864fb056e697dc95c4337bac44.pdf",
+    "original_filename": "feod-circular-07-2025-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

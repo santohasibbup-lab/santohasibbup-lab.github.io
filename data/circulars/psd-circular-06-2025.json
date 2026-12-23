@@ -1,0 +1,63 @@
+{
+  "slug": "psd-circular-06-2025",
+  "key": {
+    "family": "PSD",
+    "issuer": "PSD",
+    "type": "circular",
+    "number": 6,
+    "year": 2025
+  },
+  "memo_no": "BB/PSD/2025-0629",
+  "title_en": "Interoperability Guidelines for Mobile Financial Services (MFS) and Payment Service Providers",
+  "title_bn": null,
+  "date_issued": "2025-09-29",
+  "date_effective": "2025-11-01",
+  "original_language": "en",
+  "addressees": [
+    "All Scheduled Banks, MFS Providers, PSPs and PSOs"
+  ],
+  "signatory": {
+    "name": "Md. Mezbaul Haque",
+    "designation": "Director (PSD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Interoperability Guidelines for Mobile Financial Services (MFS) and Payment Service Providers.**\n\n1. To foster cashless transactions across Bangladesh, all licensed Mobile Financial Services (MFS) providers, Payment Service Providers (PSPs), and scheduled banks must support Bangla QR interoperability and real-time account-to-wallet settlement via NPSB by 01 November 2025.\n\n2. Merchant Discount Rate (MDR) for interoperable Bangla QR retail payments shall not exceed **0.80%** for small and micro merchants, settled within **T+1** business days.\n\n3. Institutions must maintain PCI-DSS compliance and report any payment security incidents to Bangladesh Bank within **2 hours** of detection.\n\nYours faithfully,\n**Md. Mezbaul Haque**\nDirector (PSD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Interoperability Guidelines for Mobile Financial Services (MFS) and Payment Service Providers.**\n\n1. To foster cashless transactions across Bangladesh, all licensed Mobile Financial Services (MFS) providers, Payment Service Providers (PSPs), and scheduled banks must support Bangla QR interoperability and real-time account-to-wallet settlement via NPSB by 01 November 2025.\n\n2. Merchant Discount Rate (MDR) for interoperable Bangla QR retail payments shall not exceed **0.80%** for small and micro merchants, settled within **T+1** business days.\n\n3. Institutions must maintain PCI-DSS compliance and report any payment security incidents to Bangladesh Bank within **2 hours** of detection.\n\nYours faithfully,\n**Md. Mezbaul Haque**\nDirector (PSD)",
+  "summary_en": "Requires MFS providers, PSPs, and scheduled banks to enable Bangla QR interoperability and NPSB account-to-wallet settlement by 01 November 2025, capping small-merchant MDR at 0.80% with T+1 settlement.",
+  "key_points_en": [
+    "Mandatory Bangla QR and NPSB interoperability by 01 November 2025.",
+    "MDR capped at 0.80% for small/micro merchants with T+1 settlement.",
+    "2-hour incident reporting requirement and PCI-DSS compliance."
+  ],
+  "annexures": [],
+  "topics": [
+    "payments-digital/mfs-psp",
+    "payments-digital/cybersecurity"
+  ],
+  "tags": [
+    "MFS",
+    "Bangla QR",
+    "NPSB",
+    "interoperability",
+    "MDR"
+  ],
+  "applies_to": [
+    "Scheduled Banks",
+    "MFS Providers",
+    "PSPs"
+  ],
+  "references": [],
+  "status": "active",
+  "source": {
+    "sha256": "1b01249c20cb37be64b494ef8dd32670f87383cefc4be44a46bacfd7f133b62b",
+    "pdf_path": "/pdfs/1b01249c20cb37be64b494ef8dd32670f87383cefc4be44a46bacfd7f133b62b.pdf",
+    "original_filename": "psd-circular-06-2025-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

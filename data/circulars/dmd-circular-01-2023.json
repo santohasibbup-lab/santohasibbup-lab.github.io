@@ -1,0 +1,59 @@
+{
+  "slug": "dmd-circular-01-2023",
+  "key": {
+    "family": "DMD",
+    "issuer": "DMD",
+    "type": "circular",
+    "number": 1,
+    "year": 2023
+  },
+  "memo_no": "BB/DMD(Sukuk)/2023-0118",
+  "title_en": "Guidelines for Bangladesh Government Investment Sukuk Issuance and Trading",
+  "title_bn": null,
+  "date_issued": "2023-05-04",
+  "date_effective": "2023-05-15",
+  "original_language": "en",
+  "addressees": [
+    "All Islamic Banks, Conventional Banks, and Institutional Investors"
+  ],
+  "signatory": {
+    "name": "Shahina Begum",
+    "designation": "Director (DMD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Guidelines for Bangladesh Government Investment Sukuk Issuance and Trading.**\n\n1. Shariah-compliant Bangladesh Government Investment Sukuk certificates issued in Ijarah and Istisna formats carry a standard **5-year** or **7-year** tenor and qualify as eligible SLR securities.\n\n2. At least **70%** of each auction tranche is reserved for Shariah-based banks and Islamic banking windows, with the remaining **30%** open to conventional banks and individuals.\n\nYours faithfully,\n**Shahina Begum**\nDirector (DMD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Guidelines for Bangladesh Government Investment Sukuk Issuance and Trading.**\n\n1. Shariah-compliant Bangladesh Government Investment Sukuk certificates issued in Ijarah and Istisna formats carry a standard **5-year** or **7-year** tenor and qualify as eligible SLR securities.\n\n2. At least **70%** of each auction tranche is reserved for Shariah-based banks and Islamic banking windows, with the remaining **30%** open to conventional banks and individuals.\n\nYours faithfully,\n**Shahina Begum**\nDirector (DMD)",
+  "summary_en": "Sets rules for 5-year and 7-year Government Investment Sukuk (SLR-eligible), reserving 70% for Islamic banks and 30% for conventional/individual investors.",
+  "key_points_en": [
+    "5-year and 7-year Sukuk qualify as SLR-eligible.",
+    "70% Islamic bank / 30% conventional-individual auction split."
+  ],
+  "annexures": [],
+  "topics": [
+    "debt-monetary/govt-securities"
+  ],
+  "tags": [
+    "Sukuk",
+    "Islamic finance",
+    "SLR",
+    "DMD"
+  ],
+  "applies_to": [
+    "Scheduled Banks",
+    "Primary Dealers"
+  ],
+  "references": [],
+  "status": "active",
+  "source": {
+    "sha256": "abbb998811dce742bcb359ac1b2df8b5a9ec4907784ae470de70020c4b32d8f7",
+    "pdf_path": "/pdfs/abbb998811dce742bcb359ac1b2df8b5a9ec4907784ae470de70020c4b32d8f7.pdf",
+    "original_filename": "dmd-circular-01-2023-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

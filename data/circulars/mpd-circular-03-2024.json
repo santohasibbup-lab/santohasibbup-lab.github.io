@@ -1,0 +1,77 @@
+{
+  "slug": "mpd-circular-03-2024",
+  "key": {
+    "family": "MPD",
+    "issuer": "MPD",
+    "type": "circular",
+    "number": 3,
+    "year": 2024
+  },
+  "memo_no": "BB/MPD(Policy)/2024-0315",
+  "title_en": "Monetary Tightening: Policy Repo Rate Raised to 9.50%",
+  "title_bn": null,
+  "date_issued": "2024-09-24",
+  "date_effective": "2024-09-25",
+  "original_language": "en",
+  "addressees": [
+    "All Scheduled Banks and Primary Dealers"
+  ],
+  "signatory": {
+    "name": "Dr. Mahmudur Rahman",
+    "designation": "Executive Director (MPD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Monetary Tightening: Policy Repo Rate Raised to 9.50%.**\n\n1. Superseding **MPD Circular No. 01, dated 18 June 2023**, the overnight Policy Repo Rate is raised to **9.50%** per annum to anchor inflation expectations.\n\n2. The SLF rate is adjusted to **11.00%** and SDF to **8.00%**, narrowing the symmetrical corridor to **150 basis points**.\n\nYours faithfully,\n**Dr. Mahmudur Rahman**\nExecutive Director (MPD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Monetary Tightening: Policy Repo Rate Raised to 9.50%.**\n\n1. Superseding **MPD Circular No. 01, dated 18 June 2023**, the overnight Policy Repo Rate is raised to **9.50%** per annum to anchor inflation expectations.\n\n2. The SLF rate is adjusted to **11.00%** and SDF to **8.00%**, narrowing the symmetrical corridor to **150 basis points**.\n\nYours faithfully,\n**Dr. Mahmudur Rahman**\nExecutive Director (MPD)",
+  "summary_en": "Supersedes MPD Circular No. 01 (2023), raising Repo to 9.50%, SLF to 11.00%, SDF to 8.00%, and narrowing the corridor to 150 bps.",
+  "key_points_en": [
+    "Supersedes MPD Circular No. 01 (2023).",
+    "Repo raised to 9.50%; corridor narrowed to 150 bps."
+  ],
+  "annexures": [],
+  "topics": [
+    "debt-monetary/policy-rates"
+  ],
+  "tags": [
+    "repo rate",
+    "inflation",
+    "MPD",
+    "monetary policy"
+  ],
+  "applies_to": [
+    "Scheduled Banks",
+    "Primary Dealers"
+  ],
+  "references": [
+    {
+      "raw_text": "MPD Circular No. 01, dated 18 June 2023",
+      "raw_text_en": "MPD Circular No. 01, dated 18 June 2023",
+      "relation": "supersedes",
+      "target": {
+        "family": "MPD",
+        "issuer": "MPD",
+        "type": "circular",
+        "number": 1,
+        "year": 2023,
+        "date": "2023-06-18"
+      },
+      "context_en": "Superseding MPD Circular No. 01, dated 18 June 2023, the overnight Policy Repo Rate is raised to 9.50%.",
+      "resolved_slug": "mpd-circular-01-2023",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "e869d409ceb7f3cef2448a0a77e3bc89e80bdbd54a4fc3b24be8d9827723d868",
+    "pdf_path": "/pdfs/e869d409ceb7f3cef2448a0a77e3bc89e80bdbd54a4fc3b24be8d9827723d868.pdf",
+    "original_filename": "mpd-circular-03-2024-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

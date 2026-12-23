@@ -1,0 +1,58 @@
+{
+  "slug": "dmd-circular-02-2024",
+  "key": {
+    "family": "DMD",
+    "issuer": "DMD",
+    "type": "circular",
+    "number": 2,
+    "year": 2024
+  },
+  "memo_no": "BB/DMD(PD)/2024-0212",
+  "title_en": "Primary Dealer Underwriting Commitments and Secondary Market Quotes",
+  "title_bn": null,
+  "date_issued": "2024-06-05",
+  "date_effective": "2024-07-01",
+  "original_language": "en",
+  "addressees": [
+    "All Designated Primary Dealers"
+  ],
+  "signatory": {
+    "name": "Shahina Begum",
+    "designation": "Director (DMD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Primary Dealer Underwriting Commitments and Secondary Market Quotes.**\n\n1. Designated Primary Dealers must maintain continuous two-way yield quotes on benchmark Treasury Bonds during market hours with a maximum bid-ask spread of **25 basis points**.\n\n2. Minimum underwriting commitment applies across every **91-day**, **182-day**, and **364-day** Treasury Bill auction notified in quarterly calendars.\n\nYours faithfully,\n**Shahina Begum**\nDirector (DMD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Primary Dealer Underwriting Commitments and Secondary Market Quotes.**\n\n1. Designated Primary Dealers must maintain continuous two-way yield quotes on benchmark Treasury Bonds during market hours with a maximum bid-ask spread of **25 basis points**.\n\n2. Minimum underwriting commitment applies across every **91-day**, **182-day**, and **364-day** Treasury Bill auction notified in quarterly calendars.\n\nYours faithfully,\n**Shahina Begum**\nDirector (DMD)",
+  "summary_en": "Requires Primary Dealers to maintain two-way Treasury Bond quotes within a 25 bps spread and fulfill underwriting obligations on T-Bill auctions.",
+  "key_points_en": [
+    "25 bps max bid-ask spread on benchmark T-Bond quotes.",
+    "Mandatory underwriting on 91, 182, and 364-day T-Bills."
+  ],
+  "annexures": [],
+  "topics": [
+    "debt-monetary/govt-securities"
+  ],
+  "tags": [
+    "Primary Dealers",
+    "Treasury Bonds",
+    "T-Bills",
+    "DMD"
+  ],
+  "applies_to": [
+    "Primary Dealers"
+  ],
+  "references": [],
+  "status": "active",
+  "source": {
+    "sha256": "b769ee0d37d7393e203bf85be4f2f321b1a6ff6936bff1ab43adb40bc1c7a18f",
+    "pdf_path": "/pdfs/b769ee0d37d7393e203bf85be4f2f321b1a6ff6936bff1ab43adb40bc1c7a18f.pdf",
+    "original_filename": "dmd-circular-02-2024-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

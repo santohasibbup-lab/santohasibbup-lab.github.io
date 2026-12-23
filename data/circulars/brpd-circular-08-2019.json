@@ -1,0 +1,77 @@
+{
+  "slug": "brpd-circular-08-2019",
+  "key": {
+    "family": "BRPD",
+    "issuer": "BRPD",
+    "type": "circular",
+    "number": 8,
+    "year": 2019
+  },
+  "memo_no": "BB/BRPD(P-1)/2019-0802",
+  "title_en": "Temporary Relaxation of Past-Due Thresholds for Loan Classification",
+  "title_bn": null,
+  "date_issued": "2019-04-21",
+  "date_effective": "2019-04-21",
+  "original_language": "en",
+  "addressees": [
+    "Managing Directors/CEOs of All Scheduled Banks in Bangladesh"
+  ],
+  "signatory": {
+    "name": "Abu Farah Md. Nasser",
+    "designation": "General Manager (BRPD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Temporary Relaxation of Past-Due Thresholds for Loan Classification.**\n\n1. Partially amending **BRPD Circular No. 14, dated 23 September 2012**, the past-due counting period for term loans shall commence after **6 months** from the due installment date rather than 3 months.\n\n2. All specific provisioning percentages for Sub-standard (20%), Doubtful (50%), and Bad/Loss (100%) categories remain unchanged.\n\nYours faithfully,\n**Abu Farah Md. Nasser**\nGeneral Manager (BRPD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Temporary Relaxation of Past-Due Thresholds for Loan Classification.**\n\n1. Partially amending **BRPD Circular No. 14, dated 23 September 2012**, the past-due counting period for term loans shall commence after **6 months** from the due installment date rather than 3 months.\n\n2. All specific provisioning percentages for Sub-standard (20%), Doubtful (50%), and Bad/Loss (100%) categories remain unchanged.\n\nYours faithfully,\n**Abu Farah Md. Nasser**\nGeneral Manager (BRPD)",
+  "summary_en": "Temporarily extended past-due counting for term loans to 6 months, partially amending BRPD Circular No. 14 (2012) while keeping 20%/50%/100% provisioning.",
+  "key_points_en": [
+    "Partially amends BRPD Circular No. 14 (2012).",
+    "Shifted term loan past-due start from 3 to 6 months.",
+    "Provisioning rates kept at 20%, 50%, and 100%."
+  ],
+  "annexures": [],
+  "topics": [
+    "prudential-regulation/loan-classification"
+  ],
+  "tags": [
+    "NPL",
+    "past-due",
+    "loan classification",
+    "BRPD"
+  ],
+  "applies_to": [
+    "Scheduled Banks"
+  ],
+  "references": [
+    {
+      "raw_text": "BRPD Circular No. 14, dated 23 September 2012",
+      "raw_text_en": "BRPD Circular No. 14, dated 23 September 2012",
+      "relation": "partially_amends",
+      "target": {
+        "family": "BRPD",
+        "issuer": "BRPD",
+        "type": "circular",
+        "number": 14,
+        "year": 2012,
+        "date": "2012-09-23"
+      },
+      "context_en": "Partially amending BRPD Circular No. 14, dated 23 September 2012, the past-due counting period for term loans shall commence after 6 months.",
+      "resolved_slug": "stub-brpd-circular-14-2012",
+      "is_stub": true,
+      "match_note": "stub"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "84a7d3851c2715c9c22cacd991685c6a5f99789d0be6db8350e53d9485fa6aa2",
+    "pdf_path": "/pdfs/84a7d3851c2715c9c22cacd991685c6a5f99789d0be6db8350e53d9485fa6aa2.pdf",
+    "original_filename": "brpd-circular-08-2019-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

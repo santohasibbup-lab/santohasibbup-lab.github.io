@@ -1,0 +1,60 @@
+{
+  "slug": "acd-circular-02-2023",
+  "key": {
+    "family": "ACD",
+    "issuer": "ACD",
+    "type": "circular",
+    "number": 2,
+    "year": 2023
+  },
+  "memo_no": "BB/ACD(Fisheries)/2023-0211",
+  "title_en": "Concessional Refinance Scheme for Livestock, Dairy, and Fisheries Sectors",
+  "title_bn": null,
+  "date_issued": "2023-07-24",
+  "date_effective": "2023-08-01",
+  "original_language": "en",
+  "addressees": [
+    "All Scheduled Banks in Bangladesh"
+  ],
+  "signatory": {
+    "name": "Md. Golam Moula",
+    "designation": "Director (ACD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Concessional Refinance Scheme for Livestock, Dairy, and Fisheries Sectors.**\n\n1. Under this **BDT 1,000 crore** facility, small dairy farms and inland fisheries cooperatives may obtain working capital and asset loans at a capped **4%** end-borrower interest rate, with bank refinance cost fixed at **1%**.\n\n2. Individual loans up to **BDT 5 lakh** may be sanctioned without immovable property collateral.\n\nYours faithfully,\n**Md. Golam Moula**\nDirector (ACD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Concessional Refinance Scheme for Livestock, Dairy, and Fisheries Sectors.**\n\n1. Under this **BDT 1,000 crore** facility, small dairy farms and inland fisheries cooperatives may obtain working capital and asset loans at a capped **4%** end-borrower interest rate, with bank refinance cost fixed at **1%**.\n\n2. Individual loans up to **BDT 5 lakh** may be sanctioned without immovable property collateral.\n\nYours faithfully,\n**Md. Golam Moula**\nDirector (ACD)",
+  "summary_en": "Launches a BDT 1,000 crore refinance facility for dairy, livestock, and fisheries at 4% borrower rate (1% bank cost) with collateral-free loans up to BDT 5 lakh.",
+  "key_points_en": [
+    "BDT 1,000 crore refinance pool for livestock, dairy, and fisheries.",
+    "1% refinance rate; 4% max end-borrower rate.",
+    "Collateral-free up to BDT 5 lakh."
+  ],
+  "annexures": [],
+  "topics": [
+    "credit-refinance/agricultural-credit"
+  ],
+  "tags": [
+    "livestock",
+    "dairy",
+    "fisheries",
+    "ACD",
+    "refinance"
+  ],
+  "applies_to": [
+    "Scheduled Banks"
+  ],
+  "references": [],
+  "status": "active",
+  "source": {
+    "sha256": "6a89fc8ca729e20fb51b3c2e55dc9142ec3d6aecfb2c9b450ab9bd7ddc001f76",
+    "pdf_path": "/pdfs/6a89fc8ca729e20fb51b3c2e55dc9142ec3d6aecfb2c9b450ab9bd7ddc001f76.pdf",
+    "original_filename": "acd-circular-02-2023-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

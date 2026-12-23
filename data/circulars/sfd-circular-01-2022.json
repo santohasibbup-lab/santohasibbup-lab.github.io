@@ -1,0 +1,77 @@
+{
+  "slug": "sfd-circular-01-2022",
+  "key": {
+    "family": "SFD",
+    "issuer": "SFD",
+    "type": "circular",
+    "number": 1,
+    "year": 2022
+  },
+  "memo_no": "BB/SFD(ESRM)/2022-0126",
+  "title_en": "Updated Environmental and Social Risk Management (ESRM) Rating Guidelines",
+  "title_bn": null,
+  "date_issued": "2022-06-26",
+  "date_effective": "2022-07-01",
+  "original_language": "en",
+  "addressees": [
+    "All Scheduled Banks and Finance Companies"
+  ],
+  "signatory": {
+    "name": "Chowdhury Liakat Ali",
+    "designation": "Director (SFD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Updated Environmental and Social Risk Management (ESRM) Rating Guidelines.**\n\n1. Updating **GBCSRD Circular No. 02, dated 28 February 2016**, all corporate and industrial loan proposals exceeding **BDT 10 crore** must undergo quantitative ESRM risk rating prior to credit committee approval.\n\n2. Sustainable finance lending targets are harmonized at **5%** of term loan disbursements and **20%** of total funded green portfolios.\n\nYours faithfully,\n**Chowdhury Liakat Ali**\nDirector (SFD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Updated Environmental and Social Risk Management (ESRM) Rating Guidelines.**\n\n1. Updating **GBCSRD Circular No. 02, dated 28 February 2016**, all corporate and industrial loan proposals exceeding **BDT 10 crore** must undergo quantitative ESRM risk rating prior to credit committee approval.\n\n2. Sustainable finance lending targets are harmonized at **5%** of term loan disbursements and **20%** of total funded green portfolios.\n\nYours faithfully,\n**Chowdhury Liakat Ali**\nDirector (SFD)",
+  "summary_en": "Updates historical GBCSRD Circular No. 02 (2016) to mandate quantitative ESRM ratings on corporate loans above BDT 10 crore.",
+  "key_points_en": [
+    "Cross-alias link: SFD updates historical GBCSRD Circular No. 02 (2016).",
+    "Mandatory ESRM scoring for industrial loans above BDT 10 crore."
+  ],
+  "annexures": [],
+  "topics": [
+    "credit-refinance/sustainable-finance"
+  ],
+  "tags": [
+    "ESRM",
+    "SFD",
+    "GBCSRD",
+    "sustainable finance"
+  ],
+  "applies_to": [
+    "Scheduled Banks",
+    "Finance Companies"
+  ],
+  "references": [
+    {
+      "raw_text": "GBCSRD Circular No. 02, dated 28 February 2016",
+      "raw_text_en": "GBCSRD Circular No. 02, dated 28 February 2016",
+      "relation": "amends",
+      "target": {
+        "family": "SFD",
+        "issuer": "GBCSRD",
+        "type": "circular",
+        "number": 2,
+        "year": 2016,
+        "date": "2016-02-28"
+      },
+      "context_en": "Updating GBCSRD Circular No. 02, dated 28 February 2016, industrial loan proposals above BDT 10 crore must undergo ESRM rating.",
+      "resolved_slug": "gbcsrd-circular-02-2016",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "bbe8eb0622e92da514bd5a3698fb0ed2d6f779505a62fb332efd1c428c8e92f7",
+    "pdf_path": "/pdfs/bbe8eb0622e92da514bd5a3698fb0ed2d6f779505a62fb332efd1c428c8e92f7.pdf",
+    "original_filename": "sfd-circular-01-2022-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

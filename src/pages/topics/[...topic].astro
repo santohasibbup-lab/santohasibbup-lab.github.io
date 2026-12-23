@@ -1,0 +1,69 @@
+---
+import Base from '../../layouts/Base.astro';
+import CircularCard from '../../components/CircularCard.astro';
+import { getAllCirculars, getTaxonomy } from '../../lib/data.js';
+import type { TopicCategoryDef } from '../../../pipeline/src/schema.js';
+
+export function getStaticPaths() {
+  const taxonomy = getTaxonomy();
+  const paths: Array<{
+    params: { topic: string };
+    props: { isParent: boolean; category: TopicCategoryDef; label: string; description: string; topicId: string };
+  }> = [];
+
+  for (const cat of taxonomy) {
+    paths.push({
+      params: { topic: cat.id },
+      props: { isParent: true, category: cat, label: cat.label, description: cat.description, topicId: cat.id },
+    });
+    for (const sub of cat.subtopics) {
+      paths.push({
+        params: { topic: sub.id },
+        props: { isParent: false, category: cat, label: sub.label, description: sub.description, topicId: sub.id },
+      });
+    }
+  }
+  return paths;
+}
+
+const { isParent, category, label, description, topicId } = Astro.props;
+const all = getAllCirculars();
+const circulars = isParent
+  ? all.filter((c) => c.topics.some((t) => t === topicId || t.startsWith(`${topicId}/`)))
+  : all.filter((c) => c.topics.includes(topicId));
+---
+
+<Base title={label} description={description}>
+  <div class="wrap page-main">
+    <nav class="breadcrumbs">
+      <a href="/">Archive</a> / <a href="/topics">Topics</a> /
+      {!isParent && <><a href={`/topics/${category.id}`}>{category.label}</a> /</>}
+      <span>{label}</span>
+    </nav>
+
+    <header class="page-header">
+      <h1>{label}</h1>
+      <p style="color: var(--c-muted); max-width: 68ch;">{description}</p>
+    </header>
+
+    {isParent && (
+      <div class="pill-row">
+        {category.subtopics.map((sub) => (
+          <a href={`/topics/${sub.id}`} class="filter-pill" style="display: inline-flex; align-items: center;">
+            {sub.label}
+          </a>
+        ))}
+      </div>
+    )}
+
+    {circulars.length === 0 ? (
+      <div class="panel">
+        <p style="color: var(--c-muted);">No circulars are tagged under this topic yet.</p>
+      </div>
+    ) : (
+      <div class="card-grid">
+        {circulars.map((c) => <CircularCard circular={c} />)}
+      </div>
+    )}
+  </div>
+</Base>

@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.astro/
+.cache/
+.shots/
+.jury/
+logs/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,61 @@
+{
+  "slug": "bfiu-circular-21-2022",
+  "key": {
+    "family": "BFIU",
+    "issuer": "BFIU",
+    "type": "circular",
+    "number": 21,
+    "year": 2022
+  },
+  "memo_no": "BB/BFIU(UNSCR)/2022-2106",
+  "title_en": "Automated Screening of UN Targeted Financial Sanctions Lists",
+  "title_bn": null,
+  "date_issued": "2022-09-08",
+  "date_effective": "2022-10-01",
+  "original_language": "en",
+  "addressees": [
+    "All Reporting Organizations under the Money Laundering Prevention Act"
+  ],
+  "signatory": {
+    "name": "Md. Masud Biswas",
+    "designation": "Head of BFIU"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Automated Screening of UN Targeted Financial Sanctions Lists.**\n\n1. Reporting organizations must screen all customers, beneficial owners, and cross-border trade counterparties against UN Security Council consolidated sanctions lists without delay and freeze matched assets within **24 hours**.\n\n2. Sanctions list updates must sync into core screening engines automatically at least every **12 hours**.\n\nYours faithfully,\n**Md. Masud Biswas**\nHead of BFIU",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Automated Screening of UN Targeted Financial Sanctions Lists.**\n\n1. Reporting organizations must screen all customers, beneficial owners, and cross-border trade counterparties against UN Security Council consolidated sanctions lists without delay and freeze matched assets within **24 hours**.\n\n2. Sanctions list updates must sync into core screening engines automatically at least every **12 hours**.\n\nYours faithfully,\n**Md. Masud Biswas**\nHead of BFIU",
+  "summary_en": "Requires automated UN sanctions screening across customers and trade counterparties, 12-hour list sync, and freezing of matches within 24 hours.",
+  "key_points_en": [
+    "12-hour automatic sync of UN sanctions lists.",
+    "Freeze confirmed matches within 24 hours."
+  ],
+  "annexures": [],
+  "topics": [
+    "aml-cft/reporting-sanctions"
+  ],
+  "tags": [
+    "sanctions",
+    "UNSCR",
+    "AML",
+    "BFIU",
+    "screening"
+  ],
+  "applies_to": [
+    "Scheduled Banks",
+    "Finance Companies",
+    "MFS Providers"
+  ],
+  "references": [],
+  "status": "active",
+  "source": {
+    "sha256": "276b38d629709526629acaaa85f26ae64ce4f9131e223a2ddc2c14cc2fa98f10",
+    "pdf_path": "/pdfs/276b38d629709526629acaaa85f26ae64ce4f9131e223a2ddc2c14cc2fa98f10.pdf",
+    "original_filename": "bfiu-circular-21-2022-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

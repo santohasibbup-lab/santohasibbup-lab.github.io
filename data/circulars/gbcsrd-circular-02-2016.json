@@ -1,0 +1,59 @@
+{
+  "slug": "gbcsrd-circular-02-2016",
+  "key": {
+    "family": "SFD",
+    "issuer": "GBCSRD",
+    "type": "circular",
+    "number": 2,
+    "year": 2016
+  },
+  "memo_no": "BB/GBCSRD/2016-0218",
+  "title_en": "Green Banking Policy Targets and Climate Risk Fund Allocations",
+  "title_bn": null,
+  "date_issued": "2016-02-28",
+  "date_effective": "2016-03-01",
+  "original_language": "en",
+  "addressees": [
+    "All Scheduled Banks and Financial Institutions"
+  ],
+  "signatory": {
+    "name": "Manoj Kumar Biswas",
+    "designation": "General Manager (GBCSRD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Green Banking Policy Targets and Climate Risk Fund Allocations.**\n\n1. Every scheduled bank and financial institution shall allocate at least **5%** of total annual funded loan disbursements to green finance products and maintain a dedicated Climate Risk Fund equal to **10%** of its annual CSR budget.\n\n2. Sustainable finance returns shall be submitted quarterly to the Green Banking and CSR Department.\n\nYours faithfully,\n**Manoj Kumar Biswas**\nGeneral Manager (GBCSRD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Green Banking Policy Targets and Climate Risk Fund Allocations.**\n\n1. Every scheduled bank and financial institution shall allocate at least **5%** of total annual funded loan disbursements to green finance products and maintain a dedicated Climate Risk Fund equal to **10%** of its annual CSR budget.\n\n2. Sustainable finance returns shall be submitted quarterly to the Green Banking and CSR Department.\n\nYours faithfully,\n**Manoj Kumar Biswas**\nGeneral Manager (GBCSRD)",
+  "summary_en": "Historical GBCSRD (now SFD) circular setting a 5% annual green finance loan target and 10% CSR Climate Risk Fund allocation.",
+  "key_points_en": [
+    "Issued under historical GBCSRD alias (normalizes to SFD).",
+    "5% annual green finance target; 10% CSR Climate Risk Fund."
+  ],
+  "annexures": [],
+  "topics": [
+    "credit-refinance/sustainable-finance"
+  ],
+  "tags": [
+    "green banking",
+    "GBCSRD",
+    "climate risk",
+    "CSR"
+  ],
+  "applies_to": [
+    "Scheduled Banks",
+    "Finance Companies"
+  ],
+  "references": [],
+  "status": "amended",
+  "source": {
+    "sha256": "04c759a8b5fe7fa78e7d33cb96efbdd36852b73c6cb5b77d246b51ba05f6ba81",
+    "pdf_path": "/pdfs/04c759a8b5fe7fa78e7d33cb96efbdd36852b73c6cb5b77d246b51ba05f6ba81.pdf",
+    "original_filename": "gbcsrd-circular-02-2016-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

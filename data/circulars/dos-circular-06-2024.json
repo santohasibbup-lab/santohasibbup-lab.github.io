@@ -1,0 +1,58 @@
+{
+  "slug": "dos-circular-06-2024",
+  "key": {
+    "family": "DOS",
+    "issuer": "DOS",
+    "type": "circular",
+    "number": 6,
+    "year": 2024
+  },
+  "memo_no": "BB/DOS(EDW)/2024-0617",
+  "title_en": "Enterprise Data Warehouse (EDW) Validation Rules for Statutory Banking Returns",
+  "title_bn": "সংবিধিবদ্ধ ব্যাংকিং বিবরণীর জন্য এন্টারপ্রাইজ ডেটা ওয়্যারহাউস (ইডিডব্লিউ) যাচাইকরণ বিধি প্রসঙ্গে।",
+  "date_issued": "2024-08-19",
+  "date_effective": "2024-09-01",
+  "original_language": "bn",
+  "addressees": [
+    "All Scheduled Banks in Bangladesh"
+  ],
+  "signatory": {
+    "name": "Shamsul Arafin",
+    "designation": "Director (DOS)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Enterprise Data Warehouse (EDW) Validation Rules for Statutory Banking Returns.**\n\n1. Scheduled banks must validate automated Statement of Affairs and weekly position templates prior to upload to the EDW portal, ensuring zero reconciliation variance exceeding **0.01%**.\n\n2. Revised templates must be signed off digitally by the Chief Financial Officer and Head of Internal Control within **24 hours** of submission.\n\nYours faithfully,\n**Shamsul Arafin**\nDirector (DOS)",
+  "body_original": "মহোদয়,\n\n**বিষয়: সংবিধিবদ্ধ ব্যাংকিং বিবরণীর জন্য এন্টারপ্রাইজ ডেটা ওয়্যারহাউস (ইডিডব্লিউ) যাচাইকরণ বিধি প্রসঙ্গে।**\n\n১। তফসিলি ব্যাংকসমূহকে ইডিডব্লিউ পোর্টালে আপলোডের পূর্বে স্বয়ংক্রিয় স্টেটমেন্ট অব অ্যাফেয়ার্স এবং সাপ্তাহিক পজিশন টেমপ্লেট যাচাই করতে হবে, যাতে সমন্বয় পার্থক্য **০.০১%**-এর বেশি না হয়।\n\n২। সংশোধিত টেমপ্লেটসমূহ দাখিলের **২৪ ঘণ্টার** মধ্যে প্রধান আর্থিক কর্মকর্তা এবং অভ্যন্তরীণ নিয়ন্ত্রণ প্রধান কর্তৃক ডিজিটালভাবে অনুমোদিত হতে হবে।\n\nবিনীত,\n**শামসুল আরেফীন**\nপরিচালক (ডিওএস)",
+  "summary_en": "Sets a 0.01% variance ceiling on automated EDW statutory returns and mandates CFO/ICC sign-off within 24 hours.",
+  "key_points_en": [
+    "0.01% max reconciliation variance on EDW uploads.",
+    "CFO and ICC digital sign-off required within 24 hours."
+  ],
+  "annexures": [],
+  "topics": [
+    "general-admin/regulatory-returns"
+  ],
+  "tags": [
+    "EDW",
+    "statutory returns",
+    "DOS",
+    "reconciliation"
+  ],
+  "applies_to": [
+    "Scheduled Banks"
+  ],
+  "references": [],
+  "status": "active",
+  "source": {
+    "sha256": "ad4ab04f5579f6afd6e51c692849a36bd84859034da0f55788c036299cb9c625",
+    "pdf_path": "/pdfs/ad4ab04f5579f6afd6e51c692849a36bd84859034da0f55788c036299cb9c625.pdf",
+    "original_filename": "dos-circular-06-2024-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

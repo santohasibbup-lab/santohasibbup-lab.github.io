@@ -1,0 +1,55 @@
+---
+import type { GraphNode, LineageEntry } from '../../pipeline/src/schema.js';
+import { formatRelationOutgoing } from '../lib/data.js';
+import StatusBadge from './StatusBadge.astro';
+
+interface Props {
+  entries: LineageEntry[];
+  nodes: Record<string, GraphNode>;
+}
+
+const { entries, nodes } = Astro.props;
+const sortedEntries = [...entries].sort((a, b) => {
+  if (a.direction === 'self') return b.direction === 'successor' ? 1 : -1;
+  if (b.direction === 'self') return a.direction === 'successor' ? -1 : 1;
+  const da = nodes[a.slug]?.date_issued ?? `${nodes[a.slug]?.year ?? 0}-01-01`;
+  const db = nodes[b.slug]?.date_issued ?? `${nodes[b.slug]?.year ?? 0}-01-01`;
+  return db.localeCompare(da);
+});
+---
+
+<section class="panel" aria-label="Circular lineage timeline">
+  <h2 style="font-size: var(--t-m); margin-bottom: 0.3rem;">Lineage timeline</h2>
+  <p style="font-size: var(--t-xs); color: var(--c-muted); margin-bottom: 0.95rem;">
+    Newer successors above, earlier cited directives below.
+  </p>
+
+  {sortedEntries.length <= 1 ? (
+    <p style="font-size: var(--t-s); color: var(--c-muted);">
+      No linked predecessor or successor circulars yet.
+    </p>
+  ) : (
+    <ol class="timeline">
+      {sortedEntries.map((entry) => {
+        const node = nodes[entry.slug];
+        if (!node) return null;
+        return (
+          <li class={`timeline-item ${entry.direction === 'self' ? 'is-self' : ''} ${entry.is_stub ? 'is-stub' : ''}`}>
+            <span class="timeline-rel">
+              {entry.direction === 'self'
+                ? 'Current circular'
+                : entry.direction === 'successor'
+                  ? `Newer: ${entry.relation_to_next ? formatRelationOutgoing(entry.relation_to_next) : 'Links to'}`
+                  : `Earlier: ${entry.relation_to_next ? formatRelationOutgoing(entry.relation_to_next) : 'Cited'}`}
+            </span>
+            <a href={`/circulars/${entry.slug}`} class="timeline-label">{node.label}</a>
+            <span class="timeline-sub">
+              <span class="mono">{node.date_issued ?? (node.year ? String(node.year) : 'Pending')}</span>
+              <StatusBadge status={node.status} />
+            </span>
+          </li>
+        );
+      })}
+    </ol>
+  )}
+</section>

@@ -1,0 +1,110 @@
+---
+import Base from '../layouts/Base.astro';
+import { formatRelationIncoming, getGraph, getUnresolved } from '../lib/data.js';
+
+const unresolved = getUnresolved();
+const graph = getGraph();
+---
+
+<Base
+  title="Missing cited circulars"
+  description="Queue of older Bangladesh Bank circulars cited by archived documents whose original PDFs have not yet been added to inbox/."
+>
+  <div class="wrap page-main">
+    <nav class="breadcrumbs"><a href="/">Archive</a> / <span>Missing</span></nav>
+    <header class="page-header">
+      <h1>Missing cited stubs</h1>
+      <p style="color: var(--c-muted); max-width: 70ch;">
+        Older directives referenced by archived circulars whose source PDFs have not yet been added. Once an official PDF is cataloged, every link below resolves automatically.
+      </p>
+    </header>
+
+    {unresolved.stubs.length === 0 ? (
+      <div class="panel">
+        <p style="color: var(--c-muted);">All cited circulars are present in the archive.</p>
+      </div>
+    ) : (
+      <>
+        <div class="table-scroll has-mobile-cards">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Citations</th>
+                <th>Circular stub</th>
+                <th>Dept</th>
+                <th>Observed citation text</th>
+                <th>Cited by</th>
+              </tr>
+            </thead>
+            <tbody>
+              {unresolved.stubs.map((stub) => {
+                const node = graph.nodes[stub.slug];
+                return (
+                  <tr>
+                    <td class="mono"><strong>{stub.citation_count}x</strong></td>
+                    <td>
+                      <a class="inline-link" href={`/circulars/${stub.slug}`} style="font-weight: 600; display: inline-flex; align-items: center; min-height: 28px; width: fit-content;">
+                        {node?.label ?? stub.slug}
+                      </a>
+                      {stub.date && <div class="mono" style="font-size: var(--t-xs); color: var(--c-muted);">{stub.date}</div>}
+                    </td>
+                    <td><span class="dept-code">{stub.family}</span></td>
+                    <td>
+                      <div>{stub.raw_texts_en[0]}</div>
+                      {stub.raw_texts[0] !== stub.raw_texts_en[0] && (
+                        <div lang="bn" class="bn" style="font-size: var(--t-xs); color: var(--c-muted);">
+                          {stub.raw_texts[0]}
+                        </div>
+                      )}
+                    </td>
+                    <td>
+                      <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.25rem;">
+                        {stub.cited_by.map((cite) => (
+                          <a class="inline-link" href={`/circulars/${cite.slug}`} style="font-size: var(--t-xs); display: inline-flex; align-items: center; min-height: 28px; width: fit-content;">
+                            {cite.label} ({formatRelationIncoming(cite.relation).toLowerCase()})
+                          </a>
+                        ))}
+                      </div>
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+
+        <div class="missing-mobile-list" aria-label="Missing cited stubs list">
+          {unresolved.stubs.map((stub) => {
+            const node = graph.nodes[stub.slug];
+            return (
+              <article class="missing-mobile-card">
+                <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.4rem;">
+                  <span class="dept-code">{stub.family}</span>
+                  <span class="tag-chip mono">{stub.citation_count}x cited</span>
+                </div>
+                <a class="inline-link" href={`/circulars/${stub.slug}`} style="font-weight: 600; font-size: 0.98rem; width: fit-content; display: inline-block;">
+                  {node?.label ?? stub.slug}
+                </a>
+                {stub.date && <div class="mono" style="font-size: var(--t-xs); color: var(--c-muted); margin-top: 0.15rem;">{stub.date}</div>}
+                <div style="font-size: var(--t-xs); margin-top: 0.5rem;">{stub.raw_texts_en[0]}</div>
+                {stub.raw_texts[0] !== stub.raw_texts_en[0] && (
+                  <div lang="bn" class="bn" style="font-size: var(--t-xs); color: var(--c-muted); margin-top: 0.15rem;">
+                    {stub.raw_texts[0]}
+                  </div>
+                )}
+                <div style="margin-top: 0.65rem; padding-top: 0.55rem; border-top: 1px solid var(--c-line); display: flex; flex-direction: column; align-items: flex-start; gap: 0.25rem;">
+                  <span class="mono" style="font-size: 0.72rem; color: var(--c-muted); text-transform: uppercase;">Cited by</span>
+                  {stub.cited_by.map((cite) => (
+                    <a class="inline-link" href={`/circulars/${cite.slug}`} style="font-size: var(--t-xs); display: inline-flex; align-items: center; min-height: 28px; width: fit-content;">
+                      {cite.label} ({formatRelationIncoming(cite.relation).toLowerCase()})
+                    </a>
+                  ))}
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </>
+    )}
+  </div>
+</Base>

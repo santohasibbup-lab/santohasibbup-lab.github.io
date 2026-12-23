@@ -1,0 +1,77 @@
+{
+  "slug": "fsd-circular-02-2023",
+  "key": {
+    "family": "FSD",
+    "issuer": "FSD",
+    "type": "circular",
+    "number": 2,
+    "year": 2023
+  },
+  "memo_no": "BB/FSD(DSIB)/2023-0210",
+  "title_en": "Domestic Systemically Important Banks (D-SIBs) Capital Surcharge Framework",
+  "title_bn": null,
+  "date_issued": "2023-09-18",
+  "date_effective": "2024-01-01",
+  "original_language": "en",
+  "addressees": [
+    "Chief Executive Officers of Designated D-SIB Scheduled Banks"
+  ],
+  "signatory": {
+    "name": "A. K. M. Fazlul Haque",
+    "designation": "Director (FSD)"
+  },
+  "body_en": "Dear Sir/Madam,\n\n**Subject: Domestic Systemically Important Banks (D-SIBs) Capital Surcharge Framework.**\n\n1. Building on **BRPD Circular No. 18, dated 21 December 2014**, banks designated as D-SIBs shall hold an additional CET1 capital surcharge ranging from **0.50%** to **1.50%** based on systemic importance scores.\n\n2. Assessment metrics cover size, interconnectedness, substitutability, and complexity weighted equally at **25%**.\n\nYours faithfully,\n**A. K. M. Fazlul Haque**\nDirector (FSD)",
+  "body_original": "Dear Sir/Madam,\n\n**Subject: Domestic Systemically Important Banks (D-SIBs) Capital Surcharge Framework.**\n\n1. Building on **BRPD Circular No. 18, dated 21 December 2014**, banks designated as D-SIBs shall hold an additional CET1 capital surcharge ranging from **0.50%** to **1.50%** based on systemic importance scores.\n\n2. Assessment metrics cover size, interconnectedness, substitutability, and complexity weighted equally at **25%**.\n\nYours faithfully,\n**A. K. M. Fazlul Haque**\nDirector (FSD)",
+  "summary_en": "Adds a 0.50% to 1.50% CET1 surcharge for D-SIB banks using four equally weighted systemic metrics, building on BRPD Circular No. 18 (2014).",
+  "key_points_en": [
+    "0.50% to 1.50% additional CET1 surcharge for D-SIBs.",
+    "Four equally weighted (25%) systemic importance indicators.",
+    "References BRPD Circular No. 18 (2014)."
+  ],
+  "annexures": [],
+  "topics": [
+    "prudential-regulation/capital-adequacy"
+  ],
+  "tags": [
+    "D-SIB",
+    "systemic risk",
+    "CET1",
+    "FSD"
+  ],
+  "applies_to": [
+    "Scheduled Banks"
+  ],
+  "references": [
+    {
+      "raw_text": "BRPD Circular No. 18, dated 21 December 2014",
+      "raw_text_en": "BRPD Circular No. 18, dated 21 December 2014",
+      "relation": "refers_to",
+      "target": {
+        "family": "BRPD",
+        "issuer": "BRPD",
+        "type": "circular",
+        "number": 18,
+        "year": 2014,
+        "date": "2014-12-21"
+      },
+      "context_en": "Building on BRPD Circular No. 18, dated 21 December 2014, D-SIBs shall hold an additional CET1 surcharge of 0.50% to 1.50%.",
+      "resolved_slug": "brpd-circular-18-2014",
+      "is_stub": false,
+      "match_note": "exact"
+    }
+  ],
+  "status": "active",
+  "source": {
+    "sha256": "df39afff9f5035cf5434ff84609606717a70562b850a15cc6b06266e6fc1d7d9",
+    "pdf_path": "/pdfs/df39afff9f5035cf5434ff84609606717a70562b850a15cc6b06266e6fc1d7d9.pdf",
+    "original_filename": "fsd-circular-02-2023-sample.pdf",
+    "pages": 1
+  },
+  "pipeline": {
+    "model": "sample-fixture",
+    "prompt_version": "1.0.0",
+    "extracted_at": "2026-12-19T00:00:00.000Z",
+    "qa_warnings": [],
+    "human_reviewed": false
+  }
+}

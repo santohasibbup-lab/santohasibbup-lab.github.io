@@ -1,0 +1,58 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getAllCirculars, getTaxonomy } from '../../lib/data.js';
+
+const taxonomy = getTaxonomy();
+const circulars = getAllCirculars();
+const exactCounts = new Map<string, number>();
+const parentCounts = new Map<string, number>();
+
+for (const c of circulars) {
+  const seenParents = new Set<string>();
+  for (const t of c.topics) {
+    exactCounts.set(t, (exactCounts.get(t) ?? 0) + 1);
+    const parent = t.split('/')[0];
+    if (!seenParents.has(parent)) {
+      seenParents.add(parent);
+      parentCounts.set(parent, (parentCounts.get(parent) ?? 0) + 1);
+    }
+  }
+}
+---
+
+<Base
+  title="Topics"
+  description="Controlled two-level regulatory topic taxonomy organizing Bangladesh Bank circulars across export, import, FX, prudential rules, and payments."
+>
+  <div class="wrap page-main">
+    <nav class="breadcrumbs"><a href="/">Archive</a> / <span>Topics</span></nav>
+    <header class="page-header">
+      <h1>Topic taxonomy</h1>
+      <p style="color: var(--c-muted); max-width: 68ch;">
+        Every circular maps to standardized two-level regulatory topics for consistent browsing across all departments.
+      </p>
+    </header>
+
+    <div style="display: grid; gap: 1rem;">
+      {taxonomy.map((cat) => (
+        <section class="panel">
+          <div class="section-head" style="margin-bottom: 0.45rem;">
+            <h2 style="font-size: var(--t-m);">
+              <a class="inline-link" href={`/topics/${cat.id}`}>{cat.label}</a>
+            </h2>
+            <span class="tag-chip mono">{parentCounts.get(cat.id) ?? 0} filed</span>
+          </div>
+          <p style="font-size: var(--t-s); color: var(--c-muted); margin-bottom: 0.9rem;">{cat.description}</p>
+          <div class="topic-subgrid">
+            {cat.subtopics.map((sub) => (
+              <a href={`/topics/${sub.id}`} class="matrix-cell">
+                <div class="matrix-cell__title" style="font-size: 0.92rem;">{sub.label}</div>
+                <div class="matrix-cell__meta">{exactCounts.get(sub.id) ?? 0} filed</div>
+              </a>
+            ))}
+          </div>
+        </section>
+      ))}
+    </div>
+  </div>
+</Base>
