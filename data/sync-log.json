@@ -1,7 +1,47 @@
 {
-  "updated_at": "2026-12-23T04:12:28.449Z",
-  "total_runs": 7,
+  "updated_at": "2026-12-23T06:27:15.963Z",
+  "total_runs": 8,
   "runs": [
+    {
+      "run_id": "sync-2026-12-23-062715",
+      "ran_at": "2026-12-23T06:27:15.963Z",
+      "date": "2026-12-23",
+      "status": "ok",
+      "watch_folder": {
+        "configured": false,
+        "dir": null,
+        "status": "skipped",
+        "imported": [],
+        "skipped": 0
+      },
+      "feed": {
+        "configured": false,
+        "url": null,
+        "status": "skipped",
+        "reason": null,
+        "downloaded": [],
+        "notices": []
+      },
+      "ingested": [],
+      "pending_pdfs": 0,
+      "failed_pdfs": 0,
+      "archive": {
+        "total_circulars": 68,
+        "active_departments": 18,
+        "total_departments": 18,
+        "covered_subtopics": 27,
+        "total_subtopics": 27,
+        "total_edges": 44,
+        "total_stubs": 3,
+        "qa_warnings": 0
+      },
+      "build_status": "ok",
+      "link_check_status": "ok",
+      "report_path": "reports/daily-sync-2026-12-23.md",
+      "notes": [
+        "No new unprocessed PDFs found in inbox/; citation graph and QA report verified."
+      ]
+    },
     {
       "run_id": "sync-2026-12-23-041228",
       "ran_at": "2026-12-23T04:12:28.449Z",

@@ -1,13 +1,13 @@
 # Daily Circular Sync Report (2026-12-23)
 
-- **Run ID:** `sync-2026-12-23-041228`
-- **Timestamp:** `2026-12-23T04:12:28.449Z`
+- **Run ID:** `sync-2026-12-23-062715`
+- **Timestamp:** `2026-12-23T06:27:15.963Z`
 - **Status:** **OK**
 - **Schedule:** Daily at 10:00 AM Asia/Dhaka
 
 ## Channel Results
 
-- **Watch folder:** ok (0 imported, 0 skipped)
+- **Watch folder:** Not configured (`CIRCULAR_WATCH_DIR` unset)
 - **Optional feed:** Not configured (`CIRCULAR_FEED_URL` unset)
 - **Newly ingested circulars:** 0
 - **Pending PDFs in inbox/:** 0
@@ -21,8 +21,8 @@
 - **Verified citation edges:** 44
 - **Unfiled cited stubs:** 3
 - **QA warnings:** 0
-- **Build status:** skipped
-- **Link check status:** skipped
+- **Build status:** ok
+- **Link check status:** ok
 
 ## Notes
 
