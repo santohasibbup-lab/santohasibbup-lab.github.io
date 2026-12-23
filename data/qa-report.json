@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T11:15:09.293Z",
-  "total_circulars": 4861,
+  "generated_at": "2026-12-23T11:22:04.547Z",
+  "total_circulars": 4862,
   "circulars_with_warnings": 0,
   "total_warnings": 0,
   "entries": [
@@ -33089,6 +33089,13 @@
     {
       "slug": "smedp-2-circular-01-2024",
       "title_en": "SMEDP-2 Circular No. 01: Revolving Fund for CMSMEs under Second Small and Medium Sized Enterprise Development Project (SMEDP-2)",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "smedp-2-circular-01-2026",
+      "title_en": "SMEDP-2 Circular No. 01",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"

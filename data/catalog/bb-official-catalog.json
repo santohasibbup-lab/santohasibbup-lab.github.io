@@ -128,6 +128,70 @@
     }
   },
   {
+    "slug": "smedp-2-circular-01-2026",
+    "key": {
+      "family": "SPCD",
+      "issuer": "SMEDP-2",
+      "type": "circular",
+      "number": 1,
+      "year": 2026
+    },
+    "memo_no": null,
+    "title_en": "SMEDP-2 Circular No. 01",
+    "title_bn": null,
+    "date_issued": "2026-12-23",
+    "date_effective": null,
+    "original_language": "bn",
+    "addressees": [
+      "Scheduled Banks and Financial Institutions in Bangladesh"
+    ],
+    "signatory": null,
+    "body_en": "**SMEDP-2 Circular No. 01 (2026)** (issued 2026-12-23, department family `SPCD`).\n\n**Official subject:** SMEDP-2 Circular No. 01\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/smedp-2/dec232026smedp-201.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- smedp-2-circular-01-2026 \"path/to/official.pdf\"`.",
+    "body_original": "**SMEDP-2 Circular No. 01 (2026)** (issued 2026-12-23, department family `SPCD`).\n\n**Official subject:** SMEDP-2 Circular No. 01\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/smedp-2/dec232026smedp-201.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- smedp-2-circular-01-2026 \"path/to/official.pdf\"`.",
+    "summary_en": "Official SMEDP-2 Circular No. 01 (2026) issued on 2026-12-23 by SPCD. SMEDP-2 Circular No. 01. Direct official PDF link provided from bb.org.bd.",
+    "key_points_en": [
+      "Official portal links: Bangla PDF.",
+      "Department family: SPCD (issuer SMEDP-2)."
+    ],
+    "annexures": [],
+    "topics": [
+      "prudential-regulation/corporate-governance"
+    ],
+    "tags": [
+      "spcd",
+      "circular",
+      "2026",
+      "official-catalog",
+      "bangla-pdf"
+    ],
+    "applies_to": [
+      "Scheduled banks",
+      "Financial institutions"
+    ],
+    "references": [],
+    "status": "active",
+    "source": {
+      "sha256": "",
+      "pdf_path": "",
+      "original_filename": "dec232026smedp-201.pdf",
+      "pages": 0,
+      "official_pdf_urls": {
+        "english": null,
+        "bangla": "https://www.bb.org.bd/mediaroom/circulars/smedp-2/dec232026smedp-201.pdf",
+        "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+      },
+      "provenance_tier": "official-portal-linked",
+      "catalog_source": "Official Bangladesh Bank Portal (bb.org.bd)"
+    },
+    "pipeline": {
+      "model": "official-bb-catalog",
+      "prompt_version": "bb-live-v1",
+      "extracted_at": "2026-12-23T11:21:30.262Z",
+      "qa_warnings": [],
+      "human_reviewed": false
+    }
+  },
+  {
     "slug": "fepd-1-circular-46-2026",
     "key": {
       "family": "FEPD",

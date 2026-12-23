@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:15:08.903Z",
+  "generated_at": "2026-12-23T11:22:04.440Z",
   "nodes": {
     "bfiu-circular-34-2026": {
       "slug": "bfiu-circular-34-2026",
@@ -1180,6 +1180,19 @@
       "issuer": "IBRPD",
       "type": "circular",
       "number": 3,
+      "year": 2026,
+      "date_issued": "2026-12-23",
+      "status": "active"
+    },
+    "smedp-2-circular-01-2026": {
+      "slug": "smedp-2-circular-01-2026",
+      "is_stub": false,
+      "label": "SMEDP-2 Circular No. 01 (2026)",
+      "title_en": "SMEDP-2 Circular No. 01",
+      "family": "SPCD",
+      "issuer": "SMEDP-2",
+      "type": "circular",
+      "number": 1,
       "year": 2026,
       "date_issued": "2026-12-23",
       "status": "active"
@@ -63604,6 +63617,7 @@
     "aml-circular-01-2002": [],
     "brpd-1-circular-letter-43-2026": [],
     "ibrpd-circular-03-2026": [],
+    "smedp-2-circular-01-2026": [],
     "fepd-1-circular-46-2026": [],
     "feid-circular-letter-01-2026": [],
     "brpd-1-circular-letter-42-2026": [],
@@ -68693,6 +68707,7 @@
     "aml-circular-01-2002": [],
     "brpd-1-circular-letter-43-2026": [],
     "ibrpd-circular-03-2026": [],
+    "smedp-2-circular-01-2026": [],
     "fepd-1-circular-46-2026": [],
     "feid-circular-letter-01-2026": [],
     "brpd-1-circular-letter-42-2026": [],
@@ -74435,6 +74450,14 @@
     "ibrpd-circular-03-2026": [
       {
         "slug": "ibrpd-circular-03-2026",
+        "depth": 0,
+        "direction": "self",
+        "is_stub": false
+      }
+    ],
+    "smedp-2-circular-01-2026": [
+      {
+        "slug": "smedp-2-circular-01-2026",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -112882,6 +112905,7 @@
     "aml-circular-01-2002": "active",
     "brpd-1-circular-letter-43-2026": "active",
     "ibrpd-circular-03-2026": "active",
+    "smedp-2-circular-01-2026": "active",
     "fepd-1-circular-46-2026": "active",
     "feid-circular-letter-01-2026": "active",
     "brpd-1-circular-letter-42-2026": "active",
@@ -117660,11 +117684,11 @@
     "stub-fid-circular-letter-06": "unknown"
   },
   "stats": {
-    "total_circulars": 4861,
+    "total_circulars": 4862,
     "total_stubs": 6,
     "total_edges": 23,
     "by_status": {
-      "active": 4855,
+      "active": 4856,
       "amended": 6,
       "superseded": 0,
       "repealed": 0,
