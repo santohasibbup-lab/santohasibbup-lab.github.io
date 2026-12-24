@@ -441,7 +441,7 @@ export function extractTitleReferences(
   if (!subjectPart) return [];
 
   const mentionRe =
-    /\b(?:FEPD(?:-?[12])?|FEID|FE|F\.E\.|BRPD(?:-?[123])?|BCD|DOS|DBOD|DFIM|FCRPD|SMESPD|ACD(?:-?[12])?|ACFID|ACSPD|ACPD|ICD|MPD|PSD(?:-?[12])?|PSSD|BFIU|AMLD|AML|DMD|SFD|GBCSRD|GBCRD|GBSRD|FEOD(?:-?1)?|FID|DCMPS|DCM|FSD|CIB|ICTD|TRDS|DBI(?:-?[1-4])?|FRTMD|SDAD|STD|SD|IBRPD|FDIPP|SPCD|BRD|SCD|EEF|DID|CGD|FICSD|ISMD)\s+(?:Master\s+)?Circular(?:\s+Letter)?\s*(?:No\.?|Number)?\s*[:\-]?\s*(\d{1,4})(?:\s*\/\s*((?:19|20)\d{2}))?(?:\s*(?:dated|dt\.?)\s*[^;,.)]+)?/gi;
+    /\b(?:FEPD(?:-?[12])?|FEID|FE|F\.E\.|BRPD(?:-?[123])?|BCD|DOS|DBOD|DFIM|FCRPD|SMESPD|ACD(?:-?[12])?|ACFID|ACSPD|ACPD|ICD|MPD|PSD(?:-?[12])?|PSSD|BFIU|AMLD|AML|DMD|SFD|GBCSRD|GBCRD|GBSRD|FEOD(?:-?1)?|FID|DCMPS|DCM|FSD|CIB|ICTD|TRDS|DBI(?:-?[1-4])?|FRTMD|SDAD|STD|SD|IBRPD|FDIPP|SPCD|BRD|SCD|EEF|DID|CGD|FICSD|ISMD)\s+(?:Master\s+)?Circular(?:\s+Letter)?\s*(?:No\.?|Number)?\s*[:\-]?\s*(\d{1,5})(?:\s*\/\s*((?:19|20)\d{2}))?(?:\s*[,;]?\s*(?:dated|date|dt\.?)\s*[:;]?\s*(?:[A-Za-z]+\s+\d{1,2}(?:st|nd|rd|th)?,?\s*(?:19|20)\d{2}|\d{1,2}(?:st|nd|rd|th)?\s+[A-Za-z]+,?\s*(?:19|20)\d{2}|\d{1,2}[./-]\d{1,2}[./-](?:19|20)\d{2}|(?:19|20)\d{2}-\d{1,2}-\d{1,2}))?/gi;
 
   const matches = [...subjectPart.matchAll(mentionRe)];
   if (matches.length === 0) return [];
@@ -507,6 +507,8 @@ function splitTitleHeadAndSubject(title: string): { head: string; subject: strin
   return { head: title.trim(), subject: '' };
 }
 
+const KNOWN_ISSUER_KEYS = new Set(Object.keys(FOLDER_TO_FAMILY));
+
 function extractIssuerTypeNumberFromFilename(url: string | null | undefined): {
   issuer: string | null;
   type: CircularType | null;
@@ -516,14 +518,17 @@ function extractIssuerTypeNumberFromFilename(url: string | null | undefined): {
   const base = basenameFromUrl(url, '').replace(/\.(?:pdf|html?)$/i, '').toLowerCase();
   // Strip leading date prefix like feb262026, oct2305, etc.
   const rest = base.replace(/^(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\d{2}(?:(?:19|20)\d{2}|\d{2})/i, '');
-  const m = rest.match(/^([a-z]+(?:-[1-4])?)(\d{1,3})[a-z_]*$/i);
+  const m = rest.match(/^([a-z]+(?:-[1-4])?)(\d{1,5})[a-z_]*$/i);
   if (m) {
     let rawIssuer = m[1].toUpperCase();
     let isLetter = false;
-    // Detect circular-letter 'l' suffix (e.g., bfiul04, fepd-1l43, dosl20) without stripping 'AML'
-    if (rawIssuer.endsWith('L') && rawIssuer !== 'AML' && rawIssuer.length > 2) {
-      rawIssuer = rawIssuer.slice(0, -1);
-      isLetter = true;
+    // Detect circular-letter 'l' suffix only when the prefix without 'l' is a known BB issuer/folder
+    if (rawIssuer.endsWith('L') && rawIssuer.length > 2) {
+      const stem = rawIssuer.slice(0, -1).toLowerCase();
+      if (KNOWN_ISSUER_KEYS.has(stem) && !KNOWN_ISSUER_KEYS.has(rawIssuer.toLowerCase())) {
+        rawIssuer = rawIssuer.slice(0, -1);
+        isLetter = true;
+      }
     }
     const n = Number(m[2]);
     return {
@@ -532,7 +537,7 @@ function extractIssuerTypeNumberFromFilename(url: string | null | undefined): {
       number: Number.isInteger(n) && n > 0 ? n : null,
     };
   }
-  const numOnly = base.match(/(\d{1,3})[a-z_]*$/i);
+  const numOnly = base.match(/(\d{1,5})[a-z_]*$/i);
   const num = numOnly ? Number(numOnly[1]) : null;
   return {
     issuer: null,
@@ -564,7 +569,7 @@ function parseIssuerAndTypeFromTitle(
   const prefixMatch = isCancellationHeader
     ? null
     : head.match(
-        /^\s*(F\.?E\.?P\.?D\.?(?:\s*-\s*[12])?|F\.?E\.?I\.?D\.?|F\.?E\.?O\.?D\.?(?:\s*-\s*1)?|F\.?E\.?|B\.?R\.?P\.?D\.?(?:\s*-\s*[123])?|B\.?C\.?D\.?|D\.?B\.?O\.?D\.?|D\.?O\.?S\.?|D\.?F\.?I\.?M\.?|F\.?C\.?R\.?P\.?D\.?|S\.?M\.?E\.?S\.?P\.?D\.?|S\.?M\.?E\.?D\.?P\.?(?:\s*-\s*2)?|S\.?M\.?E\.?|A\.?C\.?S\.?P\.?D\.?|A\.?C\.?F\.?I\.?D\.?|A\.?C\.?P\.?D\.?|A\.?C\.?D\.?(?:\s*-\s*[12])?|I\.?C\.?D\.?|M\.?P\.?D\.?|P\.?S\.?S\.?D\.?|P\.?S\.?D\.?(?:\s*-\s*[12])?|B\.?F\.?I\.?U\.?|A\.?M\.?L\.?D\.?|A\.?M\.?L\.?|D\.?M\.?D\.?|S\.?F\.?D\.?|G\.?B\.?C\.?S\.?R\.?D\.?|G\.?B\.?C\.?R\.?D\.?|G\.?B\.?S\.?R\.?D\.?|F\.?I\.?N\.?I\.?N\.?C\.?L\.?D\.?|F\.?I\.?D\.?|D\.?C\.?M\.?P\.?S\.?|D\.?C\.?M\.?|F\.?S\.?D\.?|C\.?I\.?B\.?|I\.?C\.?T\.?D\.?|I\.?S\.?D\.?D\.?|T\.?R\.?D\.?S\.?|D\.?B\.?I\.?(?:\s*-\s*[1-4])?|F\.?R\.?T\.?M\.?D\.?|S\.?D\.?A\.?D\.?|S\.?T\.?D\.?|I\.?B\.?R\.?P\.?D\.?|F\.?D\.?I\.?P\.?P\.?|S\.?P\.?C\.?D\.?|F\.?S\.?S\.?S\.?P\.?D\.?|I\.?P\.?F\.?F\.?(?:II)?|B\.?R\.?R\.?U\.?|B\.?R\.?D\.?|S\.?C\.?D\.?|E\.?E\.?F\.?|D\.?I\.?D\.?|C\.?G\.?D\.?|F\.?I\.?C\.?S\.?D\.?|I\.?S\.?M\.?D\.?|I\.?S\.?M\.?C\.?|S\.?D\.?|A\.?B\.?D\.?|D\.?F\.?E\.?I\.?|C\.?M\.?A\.?D\.?|D\.?C\.?P\.?|L\.?A\.?W\.?|G\.?O\.?)(?=\s|\.|,|circular|master|letter|notice|order|no|$)/i
+        /^\s*(F\.?E\.?P\.?D\.?(?:\s*-\s*[12])?|F\.?E\.?I\.?D\.?|F\.?E\.?O\.?D\.?(?:\s*-\s*1)?|F\.?E\.?|B\.?R\.?P\.?D\.?(?:\s*-\s*[123])?|B\.?C\.?D\.?|D\.?B\.?O\.?D\.?|D\.?O\.?S\.?|D\.?F\.?I\.?M\.?|F\.?C\.?R\.?P\.?D\.?|S\.?M\.?E\.?S\.?P\.?D\.?|S\.?M\.?E\.?D\.?P\.?(?:\s*-\s*2)?|S\.?M\.?E\.?|A\.?C\.?S\.?P\.?D\.?|A\.?C\.?F\.?I\.?D\.?|A\.?C\.?P\.?D\.?|A\.?C\.?D\.?(?:\s*-\s*[12])?|I\.?C\.?D\.?|M\.?P\.?D\.?|P\.?S\.?S\.?D\.?|P\.?S\.?D\.?(?:\s*-\s*[12])?|B\.?F\.?I\.?U\.?|A\.?M\.?L\.?D\.?|A\.?M\.?L\.?|D\.?M\.?D\.?|S\.?F\.?D\.?|G\.?B\.?C\.?S\.?R\.?D\.?|G\.?B\.?C\.?R\.?D\.?|G\.?B\.?S\.?R\.?D\.?|F\.?I\.?N\.?I\.?N\.?C\.?L\.?D\.?|F\.?I\.?D\.?|D\.?C\.?M\.?P\.?S\.?|D\.?C\.?M\.?|F\.?S\.?D\.?|C\.?I\.?B\.?|I\.?C\.?T\.?D\.?|I\.?S\.?D\.?D\.?|T\.?R\.?D\.?S\.?|D\.?B\.?I\.?(?:\s*-\s*[1-4])?|F\.?R\.?T\.?M\.?D\.?|S\.?D\.?A\.?D\.?|S\.?T\.?D\.?|I\.?B\.?R\.?P\.?D\.?|F\.?D\.?I\.?P\.?P\.?|S\.?P\.?C\.?D\.?|S\.?P\.?A\.?|F\.?S\.?S\.?S\.?P\.?D\.?|I\.?P\.?F\.?F\.?(?:\s*II)?|B\.?R\.?R\.?U\.?|B\.?R\.?D\.?|S\.?C\.?D\.?|E\.?E\.?F\.?|D\.?I\.?D\.?|C\.?G\.?D\.?|F\.?I\.?C\.?S\.?D\.?|I\.?S\.?M\.?D\.?|I\.?S\.?M\.?C\.?|S\.?D\.?|A\.?B\.?D\.?|D\.?F\.?E\.?I\.?|C\.?M\.?A\.?D\.?|D\.?C\.?P\.?|L\.?A\.?W\.?|G\.?O\.?)(?=\s|\.|,|circular|master|letter|notice|order|no|$)/i
       );
 
   let family: string | null = null;
@@ -626,13 +631,24 @@ function parseIssuerAndTypeFromTitle(
   if (isCancellationHeader && fromFile.number) {
     number = fromFile.number;
   } else {
-    const numMatch =
-      head.match(/(?:No\.?|Number|#)\s*[:\-–—.]?\s*(\d{1,4})(?:\s*\/\s*((?:19|20)\d{2}))?/i) ??
-      head.match(/(?:Circular\s+Letter|Master\s+Circular|Circular|Notice|Order)\s*(?:No\.?|Number|#)?\s*[:\-–—.]?\s*(\d{1,4})(?:\s*\/\s*((?:19|20)\d{2}))?/i);
-    if (numMatch) {
-      const n = Number(numMatch[1]);
+    // Handle year-first formats like "DCM Circular No. 2012/04" or "FEPD Circular Letter No. 2022-4706"
+    const yearFirstMatch = head.match(
+      /(?:No\.?|Number|#)\s*[:\-–—.]?\s*((?:19|20)\d{2})\s*[\/\-]\s*(\d{1,5})(?!\d)/i
+    );
+    if (yearFirstMatch) {
+      const y = Number(yearFirstMatch[1]);
+      const n = Number(yearFirstMatch[2]);
+      if (Number.isInteger(y) && y >= 1971 && y <= 2100) yearInTitle = y;
       if (Number.isInteger(n) && n > 0) number = n;
-      if (numMatch[2]) yearInTitle = Number(numMatch[2]);
+    } else {
+      const numMatch =
+        head.match(/(?:No\.?|Number|#)\s*[:\-–—.]?\s*(\d{1,5})(?:\s*\/\s*((?:19|20)\d{2}))?/i) ??
+        head.match(/(?:Circular\s+Letter|Master\s+Circular|Circular|Notice|Order)\s*(?:No\.?|Number|#)?\s*[:\-–—.]?\s*(\d{1,5})(?:\s*\/\s*((?:19|20)\d{2}))?/i);
+      if (numMatch) {
+        const n = Number(numMatch[1]);
+        if (Number.isInteger(n) && n > 0) number = n;
+        if (numMatch[2]) yearInTitle = Number(numMatch[2]);
+      }
     }
   }
 
@@ -1363,14 +1379,24 @@ export async function syncLiveBbPortal(
     }
 
     const prev = existingByPrimaryUrl.get(primaryUrl) ?? existingByKey.get(candidateKey);
-    let slug = prev?.slug ?? buildSlug(issuer, type, number, year);
+    const prevKeyMatches =
+      prev !== undefined &&
+      prev.key.family === family &&
+      prev.key.type === type &&
+      prev.key.number === number &&
+      prev.key.year === year &&
+      formatIssuerSlug(prev.key.issuer) === formatIssuerSlug(issuer);
+    const baseSlug = buildSlug(issuer, type, number, year);
+    const prevSlugMatches =
+      prev !== undefined && (prev.slug === baseSlug || prev.slug.startsWith(`${baseSlug}-`));
+    let slug = prevKeyMatches && prevSlugMatches ? prev.slug : baseSlug;
     if (usedSlugs.has(slug)) {
       const dateSuffix = dateIssued.replace(/-/g, '');
       slug = `${slug}-${dateSuffix}`;
     }
     let seq = 2;
     while (usedSlugs.has(slug)) {
-      slug = `${buildSlug(issuer, type, number, year)}-${seq++}`;
+      slug = `${baseSlug}-${seq++}`;
     }
     usedSlugs.add(slug);
 
@@ -1457,11 +1483,13 @@ export async function syncLiveBbPortal(
 
     if (!prev) addedCount++;
     else if (
+      prev.slug !== circular.slug ||
       prev.title_en !== circular.title_en ||
       prev.source.sha256 !== circular.source.sha256 ||
       prev.key.family !== circular.key.family ||
       prev.key.issuer !== circular.key.issuer ||
-      prev.key.type !== circular.key.type
+      prev.key.type !== circular.key.type ||
+      prev.key.number !== circular.key.number
     ) {
       updatedCount++;
     }

@@ -85,7 +85,9 @@ function isPortalLinkedOfficial(c: Circular): boolean {
   return (
     !c.source.sha256 &&
     (c.pipeline.model === 'official-bb-catalog' ||
+      c.pipeline.model === 'official-bb-portal' ||
       c.pipeline.model === 'official-bfiu-catalog' ||
+      c.pipeline.model === 'official-bfiu-portal' ||
       c.source.provenance_tier === 'official-portal-linked')
   );
 }

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T11:22:20.551Z",
+  "generated_at": "2026-12-24T04:16:15.348Z",
   "verified_ok": true,
-  "total_circulars": 4862,
+  "total_circulars": 4863,
   "official_pdf_count": 76,
-  "official_portal_linked_count": 4786,
+  "official_portal_linked_count": 4787,
   "specimen_pdf_count": 0,
   "total_pdf_bytes": 19301885,
   "vault_pdf_count": 76,
@@ -12,31 +12,31 @@
   "covered_subtopics": 27,
   "total_subtopics": 27,
   "latest_date_issued": "2026-12-23",
-  "latest_snapshot": "snapshot-2026-12-23.json",
+  "latest_snapshot": "snapshot-2026-12-24.json",
   "exports": [
     {
       "name": "circulars.jsonl",
       "url": "/exports/circulars.jsonl",
       "storage_path": "storage/catalog/circulars.jsonl",
-      "bytes": 14816581
+      "bytes": 14819655
     },
     {
       "name": "archive-index.json",
       "url": "/exports/archive-index.json",
       "storage_path": "storage/catalog/archive-index.json",
-      "bytes": 5665792
+      "bytes": 5666873
     },
     {
       "name": "circulars.csv",
       "url": "/exports/circulars.csv",
       "storage_path": "storage/catalog/circulars.csv",
-      "bytes": 2050654
+      "bytes": 2050994
     },
     {
       "name": "graph.json",
       "url": "/exports/graph.json",
       "storage_path": "storage/catalog/graph.json",
-      "bytes": 3709488
+      "bytes": 3709006
     }
   ],
   "issues": []

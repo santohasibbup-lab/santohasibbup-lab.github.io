@@ -594,10 +594,15 @@ export async function runDailySync(
   const totalSubtopics = allTax.reduce((s, c) => s + c.subtopics.length, 0);
   const activeDepartments = new Set(rebuilt.circulars.map((c) => c.key.family)).size;
   const coveredSubtopics = new Set(rebuilt.circulars.flatMap((c) => c.topics)).size;
+  const channelProblem =
+    bbRes.status === 'error' ||
+    bbRes.status === 'blocked' ||
+    bfiuRes.status === 'error' ||
+    bfiuRes.status === 'blocked';
   const baseStatus: SyncRunRecord['status'] =
     feedRes.status === 'blocked'
       ? 'blocked'
-      : feedRes.status === 'error' || failedPdfs > 0 || watchRes.status === 'missing'
+      : feedRes.status === 'error' || failedPdfs > 0 || watchRes.status === 'missing' || channelProblem
         ? 'partial'
         : 'ok';
   const draftRecord: SyncRunRecord = {

@@ -1,9 +1,9 @@
 {
   "snapshot_date": "2026-12-23",
-  "generated_at": "2026-12-23T11:21:30.262Z",
-  "total_circulars": 4862,
+  "generated_at": "2026-12-23T11:15:00.460Z",
+  "total_circulars": 4861,
   "official_pdf_count": 76,
-  "official_portal_linked_count": 4786,
+  "official_portal_linked_count": 4785,
   "specimen_pdf_count": 0,
   "total_edges": 23,
   "total_stubs": 6,
@@ -18,14 +18,6 @@
     },
     {
       "slug": "ibrpd-circular-03-2026",
-      "sha256": "",
-      "provenance": "official-portal",
-      "status": "active",
-      "date_issued": "2026-12-23",
-      "edges_out": 0
-    },
-    {
-      "slug": "smedp-2-circular-01-2026",
       "sha256": "",
       "provenance": "official-portal",
       "status": "active",

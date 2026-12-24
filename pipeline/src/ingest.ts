@@ -331,7 +331,9 @@ export async function attachOfficialPdf(
   const nextModel =
     existing.pipeline.model === 'sample-fixture' ||
     existing.pipeline.model === 'official-bb-catalog' ||
-    existing.pipeline.model === 'official-bfiu-catalog'
+    existing.pipeline.model === 'official-bb-portal' ||
+    existing.pipeline.model === 'official-bfiu-catalog' ||
+    existing.pipeline.model === 'official-bfiu-portal'
       ? 'official-pdf-attached'
       : existing.pipeline.model;
   const pdfPath = `/pdfs/${archivedName}`;

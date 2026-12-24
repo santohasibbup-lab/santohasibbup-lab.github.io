@@ -1,9 +1,18 @@
 {
-  "generated_at": "2026-12-23T11:22:04.547Z",
-  "total_circulars": 4862,
-  "circulars_with_warnings": 0,
-  "total_warnings": 0,
+  "generated_at": "2026-12-24T04:10:31.250Z",
+  "total_circulars": 4863,
+  "circulars_with_warnings": 1,
+  "total_warnings": 1,
   "entries": [
+    {
+      "slug": "fe-circular-14-2008",
+      "title_en": "FE Circular No. 14: Amendmant of FE Circular No-13, Date: 20-09-2008",
+      "warnings": [
+        "Citation date mismatch: \"FE Circular No-13, Date: 20-09-2008\" cites 2008-09-20 but fe-circular-13-2008 is dated 2008-09-22."
+      ],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
     {
       "slug": "abd-circular-01-2025",
       "title_en": "ABD Circular No. 01: Regarding ISO 20022 Standard Migration on SWIFT System",
@@ -70,27 +79,6 @@
     {
       "slug": "acd-circular-01-2011",
       "title_en": "ACD Circular No. 01: Target setting of agri/rural credit & its implementation by the private and foreign banks",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "acd-circular-01-2012",
-      "title_en": "ACFID Circular No. 01: Agricultural & Rural Credit Policy and Programme",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "acd-circular-01-2014",
-      "title_en": "ACFID Circular No. 01: Agricultural & Rural Credit Policy and Programme for the Fiscal Year 2014-2015",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "acd-circular-01-2015",
-      "title_en": "ACFID Circular No. 01: Regarding Certificate Case",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -173,34 +161,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "acd-circular-02-2012",
-      "title_en": "ACFID Circular No. 02: Regarding financing of Brick. Kiln Efficiency Improvement Project",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "acd-circular-02-2013",
-      "title_en": "ACFID Circular No. 02: Credit norms for seed cultivation for the financial year 2013-2014",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "acd-circular-02-2014",
-      "title_en": "ACFID Circular No. 02: Agriculture loan facility for the flood affected farmers",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "acd-circular-02-2015",
-      "title_en": "ACFID Circular No. 02: Refinance scheme on Milk Production and artificial insemination sector",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "acd-circular-02-2016",
       "title_en": "ACD Circular No. 02: Agricultural Credit Disbursement through Agent Booth.",
       "warnings": [],
@@ -252,13 +212,6 @@
     {
       "slug": "acd-circular-03-2011",
       "title_en": "ACD Circular No. 03: Agricultural/Rural credit policy and programme for the fiscal year (2011-2012)",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "acd-circular-03-2015",
-      "title_en": "ACFID Circular No. 03: Formulation of separate Agricultural Department/Cell.",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -432,20 +385,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "acd-circular-letter-01-2012",
-      "title_en": "ACFID Circular Letter No. 01: Formation of Agricultural Credit and Financial Inclusion Department (ACFID) by Restructuring Agricultural Credit Department (ACD)",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "acd-circular-letter-01-2015",
-      "title_en": "ACFID Circular Letter No. 01: Determination of target for disbursement of Agricultural & Rural Credit and its implementation",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "acd-circular-letter-01-2016",
       "title_en": "ACD Circular Letter No. 01: Regarding disbursement of agricultural loan in Buffalo rearing",
       "warnings": [],
@@ -523,20 +462,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "acd-circular-letter-02-2012",
-      "title_en": "ACFID Circular Letter No. 02: Disbursement of Agricultural Credit in Apiculture",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "acd-circular-letter-02-2015",
-      "title_en": "ACFID Circular Letter No. 02: : Determination of Target for Disbursement of Agricultural & Rural Credit and its Implementation",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "acd-circular-letter-02-2016",
       "title_en": "ACD Circular Letter No. 02: Agricultural loan disbursement in newly included 111 enclaves in Bangladesh",
       "warnings": [],
@@ -600,13 +525,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "acd-circular-letter-03-2012",
-      "title_en": "ACFID Circular Letter No. 03: Re-fixation of Interest rate for Refinance scheme on Solar Energy, Bio-gas and Effluent Treatment Plant(ETP) Sector",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "acd-circular-letter-03-2015",
       "title_en": "ACD Circular Letter No. 03: Refinance scheme on Milk Production and artificial insemination sector",
       "warnings": [],
@@ -649,13 +567,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "acd-circular-letter-04-2012",
-      "title_en": "ACFID Circular Letter No. 04: To expedite transactions of 10 Taka A/Cs of marginal & poor farmers",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "acd-circular-letter-04-2015",
       "title_en": "ACD Circular Letter No. 04: Agricultural loan disbursement in newly included 111 enclaves in Bangladesh",
       "warnings": [],
@@ -670,8 +581,8 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "acd-master-circular-01-2013",
-      "title_en": "ACFID Circular Letter No. 01: Master circular: loan classification and provisioning",
+      "slug": "acfid-circular-01-2012",
+      "title_en": "ACFID Circular No. 01: Agricultural & Rural Credit Policy and Programme",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -684,7 +595,105 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "acspd-circular-01-2002",
+      "slug": "acfid-circular-01-2014",
+      "title_en": "ACFID Circular No. 01: Agricultural & Rural Credit Policy and Programme for the Fiscal Year 2014-2015",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "acfid-circular-01-2015",
+      "title_en": "ACFID Circular No. 01: Regarding Certificate Case",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "acfid-circular-02-2012",
+      "title_en": "ACFID Circular No. 02: Regarding financing of Brick. Kiln Efficiency Improvement Project",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "acfid-circular-02-2013",
+      "title_en": "ACFID Circular No. 02: Credit norms for seed cultivation for the financial year 2013-2014",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "acfid-circular-02-2014",
+      "title_en": "ACFID Circular No. 02: Agriculture loan facility for the flood affected farmers",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "acfid-circular-02-2015",
+      "title_en": "ACFID Circular No. 02: Refinance scheme on Milk Production and artificial insemination sector",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "acfid-circular-03-2015",
+      "title_en": "ACFID Circular No. 03: Formulation of separate Agricultural Department/Cell.",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "acfid-circular-letter-01-2012",
+      "title_en": "ACFID Circular Letter No. 01: Formation of Agricultural Credit and Financial Inclusion Department (ACFID) by Restructuring Agricultural Credit Department (ACD)",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "acfid-circular-letter-01-2013",
+      "title_en": "ACFID Circular Letter No. 01: Master circular: loan classification and provisioning",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "acfid-circular-letter-01-2015",
+      "title_en": "ACFID Circular Letter No. 01: Determination of target for disbursement of Agricultural & Rural Credit and its implementation",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "acfid-circular-letter-02-2012",
+      "title_en": "ACFID Circular Letter No. 02: Disbursement of Agricultural Credit in Apiculture",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "acfid-circular-letter-02-2015",
+      "title_en": "ACFID Circular Letter No. 02: : Determination of Target for Disbursement of Agricultural & Rural Credit and its Implementation",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "acfid-circular-letter-03-2012",
+      "title_en": "ACFID Circular Letter No. 03: Re-fixation of Interest rate for Refinance scheme on Solar Energy, Bio-gas and Effluent Treatment Plant(ETP) Sector",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "acfid-circular-letter-04-2012",
+      "title_en": "ACFID Circular Letter No. 04: To expedite transactions of 10 Taka A/Cs of marginal & poor farmers",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "acpd-circular-01-2002",
       "title_en": "ACPD Circular No. 01",
       "warnings": [],
       "human_reviewed": false,
@@ -693,13 +702,6 @@
     {
       "slug": "acspd-circular-01-2002-2",
       "title_en": "ACSPD Circular No. 01",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "acspd-circular-01-2002-20020508",
-      "title_en": "ICD Circular No. 01",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -2630,6 +2632,13 @@
       "model": "official-bb-catalog"
     },
     {
+      "slug": "brpd-circular-02-2007",
+      "title_en": "BRPD Circular No. 02: Master Circular- Single Borrower Exposure Limit",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
       "slug": "brpd-circular-02-2008",
       "title_en": "BRPD Circular No. 02: Maintaining Adequate Security of Lockers",
       "warnings": [],
@@ -2695,6 +2704,13 @@
     {
       "slug": "brpd-circular-02-2017",
       "title_en": "BRPD Circular No. 02: Circular on Schedule of Charges",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "brpd-circular-02-2018",
+      "title_en": "BRPD Circular No. 02: Loan Sanction Letter in Bangla",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -3535,6 +3551,13 @@
     {
       "slug": "brpd-circular-08-2007",
       "title_en": "BRPD Circular No. 08: About maintaining normal business activities, employment opportunity and productivity in industrial and business organization.",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "brpd-circular-08-2007-20070807",
+      "title_en": "BRPD Circular No. 08: Master Circular- Loan Classification and Provisioning",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -4387,6 +4410,13 @@
       "model": "official-bb-catalog"
     },
     {
+      "slug": "brpd-circular-16-2005",
+      "title_en": "BRPD Circular No. 16: Master-Circular-Single Borrower Exposure Limit.",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
       "slug": "brpd-circular-16-2009",
       "title_en": "BRPD Circular No. 16: Rationalization of Charges/ Fees/ Commission collected for the Services by the Banks",
       "warnings": [],
@@ -4667,6 +4697,13 @@
       "model": "official-bb-catalog"
     },
     {
+      "slug": "brpd-circular-20-2010",
+      "title_en": "BRPD Circular No. 20: Special Notice Deposit (SND) Account",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
       "slug": "brpd-circular-20-2021",
       "title_en": "BRPD Circular No. 20: Mapping of External Credit Assessment Institutions’ (ECAIs) Rating scales with Bangladesh Bank (BB) Rating Grade",
       "warnings": [],
@@ -4725,6 +4762,13 @@
     {
       "slug": "brpd-circular-25-2010",
       "title_en": "BRPD Circular No. 25: Rules for regulating the supply and sale of Revenue Stamp",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "brpd-circular-26-2010",
+      "title_en": "BRPD Circular No. 26: Special Notice Deposit (SND) Account",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -5040,13 +5084,6 @@
     {
       "slug": "brpd-circular-letter-02-2017",
       "title_en": "BRPD Circular Letter No. 02: Ensuring proper utilization of loan",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "brpd-circular-letter-02-2018",
-      "title_en": "BRPD Circular No. 02: Loan Sanction Letter in Bangla",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -6179,6 +6216,20 @@
       "model": "official-bb-catalog"
     },
     {
+      "slug": "brpd-circular-letter-09-2022",
+      "title_en": "BRPD Circular Letter No. 09: Master Circular on Loan Rescheduling: Transfer of Interest charged on Rescheduled Loans to Income Account",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "brpd-circular-letter-09-2023",
+      "title_en": "BRPD Circular Letter No. 09: Master Circular on Schedule of Charges.",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
       "slug": "brpd-circular-letter-09-2024",
       "title_en": "BRPD Circular Letter No. 09: Observing the Martyrs' Day and International Mother Language Day",
       "warnings": [],
@@ -6193,6 +6244,13 @@
       "model": "official-bb-catalog"
     },
     {
+      "slug": "brpd-circular-letter-10-2007",
+      "title_en": "BRPD Circular Letter No. 10: Master Circular- Loan Classification and Provisioning",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
       "slug": "brpd-circular-letter-10-2008",
       "title_en": "BRPD Circular Letter No. 10: Appointment of Directors from the Depositors of Banking Companies Rules, 2008",
       "warnings": [],
@@ -6202,6 +6260,13 @@
     {
       "slug": "brpd-circular-letter-10-2009",
       "title_en": "BRPD Circular Letter No. 10: Vacation of the post of Director of Financial Institutions for Default Loan",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "brpd-circular-letter-10-2010",
+      "title_en": "BRPD Circular Letter No. 10: Master Circular - Single Borrower Exposure Limit",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -7322,6 +7387,13 @@
     {
       "slug": "brpd-circular-letter-21-2020",
       "title_en": "BRPD Circular Letter No. 21: Loans/Investments from stimulus Fund with minimum service charge (one time at 2%) for active export-oriented industries due to breakout of Corona Virus (COVID-19).",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "brpd-circular-letter-21-2021",
+      "title_en": "BRPD circular letter no. 21: Master Circular on Schedule of Charges",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -8965,13 +9037,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "brpd-master-circular-02-2007",
-      "title_en": "BRPD Circular No. 02: Master Circular- Single Borrower Exposure Limit",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "brpd-master-circular-03-2008",
       "title_en": "BRPD Circular No. 03: Master Circular on Capital Adequacy of Banks.",
       "warnings": [],
@@ -9042,13 +9107,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "brpd-master-circular-08-2007",
-      "title_en": "BRPD Circular No. 08: Master Circular- Loan Classification and Provisioning",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "brpd-master-circular-08-2012",
       "title_en": "BRPD Circular No. 08: Master circular on Loan Rescheduling",
       "warnings": [],
@@ -9070,36 +9128,8 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "brpd-master-circular-09-2022",
-      "title_en": "BRPD Circular Letter No. 09: Master Circular on Loan Rescheduling: Transfer of Interest charged on Rescheduled Loans to Income Account",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "brpd-master-circular-09-2023",
-      "title_en": "BRPD Circular Letter No. 09: Master Circular on Schedule of Charges.",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "brpd-master-circular-10-2002",
       "title_en": "BRPD Circular No. 10: Master Circular on Capital Adequacy of Banks",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "brpd-master-circular-10-2007",
-      "title_en": "BRPD Circular Letter No. 10: Master Circular- Loan Classification and Provisioning",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "brpd-master-circular-10-2010",
-      "title_en": "BRPD Circular Letter No. 10: Master Circular - Single Borrower Exposure Limit",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -9133,13 +9163,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "brpd-master-circular-16-2005",
-      "title_en": "BRPD Circular No. 16: Master-Circular-Single Borrower Exposure Limit.",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "brpd-master-circular-16-2022",
       "title_en": "BRPD Circular No. 16: Master Circular on Loan Rescheduling and Restructuring",
       "warnings": [],
@@ -9161,29 +9184,8 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "brpd-master-circular-21-2021",
-      "title_en": "BRPD circular letter no. 21: Master Circular on Schedule of Charges",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "brpd-master-circular-22-2010",
       "title_en": "BRPD Circular No. 22: Master Circular - Single Borrower Exposure Limit",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "brpd-notice-20-2010",
-      "title_en": "BRPD Circular No. 20: Special Notice Deposit (SND) Account",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "brpd-notice-26-2010",
-      "title_en": "BRPD Circular No. 26: Special Notice Deposit (SND) Account",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -9770,6 +9772,13 @@
       "model": "official-bb-catalog"
     },
     {
+      "slug": "dcm-circular-04-2012",
+      "title_en": "DCM Circular No. 2012/04: Regarding Bangladesh Bank (Note Refund) Regulations-2012",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
       "slug": "dcm-circular-04-2025",
       "title_en": "DCM Circular No. 04: Regarding payment/disposal of mutilated and claimable notes.",
       "warnings": [],
@@ -9807,13 +9816,6 @@
     {
       "slug": "dcm-circular-14-2015",
       "title_en": "DCM Circular No. 14: Following proper procedure of note sorting",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "dcm-circular-2012-2012",
-      "title_en": "DCM Circular No. 2012/04: Regarding Bangladesh Bank (Note Refund) Regulations-2012",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -11305,6 +11307,13 @@
     {
       "slug": "dfim-circular-14-2024",
       "title_en": "DFIM Circular No. 14: Obtaining NOC from the concerned authorities of electricity and gas suppliers in case of loan disbursement.",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "dfim-circular-822-2012",
+      "title_en": "DFIM Circular No. DFIM(S)1055/1/2012-822: Regarding Signature of Managing Director/Chief Executive in Different Letters/Documents Submitted to BB",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -13634,6 +13643,13 @@
       "model": "official-bb-catalog"
     },
     {
+      "slug": "dfim-circular-letter-37-2024",
+      "title_en": "DFIM Circular Letter No. 37: Master Circular: Loan/Lease Classification and Provisioning.",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
       "slug": "dfim-circular-letter-38-2024",
       "title_en": "DFIM Circular Letter No. 38: Providing necessary assistance in the Economic Census 2024.",
       "warnings": [],
@@ -13669,13 +13685,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "dfim-circular-letter-822-2012",
-      "title_en": "DFIM Circular No. DFIM(S)1055/1/2012-822: Regarding Signature of Managing Director/Chief Executive in Different Letters/Documents Submitted to BB",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "dfim-master-circular-04-2021",
       "title_en": "DFIM Circular No. 04: Master Circular: Loan/Lease Classification and Provisioning",
       "warnings": [],
@@ -13692,13 +13701,6 @@
     {
       "slug": "dfim-master-circular-10-2022",
       "title_en": "DFIM Circular No. 10: Master Circular on Loan/Lease/investment Rescheduling/Restructuring of NBFI's.",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "dfim-master-circular-37-2024",
-      "title_en": "DFIM Circular Letter No. 37: Master Circular: Loan/Lease Classification and Provisioning.",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -14229,20 +14231,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "dmd-circular-09-2009",
-      "title_en": "DMD Circular: Clarification of \"Note\" of Rule-21 on re-investment according to the Sanchayapatra Rules,1977(Amended upto 30 June, 2002)",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "dmd-circular-09-2009-20091012",
-      "title_en": "DMD Circular: Re-determination of highest ceiling of investment in Pensioner Sanchayapatra",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "dmd-circular-09-2012",
       "title_en": "DMD Circular No. 09: Calculation of applicable yield for devolvement in Treasury bond auction",
       "warnings": [],
@@ -14280,6 +14268,20 @@
     {
       "slug": "dmd-circular-18-2009",
       "title_en": "DMD Circular No. 18: Lunching of Delivery Vs Payment (DvP) System in case of Secondary Buy-Sell of Government Securities and Inter Bank REPO",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "dmd-circular-22009-2009",
+      "title_en": "DMD Circular: Re-determination of highest ceiling of investment in Pensioner Sanchayapatra",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "dmd-circular-92009-2009",
+      "title_en": "DMD Circular: Clarification of \"Note\" of Rule-21 on re-investment according to the Sanchayapatra Rules,1977(Amended upto 30 June, 2002)",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -20235,13 +20237,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "fe-circular-14-2008",
-      "title_en": "FE Circular No. 14: Amendmant of FE Circular No-13, Date: 20-09-2008",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "fe-circular-14-2009",
       "title_en": "FE Circular No. 14: Export Subsidy/Cash Incentive for FY 2009-2010",
       "warnings": [],
@@ -20760,7 +20755,7 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "feid-circular-letter-1170-2003",
+      "slug": "feid-circular-letter-11702-2003",
       "title_en": "FEID Circular Letter No. 11702",
       "warnings": [],
       "human_reviewed": false,
@@ -20816,29 +20811,8 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "feod-circular-01-2020",
-      "title_en": "SPA Circular No. 01: Remittance of surplus earnings by foreign airlines operating in Bangladesh.",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "feod-circular-01-2021",
-      "title_en": "SPA Circular No. 01: Purchase of fuel/oil in foreign exchange by airlines/shippinglines or their agents in Bangladesh",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "feod-circular-01-2022",
       "title_en": "FEOD Circular No. 01: About Unique ID reporting on Online TM Form Monitoring System(OTFMS) and Online Inward Remittance Monitoring System(OIRMS)",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "feod-circular-01-2023",
-      "title_en": "SPA Circular No. 01: Submission of statement by Bangladeshi Shipping Companies/Airlines",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -20900,20 +20874,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "feod-circular-02-2021",
-      "title_en": "SPA Circular No. 02: Operations of resident entities working as general sales agents and shipping agents of foreign airlines/shipping lines in Bangladesh",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "feod-circular-02-2023",
-      "title_en": "SPA Circular No. 02: Foreign currency accounts in the names of Bangladeshi Shipping Companies and Airlines",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "feod-circular-02-2024",
       "title_en": "FEOD Circular No. 02: Remittances of surplus earnings and submission of monthly/quarterly statement by foreign airlines as well as foreign shipping companies operating in Bangladesh.",
       "warnings": [],
@@ -20937,13 +20897,6 @@
     {
       "slug": "feod-circular-03-2018",
       "title_en": "FEOD Circular No. 03: Regarding circulation/cancellation of Specimen signature",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "feod-circular-03-2023",
-      "title_en": "SPA Circular No. 03: Generation of “Information of freight charge on prepaid basis against export”& “Information of freight charge against FOB (or similar term) import” by using Bangladesh Bank Online Export Monitoring System (OEMS) & Bangladesh Bank Online Import Monitoring System (OIMS) respectively.",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -21091,13 +21044,6 @@
     {
       "slug": "feod-circular-letter-02-2016",
       "title_en": "FEOD Circular Letter No. 02: Correction of Circular Letter",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "feod-circular-letter-02-2022",
-      "title_en": "SPA Circular Letter No. 02: Purchase of fuel/oil in foreign exchange by Airlines/ Shipping lines or their agents in Bangladesh.",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -21880,13 +21826,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "fepd-circular-01-2019",
-      "title_en": "S.P.A Circular No. 01: Regarding Online purchase of tickets by foreign nationals and resident Bangladeshis for travelling abroad.",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "fepd-circular-01-2019-20190102",
       "title_en": "FEPD Circular No. 01: Export subsidy against export of Polyester Staple Fiber (PSF).",
       "warnings": [],
@@ -22050,6 +21989,13 @@
     {
       "slug": "fepd-circular-02-2024",
       "title_en": "FEPD Circular No. 02: Export Subsidy/Cash Incentive for the financial year 2023-2024",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "fepd-circular-02-2025",
+      "title_en": "FEPD Circular No. 02: Issuance of Bank Guarantee/Standby Letter of Credit on behalf of importer in favor of foreign suppliers",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -22503,6 +22449,13 @@
       "model": "official-bb-catalog"
     },
     {
+      "slug": "fepd-circular-06-2025",
+      "title_en": "FEPD Circular No. 06: Inland letters of credit (LCs) in foreign currencies-simplification of operational modalities",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
       "slug": "fepd-circular-07-2003",
       "title_en": "Circular No. 07 Revised system of Alternative Cash incentive in lieu of bonded were house/duty draw back facility for Export oriented Local Textile sector (including Handloom fabrics)",
       "warnings": [],
@@ -22561,6 +22514,13 @@
     {
       "slug": "fepd-circular-07-2016",
       "title_en": "FEPD Circular No. 07: Cash incentive for Export of Potato",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "fepd-circular-07-2017",
+      "title_en": "FEPD Circular No. 07: Validity of Letter of Credit Authorization Form (LCAF)",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -22923,6 +22883,13 @@
       "model": "official-bb-catalog"
     },
     {
+      "slug": "fepd-circular-10-2019",
+      "title_en": "FEPD Circular No. 10: Issuance of Letter of Credit Authorization Form (LCAF)",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
       "slug": "fepd-circular-10-2020",
       "title_en": "FEPD Circular No. 10: Transfer of remunerations to Foreign Currency (FC) accounts in the names of foreign nationals employed in EPZ/EZ/HTP companies in Bangladesh.",
       "warnings": [],
@@ -23030,6 +22997,13 @@
     {
       "slug": "fepd-circular-11-2018",
       "title_en": "FEPD Circular No. 11: Regarding to open LC on 90 Days deferred payment basis under commercial IRC to import Opthalmic Medical Equipment including Intraocular Lens.",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "fepd-circular-11-2019",
+      "title_en": "FEPD Circular No. 11: Issuance of transferable letters of credit (LCs) under cash LCAF",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -23527,6 +23501,13 @@
     {
       "slug": "fepd-circular-15-2020",
       "title_en": "FEPD Circular No. 15: Advance Payment against imports of life saving drugs, etc.",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "fepd-circular-15-2021",
+      "title_en": "FEPD Circular No. 15: Issuance of letters of credit (LCs) with realization clause",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -24652,6 +24633,13 @@
       "model": "official-bb-catalog"
     },
     {
+      "slug": "fepd-circular-2632-2014",
+      "title_en": "FEPD(Import Section)/125/2014-2632: Timely submission of the monthly statement regarding collection of Annual renewal fees of IRC to the corresponding regional office of CCI&E",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
       "slug": "fepd-circular-27-2002",
       "title_en": "Form Kha and Gha",
       "warnings": [],
@@ -25499,6 +25487,13 @@
       "model": "official-bb-catalog"
     },
     {
+      "slug": "fepd-circular-3968-2022",
+      "title_en": "FEPD(Remi: -1)/1/2022-3968: Regarding Publicity and Taking Action on Offshore Tax Amnesty in Accordance With Income Tax Ordinance",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
       "slug": "fepd-circular-40-2017",
       "title_en": "FEPD Circular No. 40: Family remittance facility for foreign nationals who are resident in and have income in Bangladesh",
       "warnings": [],
@@ -25793,20 +25788,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "fepd-circular-632-2014",
-      "title_en": "FEPD(Import Section)/125/2014-2632: Timely submission of the monthly statement regarding collection of Annual renewal fees of IRC to the corresponding regional office of CCI&E",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "fepd-circular-968-2022",
-      "title_en": "FEPD(Remi: -1)/1/2022-3968: Regarding Publicity and Taking Action on Offshore Tax Amnesty in Accordance With Income Tax Ordinance",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "fepd-circular-letter-01-2013",
       "title_en": "FEPD Circular Letter No. (Import Policy) 123/2013-01: Regarding circular of Finance Ministry, Internal Resources Division",
       "warnings": [],
@@ -25989,13 +25970,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "fepd-circular-letter-02-2025-20250108",
-      "title_en": "FEPD Circular No. 02: Issuance of Bank Guarantee/Standby Letter of Credit on behalf of importer in favor of foreign suppliers",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "fepd-circular-letter-03-2013",
       "title_en": "FEPD Circular Letter No. FEPD (Import Policy) 123/2013-03: Regarding Import Policy , 2012-2015",
       "warnings": [],
@@ -26075,13 +26049,6 @@
     {
       "slug": "fepd-circular-letter-03-2024",
       "title_en": "FEPD Circular Letter No. 03: Providing deemed export facilities to registered person (sub-contractor/manufacturer/supplier) for supply of goods to the local contractor against international tender .",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "fepd-circular-letter-03-2025",
-      "title_en": "FEPD Letter FEPD(LDA)147(1)/2025-1008: Time extension and clarification regarding FE Circular Letter no. 03; Date; 19/01/2025.",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -26395,13 +26362,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "fepd-circular-letter-06-2025-20250114",
-      "title_en": "FEPD Circular No. 06: Inland letters of credit (LCs) in foreign currencies-simplification of operational modalities",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "fepd-circular-letter-07-2012",
       "title_en": "FEPD Circular Letter No. 07: Regarding postponement of SRO no. 279-Law/2011, dated 06/09/2011 on import of salt and providing LC information on daily basis",
       "warnings": [],
@@ -26439,13 +26399,6 @@
     {
       "slug": "fepd-circular-letter-07-2017",
       "title_en": "FEPD Circular Letter No. 07: Foreign Donations (Voluntary Activities) Regulation Act, 2016",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "fepd-circular-letter-07-2017-20170214",
-      "title_en": "FEPD Circular No. 07: Validity of Letter of Credit Authorization Form (LCAF)",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -26745,13 +26698,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "fepd-circular-letter-10-2019-20190205",
-      "title_en": "FEPD Circular No. 10: Issuance of Letter of Credit Authorization Form (LCAF)",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "fepd-circular-letter-10-2020",
       "title_en": "FEPD Circular Letter No. 10: Release of foreign exchange on account of private travel and treatment abroad",
       "warnings": [],
@@ -26789,6 +26735,13 @@
     {
       "slug": "fepd-circular-letter-10-2025",
       "title_en": "FEPD Circular Letter No. 10: Issuance of repayment commitments as collaterals against external borrowing by resident entities",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "fepd-circular-letter-1008-2025",
+      "title_en": "FEPD Letter FEPD(LDA)147(1)/2025-1008: Time extension and clarification regarding FE Circular Letter no. 03; Date; 19/01/2025.",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -26859,13 +26812,6 @@
     {
       "slug": "fepd-circular-letter-11-2019",
       "title_en": "FEPD Circular Letter No. 11: Extension of validity period of Bangladesh Bank's approval for outward remittance",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "fepd-circular-letter-11-2019-20190311",
-      "title_en": "FEPD Circular No. 11: Issuance of transferable letters of credit (LCs) under cash LCAF",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -27312,13 +27258,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "fepd-circular-letter-15-2021-20210404",
-      "title_en": "FEPD Circular No. 15: Issuance of letters of credit (LCs) with realization clause",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "fepd-circular-letter-15-2022",
       "title_en": "FEPD Circular Letter No. 15: Easing disbursement of cash incentive against wage earners' remittance through legal channel",
       "warnings": [],
@@ -27725,6 +27664,13 @@
       "model": "official-bb-catalog"
     },
     {
+      "slug": "fepd-circular-letter-1923-2021",
+      "title_en": "FEPD Letter: FEPD(HRM)/30/2021-1923: Transfer of bank officials involved in foreign exchange transection reporting",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
       "slug": "fepd-circular-letter-20-2012",
       "title_en": "FEPD Circular Letter No. 20: Fish export prohibited",
       "warnings": [],
@@ -27790,13 +27736,6 @@
     {
       "slug": "fepd-circular-letter-20-2025",
       "title_en": "FEPD Circular Letter No. 20: Temporary suspension of export conditions for raw hides and wet blue leather for a period of three months",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "fepd-circular-letter-2022-2022",
-      "title_en": "FEPD Circular Letter No. 2022-4706: Encashment/Deposit of Foreign Currency held by resident Bangladeshi",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -28383,6 +28322,13 @@
       "model": "official-bb-catalog"
     },
     {
+      "slug": "fepd-circular-letter-2940-2020",
+      "title_en": "FEPD Letter FEPD(A&NFBP)/101/2020-2940: Updates on foreign exchange transactions",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
       "slug": "fepd-circular-letter-30-2013",
       "title_en": "FEPD Circular Letter No. 30: Issuance of Letter of Credit (LC) in accordance with Import Policy Order 2012-2015",
       "warnings": [],
@@ -28782,6 +28728,13 @@
       "model": "official-bb-catalog"
     },
     {
+      "slug": "fepd-circular-letter-4706-2022",
+      "title_en": "FEPD Circular Letter No. 2022-4706: Encashment/Deposit of Foreign Currency held by resident Bangladeshi",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
       "slug": "fepd-circular-letter-4948-2018",
       "title_en": "FEPD Letter No. 4948: Transfer of fund upto 0.03% against export proceeds of 100% export oriented garment industries to Central Fund (RMG sector) A/C maintained at Sonali Bank Ltd, Ramna Corporate Branch",
       "warnings": [],
@@ -28831,6 +28784,13 @@
       "model": "official-bb-catalog"
     },
     {
+      "slug": "fepd-circular-letter-6935-2024",
+      "title_en": "FEPD Letter No. FEPD(LDA)/147(1)/2024-6935: Discontinuation of submission of Wage Remittance related statements to Bangladesh Bank.",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
       "slug": "fepd-circular-letter-7559-2016",
       "title_en": "FEPD Letter No. 7559: Inviting opinion on the draft Guidelines on International Factoring",
       "warnings": [],
@@ -28840,27 +28800,6 @@
     {
       "slug": "fepd-circular-letter-823-2010",
       "title_en": "Circular Letter No.FEPD (Import) 123/2010-823: Verification of the import price of machinery/goods of projects before opening of Letter of Credit",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "fepd-circular-letter-923-2021",
-      "title_en": "FEPD Letter: FEPD(HRM)/30/2021-1923: Transfer of bank officials involved in foreign exchange transection reporting",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "fepd-circular-letter-935-2024",
-      "title_en": "FEPD Letter No. FEPD(LDA)/147(1)/2024-6935: Discontinuation of submission of Wage Remittance related statements to Bangladesh Bank.",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "fepd-circular-letter-940-2020",
-      "title_en": "FEPD Letter FEPD(A&NFBP)/101/2020-2940: Updates on foreign exchange transactions",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -30021,6 +29960,13 @@
       "model": "official-bb-catalog"
     },
     {
+      "slug": "gbsrd-circular-letter-03-2015",
+      "title_en": "GBSRD Circular Letter No. 03: Amendment of Policy regarding 10 taka Account Holders Small/ Marginal/ Landless/ Natural Disaster Affected Farmers and Small or Micro Traders under Financial Inclusion Program",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
       "slug": "go-circular-letter-01-2023",
       "title_en": "GO Circular Letter No. 01: Ex-Bangladesh travel of Managing Director/CEO of Banks/Financial Institutions.",
       "warnings": [],
@@ -30070,7 +30016,14 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "ipff-circular-01-2018",
+      "slug": "icd-circular-01-2002",
+      "title_en": "ICD Circular No. 01",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "ipffii-circular-01-2018",
       "title_en": "IPFF II Circular No. 01: Financing Facility under the Investment Promotion and Financing Facility II (IPFF II) Project",
       "warnings": [],
       "human_reviewed": false,
@@ -30133,8 +30086,22 @@
       "model": "official-bb-catalog"
     },
     {
+      "slug": "ismd-circular-letter-01-2024",
+      "title_en": "ISMD Circular Letter No. 1/2024: Master Circular regarding submission of data to Integrated Supervision System (ISS)",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
       "slug": "ismd-circular-letter-02-2022",
       "title_en": "ISMD Circular Letter No. 02: Regarding Submission of Data to Integrated Supervision System",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "ismd-circular-letter-03-2022",
+      "title_en": "ISMD Circular Letter No. 3: Master Circular Regarding Submission of Data to Integrated Supervision System (ISS)",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -30149,20 +30116,6 @@
     {
       "slug": "ismd-master-circular-01-2020",
       "title_en": "ISMD Circular No. 01: Master Circular Regarding Submission of Data to Integrated Supervision System(ISS)",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "ismd-master-circular-01-2024",
-      "title_en": "ISMD Circular Letter No. 1/2024: Master Circular regarding submission of data to Integrated Supervision System (ISS)",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "ismd-master-circular-03-2022",
-      "title_en": "ISMD Circular Letter No. 3: Master Circular Regarding Submission of Data to Integrated Supervision System (ISS)",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -31988,6 +31941,20 @@
       "model": "official-bb-catalog"
     },
     {
+      "slug": "pssd-circular-letter-01-2026",
+      "title_en": "PSSD Circular Letter No. 01: MFS Template | PSP Template | PSO Template",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "scd-circular-01-2024",
+      "title_en": "SD Circular no 01: The Special Regulations of Bangladesh Bank,2024",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
       "slug": "sd-circular-01-2010",
       "title_en": "SD Circular No. 01: Regarding of SBS-2 and SBS-3 Reporting",
       "warnings": [],
@@ -32044,22 +32011,8 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "sd-circular-01-2024",
-      "title_en": "SD Circular no 01: The Special Regulations of Bangladesh Bank,2024",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "sd-circular-01-2024-20241126",
       "title_en": "SD Circular No. 01: Regarding the inclusion of OBU (Offshore Banking Units) data in SBS-2, SBS-3, and interest rate statements.",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "sd-circular-01-2025",
-      "title_en": "STD Circular No. 01: Regarding the submission of Islamic Financial Transactions related data by NBFCs through data template",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -32100,20 +32053,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "sd-circular-02-2024",
-      "title_en": "STD Circular No. 02: Reporting of loan classification in SBS-3 and Loans and Advances Distributed by Rate of Interest Statement",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "sd-circular-02-2025",
-      "title_en": "STD Circular No. 02: Regarding submission of cards’ (credit/debit/prepaid/other) information on a monthly basis through the web portal as per operation manual.",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "sd-circular-03-2014",
       "title_en": "SD Circular No. 03: Submission of returns on Foreign Direct Investment (FDI), Private Sector External Debt (PSED) and Portfolio Investment (PI) in prescribed Form (FI-1, FI-2, ED-1, ED-2, STED and PI) / RIT on monthly/ quarterly basis",
       "warnings": [],
@@ -32137,13 +32076,6 @@
     {
       "slug": "sd-circular-03-2022",
       "title_en": "SD Circular No. 03: Regarding Allocation of OBU code for Bank Companies.",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "sd-circular-03-2024",
-      "title_en": "STD Circular No. 03: Reporting in RITs of deposits and loans & advances distributed by rate of interest. Deposit Template | Loans and Advance Template",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -32219,13 +32151,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "sd-circular-letter-01-2020",
-      "title_en": "STD Circular Letter No. 01: Regarding Remittance Reporting received from Bangladeshi Mariner/ Aircraft Pilot.",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "sd-circular-letter-01-2022",
       "title_en": "SD Circular Letter No. 01: Regarding Submission of NBFI 2, NBFI 3 and Other Returns",
       "warnings": [],
@@ -32235,13 +32160,6 @@
     {
       "slug": "sd-circular-letter-01-2023",
       "title_en": "SD Circular Letter No. 01: Regarding data submission of Private Sector Medium and Long Term (MLT) Debt according to new time schedule.",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "sd-circular-letter-01-2025",
-      "title_en": "STD Circular Letter No. 01: Regarding updated format of NBFI-2 and NBFI-3 returns",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -32268,13 +32186,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "sd-circular-letter-02-2025",
-      "title_en": "STD Circular Letter No. 02: Submission of monthly e-Banking and e-Commerce returns through Revised RIT",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "sd-circular-letter-03-2015",
       "title_en": "SD Circular Letter No. 03Submission of Returns on Foreign Direct Investment (FDI), Private Sector External Debt (PSED) and Portfolio Investment (PI) in prescribed Form (FI-1, FI-2, ED-1, ED-2, STED & PI)/ RIT on monthly/quarterly basis",
       "warnings": [],
@@ -32282,29 +32193,8 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "sd-circular-letter-03-2025",
-      "title_en": "STD Circular Letter No. 03: Reporting in RITs of deposits and loans & advances of NBFCs distributed by rate of interest. Deposit Template | Loans and Advances Template",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "sd-circular-letter-04-2022",
       "title_en": "SD Circular Letter No. 04: Regarding Update of District Code for Remittance Reporting Input Template",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "sd-circular-letter-04-2025",
-      "title_en": "STD Circular Letter No. 04: Regarding the reporting of loans and advances distributed in the Cottage, Micro, Small, and Medium Enterprises (CMSME) sector in the quarterly SBS-3 statement.",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "sd-circular-letter-05-2025",
-      "title_en": "STD Circular Letter No. 05: Regarding Loan Classification Reporting in SBS-3 and Monthly Loans and Advances Distributed by Interest Rate Statements",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -32933,13 +32823,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "sfd-circular-letter-03-2015-20150331",
-      "title_en": "GBSRD Circular Letter No. 03: Amendment of Policy regarding 10 taka Account Holders Small/ Marginal/ Landless/ Natural Disaster Affected Farmers and Small or Micro Traders under Financial Inclusion Program",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "sfd-circular-letter-03-2016",
       "title_en": "SFD Circular Letter No. 03: Distribution of relief in the flood affected areas under Corporate Social Responsibility Activities.",
       "warnings": [],
@@ -33095,7 +32978,7 @@
     },
     {
       "slug": "smedp-2-circular-01-2026",
-      "title_en": "SMEDP-2 Circular No. 01",
+      "title_en": "SMEDP-2 Circular No. 01: CMSME Refinance Scheme Under SMEDP-2",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -33108,15 +32991,15 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "smedp-2-circular-letter-02-2021",
-      "title_en": "SMEDP-2 Circular Letter No. 02: Enhancement of Refinance Ceiling and Working Capital Limit under SMEDP-2",
+      "slug": "smedp-2-circular-letter-01-2025",
+      "title_en": "SMEDP-2 Circular Letter No. 01: Regarding the compliance with the guidelines of the master circular issued by SMESPD on March 17, 2025, concerning the refinancing from the revolving fund established under the SMEDP-2 project.",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
     },
     {
-      "slug": "smedp-2-master-circular-01-2025",
-      "title_en": "SMEDP-2 Circular Letter No. 01: Regarding the compliance with the guidelines of the master circular issued by SMESPD on March 17, 2025, concerning the refinancing from the revolving fund established under the SMEDP-2 project.",
+      "slug": "smedp-2-circular-letter-02-2021",
+      "title_en": "SMEDP-2 Circular Letter No. 02: Enhancement of Refinance Ceiling and Working Capital Limit under SMEDP-2",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -33283,6 +33166,13 @@
       "model": "official-bb-catalog"
     },
     {
+      "slug": "smespd-circular-03-2017",
+      "title_en": "SMESPD Circular No. 03: Amendment of Section 2.2 and 2.3 of SMESPD Master Circular No. 01/2016 regarding SME financing",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
       "slug": "smespd-circular-03-2020",
       "title_en": "SMESPD Circular No. 03: Credit Guarantee Scheme for Cottage, Micro and Small Enterprises",
       "warnings": [],
@@ -33418,6 +33308,13 @@
     {
       "slug": "smespd-circular-letter-01-2015",
       "title_en": "SMESPD Circular Letter No. 01: Establishment of Women Entrepreneur's Dedicated Desk/Help Desk",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "smespd-circular-letter-01-2016",
+      "title_en": "SMESPD Circular Letter No. 01: Amendment of Master Circular on SME Financing",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -33913,13 +33810,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "smespd-master-circular-01-2016",
-      "title_en": "SMESPD Circular Letter No. 01: Amendment of Master Circular on SME Financing",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "smespd-master-circular-01-2016-20160107",
       "title_en": "SMESPD Circular No. 01: Master Circular on SME Financing",
       "warnings": [],
@@ -33948,15 +33838,64 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "smespd-master-circular-03-2017",
-      "title_en": "SMESPD Circular No. 03: Amendment of Section 2.2 and 2.3 of SMESPD Master Circular No. 01/2016 regarding SME financing",
+      "slug": "smespd-master-circular-04-2015",
+      "title_en": "SMESPD Circular No. 04: Master Circular on SME Financing",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
     },
     {
-      "slug": "smespd-master-circular-04-2015",
-      "title_en": "SMESPD Circular No. 04: Master Circular on SME Financing",
+      "slug": "spa-circular-01-2019",
+      "title_en": "S.P.A Circular No. 01: Regarding Online purchase of tickets by foreign nationals and resident Bangladeshis for travelling abroad.",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "spa-circular-01-2020",
+      "title_en": "SPA Circular No. 01: Remittance of surplus earnings by foreign airlines operating in Bangladesh.",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "spa-circular-01-2021",
+      "title_en": "SPA Circular No. 01: Purchase of fuel/oil in foreign exchange by airlines/shippinglines or their agents in Bangladesh",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "spa-circular-01-2023",
+      "title_en": "SPA Circular No. 01: Submission of statement by Bangladeshi Shipping Companies/Airlines",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "spa-circular-02-2021",
+      "title_en": "SPA Circular No. 02: Operations of resident entities working as general sales agents and shipping agents of foreign airlines/shipping lines in Bangladesh",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "spa-circular-02-2023",
+      "title_en": "SPA Circular No. 02: Foreign currency accounts in the names of Bangladeshi Shipping Companies and Airlines",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "spa-circular-03-2023",
+      "title_en": "SPA Circular No. 03: Generation of “Information of freight charge on prepaid basis against export”& “Information of freight charge against FOB (or similar term) import” by using Bangladesh Bank Online Export Monitoring System (OEMS) & Bangladesh Bank Online Import Monitoring System (OIMS) respectively.",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "spa-circular-letter-02-2022",
+      "title_en": "SPA Circular Letter No. 02: Purchase of fuel/oil in foreign exchange by Airlines/ Shipping lines or their agents in Bangladesh.",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -34004,8 +33943,36 @@
       "model": "official-bb-catalog"
     },
     {
+      "slug": "std-circular-01-2025",
+      "title_en": "STD Circular No. 01: Regarding the submission of Islamic Financial Transactions related data by NBFCs through data template",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "std-circular-02-2024",
+      "title_en": "STD Circular No. 02: Reporting of loan classification in SBS-3 and Loans and Advances Distributed by Rate of Interest Statement",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "std-circular-02-2025",
+      "title_en": "STD Circular No. 02: Regarding submission of cards’ (credit/debit/prepaid/other) information on a monthly basis through the web portal as per operation manual.",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
       "slug": "std-circular-02-2026",
       "title_en": "STD Circular No. 02: Reporting of SBS-2 & SBS-3 Statements through RITs.",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "std-circular-03-2024",
+      "title_en": "STD Circular No. 03: Reporting in RITs of deposits and loans & advances distributed by rate of interest. Deposit Template | Loans and Advance Template",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -34018,8 +33985,50 @@
       "model": "official-bb-catalog"
     },
     {
+      "slug": "std-circular-letter-01-2020",
+      "title_en": "STD Circular Letter No. 01: Regarding Remittance Reporting received from Bangladeshi Mariner/ Aircraft Pilot.",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "std-circular-letter-01-2025",
+      "title_en": "STD Circular Letter No. 01: Regarding updated format of NBFI-2 and NBFI-3 returns",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
       "slug": "std-circular-letter-01-2026",
       "title_en": "STD Circular Letter No. 01 Regarding the Submission of Islamic Financial Transactions-Related Data through the Updated Data Template for Banks and NBFCs",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "std-circular-letter-02-2025",
+      "title_en": "STD Circular Letter No. 02: Submission of monthly e-Banking and e-Commerce returns through Revised RIT",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "std-circular-letter-03-2025",
+      "title_en": "STD Circular Letter No. 03: Reporting in RITs of deposits and loans & advances of NBFCs distributed by rate of interest. Deposit Template | Loans and Advances Template",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "std-circular-letter-04-2025",
+      "title_en": "STD Circular Letter No. 04: Regarding the reporting of loans and advances distributed in the Cottage, Micro, Small, and Medium Enterprises (CMSME) sector in the quarterly SBS-3 statement.",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "std-circular-letter-05-2025",
+      "title_en": "STD Circular Letter No. 05: Regarding Loan Classification Reporting in SBS-3 and Monthly Loans and Advances Distributed by Interest Rate Statements",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"

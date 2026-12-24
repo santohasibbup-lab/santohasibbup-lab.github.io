@@ -1,7 +1,32 @@
 {
-  "generated_at": "2026-12-23T11:22:04.543Z",
-  "total_missing": 6,
+  "generated_at": "2026-12-24T04:10:31.230Z",
+  "total_missing": 3,
   "stubs": [
+    {
+      "slug": "stub-fid-circular-letter-06-2002",
+      "family": "FID",
+      "issuer": "FID",
+      "type": "circular-letter",
+      "number": 6,
+      "year": 2002,
+      "date": "2002-07-07",
+      "raw_texts": [
+        "FID Circular Letter No: 06, Dated 07 July, 2002"
+      ],
+      "raw_texts_en": [
+        "FID Circular Letter No: 06, Dated 07 July, 2002"
+      ],
+      "cited_by": [
+        {
+          "slug": "dfim-circular-letter-06-2011",
+          "label": "DFIM Circular Letter No. 06 (2011)",
+          "relation": "repeals",
+          "context_en": "Cancellation of FID Circular Letter No: 06, Dated 07 July, 2002",
+          "date_issued": "2011-02-23"
+        }
+      ],
+      "citation_count": 1
+    },
     {
       "slug": "stub-bfiu-circular-letter-01",
       "family": "BFIU",
@@ -48,106 +73,6 @@
           "relation": "clarifies",
           "context_en": "Clarification of DOS Circular Letter No. 20 & 21",
           "date_issued": "2014-07-24"
-        }
-      ],
-      "citation_count": 1
-    },
-    {
-      "slug": "stub-fepd-circular-13",
-      "family": "FEPD",
-      "issuer": "FE",
-      "type": "circular",
-      "number": 13,
-      "year": null,
-      "date": null,
-      "raw_texts": [
-        "FE Circular No-13"
-      ],
-      "raw_texts_en": [
-        "FE Circular No-13"
-      ],
-      "cited_by": [
-        {
-          "slug": "fe-circular-14-2008",
-          "label": "FE Circular No. 14 (2008)",
-          "relation": "refers_to",
-          "context_en": "Amendmant of FE Circular No-13, Date: 20-09-2008",
-          "date_issued": "2008-10-14"
-        }
-      ],
-      "citation_count": 1
-    },
-    {
-      "slug": "stub-fepd-circular-31",
-      "family": "FEPD",
-      "issuer": "FE",
-      "type": "circular",
-      "number": 31,
-      "year": null,
-      "date": null,
-      "raw_texts": [
-        "FE Circular No. 31"
-      ],
-      "raw_texts_en": [
-        "FE Circular No. 31"
-      ],
-      "cited_by": [
-        {
-          "slug": "fepd-1-circular-letter-03-2026",
-          "label": "FEPD-1 Circular Letter No. 03 (2026)",
-          "relation": "amends",
-          "context_en": "Modification of paragraph 7 of FE Circular No. 31, dated July 31, 2025",
-          "date_issued": "2026-02-26"
-        }
-      ],
-      "citation_count": 1
-    },
-    {
-      "slug": "stub-fepd-circular-letter-03",
-      "family": "FEPD",
-      "issuer": "FE",
-      "type": "circular-letter",
-      "number": 3,
-      "year": null,
-      "date": null,
-      "raw_texts": [
-        "FE Circular Letter no. 03"
-      ],
-      "raw_texts_en": [
-        "FE Circular Letter no. 03"
-      ],
-      "cited_by": [
-        {
-          "slug": "fepd-circular-letter-03-2025",
-          "label": "FEPD Circular Letter No. 08 (2025)",
-          "relation": "in_continuation_of",
-          "context_en": "Time extension and clarification regarding FE Circular Letter no. 03; Date; 19/01/2025.",
-          "date_issued": "2025-02-20"
-        }
-      ],
-      "citation_count": 1
-    },
-    {
-      "slug": "stub-fid-circular-letter-06",
-      "family": "FID",
-      "issuer": "FID",
-      "type": "circular-letter",
-      "number": 6,
-      "year": null,
-      "date": null,
-      "raw_texts": [
-        "FID Circular Letter No: 06"
-      ],
-      "raw_texts_en": [
-        "FID Circular Letter No: 06"
-      ],
-      "cited_by": [
-        {
-          "slug": "dfim-circular-letter-06-2011",
-          "label": "DFIM Circular Letter No. 06 (2011)",
-          "relation": "repeals",
-          "context_en": "Cancellation of FID Circular Letter No: 06, Dated 07 July, 2002",
-          "date_issued": "2011-02-23"
         }
       ],
       "citation_count": 1

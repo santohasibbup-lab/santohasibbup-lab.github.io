@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-23T11:21:30.262Z",
-  "total_runs": 10,
+  "updated_at": "2026-12-24T04:10:22.123Z",
+  "total_runs": 12,
   "runs": [
     {
-      "run_id": "sync-2026-12-23-112130",
-      "ran_at": "2026-12-23T11:21:30.262Z",
-      "date": "2026-12-23",
+      "run_id": "sync-2026-12-24-041022",
+      "ran_at": "2026-12-24T04:10:22.123Z",
+      "date": "2026-12-24",
       "status": "ok",
       "watch_folder": {
-        "configured": false,
-        "dir": null,
-        "status": "skipped",
+        "configured": true,
+        "dir": "C:\\Users\\20240197\\Downloads\\BB-Circulars",
+        "status": "ok",
         "imported": [],
         "skipped": 0
       },
@@ -24,8 +24,8 @@
       },
       "bb": {
         "status": "ok",
-        "total_listed": 4859,
-        "added": 1,
+        "total_listed": 4860,
+        "added": 0,
         "updated": 0,
         "pdfs_vaulted": 0,
         "latest_date_issued": "2026-12-23",
@@ -42,9 +42,71 @@
       "pending_pdfs": 0,
       "failed_pdfs": 0,
       "archive": {
-        "total_circulars": 4862,
+        "total_circulars": 4863,
         "official_vaulted": 76,
-        "official_portal_linked": 4786,
+        "official_portal_linked": 4787,
+        "specimen_pdfs": 0,
+        "active_departments": 31,
+        "total_departments": 31,
+        "covered_subtopics": 27,
+        "total_subtopics": 27,
+        "total_edges": 23,
+        "total_stubs": 3,
+        "qa_warnings": 1
+      },
+      "build_status": "ok",
+      "link_check_status": "ok",
+      "report_path": "reports/daily-sync-2026-12-24.md",
+      "notes": [
+        "Live BFIU portal synced: 89 listed, 0 added, 0 new PDF(s) vaulted.",
+        "Live BB portal synced: 4860 listed, 0 added, 0 updated, 0 new PDF(s) vaulted, latest 2026-12-23.",
+        "No new unprocessed PDFs found in inbox/; citation graph and QA report verified.",
+        "Storage vault synced: 4863 circulars, 76 vaulted official / 4787 portal-linked official / 0 specimen, integrity=OK."
+      ]
+    },
+    {
+      "run_id": "sync-2026-12-24-040125",
+      "ran_at": "2026-12-24T04:01:25.420Z",
+      "date": "2026-12-24",
+      "status": "ok",
+      "watch_folder": {
+        "configured": true,
+        "dir": "C:\\Users\\20240197\\Downloads\\BB-Circulars",
+        "status": "ok",
+        "imported": [],
+        "skipped": 0
+      },
+      "feed": {
+        "configured": false,
+        "url": null,
+        "status": "skipped",
+        "reason": null,
+        "downloaded": [],
+        "notices": []
+      },
+      "bb": {
+        "status": "error",
+        "total_listed": 0,
+        "added": 0,
+        "updated": 0,
+        "pdfs_vaulted": 0,
+        "latest_date_issued": null,
+        "reason": "BB portal fetch error: fetch failed. Existing catalog preserved."
+      },
+      "bfiu": {
+        "status": "ok",
+        "total_listed": 89,
+        "added": 0,
+        "pdfs_vaulted": 0,
+        "reason": null
+      },
+      "ingested": [],
+      "pending_pdfs": 0,
+      "failed_pdfs": 0,
+      "archive": {
+        "total_circulars": 4861,
+        "official_vaulted": 76,
+        "official_portal_linked": 4785,
         "specimen_pdfs": 0,
         "active_departments": 31,
         "total_departments": 31,
@@ -56,12 +118,75 @@
       },
       "build_status": "ok",
       "link_check_status": "ok",
-      "report_path": "reports/daily-sync-2026-12-23.md",
+      "report_path": "reports/daily-sync-2026-12-24.md",
       "notes": [
         "Live BFIU portal synced: 89 listed, 0 added, 0 new PDF(s) vaulted.",
-        "Live BB portal synced: 4859 listed, 1 added, 0 updated, 0 new PDF(s) vaulted, latest 2026-12-23.",
+        "Live BB portal (error): BB portal fetch error: fetch failed. Existing catalog preserved.",
         "No new unprocessed PDFs found in inbox/; citation graph and QA report verified.",
-        "Storage vault synced: 4862 circulars, 76 vaulted official / 4786 portal-linked official / 0 specimen, integrity=OK."
+        "Storage vault synced: 4861 circulars, 76 vaulted official / 4785 portal-linked official / 0 specimen, integrity=OK."
+      ]
+    },
+    {
+      "run_id": "sync-2026-12-24-040125",
+      "ran_at": "2026-12-24T04:01:25.485Z",
+      "date": "2026-12-24",
+      "status": "partial",
+      "watch_folder": {
+        "configured": true,
+        "dir": "C:\\Users\\20240197\\Downloads\\BB-Circulars",
+        "status": "missing",
+        "imported": [],
+        "skipped": 0
+      },
+      "feed": {
+        "configured": false,
+        "url": null,
+        "status": "skipped",
+        "reason": null,
+        "downloaded": [],
+        "notices": []
+      },
+      "bb": {
+        "status": "error",
+        "total_listed": 0,
+        "added": 0,
+        "updated": 0,
+        "pdfs_vaulted": 0,
+        "latest_date_issued": null,
+        "reason": "BB portal fetch error: fetch failed. Existing catalog preserved."
+      },
+      "bfiu": {
+        "status": "error",
+        "total_listed": 0,
+        "added": 0,
+        "pdfs_vaulted": 0,
+        "reason": "Failed to reach BFIU robots.txt: fetch failed"
+      },
+      "ingested": [],
+      "pending_pdfs": 0,
+      "failed_pdfs": 0,
+      "archive": {
+        "total_circulars": 4861,
+        "official_vaulted": 76,
+        "official_portal_linked": 4785,
+        "specimen_pdfs": 0,
+        "active_departments": 31,
+        "total_departments": 31,
+        "covered_subtopics": 27,
+        "total_subtopics": 27,
+        "total_edges": 23,
+        "total_stubs": 6,
+        "qa_warnings": 0
+      },
+      "build_status": "skipped",
+      "link_check_status": "skipped",
+      "report_path": "reports/daily-sync-2026-12-24.md",
+      "notes": [
+        "Configured watch folder does not exist: C:\\Users\\20240197\\Downloads\\BB-Circulars",
+        "Live BFIU portal (error): Failed to reach BFIU robots.txt: fetch failed",
+        "Live BB portal (error): BB portal fetch error: fetch failed. Existing catalog preserved.",
+        "No new unprocessed PDFs found in inbox/; citation graph and QA report verified.",
+        "Storage vault synced: 4861 circulars, 76 vaulted official / 4785 portal-linked official / 0 specimen, integrity=OK."
       ]
     },
     {

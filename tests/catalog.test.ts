@@ -480,4 +480,175 @@ describe('live BB portal parser and sync', () => {
     // Unified corpus loads both BFIU (1) and BB (8) with zero collisions
     expect(loadAllCirculars(paths.circularsDir)).toHaveLength(9);
   });
+
+  it('captures dated citations with commas/semicolons, handles year-first and 5-digit numbers, routes SPA/IPFF II to SPCD, avoids L-suffix false positives, and regenerates stale slugs', async () => {
+    const { paths, departments } = makeTempWorkspace();
+
+    // 1. Citation references with ", dated Month DD, YYYY" and "; Date; DD/MM/YYYY"
+    const ref1 = extractTitleReferences(
+      'FEPD-1 Circular Letter No. 03: Modification of paragraph 7 of FE Circular No. 31, dated July 31, 2025',
+      { family: 'FEPD', issuer: 'FEPD-1', type: 'circular-letter', number: 3, year: 2026 },
+      departments
+    );
+    expect(ref1).toHaveLength(1);
+    expect(ref1[0].target.family).toBe('FEPD');
+    expect(ref1[0].target.number).toBe(31);
+    expect(ref1[0].target.year).toBe(2025);
+    expect(ref1[0].target.date).toBe('2025-07-31');
+
+    const ref2 = extractTitleReferences(
+      'FEPD Letter FEPD(LDA)147(1)/2025-1008: Time extension and clarification regarding FE Circular Letter no. 03; Date; 19/01/2025.',
+      { family: 'FEPD', issuer: 'FEPD', type: 'circular-letter', number: 1008, year: 2025 },
+      departments
+    );
+    expect(ref2).toHaveLength(1);
+    expect(ref2[0].target.family).toBe('FEPD');
+    expect(ref2[0].target.type).toBe('circular-letter');
+    expect(ref2[0].target.number).toBe(3);
+    expect(ref2[0].target.year).toBe(2025);
+    expect(ref2[0].target.date).toBe('2025-01-19');
+
+    // 2. Seed a poisoned slug whose key already matches (simulating stale slug preserved across prior sync)
+    writeJsonFile(path.join(paths.dataDir, 'catalog', 'bb-official-catalog.json'), [
+      CircularSchema.parse({
+        slug: 'fepd-circular-letter-06-2025-20250114',
+        key: { family: 'FEPD', issuer: 'FEPD', type: 'circular', number: 6, year: 2025 },
+        memo_no: null,
+        title_en: 'FEPD Circular No. 06: Inland letters of credit (LCs)',
+        title_bn: null,
+        date_issued: '2025-01-14',
+        date_effective: null,
+        original_language: 'en',
+        addressees: [],
+        signatory: null,
+        body_en: 'old',
+        body_original: 'old',
+        summary_en: 'old',
+        key_points_en: [],
+        annexures: [],
+        topics: ['import/lc'],
+        tags: [],
+        applies_to: [],
+        references: [],
+        status: 'active',
+        source: {
+          sha256: '',
+          pdf_path: '',
+          original_filename: 'jan142025fepd06e.pdf',
+          pages: 0,
+          official_pdf_urls: { english: 'https://www.bb.org.bd/mediaroom/circulars/fepd/jan142025fepd06e.pdf' },
+          provenance_tier: 'official-portal-linked',
+        },
+        pipeline: { model: 'official-bb-catalog', prompt_version: 'catalog-v1', extracted_at: '2025-01-14T00:00:00Z', qa_warnings: [], human_reviewed: false },
+      }),
+    ]);
+
+    const html = `
+      <table><tbody>
+        <tr>
+          <td>14/01/25</td>
+          <td>FEPD Circular No. 06: Inland letters of credit (LCs)</td>
+          <td><a href="https://www.bb.org.bd/mediaroom/circulars/fepd/jan142025fepd06e.pdf">English</a></td>
+          <td>Not Available</td>
+        </tr>
+        <tr>
+          <td>09/02/25</td>
+          <td>FEPD Circular Letter No. 06: Retention of export proceeds</td>
+          <td><a href="https://www.bb.org.bd/mediaroom/circulars/fepd/feb092025fepdl06e.pdf">English</a></td>
+          <td>Not Available</td>
+        </tr>
+        <tr>
+          <td>10/12/12</td>
+          <td>DCM Circular No. 2012/04: Note Refund Regulations-2012</td>
+          <td>Not Available</td>
+          <td><a href="https://www.bb.org.bd/mediaroom/circulars/dcm/dec102012dcm04.pdf">Bangla</a></td>
+        </tr>
+        <tr>
+          <td>07/09/22</td>
+          <td>FEPD Circular Letter No. 2022-4706: Encashment of Foreign Currency</td>
+          <td>Not Available</td>
+          <td><a href="https://www.bb.org.bd/mediaroom/circulars/fepd/sep072022fepdl2022-4706.pdf">Bangla</a></td>
+        </tr>
+        <tr>
+          <td>30/10/03</td>
+          <td>FEID Circular Letter No. 11702</td>
+          <td>Not Available</td>
+          <td><a href="https://www.bb.org.bd/mediaroom/circulars/feid/oct302003feid11702.pdf">Bangla</a></td>
+        </tr>
+        <tr>
+          <td>20/02/25</td>
+          <td>FEPD Letter FEPD(LDA)147(1)/2025-1008: Time extension</td>
+          <td><a href="https://www.bb.org.bd/mediaroom/circulars/fepd/feb202025fepdl1008e.pdf">English</a></td>
+          <td>Not Available</td>
+        </tr>
+        <tr>
+          <td>10/04/23</td>
+          <td>SPA Circular No. 01: Shipping Companies statement</td>
+          <td><a href="https://www.bb.org.bd/mediaroom/circulars/feod/apr102023feod01e.pdf">English</a></td>
+          <td>Not Available</td>
+        </tr>
+        <tr>
+          <td>19/06/19</td>
+          <td>S.P.A Circular No. 01: Online purchase of tickets</td>
+          <td><a href="https://www.bb.org.bd/mediaroom/circulars/fepd/jun192019fepd01e.pdf">English</a></td>
+          <td>Not Available</td>
+        </tr>
+        <tr>
+          <td>25/10/23</td>
+          <td>IPFF II Circular No. 01: Amendment of Operations Manual</td>
+          <td><a href="https://www.bb.org.bd/mediaroom/circulars/ipffii/oct252023ipffii01e.pdf">English</a></td>
+          <td>Not Available</td>
+        </tr>
+        <tr>
+          <td>26/02/26</td>
+          <td>Cancellation of Notice X</td>
+          <td>Not Available</td>
+          <td><a href="https://www.bb.org.bd/mediaroom/circulars/spcd/feb262026fcl04.pdf">Bangla</a></td>
+        </tr>
+      </tbody></table>
+    `;
+
+    const mockFetch: typeof fetch = async () => new Response(html, { status: 200 });
+    const res = await syncLiveBbPortal(paths, { fetchImpl: mockFetch, vaultPdfs: false, politeDelayMs: 0 });
+    expect(res.status).toBe('ok');
+    const bb = JSON.parse(fs.readFileSync(res.catalogPath, 'utf-8'));
+
+    // Stale slug regenerated cleanly with no collision suffix
+    const fepdCirc06 = bb.find((c: { source: { original_filename: string } }) => c.source.original_filename === 'jan142025fepd06e.pdf');
+    const fepdLetter06 = bb.find((c: { source: { original_filename: string } }) => c.source.original_filename === 'feb092025fepdl06e.pdf');
+    expect(fepdCirc06.slug).toBe('fepd-circular-06-2025');
+    expect(fepdLetter06.slug).toBe('fepd-circular-letter-06-2025');
+
+    // Year-first and 5-digit numbers
+    const dcm = bb.find((c: { source: { original_filename: string } }) => c.source.original_filename === 'dec102012dcm04.pdf');
+    expect(dcm.key.number).toBe(4);
+    expect(dcm.key.year).toBe(2012);
+
+    const fepd4706 = bb.find((c: { source: { original_filename: string } }) => c.source.original_filename === 'sep072022fepdl2022-4706.pdf');
+    expect(fepd4706.key.number).toBe(4706);
+
+    const feid11702 = bb.find((c: { source: { original_filename: string } }) => c.source.original_filename === 'oct302003feid11702.pdf');
+    expect(feid11702.key.number).toBe(11702);
+
+    const fepd1008 = bb.find((c: { source: { original_filename: string } }) => c.source.original_filename === 'feb202025fepdl1008e.pdf');
+    expect(fepd1008.key.number).toBe(1008);
+
+    // SPA / S.P.A and IPFF II routed cleanly to SPCD
+    const spa2023 = bb.find((c: { source: { original_filename: string } }) => c.source.original_filename === 'apr102023feod01e.pdf');
+    expect(spa2023.key.family).toBe('SPCD');
+    expect(spa2023.key.issuer).toBe('SPA');
+
+    const spa2019 = bb.find((c: { source: { original_filename: string } }) => c.source.original_filename === 'jun192019fepd01e.pdf');
+    expect(spa2019.key.family).toBe('SPCD');
+    expect(spa2019.key.issuer).toBe('SPA');
+
+    const ipffii = bb.find((c: { source: { original_filename: string } }) => c.source.original_filename === 'oct252023ipffii01e.pdf');
+    expect(ipffii.key.family).toBe('SPCD');
+    expect(ipffii.key.issuer).toBe('IPFFII');
+
+    // Unknown department ending in 'L' (FCL) is NOT misclassified as circular-letter
+    const fcl = bb.find((c: { source: { original_filename: string } }) => c.source.original_filename === 'feb262026fcl04.pdf');
+    expect(fcl.key.type).toBe('circular');
+    expect(fcl.key.number).toBe(4);
+  });
 });
