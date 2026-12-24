@@ -1,13 +1,13 @@
 # Daily Circular Sync Report (2026-12-24)
 
-- **Run ID:** `sync-2026-12-24-105823`
-- **Timestamp:** `2026-12-24T10:58:23.297Z`
+- **Run ID:** `sync-2026-12-24-111546`
+- **Timestamp:** `2026-12-24T11:15:46.903Z`
 - **Status:** **OK**
 - **Schedule:** Daily at 10:00 AM Asia/Dhaka
 
 ## Channel Results
 
-- **Live BB portal:** ok (4861 listed, 1 added, 1 updated, 0 PDFs vaulted, latest 2026-12-24)
+- **Live BB portal:** ok (4861 listed, 0 added, 0 updated, 0 PDFs vaulted, latest 2026-12-24)
 - **Live BFIU portal:** ok (89 listed, 0 added, 0 PDFs vaulted)
 - **Watch folder:** Not configured (`CIRCULAR_WATCH_DIR` unset)
 - **Optional feed:** Not configured (`CIRCULAR_FEED_URL` unset)
@@ -30,6 +30,6 @@
 ## Notes
 
 - Live BFIU portal synced: 89 listed, 0 added, 0 new PDF(s) vaulted.
-- Live BB portal synced: 4861 listed, 1 added, 1 updated, 0 new PDF(s) vaulted, latest 2026-12-24.
+- Live BB portal synced: 4861 listed, 0 added, 0 updated, 0 new PDF(s) vaulted, latest 2026-12-24.
 - No new unprocessed PDFs found in inbox/; citation graph and QA report verified.
 - Storage vault synced: 4864 circulars, 76 vaulted official / 4788 portal-linked official / 0 specimen, integrity=OK.
