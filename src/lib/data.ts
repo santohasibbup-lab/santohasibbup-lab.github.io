@@ -110,6 +110,21 @@ export function getCircularBySlug(slug: string): Circular | null {
   return _circularsBySlugCache?.get(slug) ?? null;
 }
 
+export function hasExtractedFullText(c: Circular): boolean {
+  const isRichModel =
+    c.pipeline.model === 'local-pdf-extract' ||
+    c.pipeline.model.startsWith('gemini') ||
+    c.pipeline.model === 'official-pdf-attached';
+  if (!isRichModel) return false;
+  if (
+    c.body_en.includes('Indexed from the live official') ||
+    c.body_en.includes('Full text extraction and literal Bangla')
+  ) {
+    return false;
+  }
+  return c.body_en.trim().length > 60;
+}
+
 export function getCircularProvenance(
   c: Circular
 ): 'official-pdf-vaulted' | 'official-portal-linked' | 'bilingual-specimen' {
@@ -122,6 +137,7 @@ export function getCircularProvenance(
       c.pipeline.model === 'official-bb-portal' ||
       c.pipeline.model === 'official-bfiu-catalog' ||
       c.pipeline.model === 'official-bfiu-portal' ||
+      c.pipeline.model === 'local-pdf-extract' ||
       c.source.provenance_tier === 'official-portal-linked')
   ) {
     return 'official-portal-linked';

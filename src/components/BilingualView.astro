@@ -5,10 +5,11 @@ interface Props {
   bodyEn: string;
   bodyOriginal: string;
   originalLanguage: 'bn' | 'en' | 'mixed';
+  fullText?: boolean;
   idPrefix?: string;
 }
 
-const { bodyEn, bodyOriginal, originalLanguage, idPrefix = 'main' } = Astro.props;
+const { bodyEn, bodyOriginal, originalLanguage, fullText = false, idPrefix = 'main' } = Astro.props;
 const htmlEn = renderMarkdownSafe(bodyEn);
 const htmlOrig = renderMarkdownSafe(bodyOriginal);
 const showToggle = bodyEn.trim() !== bodyOriginal.trim();
@@ -34,7 +35,9 @@ const isSingleCatalog = !showToggle;
     <div class="pane-en">
       <div class="pane-label">
         {isSingleCatalog
-          ? 'Official circular record (English metadata)'
+          ? fullText
+            ? 'Circular text (extracted from official PDF)'
+            : 'Official circular record (English metadata)'
           : originalLanguage === 'en'
             ? 'Circular text (English)'
             : 'Literal English translation'}

@@ -9,6 +9,7 @@
     "catalog:import": "tsx scripts/import-official-catalogs.ts",
     "catalog:sync-bb": "tsx pipeline/src/cli.ts sync-bb",
     "catalog:sync-bfiu": "tsx pipeline/src/cli.ts sync-bfiu",
+    "catalog:extract-text": "tsx pipeline/src/cli.ts extract-text",
     "sync:daily": "tsx pipeline/src/cli.ts sync --build",
     "import:folder": "tsx pipeline/src/cli.ts import-folder",
     "attach:pdf": "tsx pipeline/src/cli.ts attach-pdf",
@@ -33,6 +34,7 @@
     "marked": "^15.0.7",
     "p-limit": "^6.2.0",
     "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438",
     "zod": "^3.24.2"
   },
   "devDependencies": {

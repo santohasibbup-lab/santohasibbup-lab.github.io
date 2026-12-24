@@ -38,7 +38,8 @@ export function runCircularQa(circular: Circular, departments: DepartmentDef[] =
     circular.pipeline.model === 'official-bb-catalog' ||
     circular.pipeline.model === 'official-bb-portal' ||
     circular.pipeline.model === 'official-bfiu-catalog' ||
-    circular.pipeline.model === 'official-bfiu-portal';
+    circular.pipeline.model === 'official-bfiu-portal' ||
+    circular.pipeline.model === 'local-pdf-extract';
 
   if (isCatalogEntry) {
     return warnings;

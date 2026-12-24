@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T04:18:33.970Z",
+  "generated_at": "2026-12-24T10:49:12.987Z",
   "total_circulars": 4863,
-  "circulars_with_warnings": 1,
-  "total_warnings": 1,
+  "circulars_with_warnings": 2,
+  "total_warnings": 2,
   "entries": [
     {
       "slug": "fe-circular-14-2008",
@@ -12,6 +12,15 @@
       ],
       "human_reviewed": false,
       "model": "official-bb-catalog"
+    },
+    {
+      "slug": "fepd-1-circular-32-2026",
+      "title_en": "FEPD-1 Circular No. 32: Consolidated circular on foreign exchange regulations-loans, overdrafts, guarantees and external borrowings",
+      "warnings": [
+        "Citation date mismatch: \"FEPD-1 Circular 26, dated July 20, 2026\" cites 2026-07-20 but fepd-1-circular-26-2026 is dated 2026-07-30."
+      ],
+      "human_reviewed": false,
+      "model": "local-pdf-extract"
     },
     {
       "slug": "abd-circular-01-2025",
@@ -1110,98 +1119,98 @@
       "title_en": "AML Circular No. 01 - Money Laundering Prevention act, 2002",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "aml-circular-02-2002",
       "title_en": "AML Circular No. 2: Instructions to be followed for compliance of the provisions contained in the Money Laundering Prevention Act, 2002",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "aml-circular-03-2002",
       "title_en": "AML Circular No. 03: Instructions to be followed for compliance of the provisions contained in the Money Laundering Prevention Act, 2002.",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "aml-circular-04-2002",
       "title_en": "AML Circular No. 4: Co-operation in the investigation of crime related to Money Laundering.",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "aml-circular-05-2003",
       "title_en": "AML Circular No. 5: Amendment of Money Laundering Prevention Act, 2002",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "aml-circular-06-2005",
       "title_en": "AML Circular No. 6- Regarding KYC Procedures for the accounts opened before 30 April 2002",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "aml-circular-07-2005",
       "title_en": "AML Circular No. 7 Correspondent Banking",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "aml-circular-08-2005",
       "title_en": "AML Circular No. 08: Regarding Submission of Cash Transactions Report (CTR)",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "aml-circular-09-2005",
       "title_en": "AML Circular No. 09: Regarding Submission of Cash Transactions Report (CTR)",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "aml-circular-10-2006",
       "title_en": "AML Circular No. 10: Regarding Submission of Cash Transactions Report (CTR)",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "aml-circular-11-2007",
       "title_en": "AML Circular No. 11: Cooperation in conducting investigation by the law enforcing agencies and compliance of freezing/attachment order under the Special Powers Rules, 2007.",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "aml-circular-12-2007",
       "title_en": "AML Circular No 12: Money Laundering Prevention (amendment) Ordinance, 2007",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "aml-circular-13-2007",
       "title_en": "AML Circular No 13: Submission of cash transaction report (CTR)",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "aml-circular-14-2007",
       "title_en": "AML Circular No 14: Instructions for opening and maintaining the accounts of Politically Exposed Persons ( PEPs)",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "aml-circular-15-2008",
@@ -1229,21 +1238,21 @@
       "title_en": "AML Circular No. 18: Instructions to the Insurance companies for compliance of the Money Laundering Prevention Ordinance, 2008",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "aml-circular-19-2008",
       "title_en": "AML Circular No. 19: Instructions to the Banks and FIs for compliance of the Money Laundering Prevention Ordinance, 2008 and Anti Terrorism Ordinance, 2008",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "aml-circular-20-2008",
       "title_en": "AML Circular No. 20: Instructions to the Money Changers for compliance of the Money Laundering Prevention Ordinance, 2008 and Anti Terrorism Ordinance, 2008",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "aml-circular-21-2009",
@@ -1264,28 +1273,28 @@
       "title_en": "AML Circular No. 23: KYC Procedures for accounts opened before 30th April, 2002",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "aml-circular-24-2010",
       "title_en": "AML Circular No. 24: Instructions to be followed for compliance of the provisions of Money Laundering Prevention Act, 2009 and Anti Terrorism Act, 2009.",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "aml-circular-26-2010",
       "title_en": "AML Circular No. 26: Inclusion of new reporting agencies and predicate offenses in Money Laundering Prevention Act, 2009",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "aml-circular-27-2011",
       "title_en": "AML Circular No. 27: Instructions to be followed by the Non Profit Organizations and Non Government Organizations to comply with the provisions of Money Laundering Prevention Act, 2009",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "aml-circular-28-2011",
@@ -1341,7 +1350,7 @@
       "title_en": "BFIU Circular No. 06: Instructions to be followed by Capital Market Intermediaries for compliance of the provisions contained in the Money Laundering Prevention Act. 2012 and Anti Terrorism Act, 2009(Including amendment of 2012)",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "bfiu-circular-07-2013",
@@ -1362,7 +1371,7 @@
       "title_en": "BFIU Circular No. 09: Guidelines on Prevention of Money Laundering and Terrorist Financing for NPO/NGO Sector",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "bfiu-circular-11-2015",
@@ -1628,7 +1637,7 @@
       "title_en": "BFIU Circular Letter No. 03: Instructions to be followed for compliance of Freezing Accounts of listed Individuals or Institutions and Other Issues under the Sanction List of Different Resolutions of United Nations Security Council",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "bfiu-circular-letter-03-2015",
@@ -1887,14 +1896,14 @@
       "title_en": "BRPD-1 Circular No. 10: Guidelines on Foundation Training for the Newly Recruited Scheduled Bank Officials.",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "brpd-1-circular-11-2026",
       "title_en": "BRPD-1 Circular No. 11: Commercial launching of ``e-loan``",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "brpd-1-circular-12-2026",
@@ -1936,7 +1945,7 @@
       "title_en": "BRPD-1 Circular No. 17: Launching the 'e-Payment Credit' Facility",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "brpd-1-circular-18-2026",
@@ -2055,7 +2064,7 @@
       "title_en": "BRPD-1 Circular Letter No. 15: Prudential Regulations for Consumer Financing (Regulations for Auto Loans and Personal Loans).",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "brpd-1-circular-letter-16-2026",
@@ -2076,7 +2085,7 @@
       "title_en": "BRPD-1 Circular Letter No. 18: Single Borrower and large Loan Exposure Limit (Aggregate Exposure and Applicable Conversion Factor).",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "brpd-1-circular-letter-19-2026",
@@ -2090,14 +2099,14 @@
       "title_en": "BRPD-1 Circular Letter No. 20: Prudential Regulations for Consumer Financing",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "brpd-1-circular-letter-21-2026",
       "title_en": "BRPD-1 Circular Letter No. 21: Prudential Regulations for Consumer Financing (Regulations for Auto Loans and Personal Loans).",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "brpd-1-circular-letter-22-2026",
@@ -2433,7 +2442,7 @@
       "title_en": "BRPD-2 Circular Letter No. 20: Determination of Risk Weight for Loans Availing Special Rescheduling Facility under Policy Support",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "brpd-3-circular-01-2026",
@@ -20465,7 +20474,7 @@
       "title_en": "FEID Circular No. 02: Facilitating repatriation of sale proceeds from Non-Resident Investors Taka Account (NITA)",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "feid-circular-03-2009",
@@ -20486,14 +20495,14 @@
       "title_en": "FEID Circular No. 03: External borrowing from parent companies, associates, and shareholders by fully foreign-owned industrial enterprises operating within and outside specialized zones",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "feid-circular-04-2026",
       "title_en": "FEID Circular No. 04: Issuance, conversion and redemption of preference shares in favour of non-resident investors and repatriation of dividends thereon",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "feid-circular-letter-01-2009",
@@ -20591,7 +20600,7 @@
       "title_en": "FEID Circular Letter No. 01: Authorization of Transactions in Non-Resident Investor’s Taka Accounts (NITAs) through Merchant Banks.",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "feid-circular-letter-02-2009",
@@ -21144,63 +21153,63 @@
       "title_en": "FEPD-1 Circular No. 08: Foreign exchange regulations regarding outward remittances on account of transportation services",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-09-2026",
       "title_en": "FEPD-1 Circular No. 09: Release of foreign currency for visa bond/refundable security deposit for visa purposes",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-10-2026",
       "title_en": "FEPD-1 Circular No. 10: All-in-cost ceiling for short term permissible trade finance in foreign exchange",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-11-2026",
       "title_en": "FEPD-1 Circular No. 11: Development and facilitation of alternative trade finance mechanisms",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-12-2026",
       "title_en": "FEPD-1 Circular No. 12: Business-to-Consumer (B2C) export through online marketplaces/platforms.",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-13-2026",
       "title_en": "FEPD-1 Circular No. 13: Remittance of ship lease rental by shipping companies incorporated in Bangladesh",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-14-2026",
       "title_en": "FEPD-1 Circular No. 14: Opening and Operation of Non-Resident Convertible Taka Accounts (NRCTA)",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-15-2026",
       "title_en": "FEPD-1 Circular No. 15: Pilot framework for digital processing of trade documents under documentary collections and letters of credit through approved trade corridors",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-16-2026",
       "title_en": "FEPD-1 Circular No. 16: Forward Rate Agreements to hedge interest rate risk against imports under suppliers’/buyers’ credit",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-17-2026",
@@ -21228,161 +21237,154 @@
       "title_en": "FEPD-1 Circular No. 20: Remittance on account of royalty, technical know-how, technical assistance fees and other similar expenses for DPAs of EZs.",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-21-2026",
       "title_en": "FEPD-1 Circular No. 21: Framework for import trade in Free Trade Zones (FTZs)",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-22-2026",
       "title_en": "FEPD-1 Circular No. 22: Foreign exchange transactions by freelancers/individual service exporters",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-23-2026",
       "title_en": "FEPD-1 Circular No. 23: Enhancement of Exporter's Retention Quota (ERQ)",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-25-2026",
       "title_en": "FEPD-1 Circular No. 25: Bank-intermediated cross-border digital payment framework",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-26-2026",
       "title_en": "FEPD-1 Circular No. 26: Consolidated circular on foreign exchange regulations - export trade transactions",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-27-2026",
       "title_en": "FEPD-1 Circular No. 27: Import declaration requirements for intercompany dealings",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-28-2026",
       "title_en": "FEPD-1 Circular No. 28: Remittance against overseas tour packages",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-29-2026",
       "title_en": "FEPD-1 Circular No. 29: Release of foreign exchange for study abroad through international cards",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-30-2026",
       "title_en": "FEPD-1 Circular No. 30: Consolidated circular on foreign exchange regulations - import transactions",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-31-2026",
       "title_en": "FEPD-1 Circular No. 31: Issuance of bank guarantees/SBLCs on behalf of resident entities in favor of local project authorities",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
-      "slug": "fepd-1-circular-32-2026",
-      "title_en": "FEPD-1 Circular No. 32: Consolidated circular on foreign exchange regulations-loans, overdrafts, guarantees and external borrowings",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-33-2026",
       "title_en": "FEPD-1 Circular No. 33: Release of foreign exchange for travel abroad",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-34-2026",
       "title_en": "FEPD-1 Circular No. 34: Hedging of Commodity Price Risk for Import Trades in International Markets",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-35-2026",
       "title_en": "FEPD-1 Circular No. 35: Medium/long-term external borrowing by industrial enterprises in specialized zones",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-36-2026",
       "title_en": "FEPD-1 Circular No. 36: Determination of overdue status against local deliveries under back-to-back LC",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-37-2026",
       "title_en": "FEPD-1 Circular No. 37: Outright purchase and sale of foreign currency and cross-currency swap transactions by Offshore Banking Units",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-38-2026",
       "title_en": "FEPD-1 Circular No. 38: Settlement of payments in Taka against cross-border transactions",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-39-2026",
       "title_en": "FEPD-1 Circular No. 39: Use of international cards for purchase of air tickets from airlines operating in Bangladesh.",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-40-2026",
       "title_en": "FEPD-1 Circular No. 40: Consolidated circular on foreign exchange regulations - outward remittances on account of current account transactions other than imports and transportation services",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-41-2026",
       "title_en": "FEPD-1 Circular No. 41: Opening and Operation of Non-Resident Convertible Taka Accounts (NRCTA)",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-42-2026",
       "title_en": "FEPD-1 Circular No. 42: Import transactions under usance terms",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-43-2026",
       "title_en": "FEPD-1 Circular No. 43: Settlement of destination-related charges against imports under D-category Incoterms",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-44-2026",
@@ -21396,14 +21398,14 @@
       "title_en": "FEPD-1 Circular No. 45: Monitoring of receipt of income from foreign sources",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-46-2026",
       "title_en": "FEPD-1 Circular No. 46: Use of fund held in 30-day retention pool",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-letter-01-2026",
@@ -21452,7 +21454,7 @@
       "title_en": "FEPD-1 Circular Letter No. 07: Payment against usance bills through purchases",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-letter-08-2026",
@@ -21466,14 +21468,14 @@
       "title_en": "FEPD-1 Circular Letter No. 09: Remittance of consular fees",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-letter-10-2026",
       "title_en": "FEPD-1 Circular Letter No. 10: Foreign currency-Taka Swap facility for exporters operating in Specialized Zones against unencumbered funds in foreign currency accounts.",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-letter-11-2026",
@@ -21508,14 +21510,14 @@
       "title_en": "FEPD-1 Circular Letter No. 15: Remittance on account of royalty, technical know-how, technical assistance fees and other expenses for industrial enterprises in HTPs",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-letter-16-2026",
       "title_en": "FEPD-1 Circular Letter No. 16: Access to finance against funds held in OBUs as collateral",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-letter-17-2026",
@@ -21550,14 +21552,14 @@
       "title_en": "FEPD-1 Circular Letter No. 21: Issuance of payment commitments as collaterals against surplus earnings payable to foreign airlines/shipping companies",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-letter-22-2026",
       "title_en": "FEPD-1 Circular Letter No. 22: Preventive measures against cyber fraud in export transactions",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-letter-23-2026",
@@ -21578,21 +21580,21 @@
       "title_en": "FEPD-1 Circular Letter No. 25: Inland LCs in foreign currencies-Operational modalities",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-circular-letter-26-2026",
       "title_en": "FEPD-1 Circular Letter No. 26: Use of international cards for payments against permissible transactions",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-1-master-circular-24-2026",
       "title_en": "FEPD-1 Circular No. 24: Master Circular on Export Development Fund",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-2-circular-01-2026",
@@ -21613,84 +21615,84 @@
       "title_en": "FEPD-2 Circular No. 3: Foreign currency accounts of Bangladeshi shipping companies and airlines.",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-2-circular-04-2026",
       "title_en": "FEPD-2 Circular No. 04: Facilitating the receipt of inward remittance from alternative entities by licenced freight forwarders",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-2-circular-05-2026",
       "title_en": "FEPD-2 Circular No. 05: Deposit of Wage Earners Remittances Received through Exchange Houses/IMTOs to Foreign Currency Accounts",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-2-circular-06-2026",
       "title_en": "FEPD-2 Circular No 06: Opening and maintenance of foreign currency accounts for the retention of approved external loan proceeds",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-2-circular-07-2026",
       "title_en": "FEPD-2 Circular No. 07: Consolidated Circular-Licences for Authorized Dealers, Money Changers and Gold Dealers",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-2-circular-08-2026",
       "title_en": "FEPD-2 Circular No. 08: Opening of Foreign Currency accounts for sales proceeds realized through acquiring services",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-2-circular-09-2026",
       "title_en": "FEPD-2 Circular No. 09: Consolidated circular on foreign exchange regulations foreign exchange management and operations",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-2-circular-10-2026",
       "title_en": "FEPD-2 Circular No. 10: Foreign Currency custodial account facilities and secure transport guidelines for licensed Money Changers",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-2-circular-11-2026",
       "title_en": "FEPD-2 Circular No. 11: Flexibility in outward remittance facilities for treatment, study abroad and rationalization of deposit in RFCD accounts",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-2-circular-12-2026",
       "title_en": "FEPD-2 Circular No. 12: Consolidated Circular on foreign exchange regulations-Foreign Currency and Taka Accounts",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-2-circular-13-2026",
       "title_en": "FEPD-2 Circular No.13: Display of Dedicated Hotline/Contact Number for Remittance-related Complaints",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-2-circular-14-2026",
       "title_en": "FEPD-2 Circular No. 14: Establishment and Operation of Centralized Processing Centers (CPCs) for Foreign Exchange Operations",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-2-circular-letter-01-2026",
@@ -21711,21 +21713,21 @@
       "title_en": "FEPD-2 Circular Letter No. 03: Establishment of internationally recognized price verification platform and centralized price monitoring cell/unit",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-2-circular-letter-04-2026",
       "title_en": "FEPD-2 Circular Letter No. 04: Arrangement of foreign currency by designated Authorized Dealers for import payments and other permissible outward remittances",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-2-circular-letter-05-2026",
       "title_en": "FEPD-2 Circular Letter No. 05: Separate treatment of payments for imports of goods and services",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fepd-circular-01-2003",
@@ -29985,7 +29987,7 @@
       "title_en": "IBRPD Circular No. 01: Guidelines on Islamic Credit Card Operations of Banks.",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "ibrpd-circular-02-2026",
@@ -29999,7 +30001,7 @@
       "title_en": "IBRPD Circular No. 03: Circular on Bai-Murabahah Financing",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "ibrpd-circular-letter-01-2026",
@@ -32288,7 +32290,7 @@
       "title_en": "SDAD Circular Letter No. 11: Implementation of BASEL III Liquidity Ratio (NSFR)",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "sdad-circular-letter-12-2026",
@@ -32386,7 +32388,7 @@
       "title_en": "SDAD Circular Letter No. 25: List of Holidays for the Year 2027.",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "sdad-circular-letter-26-2026",
@@ -33541,7 +33543,7 @@
       "title_en": "SMESPD Circular Letter No. 03: Addendum of Operating Guidelines for JICA assisted Urban Building Safety Project (UBSP, BD-P84)",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "smespd-circular-letter-04-2010",
@@ -34045,7 +34047,7 @@
       "title_en": "TRDS Circular No. 01: Presentation of Technology Risk Assessment Report to the Board and its compliance.",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     }
   ]
 }

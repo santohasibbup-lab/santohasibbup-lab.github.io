@@ -2130,3 +2130,200 @@ a.fact-cell::after {
     display: flex;
   }
 }
+
+/* ==========================================================================
+   Structured Official Circular Folio Sheet
+   ========================================================================== */
+.folio-sheet {
+  border: 1px solid var(--c-line-strong);
+  border-top: 3px solid var(--c-accent);
+  border-radius: var(--radius);
+  background: var(--c-card);
+  padding: 1.5rem 1.6rem;
+  margin-bottom: 1.25rem;
+}
+
+.folio-letterhead {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding-bottom: 1rem;
+  margin-bottom: 1.15rem;
+  border-bottom: 1px solid var(--c-line);
+}
+
+.folio-org {
+  font-family: var(--f-mono);
+  font-size: var(--t-xs);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--c-accent);
+}
+
+.folio-dept-en {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--c-fg);
+  margin-top: 0.2rem;
+}
+
+.folio-dept-bn {
+  font-family: var(--f-bn);
+  font-size: 0.92rem;
+  color: var(--c-muted);
+  margin-top: 0.1rem;
+}
+
+.folio-ref-strip {
+  text-align: right;
+  font-family: var(--f-mono);
+  font-size: var(--t-xs);
+  color: var(--c-muted);
+  display: grid;
+  gap: 0.22rem;
+}
+
+.folio-ref-strip strong {
+  color: var(--c-fg);
+  font-weight: 500;
+}
+
+.folio-addressees {
+  margin-bottom: 1rem;
+  padding: 0.75rem 0.95rem;
+  background: var(--c-surface);
+  border-left: 2px solid var(--c-line-strong);
+  font-size: var(--t-s);
+}
+
+.folio-label {
+  font-family: var(--f-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--c-muted);
+  margin-bottom: 0.28rem;
+  display: block;
+}
+
+.folio-subject {
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--c-line);
+  background: var(--c-surface);
+  border-radius: var(--radius);
+  margin-bottom: 1.15rem;
+}
+
+.folio-subject__text {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--c-fg);
+  line-height: 1.45;
+}
+
+.folio-subject__empty {
+  font-size: var(--t-s);
+  color: var(--c-muted);
+  font-style: italic;
+}
+
+.folio-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  border-top: 1px solid var(--c-line);
+  border-left: 1px solid var(--c-line);
+  margin-bottom: 1.2rem;
+}
+
+.folio-meta-cell {
+  padding: 0.7rem 0.9rem;
+  border-right: 1px solid var(--c-line);
+  border-bottom: 1px solid var(--c-line);
+  display: flex;
+  flex-direction: column;
+  gap: 0.18rem;
+}
+
+.folio-meta-val {
+  font-size: 0.88rem;
+  color: var(--c-fg);
+  word-break: break-word;
+}
+
+.folio-status-note {
+  margin-top: 1rem;
+  padding-top: 0.85rem;
+  border-top: 1px dashed var(--c-line-strong);
+  font-size: var(--t-xs);
+  color: var(--c-muted);
+}
+
+.folio-signatory {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--c-line);
+  margin-left: auto;
+  max-width: 300px;
+  text-align: right;
+  font-size: var(--t-s);
+}
+
+.folio-signatory__closing {
+  color: var(--c-muted);
+  margin-bottom: 0.65rem;
+  font-style: italic;
+}
+
+.folio-signatory__name {
+  font-weight: 600;
+  color: var(--c-fg);
+}
+
+.folio-signatory__role {
+  font-size: var(--t-xs);
+  color: var(--c-muted);
+  margin-top: 0.15rem;
+}
+
+.maintainer-details {
+  margin-top: 1.25rem;
+  border: 1px solid var(--c-line);
+  border-radius: var(--radius);
+  background: var(--c-surface);
+  padding: 0.75rem 1rem;
+  font-size: var(--t-xs);
+  color: var(--c-muted);
+}
+
+.maintainer-details summary {
+  cursor: pointer;
+  font-family: var(--f-mono);
+  font-size: var(--t-xs);
+  color: var(--c-muted);
+  font-weight: 500;
+}
+
+.maintainer-details[open] summary {
+  margin-bottom: 0.55rem;
+  color: var(--c-fg);
+}
+
+@media (max-width: 640px) {
+  .folio-sheet {
+    padding: 1.1rem 1rem;
+  }
+  .folio-meta-grid {
+    grid-template-columns: 1fr;
+  }
+  .folio-ref-strip {
+    text-align: left;
+  }
+  .folio-signatory {
+    margin-left: 0;
+    text-align: left;
+  }
+}

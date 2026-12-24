@@ -1423,47 +1423,58 @@ export async function syncLiveBbPortal(
       sourceLabel: 'the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular)',
     });
 
+    const preserveExtracted =
+      prev?.pipeline.model === 'local-pdf-extract' ||
+      prev?.pipeline.prompt_version === 'pdf-text-v1';
+
     const circular = CircularSchema.parse({
       slug,
       key: { family, issuer, type, number, year },
-      memo_no: null,
+      memo_no: preserveExtracted ? prev!.memo_no : null,
       title_en: title,
-      title_bn: null,
+      title_bn: preserveExtracted ? prev!.title_bn : null,
       date_issued: dateIssued,
-      date_effective: null,
+      date_effective: preserveExtracted ? prev!.date_effective : null,
       original_language: originalLanguage,
-      addressees: ['Scheduled Banks and Financial Institutions in Bangladesh'],
-      signatory: null,
-      body_en: body,
-      body_original: body,
-      summary_en: vaulted
-        ? `Official ${label} issued on ${dateIssued} by ${family}. ${title}. Authentic official PDF vaulted locally (${vaulted.pages} page(s), SHA-256 verified).`
-        : `Official ${label} issued on ${dateIssued} by ${family}. ${title}. Direct official ${isLegacyHtml ? 'HTML notice' : 'PDF'} link provided from bb.org.bd.`,
-      key_points_en: [
-        vaulted
-          ? `Authentic official PDF vaulted locally (${vaulted.pages} page(s), SHA-256 verified).`
-          : `Official portal links: ${[englishPdf ? 'English' : null, banglaPdf ? 'Bangla' : null].filter(Boolean).join(' and ')} ${isLegacyHtml ? 'legacy HTML' : 'PDF'}.`,
-        `Department family: ${family} (issuer ${issuer}).`,
-      ],
-      annexures: [],
+      addressees: preserveExtracted
+        ? prev!.addressees
+        : ['Scheduled Banks and Financial Institutions in Bangladesh'],
+      signatory: preserveExtracted ? prev!.signatory : null,
+      body_en: preserveExtracted ? prev!.body_en : body,
+      body_original: preserveExtracted ? prev!.body_original : body,
+      summary_en: preserveExtracted
+        ? prev!.summary_en
+        : vaulted
+          ? `Official ${label} issued on ${dateIssued} by ${family}. ${title}. Authentic official PDF vaulted locally (${vaulted.pages} page(s), SHA-256 verified).`
+          : `Official ${label} issued on ${dateIssued} by ${family}. ${title}. Direct official ${isLegacyHtml ? 'HTML notice' : 'PDF'} link provided from bb.org.bd.`,
+      key_points_en: preserveExtracted
+        ? prev!.key_points_en
+        : [
+            vaulted
+              ? `Authentic official PDF vaulted locally (${vaulted.pages} page(s), SHA-256 verified).`
+              : `Official portal links: ${[englishPdf ? 'English' : null, banglaPdf ? 'Bangla' : null].filter(Boolean).join(' and ')} ${isLegacyHtml ? 'legacy HTML' : 'PDF'}.`,
+            `Department family: ${family} (issuer ${issuer}).`,
+          ],
+      annexures: preserveExtracted ? prev!.annexures : [],
       topics,
       tags: [
         family.toLowerCase(),
         type,
         String(year),
         vaulted ? 'official-vaulted-pdf' : 'official-catalog',
+        ...(preserveExtracted ? ['full-text'] : []),
         ...(englishPdf ? ['english-pdf'] : []),
         ...(banglaPdf ? ['bangla-pdf'] : []),
         ...(isLegacyHtml ? ['legacy-html'] : []),
       ],
       applies_to: ['Scheduled banks', 'Financial institutions'],
-      references: refs,
+      references: preserveExtracted ? prev!.references : refs,
       status: 'active',
       source: {
         sha256: vaulted?.sha256 ?? '',
         pdf_path: vaulted?.pdfPath ?? '',
         original_filename: vaulted?.filename ?? basenameFromUrl(primaryUrl, `${slug}.pdf`),
-        pages: vaulted?.pages ?? 0,
+        pages: vaulted?.pages ?? (preserveExtracted ? prev!.source.pages : 0),
         official_pdf_urls: {
           english: englishPdf,
           bangla: banglaPdf,
@@ -1473,11 +1484,15 @@ export async function syncLiveBbPortal(
         catalog_source: 'Official Bangladesh Bank Portal (bb.org.bd)',
       },
       pipeline: {
-        model: vaulted ? 'official-bb-portal' : 'official-bb-catalog',
-        prompt_version: 'bb-live-v1',
+        model: preserveExtracted
+          ? prev!.pipeline.model
+          : vaulted
+            ? 'official-bb-portal'
+            : 'official-bb-catalog',
+        prompt_version: preserveExtracted ? prev!.pipeline.prompt_version : 'bb-live-v1',
         extracted_at: prev?.pipeline.extracted_at ?? now.toISOString(),
         qa_warnings: [],
-        human_reviewed: false,
+        human_reviewed: preserveExtracted ? prev!.pipeline.human_reviewed : false,
       },
     });
 
@@ -1900,26 +1915,36 @@ export async function syncLiveBfiuPortal(
       sourceLabel: 'the live official Bangladesh Financial Intelligence Unit (bfiu.org.bd) portal',
     });
 
+    const preserveExtracted =
+      prev?.pipeline.model === 'local-pdf-extract' ||
+      prev?.pipeline.prompt_version === 'pdf-text-v1';
+
     const circular = CircularSchema.parse({
       slug,
       key: { family, issuer, type, number, year },
-      memo_no: null,
+      memo_no: preserveExtracted ? prev!.memo_no : null,
       title_en: row.title,
-      title_bn: null,
+      title_bn: preserveExtracted ? prev!.title_bn : null,
       date_issued: dateIssued,
-      date_effective: null,
+      date_effective: preserveExtracted ? prev!.date_effective : null,
       original_language: originalLanguage,
-      addressees: ['Reporting Organizations regulated by BFIU'],
-      signatory: null,
-      body_en: body,
-      body_original: body,
-      summary_en: `Official ${label} issued on ${dateIssued} by BFIU. ${row.title}.`,
-      key_points_en: [
-        vaulted
-          ? `Authentic official PDF vaulted locally (${vaulted.pages} page(s), SHA-256 verified).`
-          : 'Direct official PDF link provided from bfiu.org.bd (exceeds inline vault budget or unavailable for download).',
-      ],
-      annexures: [],
+      addressees: preserveExtracted
+        ? prev!.addressees
+        : ['Reporting Organizations regulated by BFIU'],
+      signatory: preserveExtracted ? prev!.signatory : null,
+      body_en: preserveExtracted ? prev!.body_en : body,
+      body_original: preserveExtracted ? prev!.body_original : body,
+      summary_en: preserveExtracted
+        ? prev!.summary_en
+        : `Official ${label} issued on ${dateIssued} by BFIU. ${row.title}.`,
+      key_points_en: preserveExtracted
+        ? prev!.key_points_en
+        : [
+            vaulted
+              ? `Authentic official PDF vaulted locally (${vaulted.pages} page(s), SHA-256 verified).`
+              : 'Direct official PDF link provided from bfiu.org.bd (exceeds inline vault budget or unavailable for download).',
+          ],
+      annexures: preserveExtracted ? prev!.annexures : [],
       topics,
       tags: [
         'bfiu',
@@ -1927,15 +1952,16 @@ export async function syncLiveBfiuPortal(
         type,
         String(year),
         vaulted ? 'official-vaulted-pdf' : 'official-catalog',
+        ...(preserveExtracted ? ['full-text'] : []),
       ],
       applies_to: ['Scheduled banks', 'Financial institutions', 'Reporting organizations'],
-      references: refs,
+      references: preserveExtracted ? prev!.references : refs,
       status: 'active',
       source: {
         sha256: vaulted?.sha256 ?? '',
         pdf_path: vaulted?.pdfPath ?? '',
         original_filename: vaulted?.filename ?? basenameFromUrl(downloadUrl, `${slug}.pdf`),
-        pages: vaulted?.pages ?? 0,
+        pages: vaulted?.pages ?? (preserveExtracted ? prev!.source.pages : 0),
         official_pdf_urls: {
           english: row.englishPdf,
           bangla: row.banglaPdf,
@@ -1945,11 +1971,15 @@ export async function syncLiveBfiuPortal(
         catalog_source: 'Official BFIU Portal (bfiu.org.bd)',
       },
       pipeline: {
-        model: vaulted ? 'official-bfiu-portal' : 'official-bfiu-catalog',
-        prompt_version: 'bfiu-live-v1',
+        model: preserveExtracted
+          ? prev!.pipeline.model
+          : vaulted
+            ? 'official-bfiu-portal'
+            : 'official-bfiu-catalog',
+        prompt_version: preserveExtracted ? prev!.pipeline.prompt_version : 'bfiu-live-v1',
         extracted_at: prev?.pipeline.extracted_at ?? now.toISOString(),
         qa_warnings: [],
-        human_reviewed: false,
+        human_reviewed: preserveExtracted ? prev!.pipeline.human_reviewed : false,
       },
     });
 

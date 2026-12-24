@@ -14,9 +14,11 @@ import {
   getCircularBySlug,
   getCircularLabel,
   getCircularProvenance,
+  getDepartmentByFamily,
   getGraph,
   getTopicLabel,
   getUnresolved,
+  hasExtractedFullText,
   renderMarkdownSafe,
 } from '../../lib/data.js';
 import type { Circular, StubRecord } from '../../../pipeline/src/schema.js';
@@ -44,6 +46,8 @@ const graph = getGraph();
 
 {kind === 'circular' && circular && (() => {
   const label = getCircularLabel(circular);
+  const dept = getDepartmentByFamily(circular.key.family);
+  const fullText = hasExtractedFullText(circular);
   const outgoing = graph.outgoing[circular.slug] ?? [];
   const incoming = graph.incoming[circular.slug] ?? [];
   const lineageEntries = graph.lineage[circular.slug] ?? [];
@@ -58,6 +62,22 @@ const graph = getGraph();
     : `${circular.slug}.pdf`;
   const primaryTopic = circular.topics[0] ? getTopicLabel(circular.topics[0]) : 'Uncategorized';
   const langFilter = circular.original_language === 'bn' ? 'Bangla' : circular.original_language === 'mixed' ? 'Mixed' : 'English';
+  const isBfiu = circular.key.family === 'BFIU';
+  const institutionName = isBfiu
+    ? 'Bangladesh Financial Intelligence Unit'
+    : 'Bangladesh Bank';
+  const colonIdx = circular.title_en.indexOf(':');
+  const rawSubject = colonIdx !== -1 ? circular.title_en.slice(colonIdx + 1).trim() : '';
+  const subjectLine = rawSubject && rawSubject.toLowerCase() !== label.toLowerCase() ? rawSubject : null;
+  const availablePdfLabel =
+    officialEnUrl && officialBnUrl
+      ? 'English & Bangla PDFs'
+      : officialEnUrl
+        ? 'English PDF'
+        : officialBnUrl
+          ? 'Bangla PDF'
+          : 'Vaulted PDF';
+  const hasAnyEdges = outgoing.length > 0 || incoming.length > 0;
   const compareEdge = outgoing.find(
     (e) =>
       ['supersedes', 'amends', 'partially_amends', 'in_continuation_of', 'consolidates'].includes(e.relation) &&
@@ -110,6 +130,7 @@ const graph = getGraph();
                 <StatusBadge status={circular.status} />
                 <span class="tag-chip">{formatTypeLabel(circular.key.type)}</span>
                 <span class="tag-chip mono">Issued {circular.date_issued}</span>
+                {fullText && <span class="tag-chip" style="color: var(--c-accent); border-color: var(--c-accent);">Full text</span>}
               </div>
               <h1 style="font-size: clamp(1.55rem, 2.8vw, 2.35rem);">{circular.title_en}</h1>
               {circular.title_bn && (
@@ -140,115 +161,139 @@ const graph = getGraph();
             <Disclaimer
               originalLanguage={circular.original_language}
               provenance={tier}
+              hasFullText={fullText}
               pdfPath={circular.source.pdf_path}
               officialPortalUrl={officialPortalUrl}
               catalogSource={circular.source.catalog_source}
             />
 
-            <section class="panel panel--muted" style="margin-bottom: 1.25rem;">
-              <h2 class="mono" style="font-size: var(--t-xs); text-transform: uppercase; letter-spacing: 0.04em; color: var(--c-muted); margin-bottom: 0.5rem;">
-                Executive summary (separate from literal translation)
-              </h2>
-              <p style="font-size: var(--t-s); margin-bottom: 0.65rem;">{circular.summary_en}</p>
-              {circular.key_points_en.length > 0 && (
-                <ul style="padding-left: 1.2rem; font-size: var(--t-s); color: var(--c-muted); display: grid; gap: 0.25rem;">
-                  {circular.key_points_en.map((pt) => <li>{pt}</li>)}
-                </ul>
-              )}
-            </section>
+            {fullText ? (
+              <>
+                <section class="panel panel--muted" style="margin-bottom: 1.25rem;">
+                  <h2 class="mono" style="font-size: var(--t-xs); text-transform: uppercase; letter-spacing: 0.04em; color: var(--c-muted); margin-bottom: 0.5rem;">
+                    Summary and key points
+                  </h2>
+                  <p style="font-size: var(--t-s); margin-bottom: 0.65rem;">{circular.summary_en}</p>
+                  {circular.key_points_en.length > 0 && (
+                    <ul style="padding-left: 1.2rem; font-size: var(--t-s); color: var(--c-muted); display: grid; gap: 0.25rem;">
+                      {circular.key_points_en.map((pt) => <li>{pt}</li>)}
+                    </ul>
+                  )}
+                </section>
 
-            <section class="panel" style="margin-bottom: 1.25rem;">
-              <BilingualView
-                bodyEn={circular.body_en}
-                bodyOriginal={circular.body_original}
-                originalLanguage={circular.original_language}
-                idPrefix="body"
-              />
-            </section>
-
-            {circular.annexures.length > 0 && (
-              <section class="panel" style="margin-bottom: 1.25rem;">
-                <h2 style="font-size: var(--t-m); margin-bottom: 0.85rem;">Annexures ({circular.annexures.length})</h2>
-                {circular.annexures.map((ann, idx) => (
-                  <div>
-                    <h3 style="font-size: 0.96rem; margin-bottom: 0.55rem;">{ann.title_en}</h3>
-                    <BilingualView
-                      bodyEn={ann.body_en}
-                      bodyOriginal={ann.body_original}
-                      originalLanguage={circular.original_language}
-                      idPrefix={`annex-${idx}`}
-                    />
+                <section class="folio-sheet">
+                  <div class="folio-letterhead">
+                    <div>
+                      <div class="folio-org">{institutionName}</div>
+                      <div class="folio-dept-en">{dept?.name_en ?? circular.key.family}</div>
+                      {dept?.name_bn && (
+                        <div class="folio-dept-bn" lang="bn">{dept.name_bn}</div>
+                      )}
+                    </div>
+                    <div class="folio-ref-strip">
+                      <span><strong>{label}</strong></span>
+                      {circular.memo_no && <span>Memo: <strong>{circular.memo_no}</strong></span>}
+                      <span>Date: <strong>{circular.date_issued}</strong></span>
+                      {circular.source.pages > 0 && <span>Pages: <strong>{circular.source.pages}</strong></span>}
+                    </div>
                   </div>
-                ))}
-              </section>
-            )}
 
-            <div style="display: grid; gap: 1.25rem; margin-bottom: 1.25rem;">
-              <ReferencePanel
-                title="This circular cites"
-                direction="outgoing"
-                edges={outgoing}
-                nodes={graph.nodes}
-                emptyText="No earlier circulars are cited by this document."
-              />
-              <ReferencePanel
-                title="Cited by"
-                direction="incoming"
-                edges={incoming}
-                nodes={graph.nodes}
-                emptyText="No newer circular in the archive cites this document yet."
-              />
-            </div>
+                  {circular.addressees.length > 0 && (
+                    <div class="folio-addressees">
+                      <span class="folio-label">To</span>
+                      <div>{circular.addressees.join('; ')}</div>
+                    </div>
+                  )}
 
-            <section class="panel" data-pagefind-ignore>
-              {tier === 'official-pdf-vaulted' && (
-                <>
-                  <h2 style="font-size: var(--t-m); margin-bottom: 0.45rem;">Original official PDF (SHA-256 verified)</h2>
+                  {subjectLine && (
+                    <div class="folio-subject">
+                      <span class="folio-label">Subject</span>
+                      <div class="folio-subject__text">{subjectLine}</div>
+                    </div>
+                  )}
+
+                  <BilingualView
+                    bodyEn={circular.body_en}
+                    bodyOriginal={circular.body_original}
+                    originalLanguage={circular.original_language}
+                    fullText={true}
+                    idPrefix="body"
+                  />
+
+                  {circular.signatory && (
+                    <div class="folio-signatory">
+                      <div class="folio-signatory__closing">Yours faithfully,</div>
+                      <div class="folio-signatory__name">{circular.signatory.name}</div>
+                      <div class="folio-signatory__role">{circular.signatory.designation}</div>
+                    </div>
+                  )}
+                </section>
+
+                {circular.annexures.length > 0 && (
+                  <section class="panel" style="margin-bottom: 1.25rem;">
+                    <h2 style="font-size: var(--t-m); margin-bottom: 0.85rem;">Annexures ({circular.annexures.length})</h2>
+                    {circular.annexures.map((ann, idx) => (
+                      <div>
+                        <h3 style="font-size: 0.96rem; margin-bottom: 0.55rem;">{ann.title_en}</h3>
+                        <BilingualView
+                          bodyEn={ann.body_en}
+                          bodyOriginal={ann.body_original}
+                          originalLanguage={circular.original_language}
+                          fullText={true}
+                          idPrefix={`annex-${idx}`}
+                        />
+                      </div>
+                    ))}
+                  </section>
+                )}
+
+                <div style="display: grid; gap: 1.25rem; margin-bottom: 1.25rem;">
+                  <ReferencePanel
+                    title="This circular cites"
+                    direction="outgoing"
+                    edges={outgoing}
+                    nodes={graph.nodes}
+                    emptyText="No earlier circulars are cited by this document."
+                  />
+                  <ReferencePanel
+                    title="Cited by"
+                    direction="incoming"
+                    edges={incoming}
+                    nodes={graph.nodes}
+                    emptyText="No newer circular in the archive cites this document yet."
+                  />
+                </div>
+
+                <section class="panel" data-pagefind-ignore>
+                  <h2 style="font-size: var(--t-m); margin-bottom: 0.45rem;">
+                    {tier === 'official-pdf-vaulted' ? 'Original official PDF (SHA-256 verified)' : 'Original official PDF (direct source)'}
+                  </h2>
                   <p style="font-size: var(--t-xs); color: var(--c-muted); margin-bottom: 0.8rem;">
-                    Verified source file: <span class="mono">{circular.source.original_filename}</span> ({circular.source.pages} page(s), SHA-256: <span class="mono">{circular.source.sha256.slice(0, 12)}...</span>)
+                    Official file: <span class="mono">{circular.source.original_filename}</span>
+                    {circular.source.pages > 0 ? ` (${circular.source.pages} page(s))` : ''}
+                    {circular.source.sha256 ? `, SHA-256: ${circular.source.sha256.slice(0, 12)}...` : ''}.
                   </p>
-                  <div class="action-row" style="margin-bottom:0.85rem;">
-                    <a href={circular.source.pdf_path} download={downloadName} class="btn-ink btn-ink--primary btn-ink--sm" data-fill>
-                      <span class="btn-fill" aria-hidden="true"></span>
-                      <span>Download original PDF</span>
-                    </a>
-                    <a href={circular.source.pdf_path} class="btn-ink btn-ink--sm" data-fill target="_blank" rel="noopener noreferrer">
-                      <span class="btn-fill" aria-hidden="true"></span>
-                      <span>Open in new tab</span>
-                    </a>
-                    {officialEnUrl && (
-                      <a href={officialEnUrl} class="btn-ink btn-ink--sm" data-fill target="_blank" rel="noopener noreferrer">
-                        <span class="btn-fill" aria-hidden="true"></span>
-                        <span>Source English PDF ↗</span>
-                      </a>
+                  <div class="action-row" style={tier === 'official-pdf-vaulted' ? 'margin-bottom:0.85rem;' : ''}>
+                    {tier === 'official-pdf-vaulted' && (
+                      <>
+                        <a href={circular.source.pdf_path} download={downloadName} class="btn-ink btn-ink--primary btn-ink--sm" data-fill>
+                          <span class="btn-fill" aria-hidden="true"></span>
+                          <span>Download original PDF</span>
+                        </a>
+                        <a href={circular.source.pdf_path} class="btn-ink btn-ink--sm" data-fill target="_blank" rel="noopener noreferrer">
+                          <span class="btn-fill" aria-hidden="true"></span>
+                          <span>Open in new tab</span>
+                        </a>
+                      </>
                     )}
-                    {officialBnUrl && (
-                      <a href={officialBnUrl} class="btn-ink btn-ink--sm" data-fill target="_blank" rel="noopener noreferrer">
-                        <span class="btn-fill" aria-hidden="true"></span>
-                        <span>Source Bangla PDF ↗</span>
-                      </a>
-                    )}
-                  </div>
-                  <iframe
-                    src={circular.source.pdf_path}
-                    title="Original official PDF"
-                    width="100%"
-                    height="560"
-                    style="border: 1px solid var(--c-line); border-radius: var(--radius); background: #fff;"
-                    loading="lazy"
-                  ></iframe>
-                </>
-              )}
-
-              {tier === 'official-portal-linked' && (
-                <>
-                  <h2 style="font-size: var(--t-m); margin-bottom: 0.45rem;">Original official PDF (direct source links)</h2>
-                  <p style="font-size: var(--t-xs); color: var(--c-muted); margin-bottom: 0.8rem;">
-                    Official file: <span class="mono">{circular.source.original_filename}</span>. Source: {circular.source.catalog_source ?? 'Official regulatory catalog'}. No duplicate or generated PDF is embedded here.
-                  </p>
-                  <div class="action-row" style="margin-bottom:0.85rem;">
                     {officialEnUrl && (
-                      <a href={officialEnUrl} class="btn-ink btn-ink--primary btn-ink--sm" data-fill target="_blank" rel="noopener noreferrer">
+                      <a
+                        href={officialEnUrl}
+                        class={`btn-ink btn-ink--sm ${tier !== 'official-pdf-vaulted' ? 'btn-ink--primary' : ''}`}
+                        data-fill
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
                         <span class="btn-fill" aria-hidden="true"></span>
                         <span>Open official English PDF ↗</span>
                       </a>
@@ -256,7 +301,7 @@ const graph = getGraph();
                     {officialBnUrl && (
                       <a
                         href={officialBnUrl}
-                        class={`btn-ink btn-ink--sm ${!officialEnUrl ? 'btn-ink--primary' : ''}`}
+                        class={`btn-ink btn-ink--sm ${tier !== 'official-pdf-vaulted' && !officialEnUrl ? 'btn-ink--primary' : ''}`}
                         data-fill
                         target="_blank"
                         rel="noopener noreferrer"
@@ -270,23 +315,105 @@ const graph = getGraph();
                       <span>Official portal page ↗</span>
                     </a>
                   </div>
-                  <div class="notice-box" style="font-size: var(--t-xs);">
-                    <strong>Vault locally with full text:</strong> After downloading the official PDF from the link above, attach it untouched into the SHA-256 vault:
-                    <pre class="mono" style="margin-top:0.45rem; overflow-x:auto; font-size:0.78rem;"><code>npm.cmd run attach:pdf -- {circular.slug} "path/to/official.pdf"
-npm.cmd run build</code></pre>
+                  {tier === 'official-pdf-vaulted' && (
+                    <iframe
+                      src={circular.source.pdf_path}
+                      title="Original official PDF"
+                      width="100%"
+                      height="560"
+                      style="border: 1px solid var(--c-line); border-radius: var(--radius); background: #fff;"
+                      loading="lazy"
+                    ></iframe>
+                  )}
+                </section>
+              </>
+            ) : (
+              <>
+                <section class="folio-sheet">
+                  <div class="folio-letterhead">
+                    <div>
+                      <div class="folio-org">{institutionName}</div>
+                      <div class="folio-dept-en">{dept?.name_en ?? circular.key.family}</div>
+                      {dept?.name_bn && (
+                        <div class="folio-dept-bn" lang="bn">{dept.name_bn}</div>
+                      )}
+                    </div>
+                    <div class="folio-ref-strip">
+                      <span><strong>{label}</strong></span>
+                      <span>Issued: <strong>{circular.date_issued}</strong></span>
+                      <span>Status: <strong>{circular.status.toUpperCase()}</strong></span>
+                    </div>
                   </div>
-                </>
-              )}
 
-              {tier === 'bilingual-specimen' && (
-                <>
-                  <h2 style="font-size: var(--t-m); margin-bottom: 0.45rem;">Specimen PDF (official scan not yet vaulted)</h2>
-                  <p style="font-size: var(--t-xs); color: var(--c-muted); margin-bottom: 0.8rem;">
-                    Generated specimen: <span class="mono">{circular.source.original_filename}</span> ({circular.source.pages} page). Use the direct official link below to open the authoritative PDF.
-                  </p>
-                  <div class="action-row" style="margin-bottom:0.85rem;">
+                  <div class="folio-subject">
+                    <span class="folio-label">Subject</span>
+                    {subjectLine ? (
+                      <div class="folio-subject__text">{subjectLine}</div>
+                    ) : (
+                      <div class="folio-subject__empty">
+                        Subject line not published separately in the official index. Open the official PDF below for the complete circular text.
+                      </div>
+                    )}
+                  </div>
+
+                  <div class="folio-meta-grid">
+                    <div class="folio-meta-cell">
+                      <span class="folio-label">Reference</span>
+                      <span class="folio-meta-val mono">{label}</span>
+                    </div>
+                    <div class="folio-meta-cell">
+                      <span class="folio-label">Issue date</span>
+                      <span class="folio-meta-val mono">{circular.date_issued}</span>
+                    </div>
+                    <div class="folio-meta-cell">
+                      <span class="folio-label">Document type</span>
+                      <span class="folio-meta-val">{formatTypeLabel(circular.key.type)}</span>
+                    </div>
+                    <div class="folio-meta-cell">
+                      <span class="folio-label">Issuing division</span>
+                      <span class="folio-meta-val">{circular.key.issuer} ({circular.key.family})</span>
+                    </div>
+                    <div class="folio-meta-cell">
+                      <span class="folio-label">Available official PDF</span>
+                      <span class="folio-meta-val">{availablePdfLabel}</span>
+                    </div>
+                    <div class="folio-meta-cell">
+                      <span class="folio-label">Official filename</span>
+                      <span class="folio-meta-val mono" style="font-size: 0.8rem;">{circular.source.original_filename}</span>
+                    </div>
+                    {circular.topics.length > 0 && (
+                      <div class="folio-meta-cell" style="grid-column: 1 / -1;">
+                        <span class="folio-label">Topics</span>
+                        <span class="folio-meta-val" style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-top:0.15rem;">
+                          {circular.topics.map((t) => (
+                            <a href={`/topics/${t}`} class="tag-chip">{getTopicLabel(t)}</a>
+                          ))}
+                        </span>
+                      </div>
+                    )}
+                  </div>
+
+                  <div class="action-row" data-pagefind-ignore>
+                    {tier === 'official-pdf-vaulted' && (
+                      <>
+                        <a href={circular.source.pdf_path} download={downloadName} class="btn-ink btn-ink--primary btn-ink--sm" data-fill>
+                          <span class="btn-fill" aria-hidden="true"></span>
+                          <span>Download original PDF</span>
+                        </a>
+                        <a href={circular.source.pdf_path} class="btn-ink btn-ink--sm" data-fill target="_blank" rel="noopener noreferrer">
+                          <span class="btn-fill" aria-hidden="true"></span>
+                          <span>Open in new tab</span>
+                        </a>
+                      </>
+                    )}
                     {officialEnUrl && (
-                      <a href={officialEnUrl} class="btn-ink btn-ink--primary btn-ink--sm" data-fill target="_blank" rel="noopener noreferrer">
+                      <a
+                        href={officialEnUrl}
+                        class={`btn-ink btn-ink--sm ${tier !== 'official-pdf-vaulted' ? 'btn-ink--primary' : ''}`}
+                        data-fill
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
                         <span class="btn-fill" aria-hidden="true"></span>
                         <span>Open official English PDF ↗</span>
                       </a>
@@ -294,7 +421,7 @@ npm.cmd run build</code></pre>
                     {officialBnUrl && (
                       <a
                         href={officialBnUrl}
-                        class={`btn-ink btn-ink--sm ${!officialEnUrl ? 'btn-ink--primary' : ''}`}
+                        class={`btn-ink btn-ink--sm ${tier !== 'official-pdf-vaulted' && !officialEnUrl ? 'btn-ink--primary' : ''}`}
                         data-fill
                         target="_blank"
                         rel="noopener noreferrer"
@@ -303,37 +430,68 @@ npm.cmd run build</code></pre>
                         <span>Open official Bangla PDF ↗</span>
                       </a>
                     )}
-                    {!officialEnUrl && !officialBnUrl && (
-                      <a href={officialPortalUrl} class="btn-ink btn-ink--primary btn-ink--sm" data-fill target="_blank" rel="noopener noreferrer">
-                        <span class="btn-fill" aria-hidden="true"></span>
-                        <span>Find official PDF on bb.org.bd ↗</span>
-                      </a>
-                    )}
-                    <a href={circular.source.pdf_path} download={downloadName} class="btn-ink btn-ink--sm" data-fill>
+                    <a href={officialPortalUrl} class="btn-ink btn-ink--sm" data-fill target="_blank" rel="noopener noreferrer">
                       <span class="btn-fill" aria-hidden="true"></span>
-                      <span>Download specimen PDF</span>
-                    </a>
-                    <a href={circular.source.pdf_path} class="btn-ink btn-ink--sm" data-fill target="_blank" rel="noopener noreferrer">
-                      <span class="btn-fill" aria-hidden="true"></span>
-                      <span>Open specimen in new tab</span>
+                      <span>Official portal page ↗</span>
                     </a>
                   </div>
-                  <div class="notice-box" style="margin-bottom:0.85rem; font-size: var(--t-xs);">
-                    <strong>Attach the official PDF:</strong> Download the original PDF from bb.org.bd, then attach it untouched (no re-processing or modification):
-                    <pre class="mono" style="margin-top:0.45rem; overflow-x:auto; font-size:0.78rem;"><code>npm.cmd run attach:pdf -- {circular.slug} "path/to/official.pdf"
+
+                  {tier === 'official-pdf-vaulted' && (
+                    <div style="margin-top: 1rem;" data-pagefind-ignore>
+                      <iframe
+                        src={circular.source.pdf_path}
+                        title="Original official PDF"
+                        width="100%"
+                        height="560"
+                        style="border: 1px solid var(--c-line); border-radius: var(--radius); background: #fff;"
+                        loading="lazy"
+                      ></iframe>
+                    </div>
+                  )}
+
+                  <p class="folio-status-note">
+                    {circular.original_language === 'bn'
+                      ? 'This circular is published as a Bangla PDF. Full clause text, memo number, signatory, and body citations populate once OCR/translation is completed.'
+                      : 'Full clause text, memo number, signatory, and body citations are not yet extracted from this PDF.'}
+                  </p>
+                </section>
+
+                {hasAnyEdges ? (
+                  <div style="display: grid; gap: 1.25rem; margin-bottom: 1.25rem;">
+                    <ReferencePanel
+                      title="This circular cites"
+                      direction="outgoing"
+                      edges={outgoing}
+                      nodes={graph.nodes}
+                      emptyText="No earlier circulars are cited in the index title."
+                    />
+                    <ReferencePanel
+                      title="Cited by"
+                      direction="incoming"
+                      edges={incoming}
+                      nodes={graph.nodes}
+                      emptyText="No newer circular in the archive cites this document yet."
+                    />
+                  </div>
+                ) : (
+                  <section class="panel panel--muted" style="margin-bottom: 1.25rem;">
+                    <h2 style="font-size: var(--t-m); margin-bottom: 0.35rem;">Citation lineage</h2>
+                    <p style="font-size: var(--t-s); color: var(--c-muted);">
+                      No title-level citations indexed yet. Body-level citations populate automatically once PDF text is extracted.
+                    </p>
+                  </section>
+                )}
+
+                <details class="maintainer-details" data-pagefind-ignore>
+                  <summary>Maintainer tools: attach local official PDF</summary>
+                  <p style="margin-bottom: 0.45rem;">
+                    Download the authentic PDF from the link above, then attach it untouched into the local SHA-256 vault:
+                  </p>
+                  <pre class="mono" style="overflow-x:auto; font-size:0.78rem;"><code>npm.cmd run attach:pdf -- {circular.slug} "path/to/official.pdf"
 npm.cmd run build</code></pre>
-                  </div>
-                  <iframe
-                    src={circular.source.pdf_path}
-                    title="Specimen PDF preview"
-                    width="100%"
-                    height="480"
-                    style="border: 1px solid var(--c-line); border-radius: var(--radius); background: #fff;"
-                    loading="lazy"
-                  ></iframe>
-                </>
-              )}
-            </section>
+                </details>
+              </>
+            )}
           </article>
 
           <div style="display: grid; gap: 1.25rem;" data-pagefind-ignore>
@@ -453,7 +611,7 @@ npm.cmd run build</code></pre>
 
         <div class="notice-box">
           <strong>Unfiled reference stub:</strong> Once the official PDF for <strong>{label}</strong> from{' '}
-          <a class="inline-link" href="https://www.bb.org.bd/" target="_blank" rel="noopener noreferrer">bb.org.bd</a>
+          <a class="inline-link" href="https://www.bb.org.bd/en/index.php/mediaroom/circular" target="_blank" rel="noopener noreferrer">bb.org.bd</a>
           is added to the archive, every citing circular below will link directly to its full literal translation.
         </div>
 

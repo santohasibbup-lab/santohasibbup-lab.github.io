@@ -2,6 +2,7 @@
 interface Props {
   originalLanguage: 'bn' | 'en' | 'mixed';
   provenance?: 'official-pdf-vaulted' | 'official-portal-linked' | 'bilingual-specimen';
+  hasFullText?: boolean;
   isSample?: boolean;
   pdfPath?: string;
   officialPortalUrl?: string | null;
@@ -11,6 +12,7 @@ interface Props {
 const {
   originalLanguage,
   provenance,
+  hasFullText = false,
   isSample = false,
   pdfPath,
   officialPortalUrl = 'https://www.bb.org.bd/en/index.php/mediaroom/circular',
@@ -26,10 +28,18 @@ const tier = provenance ?? (isSample ? 'bilingual-specimen' : 'official-pdf-vaul
   </div>
 )}
 
-{tier === 'official-portal-linked' && (
+{tier === 'official-portal-linked' && hasFullText && (
   <div class="notice-box" role="note">
-    <strong>Official catalog record:</strong>{' '}
-    Verified metadata indexed from {catalogSource ?? 'official Bangladesh Bank / BFIU records'}. Open the direct official PDF link(s) below for the legally authoritative text.
+    <strong>Extracted from official PDF:</strong>{' '}
+    Text extracted automatically from the official {originalLanguage === 'bn' ? 'Bangla' : 'English'} PDF. Always verify compliance details against the original PDF from{' '}
+    <a class="inline-link" href={officialPortalUrl ?? 'https://www.bb.org.bd/en/index.php/mediaroom/circular'} target="_blank" rel="noopener noreferrer">the official portal</a>.
+  </div>
+)}
+
+{tier === 'official-portal-linked' && !hasFullText && (
+  <div class="notice-box" role="note">
+    <strong>Official index record:</strong>{' '}
+    Metadata indexed from {catalogSource ?? 'official Bangladesh Bank / BFIU records'}. Full clause text is inside the official PDF linked below.
   </div>
 )}
 
@@ -37,9 +47,9 @@ const tier = provenance ?? (isSample ? 'bilingual-specimen' : 'official-pdf-vaul
   <div class="notice-box" role="note">
     <strong>Original official PDF vaulted:</strong>{' '}
     Authentic untouched PDF stored with SHA-256 verification.{' '}
-    {originalLanguage === 'en' ? (
+    {hasFullText ? (
       <>
-        Verify compliance against the{' '}
+        Extracted text shown below; verify compliance against the{' '}
         {pdfPath ? <a class="inline-link" href={pdfPath} target="_blank" rel="noopener noreferrer">vaulted official PDF</a> : 'original PDF'}.
       </>
     ) : (

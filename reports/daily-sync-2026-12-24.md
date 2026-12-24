@@ -1,7 +1,7 @@
 # Daily Circular Sync Report (2026-12-24)
 
-- **Run ID:** `sync-2026-12-24-041750`
-- **Timestamp:** `2026-12-24T04:17:50.924Z`
+- **Run ID:** `sync-2026-12-24-041022`
+- **Timestamp:** `2026-12-24T04:10:22.123Z`
 - **Status:** **OK**
 - **Schedule:** Daily at 10:00 AM Asia/Dhaka
 
@@ -9,7 +9,7 @@
 
 - **Live BB portal:** ok (4860 listed, 0 added, 0 updated, 0 PDFs vaulted, latest 2026-12-23)
 - **Live BFIU portal:** ok (89 listed, 0 added, 0 PDFs vaulted)
-- **Watch folder:** Not configured (`CIRCULAR_WATCH_DIR` unset)
+- **Watch folder:** ok (0 imported, 0 skipped)
 - **Optional feed:** Not configured (`CIRCULAR_FEED_URL` unset)
 - **Newly ingested circulars:** 0
 - **Pending PDFs in inbox/:** 0

@@ -1,6 +1,12 @@
 ---
 import type { Circular } from '../../pipeline/src/schema.js';
-import { formatTypeLabel, getCircularProvenance, getDepartmentByFamily, getTopicLabel } from '../lib/data.js';
+import {
+  formatTypeLabel,
+  getCircularProvenance,
+  getDepartmentByFamily,
+  getTopicLabel,
+  hasExtractedFullText,
+} from '../lib/data.js';
 import StatusBadge from './StatusBadge.astro';
 
 interface Props {
@@ -9,12 +15,20 @@ interface Props {
 
 const { circular } = Astro.props;
 const dept = getDepartmentByFamily(circular.key.family);
-const langLabel =
-  circular.original_language === 'bn'
-    ? 'Bangla (translated)'
+const fullText = hasExtractedFullText(circular);
+const langLabel = fullText
+  ? circular.original_language === 'en'
+    ? 'English (full text extracted)'
     : circular.original_language === 'mixed'
-      ? 'Mixed BN/EN'
-      : 'English';
+      ? 'Bilingual (EN + BN)'
+      : circular.body_en.trim() !== circular.body_original.trim()
+        ? 'Bangla (translated to English)'
+        : 'Bangla (text extracted)'
+  : circular.original_language === 'en'
+    ? 'English PDF (index metadata)'
+    : circular.original_language === 'mixed'
+      ? 'English & Bangla PDFs'
+      : 'Bangla PDF (translation pending)';
 const tier = getCircularProvenance(circular);
 const officialEnUrl = circular.source.official_pdf_urls?.english ?? null;
 const officialBnUrl = circular.source.official_pdf_urls?.bangla ?? null;
@@ -73,6 +87,16 @@ const downloadName = circular.source.original_filename?.toLowerCase().endsWith('
       <tr>
         <th>Language</th>
         <td>{langLabel}</td>
+      </tr>
+      <tr>
+        <th>Content</th>
+        <td>
+          {fullText ? (
+            <span style="color: var(--c-accent); font-weight: 600;">Full text extracted</span>
+          ) : (
+            <span style="color: var(--c-muted);">Catalog metadata + PDF link</span>
+          )}
+        </td>
       </tr>
       {circular.signatory && (
         <tr>

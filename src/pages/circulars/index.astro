@@ -107,9 +107,10 @@ const tierLabel = (tier: ReturnType<typeof getCircularProvenance>) => {
           </select>
         </label>
         <label class="catalog-field">
-          <span class="mono">Provenance tier</span>
+          <span class="mono">Provenance / content</span>
           <select id="cat-tier">
             <option value="">All tiers</option>
+            <option value="full-text">Full text extracted</option>
             <option value="official-vaulted">Official PDF vaulted</option>
             <option value="official-portal">Official portal PDF link</option>
             <option value="specimen">Bilingual specimen</option>
@@ -177,6 +178,7 @@ const tierLabel = (tier: ReturnType<typeof getCircularProvenance>) => {
       status: string;
       original_language: string;
       provenance: string;
+      has_full_text?: boolean;
       topics: string[];
       tags: string[];
     }
@@ -266,7 +268,8 @@ const tierLabel = (tier: ReturnType<typeof getCircularProvenance>) => {
           if (sv && item.status !== sv) return false;
           if (yv && String(item.key.year) !== yv) return false;
           if (lv && item.original_language !== lv) return false;
-          if (pv && item.provenance !== pv) return false;
+          if (pv === 'full-text' && !item.has_full_text) return false;
+          if (pv && pv !== 'full-text' && item.provenance !== pv) return false;
           if (tv && !item.topics.some((t) => t === tv || t.startsWith(`${tv}/`))) return false;
           if (qv) {
             const hay = `${item.label} ${item.title_en} ${item.title_bn ?? ''} ${item.key.family} ${item.memo_no ?? ''} ${(item.tags || []).join(' ')}`.toLowerCase();
@@ -288,7 +291,7 @@ const tierLabel = (tier: ReturnType<typeof getCircularProvenance>) => {
                 <span class="index-row__code">
                   ${esc(c.label)}
                   <span style="display: block; color: var(--c-muted); font-size: 0.75rem;">
-                    ${esc(typeLabel(c.key.type))} · ${esc(provLabel(c.provenance))}
+                    ${esc(typeLabel(c.key.type))} · ${esc(provLabel(c.provenance))}${c.has_full_text ? ' · Full text' : ''}
                   </span>
                 </span>
                 <span class="index-row__main">

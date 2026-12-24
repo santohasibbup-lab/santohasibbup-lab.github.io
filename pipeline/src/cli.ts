@@ -10,6 +10,7 @@ import {
   runIngest,
 } from './ingest.js';
 import { syncLiveBbPortal, syncLiveBfiuPortal } from './catalog.js';
+import { extractLocalPdfTexts } from './pdf-extract.js';
 import { importFromWatchFolder, runDailySync } from './sync.js';
 import { autoAttachFolder, syncStorageVault, verifyStorage } from './storage.js';
 import { readJsonFile } from './ingest.js';
@@ -28,6 +29,27 @@ async function main() {
   const only = getArgValue(args, '--only');
   const reprocess = getArgValue(args, '--reprocess');
   const paths = getDefaultPaths();
+
+  if (command === 'extract-text') {
+    const limitArg = getArgValue(args, '--limit');
+    const yearArg = getArgValue(args, '--year');
+    const vaultedOnly = args.includes('--vaulted-only');
+    const delayArg = getArgValue(args, '--delay');
+    const res = await extractLocalPdfTexts(paths, {
+      limit: limitArg ? Number(limitArg) : 120,
+      yearMin: yearArg ? Number(yearArg) : 2026,
+      vaultedOnly,
+      delayMs: delayArg ? Number(delayArg) : 400,
+    });
+    console.log('=== Local PDF Text Extraction Complete ===');
+    console.log(`Vaulted scanned  : ${res.vaultedScanned} (${res.vaultedExtracted} extracted)`);
+    console.log(`Remote fetched   : ${res.fetchedCount} (${res.failedCount} failed)`);
+    console.log(`Total extracted  : ${res.extractedCount}`);
+    console.log(`Skipped (scan/legacy): ${res.skippedGarbledOrEmpty}`);
+    console.log(`New body refs    : ${res.newReferencesAdded}`);
+    if (res.blocked) console.log(`BLOCKED cleanly  : ${res.blockReason}`);
+    return;
+  }
 
   if (command === 'sync-bb') {
     const htmlFile = getArgValue(args, '--bb-html') ?? null;
