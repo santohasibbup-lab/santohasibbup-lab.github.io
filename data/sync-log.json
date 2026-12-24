@@ -1,7 +1,69 @@
 {
-  "updated_at": "2026-12-24T04:10:22.123Z",
-  "total_runs": 12,
+  "updated_at": "2026-12-24T10:58:23.297Z",
+  "total_runs": 13,
   "runs": [
+    {
+      "run_id": "sync-2026-12-24-105823",
+      "ran_at": "2026-12-24T10:58:23.297Z",
+      "date": "2026-12-24",
+      "status": "ok",
+      "watch_folder": {
+        "configured": false,
+        "dir": null,
+        "status": "skipped",
+        "imported": [],
+        "skipped": 0
+      },
+      "feed": {
+        "configured": false,
+        "url": null,
+        "status": "skipped",
+        "reason": null,
+        "downloaded": [],
+        "notices": []
+      },
+      "bb": {
+        "status": "ok",
+        "total_listed": 4861,
+        "added": 1,
+        "updated": 1,
+        "pdfs_vaulted": 0,
+        "latest_date_issued": "2026-12-24",
+        "reason": null
+      },
+      "bfiu": {
+        "status": "ok",
+        "total_listed": 89,
+        "added": 0,
+        "pdfs_vaulted": 0,
+        "reason": null
+      },
+      "ingested": [],
+      "pending_pdfs": 0,
+      "failed_pdfs": 0,
+      "archive": {
+        "total_circulars": 4864,
+        "official_vaulted": 76,
+        "official_portal_linked": 4788,
+        "specimen_pdfs": 0,
+        "active_departments": 31,
+        "total_departments": 31,
+        "covered_subtopics": 27,
+        "total_subtopics": 27,
+        "total_edges": 216,
+        "total_stubs": 10,
+        "qa_warnings": 2
+      },
+      "build_status": "ok",
+      "link_check_status": "ok",
+      "report_path": "reports/daily-sync-2026-12-24.md",
+      "notes": [
+        "Live BFIU portal synced: 89 listed, 0 added, 0 new PDF(s) vaulted.",
+        "Live BB portal synced: 4861 listed, 1 added, 1 updated, 0 new PDF(s) vaulted, latest 2026-12-24.",
+        "No new unprocessed PDFs found in inbox/; citation graph and QA report verified.",
+        "Storage vault synced: 4864 circulars, 76 vaulted official / 4788 portal-linked official / 0 specimen, integrity=OK."
+      ]
+    },
     {
       "run_id": "sync-2026-12-24-041022",
       "ran_at": "2026-12-24T04:10:22.123Z",

@@ -1,13 +1,21 @@
 {
   "snapshot_date": "2026-12-24",
-  "generated_at": "2026-12-24T10:55:54.981Z",
-  "total_circulars": 4863,
+  "generated_at": "2026-12-24T10:58:23.297Z",
+  "total_circulars": 4864,
   "official_pdf_count": 76,
-  "official_portal_linked_count": 4787,
+  "official_portal_linked_count": 4788,
   "specimen_pdf_count": 0,
   "total_edges": 216,
   "total_stubs": 10,
   "records": [
+    {
+      "slug": "fepd-1-circular-47-2026",
+      "sha256": "",
+      "provenance": "official-portal",
+      "status": "active",
+      "date_issued": "2026-12-24",
+      "edges_out": 0
+    },
     {
       "slug": "brpd-1-circular-letter-43-2026",
       "sha256": "",

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T10:49:12.987Z",
-  "total_circulars": 4863,
+  "generated_at": "2026-12-24T10:58:50.700Z",
+  "total_circulars": 4864,
   "circulars_with_warnings": 2,
   "total_warnings": 2,
   "entries": [
@@ -21408,6 +21408,13 @@
       "model": "local-pdf-extract"
     },
     {
+      "slug": "fepd-1-circular-47-2026",
+      "title_en": "FEPD-1 Circular No. 47: Cash subsidy against export of jute goods",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
       "slug": "fepd-1-circular-letter-01-2026",
       "title_en": "FEPD-1 Circular Letter No. 01: Import of LPG under supplier's/buyer's credit",
       "warnings": [],
@@ -31944,7 +31951,7 @@
     },
     {
       "slug": "pssd-circular-letter-01-2026",
-      "title_en": "PSSD Circular Letter No. 01: MFS Template | PSP Template | PSO Template",
+      "title_en": "PSSD Circular Letter No. 01: Self-Assessment of Payment System Operators and Payment Service Providers. MFS Template | PSP Template | PSO Template",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"

@@ -1,5 +1,70 @@
 [
   {
+    "slug": "fepd-1-circular-47-2026",
+    "key": {
+      "family": "FEPD",
+      "issuer": "FEPD-1",
+      "type": "circular",
+      "number": 47,
+      "year": 2026
+    },
+    "memo_no": null,
+    "title_en": "FEPD-1 Circular No. 47: Cash subsidy against export of jute goods",
+    "title_bn": null,
+    "date_issued": "2026-12-24",
+    "date_effective": null,
+    "original_language": "bn",
+    "addressees": [
+      "Scheduled Banks and Financial Institutions in Bangladesh"
+    ],
+    "signatory": null,
+    "body_en": "**FEPD-1 Circular No. 47 (2026)** (issued 2026-12-24, department family `FEPD`).\n\n**Official subject:** FEPD-1 Circular No. 47: Cash subsidy against export of jute goods\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/fepd/dec242026fepd-147.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- fepd-1-circular-47-2026 \"path/to/official.pdf\"`.",
+    "body_original": "**FEPD-1 Circular No. 47 (2026)** (issued 2026-12-24, department family `FEPD`).\n\n**Official subject:** FEPD-1 Circular No. 47: Cash subsidy against export of jute goods\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/fepd/dec242026fepd-147.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- fepd-1-circular-47-2026 \"path/to/official.pdf\"`.",
+    "summary_en": "Official FEPD-1 Circular No. 47 (2026) issued on 2026-12-24 by FEPD. FEPD-1 Circular No. 47: Cash subsidy against export of jute goods. Direct official PDF link provided from bb.org.bd.",
+    "key_points_en": [
+      "Official portal links: Bangla PDF.",
+      "Department family: FEPD (issuer FEPD-1)."
+    ],
+    "annexures": [],
+    "topics": [
+      "export/cash-incentive",
+      "export/export-policy"
+    ],
+    "tags": [
+      "fepd",
+      "circular",
+      "2026",
+      "official-catalog",
+      "bangla-pdf"
+    ],
+    "applies_to": [
+      "Scheduled banks",
+      "Financial institutions"
+    ],
+    "references": [],
+    "status": "active",
+    "source": {
+      "sha256": "",
+      "pdf_path": "",
+      "original_filename": "dec242026fepd-147.pdf",
+      "pages": 0,
+      "official_pdf_urls": {
+        "english": null,
+        "bangla": "https://www.bb.org.bd/mediaroom/circulars/fepd/dec242026fepd-147.pdf",
+        "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+      },
+      "provenance_tier": "official-portal-linked",
+      "catalog_source": "Official Bangladesh Bank Portal (bb.org.bd)"
+    },
+    "pipeline": {
+      "model": "official-bb-catalog",
+      "prompt_version": "bb-live-v1",
+      "extracted_at": "2026-12-24T10:58:23.297Z",
+      "qa_warnings": [],
+      "human_reviewed": false
+    }
+  },
+  {
     "slug": "brpd-1-circular-letter-43-2026",
     "key": {
       "family": "BRPD",
@@ -97,6 +162,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -136,7 +202,7 @@
       "year": 2026
     },
     "memo_no": null,
-    "title_en": "PSSD Circular Letter No. 01: MFS Template | PSP Template | PSO Template",
+    "title_en": "PSSD Circular Letter No. 01: Self-Assessment of Payment System Operators and Payment Service Providers. MFS Template | PSP Template | PSO Template",
     "title_bn": null,
     "date_issued": "2026-12-23",
     "date_effective": null,
@@ -145,9 +211,9 @@
       "Scheduled Banks and Financial Institutions in Bangladesh"
     ],
     "signatory": null,
-    "body_en": "**PSSD Circular Letter No. 01 (2026)** (issued 2026-12-23, department family `PSD`).\n\n**Official subject:** PSSD Circular Letter No. 01: MFS Template | PSP Template | PSO Template\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/pssd/dec232026pssdl01e.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- pssd-circular-letter-01-2026 \"path/to/official.pdf\"`.",
-    "body_original": "**PSSD Circular Letter No. 01 (2026)** (issued 2026-12-23, department family `PSD`).\n\n**Official subject:** PSSD Circular Letter No. 01: MFS Template | PSP Template | PSO Template\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/pssd/dec232026pssdl01e.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- pssd-circular-letter-01-2026 \"path/to/official.pdf\"`.",
-    "summary_en": "Official PSSD Circular Letter No. 01 (2026) issued on 2026-12-23 by PSD. PSSD Circular Letter No. 01: MFS Template | PSP Template | PSO Template. Direct official PDF link provided from bb.org.bd.",
+    "body_en": "**PSSD Circular Letter No. 01 (2026)** (issued 2026-12-23, department family `PSD`).\n\n**Official subject:** PSSD Circular Letter No. 01: Self-Assessment of Payment System Operators and Payment Service Providers. MFS Template | PSP Template | PSO Template\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/pssd/dec232026pssdl01e.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- pssd-circular-letter-01-2026 \"path/to/official.pdf\"`.",
+    "body_original": "**PSSD Circular Letter No. 01 (2026)** (issued 2026-12-23, department family `PSD`).\n\n**Official subject:** PSSD Circular Letter No. 01: Self-Assessment of Payment System Operators and Payment Service Providers. MFS Template | PSP Template | PSO Template\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/pssd/dec232026pssdl01e.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- pssd-circular-letter-01-2026 \"path/to/official.pdf\"`.",
+    "summary_en": "Official PSSD Circular Letter No. 01 (2026) issued on 2026-12-23 by PSD. PSSD Circular Letter No. 01: Self-Assessment of Payment System Operators and Payment Service Providers. MFS Template | PSP Template | PSO Template. Direct official PDF link provided from bb.org.bd.",
     "key_points_en": [
       "Official portal links: Bangla PDF.",
       "Department family: PSD (issuer PSSD)."
@@ -293,6 +359,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -397,6 +464,7 @@
       "circular-letter",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -546,6 +614,7 @@
       "circular-letter",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -645,6 +714,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -729,6 +799,7 @@
       "circular-letter",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -1116,6 +1187,7 @@
       "circular-letter",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -1201,6 +1273,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -1333,6 +1406,7 @@
       "circular-letter",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -1481,6 +1555,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -2000,6 +2075,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -2065,6 +2141,7 @@
       "circular-letter",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -2154,6 +2231,7 @@
       "circular-letter",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf",
       "bangla-pdf"
     ],
@@ -2283,6 +2361,7 @@
       "circular-letter",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -3009,6 +3088,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -3096,6 +3176,7 @@
       "circular-letter",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -3228,6 +3309,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -3612,6 +3694,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -3696,6 +3779,7 @@
       "circular-letter",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -3911,6 +3995,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -4256,6 +4341,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -4342,6 +4428,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -4427,6 +4514,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -5001,6 +5089,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -5148,6 +5237,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -5843,6 +5933,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -6135,6 +6226,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -6284,6 +6376,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -6306,7 +6399,7 @@
         "context_en": "years in age) the applicable quota will be half the amount allowable to adults. FEPD-1 Circular No. 33, September 06, 2026 (6) While releasing foreign exchange for travel abroad, ADs should verify and satisfy that any foreign exchange release",
         "resolved_slug": "fepd-1-circular-33-2026",
         "is_stub": false,
-        "match_note": "unique-ftn"
+        "match_note": "exact"
       },
       {
         "raw_text": "FEPD-1 Circular No. 29, dated August 10, 2026",
@@ -6689,6 +6782,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -6915,6 +7009,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -7067,6 +7162,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -7247,6 +7343,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -7329,6 +7426,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -7865,6 +7963,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -7967,6 +8066,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -8050,6 +8150,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -8438,6 +8539,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -8522,6 +8624,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf",
       "bangla-pdf"
     ],
@@ -8589,6 +8692,7 @@
       "circular-letter",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -8674,6 +8778,7 @@
       "circular-letter",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -8759,6 +8864,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -9477,6 +9583,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -10076,6 +10183,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -10251,7 +10359,7 @@
         "context_en": "of export proceeds without imposing additional financing costs on the importer. FEPD-1 Circular No. 11, June 11, 2026 (2) This facility may be provided in addition to, and without prejudice to, the arrangements permissible under paragraph 4 o",
         "resolved_slug": "fepd-1-circular-11-2026",
         "is_stub": false,
-        "match_note": "unique-ftn"
+        "match_note": "exact"
       },
       {
         "raw_text": "FEPD-1 Circular No. 15, dated July 01, 2026",
@@ -10447,6 +10555,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -10787,6 +10896,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -11128,6 +11238,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -11485,6 +11596,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -12299,6 +12411,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -12548,6 +12661,7 @@
       "master-circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -12844,6 +12958,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -12930,6 +13045,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -13031,6 +13147,7 @@
       "circular-letter",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -13263,6 +13380,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -13575,6 +13693,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -13917,6 +14036,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -14068,6 +14188,7 @@
       "circular-letter",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -14682,6 +14803,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -14768,6 +14890,7 @@
       "circular-letter",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -14854,6 +14977,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -15515,6 +15639,7 @@
       "circular-letter",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -15889,6 +16014,7 @@
       "circular-letter",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -15977,6 +16103,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -16046,6 +16173,7 @@
       "circular-letter",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -16133,6 +16261,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -16301,6 +16430,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -16386,6 +16516,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -16589,6 +16720,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -17190,6 +17322,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -17575,6 +17708,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -17897,6 +18031,7 @@
       "circular-letter",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -18111,6 +18246,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf",
       "bangla-pdf"
     ],
@@ -18266,6 +18402,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -18369,6 +18506,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -18517,6 +18655,7 @@
       "circular-letter",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -18792,6 +18931,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -18859,6 +18999,7 @@
       "circular",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [
@@ -19024,6 +19165,7 @@
       "circular-letter",
       "2026",
       "official-catalog",
+      "full-text",
       "english-pdf"
     ],
     "applies_to": [

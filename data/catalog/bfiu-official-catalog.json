@@ -3298,7 +3298,8 @@
       "aml-cft",
       "circular",
       "2013",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -3571,7 +3572,8 @@
       "aml-cft",
       "circular",
       "2012",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -3722,7 +3724,8 @@
       "aml-cft",
       "circular-letter",
       "2012",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -4171,7 +4174,8 @@
       "aml-cft",
       "circular",
       "2011",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -4257,7 +4261,8 @@
       "aml-cft",
       "circular",
       "2010",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -4324,7 +4329,8 @@
       "aml-cft",
       "circular",
       "2010",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -4445,7 +4451,8 @@
       "aml-cft",
       "circular",
       "2010",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -4658,7 +4665,8 @@
       "aml-cft",
       "circular",
       "2008",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -4745,7 +4753,8 @@
       "aml-cft",
       "circular",
       "2008",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -4836,7 +4845,7 @@
         "context_en": "**06.** While reporting Suspicious/unusual Transaction Report under Money Laundering Prevention Ordinance, 2008 and under Anti Terrorism Ordinance, 2008 Annexed Form Ka shall have to be used considering the STR Form attached to AML Circular-02, and AML Circular-10 as cancelled.",
         "resolved_slug": "aml-circular-10-2006",
         "is_stub": false,
-        "match_note": "unique-ftn"
+        "match_note": "exact"
       }
     ],
     "status": "active",
@@ -4901,7 +4910,8 @@
       "aml-cft",
       "circular",
       "2008",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -5179,7 +5189,8 @@
       "aml-cft",
       "circular",
       "2007",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -5251,7 +5262,8 @@
       "aml-cft",
       "circular",
       "2007",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -5337,7 +5349,8 @@
       "aml-cft",
       "circular",
       "2007",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -5409,7 +5422,8 @@
       "aml-cft",
       "circular",
       "2007",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -5478,7 +5492,8 @@
       "aml-cft",
       "circular",
       "2006",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -5598,7 +5613,8 @@
       "aml-cft",
       "circular",
       "2005",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -5664,7 +5680,8 @@
       "aml-cft",
       "circular",
       "2005",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -5735,7 +5752,8 @@
       "aml-cft",
       "circular",
       "2005",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -5804,7 +5822,8 @@
       "aml-cft",
       "circular",
       "2005",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -5873,7 +5892,8 @@
       "aml-cft",
       "circular",
       "2003",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -5940,7 +5960,8 @@
       "aml-cft",
       "circular",
       "2002",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -6012,7 +6033,8 @@
       "aml-cft",
       "circular",
       "2002",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -6079,7 +6101,8 @@
       "aml-cft",
       "circular",
       "2002",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -6148,7 +6171,8 @@
       "aml-cft",
       "circular",
       "2002",
-      "official-vaulted-pdf"
+      "official-vaulted-pdf",
+      "full-text"
     ],
     "applies_to": [
       "Scheduled banks",

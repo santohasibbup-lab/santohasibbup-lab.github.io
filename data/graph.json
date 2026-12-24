@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:49:12.783Z",
+  "generated_at": "2026-12-24T10:58:50.570Z",
   "nodes": {
     "bfiu-circular-34-2026": {
       "slug": "bfiu-circular-34-2026",
@@ -1158,6 +1158,19 @@
       "date_issued": "2002-05-18",
       "status": "active"
     },
+    "fepd-1-circular-47-2026": {
+      "slug": "fepd-1-circular-47-2026",
+      "is_stub": false,
+      "label": "FEPD-1 Circular No. 47 (2026)",
+      "title_en": "FEPD-1 Circular No. 47: Cash subsidy against export of jute goods",
+      "family": "FEPD",
+      "issuer": "FEPD-1",
+      "type": "circular",
+      "number": 47,
+      "year": 2026,
+      "date_issued": "2026-12-24",
+      "status": "active"
+    },
     "brpd-1-circular-letter-43-2026": {
       "slug": "brpd-1-circular-letter-43-2026",
       "is_stub": false,
@@ -1188,7 +1201,7 @@
       "slug": "pssd-circular-letter-01-2026",
       "is_stub": false,
       "label": "PSSD Circular Letter No. 01 (2026)",
-      "title_en": "PSSD Circular Letter No. 01: MFS Template | PSP Template | PSO Template",
+      "title_en": "PSSD Circular Letter No. 01: Self-Assessment of Payment System Operators and Payment Service Providers. MFS Template | PSP Template | PSO Template",
       "family": "PSD",
       "issuer": "PSSD",
       "type": "circular-letter",
@@ -65589,6 +65602,7 @@
     "aml-circular-03-2002": [],
     "aml-circular-02-2002": [],
     "aml-circular-01-2002": [],
+    "fepd-1-circular-47-2026": [],
     "brpd-1-circular-letter-43-2026": [],
     "ibrpd-circular-03-2026": [],
     "pssd-circular-letter-01-2026": [],
@@ -72470,6 +72484,7 @@
     "aml-circular-03-2002": [],
     "aml-circular-02-2002": [],
     "aml-circular-01-2002": [],
+    "fepd-1-circular-47-2026": [],
     "brpd-1-circular-letter-43-2026": [],
     "ibrpd-circular-03-2026": [],
     "pssd-circular-letter-01-2026": [],
@@ -80098,6 +80113,14 @@
     "aml-circular-01-2002": [
       {
         "slug": "aml-circular-01-2002",
+        "depth": 0,
+        "direction": "self",
+        "is_stub": false
+      }
+    ],
+    "fepd-1-circular-47-2026": [
+      {
+        "slug": "fepd-1-circular-47-2026",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -127178,6 +127201,7 @@
     "aml-circular-03-2002": "active",
     "aml-circular-02-2002": "active",
     "aml-circular-01-2002": "active",
+    "fepd-1-circular-47-2026": "active",
     "brpd-1-circular-letter-43-2026": "active",
     "ibrpd-circular-03-2026": "active",
     "pssd-circular-letter-01-2026": "active",
@@ -131964,11 +131988,11 @@
     "stub-fepd-circular-48": "unknown"
   },
   "stats": {
-    "total_circulars": 4863,
+    "total_circulars": 4864,
     "total_stubs": 10,
     "total_edges": 216,
     "by_status": {
-      "active": 4849,
+      "active": 4850,
       "amended": 13,
       "superseded": 0,
       "repealed": 1,
