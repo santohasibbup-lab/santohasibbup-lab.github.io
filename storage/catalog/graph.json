@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:22:04.440Z",
+  "generated_at": "2026-12-24T04:18:33.875Z",
   "nodes": {
     "bfiu-circular-34-2026": {
       "slug": "bfiu-circular-34-2026",
@@ -1184,11 +1184,24 @@
       "date_issued": "2026-12-23",
       "status": "active"
     },
+    "pssd-circular-letter-01-2026": {
+      "slug": "pssd-circular-letter-01-2026",
+      "is_stub": false,
+      "label": "PSSD Circular Letter No. 01 (2026)",
+      "title_en": "PSSD Circular Letter No. 01: MFS Template | PSP Template | PSO Template",
+      "family": "PSD",
+      "issuer": "PSSD",
+      "type": "circular-letter",
+      "number": 1,
+      "year": 2026,
+      "date_issued": "2026-12-23",
+      "status": "active"
+    },
     "smedp-2-circular-01-2026": {
       "slug": "smedp-2-circular-01-2026",
       "is_stub": false,
       "label": "SMEDP-2 Circular No. 01 (2026)",
-      "title_en": "SMEDP-2 Circular No. 01",
+      "title_en": "SMEDP-2 Circular No. 01: CMSME Refinance Scheme Under SMEDP-2",
       "family": "SPCD",
       "issuer": "SMEDP-2",
       "type": "circular",
@@ -6241,8 +6254,8 @@
       "date_issued": "2025-11-03",
       "status": "active"
     },
-    "sd-circular-letter-05-2025": {
-      "slug": "sd-circular-letter-05-2025",
+    "std-circular-letter-05-2025": {
+      "slug": "std-circular-letter-05-2025",
       "is_stub": false,
       "label": "STD Circular Letter No. 05 (2025)",
       "title_en": "STD Circular Letter No. 05: Regarding Loan Classification Reporting in SBS-3 and Monthly Loans and Advances Distributed by Interest Rate Statements",
@@ -6954,7 +6967,7 @@
       "number": 31,
       "year": 2025,
       "date_issued": "2025-07-31",
-      "status": "active"
+      "status": "amended"
     },
     "dmd-circular-letter-12-2025": {
       "slug": "dmd-circular-letter-12-2025",
@@ -7112,8 +7125,8 @@
       "date_issued": "2025-07-09",
       "status": "active"
     },
-    "smedp-2-master-circular-01-2025": {
-      "slug": "smedp-2-master-circular-01-2025",
+    "smedp-2-circular-letter-01-2025": {
+      "slug": "smedp-2-circular-letter-01-2025",
       "is_stub": false,
       "label": "SMEDP-2 Circular Letter No. 01 (2025)",
       "title_en": "SMEDP-2 Circular Letter No. 01: Regarding the compliance with the guidelines of the master circular issued by SMESPD on March 17, 2025, concerning the refinancing from the revolving fund established under the SMEDP-2 project.",
@@ -7450,8 +7463,8 @@
       "date_issued": "2025-06-04",
       "status": "active"
     },
-    "sd-circular-letter-04-2025": {
-      "slug": "sd-circular-letter-04-2025",
+    "std-circular-letter-04-2025": {
+      "slug": "std-circular-letter-04-2025",
       "is_stub": false,
       "label": "STD Circular Letter No. 04 (2025)",
       "title_en": "STD Circular Letter No. 04: Regarding the reporting of loans and advances distributed in the Cottage, Micro, Small, and Medium Enterprises (CMSME) sector in the quarterly SBS-3 statement.",
@@ -7957,8 +7970,8 @@
       "date_issued": "2025-04-16",
       "status": "active"
     },
-    "sd-circular-letter-03-2025": {
-      "slug": "sd-circular-letter-03-2025",
+    "std-circular-letter-03-2025": {
+      "slug": "std-circular-letter-03-2025",
       "is_stub": false,
       "label": "STD Circular Letter No. 03 (2025)",
       "title_en": "STD Circular Letter No. 03: Reporting in RITs of deposits and loans & advances of NBFCs distributed by rate of interest. Deposit Template | Loans and Advances Template",
@@ -8165,8 +8178,8 @@
       "date_issued": "2025-03-25",
       "status": "active"
     },
-    "sd-circular-02-2025": {
-      "slug": "sd-circular-02-2025",
+    "std-circular-02-2025": {
+      "slug": "std-circular-02-2025",
       "is_stub": false,
       "label": "STD Circular No. 02 (2025)",
       "title_en": "STD Circular No. 02: Regarding submission of cards’ (credit/debit/prepaid/other) information on a monthly basis through the web portal as per operation manual.",
@@ -8399,8 +8412,8 @@
       "date_issued": "2025-03-04",
       "status": "active"
     },
-    "sd-circular-letter-02-2025": {
-      "slug": "sd-circular-letter-02-2025",
+    "std-circular-letter-02-2025": {
+      "slug": "std-circular-letter-02-2025",
       "is_stub": false,
       "label": "STD Circular Letter No. 02 (2025)",
       "title_en": "STD Circular Letter No. 02: Submission of monthly e-Banking and e-Commerce returns through Revised RIT",
@@ -8477,6 +8490,19 @@
       "date_issued": "2025-02-24",
       "status": "active"
     },
+    "fepd-circular-letter-1008-2025": {
+      "slug": "fepd-circular-letter-1008-2025",
+      "is_stub": false,
+      "label": "FEPD Circular Letter No. 1008 (2025)",
+      "title_en": "FEPD Letter FEPD(LDA)147(1)/2025-1008: Time extension and clarification regarding FE Circular Letter no. 03; Date; 19/01/2025.",
+      "family": "FEPD",
+      "issuer": "FEPD",
+      "type": "circular-letter",
+      "number": 1008,
+      "year": 2025,
+      "date_issued": "2025-02-20",
+      "status": "active"
+    },
     "fepd-circular-letter-12-2025": {
       "slug": "fepd-circular-letter-12-2025",
       "is_stub": false,
@@ -8486,19 +8512,6 @@
       "issuer": "FEPD",
       "type": "circular-letter",
       "number": 12,
-      "year": 2025,
-      "date_issued": "2025-02-20",
-      "status": "active"
-    },
-    "fepd-circular-letter-03-2025": {
-      "slug": "fepd-circular-letter-03-2025",
-      "is_stub": false,
-      "label": "FEPD Circular Letter No. 08 (2025)",
-      "title_en": "FEPD Letter FEPD(LDA)147(1)/2025-1008: Time extension and clarification regarding FE Circular Letter no. 03; Date; 19/01/2025.",
-      "family": "FEPD",
-      "issuer": "FEPD",
-      "type": "circular-letter",
-      "number": 8,
       "year": 2025,
       "date_issued": "2025-02-20",
       "status": "active"
@@ -8893,8 +8906,8 @@
       "date_issued": "2025-01-16",
       "status": "active"
     },
-    "sd-circular-01-2025": {
-      "slug": "sd-circular-01-2025",
+    "std-circular-01-2025": {
+      "slug": "std-circular-01-2025",
       "is_stub": false,
       "label": "STD Circular No. 01 (2025)",
       "title_en": "STD Circular No. 01: Regarding the submission of Islamic Financial Transactions related data by NBFCs through data template",
@@ -8919,8 +8932,8 @@
       "date_issued": "2025-01-14",
       "status": "active"
     },
-    "fepd-circular-letter-06-2025-20250114": {
-      "slug": "fepd-circular-letter-06-2025-20250114",
+    "fepd-circular-06-2025": {
+      "slug": "fepd-circular-06-2025",
       "is_stub": false,
       "label": "FEPD Circular No. 06 (2025)",
       "title_en": "FEPD Circular No. 06: Inland letters of credit (LCs) in foreign currencies-simplification of operational modalities",
@@ -9023,8 +9036,8 @@
       "date_issued": "2025-01-09",
       "status": "active"
     },
-    "fepd-circular-letter-02-2025-20250108": {
-      "slug": "fepd-circular-letter-02-2025-20250108",
+    "fepd-circular-02-2025": {
+      "slug": "fepd-circular-02-2025",
       "is_stub": false,
       "label": "FEPD Circular No. 02 (2025)",
       "title_en": "FEPD Circular No. 02: Issuance of Bank Guarantee/Standby Letter of Credit on behalf of importer in favor of foreign suppliers",
@@ -9036,19 +9049,6 @@
       "date_issued": "2025-01-08",
       "status": "active"
     },
-    "sd-circular-letter-01-2025": {
-      "slug": "sd-circular-letter-01-2025",
-      "is_stub": false,
-      "label": "STD Circular Letter No. 01 (2025)",
-      "title_en": "STD Circular Letter No. 01: Regarding updated format of NBFI-2 and NBFI-3 returns",
-      "family": "SD",
-      "issuer": "STD",
-      "type": "circular-letter",
-      "number": 1,
-      "year": 2025,
-      "date_issued": "2025-01-08",
-      "status": "active"
-    },
     "smespd-circular-letter-01-2025": {
       "slug": "smespd-circular-letter-01-2025",
       "is_stub": false,
@@ -9056,6 +9056,19 @@
       "title_en": "SMESPD Circular Letter No. 01: Incentive facility for loans & advances provided to women entrepreneurs on CMSME sector",
       "family": "SMESPD",
       "issuer": "SMESPD",
+      "type": "circular-letter",
+      "number": 1,
+      "year": 2025,
+      "date_issued": "2025-01-08",
+      "status": "active"
+    },
+    "std-circular-letter-01-2025": {
+      "slug": "std-circular-letter-01-2025",
+      "is_stub": false,
+      "label": "STD Circular Letter No. 01 (2025)",
+      "title_en": "STD Circular Letter No. 01: Regarding updated format of NBFI-2 and NBFI-3 returns",
+      "family": "SD",
+      "issuer": "STD",
       "type": "circular-letter",
       "number": 1,
       "year": 2025,
@@ -9218,8 +9231,8 @@
       "date_issued": "2024-12-30",
       "status": "active"
     },
-    "sd-circular-03-2024": {
-      "slug": "sd-circular-03-2024",
+    "std-circular-03-2024": {
+      "slug": "std-circular-03-2024",
       "is_stub": false,
       "label": "STD Circular No. 03 (2024)",
       "title_en": "STD Circular No. 03: Reporting in RITs of deposits and loans & advances distributed by rate of interest. Deposit Template | Loans and Advance Template",
@@ -9257,8 +9270,8 @@
       "date_issued": "2024-12-26",
       "status": "active"
     },
-    "sd-circular-02-2024": {
-      "slug": "sd-circular-02-2024",
+    "std-circular-02-2024": {
+      "slug": "std-circular-02-2024",
       "is_stub": false,
       "label": "STD Circular No. 02 (2024)",
       "title_en": "STD Circular No. 02: Reporting of loan classification in SBS-3 and Loans and Advances Distributed by Rate of Interest Statement",
@@ -9270,8 +9283,8 @@
       "date_issued": "2024-12-22",
       "status": "active"
     },
-    "sd-circular-01-2024": {
-      "slug": "sd-circular-01-2024",
+    "scd-circular-01-2024": {
+      "slug": "scd-circular-01-2024",
       "is_stub": false,
       "label": "SCD Circular No. 01 (2024)",
       "title_en": "SD Circular no 01: The Special Regulations of Bangladesh Bank,2024",
@@ -9374,15 +9387,15 @@
       "date_issued": "2024-12-12",
       "status": "active"
     },
-    "fepd-circular-letter-935-2024": {
-      "slug": "fepd-circular-letter-935-2024",
+    "fepd-circular-letter-6935-2024": {
+      "slug": "fepd-circular-letter-6935-2024",
       "is_stub": false,
-      "label": "FEPD Circular Letter No. 935 (2024)",
+      "label": "FEPD Circular Letter No. 6935 (2024)",
       "title_en": "FEPD Letter No. FEPD(LDA)/147(1)/2024-6935: Discontinuation of submission of Wage Remittance related statements to Bangladesh Bank.",
       "family": "FEPD",
       "issuer": "FEPD",
       "type": "circular-letter",
-      "number": 935,
+      "number": 6935,
       "year": 2024,
       "date_issued": "2024-12-09",
       "status": "active"
@@ -9439,8 +9452,8 @@
       "date_issued": "2024-12-04",
       "status": "active"
     },
-    "dfim-master-circular-37-2024": {
-      "slug": "dfim-master-circular-37-2024",
+    "dfim-circular-letter-37-2024": {
+      "slug": "dfim-circular-letter-37-2024",
       "is_stub": false,
       "label": "DFIM Circular Letter No. 37 (2024)",
       "title_en": "DFIM Circular Letter No. 37: Master Circular: Loan/Lease Classification and Provisioning.",
@@ -12611,8 +12624,8 @@
       "date_issued": "2024-01-30",
       "status": "active"
     },
-    "ismd-master-circular-01-2024": {
-      "slug": "ismd-master-circular-01-2024",
+    "ismd-circular-letter-01-2024": {
+      "slug": "ismd-circular-letter-01-2024",
       "is_stub": false,
       "label": "ISMD Circular Letter No. 01 (2024)",
       "title_en": "ISMD Circular Letter No. 1/2024: Master Circular regarding submission of data to Integrated Supervision System (ISS)",
@@ -13797,10 +13810,10 @@
     "ipffii-circular-01-2023": {
       "slug": "ipffii-circular-01-2023",
       "is_stub": false,
-      "label": "IPFF Circular No. 01 (2023)",
+      "label": "IPFFII Circular No. 01 (2023)",
       "title_en": "IPFF II Circular No. 01: Amendment of Operations Manual of Investment Promotion and Financing Facility II (IPFF II) and Operational Directives of Investment Promotion and Financing Facility Project",
       "family": "SPCD",
-      "issuer": "IPFF",
+      "issuer": "IPFFII",
       "type": "circular",
       "number": 1,
       "year": 2023,
@@ -14587,13 +14600,13 @@
       "date_issued": "2023-08-10",
       "status": "active"
     },
-    "feod-circular-03-2023": {
-      "slug": "feod-circular-03-2023",
+    "spa-circular-03-2023": {
+      "slug": "spa-circular-03-2023",
       "is_stub": false,
-      "label": "FEOD Circular No. 03 (2023)",
+      "label": "SPA Circular No. 03 (2023)",
       "title_en": "SPA Circular No. 03: Generation of “Information of freight charge on prepaid basis against export”& “Information of freight charge against FOB (or similar term) import” by using Bangladesh Bank Online Export Monitoring System (OEMS) & Bangladesh Bank Online Import Monitoring System (OIMS) respectively.",
-      "family": "FEOD",
-      "issuer": "FEOD",
+      "family": "SPCD",
+      "issuer": "SPA",
       "type": "circular",
       "number": 3,
       "year": 2023,
@@ -15887,26 +15900,26 @@
       "date_issued": "2023-04-12",
       "status": "active"
     },
-    "feod-circular-02-2023": {
-      "slug": "feod-circular-02-2023",
+    "spa-circular-02-2023": {
+      "slug": "spa-circular-02-2023",
       "is_stub": false,
-      "label": "FEOD Circular No. 02 (2023)",
+      "label": "SPA Circular No. 02 (2023)",
       "title_en": "SPA Circular No. 02: Foreign currency accounts in the names of Bangladeshi Shipping Companies and Airlines",
-      "family": "FEOD",
-      "issuer": "FEOD",
+      "family": "SPCD",
+      "issuer": "SPA",
       "type": "circular",
       "number": 2,
       "year": 2023,
       "date_issued": "2023-04-10",
       "status": "active"
     },
-    "feod-circular-01-2023": {
-      "slug": "feod-circular-01-2023",
+    "spa-circular-01-2023": {
+      "slug": "spa-circular-01-2023",
       "is_stub": false,
-      "label": "FEOD Circular No. 01 (2023)",
+      "label": "SPA Circular No. 01 (2023)",
       "title_en": "SPA Circular No. 01: Submission of statement by Bangladeshi Shipping Companies/Airlines",
-      "family": "FEOD",
-      "issuer": "FEOD",
+      "family": "SPCD",
+      "issuer": "SPA",
       "type": "circular",
       "number": 1,
       "year": 2023,
@@ -16056,8 +16069,8 @@
       "date_issued": "2023-03-20",
       "status": "active"
     },
-    "brpd-master-circular-09-2023": {
-      "slug": "brpd-master-circular-09-2023",
+    "brpd-circular-letter-09-2023": {
+      "slug": "brpd-circular-letter-09-2023",
       "is_stub": false,
       "label": "BRPD Circular Letter No. 09 (2023)",
       "title_en": "BRPD Circular Letter No. 09: Master Circular on Schedule of Charges.",
@@ -17031,13 +17044,13 @@
       "date_issued": "2022-12-12",
       "status": "active"
     },
-    "feod-circular-letter-02-2022": {
-      "slug": "feod-circular-letter-02-2022",
+    "spa-circular-letter-02-2022": {
+      "slug": "spa-circular-letter-02-2022",
       "is_stub": false,
-      "label": "FEOD Circular Letter No. 02 (2022)",
+      "label": "SPA Circular Letter No. 02 (2022)",
       "title_en": "SPA Circular Letter No. 02: Purchase of fuel/oil in foreign exchange by Airlines/ Shipping lines or their agents in Bangladesh.",
-      "family": "FEOD",
-      "issuer": "FEOD",
+      "family": "SPCD",
+      "issuer": "SPA",
       "type": "circular-letter",
       "number": 2,
       "year": 2022,
@@ -17824,8 +17837,8 @@
       "date_issued": "2022-09-20",
       "status": "active"
     },
-    "ismd-master-circular-03-2022": {
-      "slug": "ismd-master-circular-03-2022",
+    "ismd-circular-letter-03-2022": {
+      "slug": "ismd-circular-letter-03-2022",
       "is_stub": false,
       "label": "ISMD Circular Letter No. 03 (2022)",
       "title_en": "ISMD Circular Letter No. 3: Master Circular Regarding Submission of Data to Integrated Supervision System (ISS)",
@@ -18006,15 +18019,15 @@
       "date_issued": "2022-09-12",
       "status": "active"
     },
-    "fepd-circular-letter-2022-2022": {
-      "slug": "fepd-circular-letter-2022-2022",
+    "fepd-circular-letter-4706-2022": {
+      "slug": "fepd-circular-letter-4706-2022",
       "is_stub": false,
-      "label": "FEPD Circular Letter No. 2022 (2022)",
+      "label": "FEPD Circular Letter No. 4706 (2022)",
       "title_en": "FEPD Circular Letter No. 2022-4706: Encashment/Deposit of Foreign Currency held by resident Bangladeshi",
       "family": "FEPD",
       "issuer": "FEPD",
       "type": "circular-letter",
-      "number": 2022,
+      "number": 4706,
       "year": 2022,
       "date_issued": "2022-09-07",
       "status": "active"
@@ -18318,15 +18331,15 @@
       "date_issued": "2022-08-10",
       "status": "active"
     },
-    "fepd-circular-968-2022": {
-      "slug": "fepd-circular-968-2022",
+    "fepd-circular-3968-2022": {
+      "slug": "fepd-circular-3968-2022",
       "is_stub": false,
-      "label": "FEPD Circular No. 968 (2022)",
+      "label": "FEPD Circular No. 3968 (2022)",
       "title_en": "FEPD(Remi: -1)/1/2022-3968: Regarding Publicity and Taking Action on Offshore Tax Amnesty in Accordance With Income Tax Ordinance",
       "family": "FEPD",
       "issuer": "FEPD",
       "type": "circular",
-      "number": 968,
+      "number": 3968,
       "year": 2022,
       "date_issued": "2022-08-08",
       "status": "active"
@@ -20294,8 +20307,8 @@
       "date_issued": "2022-04-10",
       "status": "active"
     },
-    "brpd-master-circular-09-2022": {
-      "slug": "brpd-master-circular-09-2022",
+    "brpd-circular-letter-09-2022": {
+      "slug": "brpd-circular-letter-09-2022",
       "is_stub": false,
       "label": "BRPD Circular Letter No. 09 (2022)",
       "title_en": "BRPD Circular Letter No. 09: Master Circular on Loan Rescheduling: Transfer of Interest charged on Rescheduled Loans to Income Account",
@@ -21529,13 +21542,13 @@
       "date_issued": "2021-11-24",
       "status": "active"
     },
-    "feod-circular-02-2021": {
-      "slug": "feod-circular-02-2021",
+    "spa-circular-02-2021": {
+      "slug": "spa-circular-02-2021",
       "is_stub": false,
-      "label": "FEOD Circular No. 02 (2021)",
+      "label": "SPA Circular No. 02 (2021)",
       "title_en": "SPA Circular No. 02: Operations of resident entities working as general sales agents and shipping agents of foreign airlines/shipping lines in Bangladesh",
-      "family": "FEOD",
-      "issuer": "FEOD",
+      "family": "SPCD",
+      "issuer": "SPA",
       "type": "circular",
       "number": 2,
       "year": 2021,
@@ -21620,13 +21633,13 @@
       "date_issued": "2021-11-15",
       "status": "active"
     },
-    "feod-circular-01-2021": {
-      "slug": "feod-circular-01-2021",
+    "spa-circular-01-2021": {
+      "slug": "spa-circular-01-2021",
       "is_stub": false,
-      "label": "FEOD Circular No. 01 (2021)",
+      "label": "SPA Circular No. 01 (2021)",
       "title_en": "SPA Circular No. 01: Purchase of fuel/oil in foreign exchange by airlines/shippinglines or their agents in Bangladesh",
-      "family": "FEOD",
-      "issuer": "FEOD",
+      "family": "SPCD",
+      "issuer": "SPA",
       "type": "circular",
       "number": 1,
       "year": 2021,
@@ -24311,8 +24324,8 @@
       "date_issued": "2021-04-12",
       "status": "active"
     },
-    "brpd-master-circular-21-2021": {
-      "slug": "brpd-master-circular-21-2021",
+    "brpd-circular-letter-21-2021": {
+      "slug": "brpd-circular-letter-21-2021",
       "is_stub": false,
       "label": "BRPD Circular Letter No. 21 (2021)",
       "title_en": "BRPD circular letter no. 21: Master Circular on Schedule of Charges",
@@ -24363,15 +24376,15 @@
       "date_issued": "2021-04-06",
       "status": "active"
     },
-    "fepd-circular-letter-923-2021": {
-      "slug": "fepd-circular-letter-923-2021",
+    "fepd-circular-letter-1923-2021": {
+      "slug": "fepd-circular-letter-1923-2021",
       "is_stub": false,
-      "label": "FEPD Circular Letter No. 923 (2021)",
+      "label": "FEPD Circular Letter No. 1923 (2021)",
       "title_en": "FEPD Letter: FEPD(HRM)/30/2021-1923: Transfer of bank officials involved in foreign exchange transection reporting",
       "family": "FEPD",
       "issuer": "FEPD",
       "type": "circular-letter",
-      "number": 923,
+      "number": 1923,
       "year": 2021,
       "date_issued": "2021-04-04",
       "status": "active"
@@ -24389,8 +24402,8 @@
       "date_issued": "2021-04-04",
       "status": "active"
     },
-    "fepd-circular-letter-15-2021-20210404": {
-      "slug": "fepd-circular-letter-15-2021-20210404",
+    "fepd-circular-15-2021": {
+      "slug": "fepd-circular-15-2021",
       "is_stub": false,
       "label": "FEPD Circular No. 15 (2021)",
       "title_en": "FEPD Circular No. 15: Issuance of letters of credit (LCs) with realization clause",
@@ -26885,13 +26898,13 @@
       "date_issued": "2020-09-03",
       "status": "active"
     },
-    "feod-circular-01-2020": {
-      "slug": "feod-circular-01-2020",
+    "spa-circular-01-2020": {
+      "slug": "spa-circular-01-2020",
       "is_stub": false,
-      "label": "FEOD Circular No. 01 (2020)",
+      "label": "SPA Circular No. 01 (2020)",
       "title_en": "SPA Circular No. 01: Remittance of surplus earnings by foreign airlines operating in Bangladesh.",
-      "family": "FEOD",
-      "issuer": "FEOD",
+      "family": "SPCD",
+      "issuer": "SPA",
       "type": "circular",
       "number": 1,
       "year": 2020,
@@ -27564,10 +27577,10 @@
     "ipffii-circular-01-2020": {
       "slug": "ipffii-circular-01-2020",
       "is_stub": false,
-      "label": "IPFF Circular No. 01 (2020)",
+      "label": "IPFFII Circular No. 01 (2020)",
       "title_en": "IPFF II Circular No. 01: Amendment of Operations Manual (OM) for the Investment Promotion and Financing Facility II (IPFF II) Project",
       "family": "SPCD",
-      "issuer": "IPFF",
+      "issuer": "IPFFII",
       "type": "circular",
       "number": 1,
       "year": 2020,
@@ -27756,15 +27769,15 @@
       "date_issued": "2020-06-18",
       "status": "active"
     },
-    "fepd-circular-letter-940-2020": {
-      "slug": "fepd-circular-letter-940-2020",
+    "fepd-circular-letter-2940-2020": {
+      "slug": "fepd-circular-letter-2940-2020",
       "is_stub": false,
-      "label": "FEPD Circular Letter No. 940 (2020)",
+      "label": "FEPD Circular Letter No. 2940 (2020)",
       "title_en": "FEPD Letter FEPD(A&NFBP)/101/2020-2940: Updates on foreign exchange transactions",
       "family": "FEPD",
       "issuer": "FEPD",
       "type": "circular-letter",
-      "number": 940,
+      "number": 2940,
       "year": 2020,
       "date_issued": "2020-06-17",
       "status": "active"
@@ -29316,8 +29329,8 @@
       "date_issued": "2020-03-16",
       "status": "active"
     },
-    "sd-circular-letter-01-2020": {
-      "slug": "sd-circular-letter-01-2020",
+    "std-circular-letter-01-2020": {
+      "slug": "std-circular-letter-01-2020",
       "is_stub": false,
       "label": "STD Circular Letter No. 01 (2020)",
       "title_en": "STD Circular Letter No. 01: Regarding Remittance Reporting received from Bangladeshi Mariner/ Aircraft Pilot.",
@@ -31370,13 +31383,13 @@
       "date_issued": "2019-06-20",
       "status": "active"
     },
-    "fepd-circular-01-2019": {
-      "slug": "fepd-circular-01-2019",
+    "spa-circular-01-2019": {
+      "slug": "spa-circular-01-2019",
       "is_stub": false,
-      "label": "FEPD Circular No. 01 (2019)",
+      "label": "SPA Circular No. 01 (2019)",
       "title_en": "S.P.A Circular No. 01: Regarding Online purchase of tickets by foreign nationals and resident Bangladeshis for travelling abroad.",
-      "family": "FEPD",
-      "issuer": "FEPD",
+      "family": "SPCD",
+      "issuer": "SPA",
       "type": "circular",
       "number": 1,
       "year": 2019,
@@ -32293,8 +32306,8 @@
       "date_issued": "2019-03-11",
       "status": "active"
     },
-    "fepd-circular-letter-11-2019-20190311": {
-      "slug": "fepd-circular-letter-11-2019-20190311",
+    "fepd-circular-11-2019": {
+      "slug": "fepd-circular-11-2019",
       "is_stub": false,
       "label": "FEPD Circular No. 11 (2019)",
       "title_en": "FEPD Circular No. 11: Issuance of transferable letters of credit (LCs) under cash LCAF",
@@ -32475,8 +32488,8 @@
       "date_issued": "2019-02-06",
       "status": "active"
     },
-    "fepd-circular-letter-10-2019-20190205": {
-      "slug": "fepd-circular-letter-10-2019-20190205",
+    "fepd-circular-10-2019": {
+      "slug": "fepd-circular-10-2019",
       "is_stub": false,
       "label": "FEPD Circular No. 10 (2019)",
       "title_en": "FEPD Circular No. 10: Issuance of Letter of Credit Authorization Form (LCAF)",
@@ -34971,13 +34984,13 @@
       "date_issued": "2018-03-15",
       "status": "active"
     },
-    "ipff-circular-01-2018": {
-      "slug": "ipff-circular-01-2018",
+    "ipffii-circular-01-2018": {
+      "slug": "ipffii-circular-01-2018",
       "is_stub": false,
-      "label": "IPFF Circular No. 01 (2018)",
+      "label": "IPFFII Circular No. 01 (2018)",
       "title_en": "IPFF II Circular No. 01: Financing Facility under the Investment Promotion and Financing Facility II (IPFF II) Project",
       "family": "SPCD",
-      "issuer": "IPFF",
+      "issuer": "IPFFII",
       "type": "circular",
       "number": 1,
       "year": 2018,
@@ -35075,8 +35088,8 @@
       "date_issued": "2018-02-28",
       "status": "active"
     },
-    "brpd-circular-letter-02-2018": {
-      "slug": "brpd-circular-letter-02-2018",
+    "brpd-circular-02-2018": {
+      "slug": "brpd-circular-02-2018",
       "is_stub": false,
       "label": "BRPD Circular No. 02 (2018)",
       "title_en": "BRPD Circular No. 02: Loan Sanction Letter in Bangla",
@@ -36414,8 +36427,8 @@
       "date_issued": "2017-07-12",
       "status": "active"
     },
-    "smespd-master-circular-03-2017": {
-      "slug": "smespd-master-circular-03-2017",
+    "smespd-circular-03-2017": {
+      "slug": "smespd-circular-03-2017",
       "is_stub": false,
       "label": "SMESPD Circular No. 03 (2017)",
       "title_en": "SMESPD Circular No. 03: Amendment of Section 2.2 and 2.3 of SMESPD Master Circular No. 01/2016 regarding SME financing",
@@ -37467,8 +37480,8 @@
       "date_issued": "2017-02-15",
       "status": "active"
     },
-    "fepd-circular-letter-07-2017-20170214": {
-      "slug": "fepd-circular-letter-07-2017-20170214",
+    "fepd-circular-07-2017": {
+      "slug": "fepd-circular-07-2017",
       "is_stub": false,
       "label": "FEPD Circular No. 07 (2017)",
       "title_en": "FEPD Circular No. 07: Validity of Letter of Credit Authorization Form (LCAF)",
@@ -39300,8 +39313,8 @@
       "date_issued": "2016-04-13",
       "status": "active"
     },
-    "smespd-master-circular-01-2016": {
-      "slug": "smespd-master-circular-01-2016",
+    "smespd-circular-letter-01-2016": {
+      "slug": "smespd-circular-letter-01-2016",
       "is_stub": false,
       "label": "SMESPD Circular Letter No. 01 (2016)",
       "title_en": "SMESPD Circular Letter No. 01: Amendment of Master Circular on SME Financing",
@@ -41523,8 +41536,8 @@
       "date_issued": "2015-07-16",
       "status": "active"
     },
-    "acd-circular-letter-02-2015": {
-      "slug": "acd-circular-letter-02-2015",
+    "acfid-circular-letter-02-2015": {
+      "slug": "acfid-circular-letter-02-2015",
       "is_stub": false,
       "label": "ACFID Circular Letter No. 02 (2015)",
       "title_en": "ACFID Circular Letter No. 02: : Determination of Target for Disbursement of Agricultural & Rural Credit and its Implementation",
@@ -41861,8 +41874,8 @@
       "date_issued": "2015-06-17",
       "status": "active"
     },
-    "acd-circular-03-2015": {
-      "slug": "acd-circular-03-2015",
+    "acfid-circular-03-2015": {
+      "slug": "acfid-circular-03-2015",
       "is_stub": false,
       "label": "ACFID Circular No. 03 (2015)",
       "title_en": "ACFID Circular No. 03: Formulation of separate Agricultural Department/Cell.",
@@ -41952,8 +41965,8 @@
       "date_issued": "2015-06-09",
       "status": "active"
     },
-    "acd-circular-02-2015": {
-      "slug": "acd-circular-02-2015",
+    "acfid-circular-02-2015": {
+      "slug": "acfid-circular-02-2015",
       "is_stub": false,
       "label": "ACFID Circular No. 02 (2015)",
       "title_en": "ACFID Circular No. 02: Refinance scheme on Milk Production and artificial insemination sector",
@@ -42316,8 +42329,8 @@
       "date_issued": "2015-03-31",
       "status": "active"
     },
-    "sfd-circular-letter-03-2015-20150331": {
-      "slug": "sfd-circular-letter-03-2015-20150331",
+    "gbsrd-circular-letter-03-2015": {
+      "slug": "gbsrd-circular-letter-03-2015",
       "is_stub": false,
       "label": "GBSRD Circular Letter No. 03 (2015)",
       "title_en": "GBSRD Circular Letter No. 03: Amendment of Policy regarding 10 taka Account Holders Small/ Marginal/ Landless/ Natural Disaster Affected Farmers and Small or Micro Traders under Financial Inclusion Program",
@@ -42550,8 +42563,8 @@
       "date_issued": "2015-02-23",
       "status": "active"
     },
-    "acd-circular-01-2015": {
-      "slug": "acd-circular-01-2015",
+    "acfid-circular-01-2015": {
+      "slug": "acfid-circular-01-2015",
       "is_stub": false,
       "label": "ACFID Circular No. 01 (2015)",
       "title_en": "ACFID Circular No. 01: Regarding Certificate Case",
@@ -42862,8 +42875,8 @@
       "date_issued": "2015-01-06",
       "status": "active"
     },
-    "acd-circular-letter-01-2015": {
-      "slug": "acd-circular-letter-01-2015",
+    "acfid-circular-letter-01-2015": {
+      "slug": "acfid-circular-letter-01-2015",
       "is_stub": false,
       "label": "ACFID Circular Letter No. 01 (2015)",
       "title_en": "ACFID Circular Letter No. 01: Determination of target for disbursement of Agricultural & Rural Credit and its implementation",
@@ -43655,8 +43668,8 @@
       "date_issued": "2014-09-14",
       "status": "active"
     },
-    "acd-circular-02-2014": {
-      "slug": "acd-circular-02-2014",
+    "acfid-circular-02-2014": {
+      "slug": "acfid-circular-02-2014",
       "is_stub": false,
       "label": "ACFID Circular No. 02 (2014)",
       "title_en": "ACFID Circular No. 02: Agriculture loan facility for the flood affected farmers",
@@ -43889,8 +43902,8 @@
       "date_issued": "2014-07-21",
       "status": "active"
     },
-    "acd-circular-01-2014": {
-      "slug": "acd-circular-01-2014",
+    "acfid-circular-01-2014": {
+      "slug": "acfid-circular-01-2014",
       "is_stub": false,
       "label": "ACFID Circular No. 01 (2014)",
       "title_en": "ACFID Circular No. 01: Agricultural & Rural Credit Policy and Programme for the Fiscal Year 2014-2015",
@@ -44747,15 +44760,15 @@
       "date_issued": "2014-04-16",
       "status": "active"
     },
-    "fepd-circular-632-2014": {
-      "slug": "fepd-circular-632-2014",
+    "fepd-circular-2632-2014": {
+      "slug": "fepd-circular-2632-2014",
       "is_stub": false,
-      "label": "FEPD Circular No. 632 (2014)",
+      "label": "FEPD Circular No. 2632 (2014)",
       "title_en": "FEPD(Import Section)/125/2014-2632: Timely submission of the monthly statement regarding collection of Annual renewal fees of IRC to the corresponding regional office of CCI&E",
       "family": "FEPD",
       "issuer": "FEPD",
       "type": "circular",
-      "number": 632,
+      "number": 2632,
       "year": 2014,
       "date_issued": "2014-04-15",
       "status": "active"
@@ -45826,8 +45839,8 @@
       "date_issued": "2013-12-18",
       "status": "active"
     },
-    "acd-circular-02-2013": {
-      "slug": "acd-circular-02-2013",
+    "acfid-circular-02-2013": {
+      "slug": "acfid-circular-02-2013",
       "is_stub": false,
       "label": "ACFID Circular No. 02 (2013)",
       "title_en": "ACFID Circular No. 02: Credit norms for seed cultivation for the financial year 2013-2014",
@@ -47945,8 +47958,8 @@
       "date_issued": "2013-03-06",
       "status": "active"
     },
-    "acd-master-circular-01-2013": {
-      "slug": "acd-master-circular-01-2013",
+    "acfid-circular-letter-01-2013": {
+      "slug": "acfid-circular-letter-01-2013",
       "is_stub": false,
       "label": "ACFID Circular Letter No. 01 (2013)",
       "title_en": "ACFID Circular Letter No. 01: Master circular: loan classification and provisioning",
@@ -48400,19 +48413,6 @@
       "date_issued": "2012-12-11",
       "status": "active"
     },
-    "dcm-circular-2012-2012": {
-      "slug": "dcm-circular-2012-2012",
-      "is_stub": false,
-      "label": "DCM Circular No. 2012 (2012)",
-      "title_en": "DCM Circular No. 2012/04: Regarding Bangladesh Bank (Note Refund) Regulations-2012",
-      "family": "DCM",
-      "issuer": "DCM",
-      "type": "circular",
-      "number": 2012,
-      "year": 2012,
-      "date_issued": "2012-12-10",
-      "status": "active"
-    },
     "fepd-circular-letter-27-2012": {
       "slug": "fepd-circular-letter-27-2012",
       "is_stub": false,
@@ -48422,6 +48422,19 @@
       "issuer": "FEPD",
       "type": "circular-letter",
       "number": 27,
+      "year": 2012,
+      "date_issued": "2012-12-10",
+      "status": "active"
+    },
+    "dcm-circular-04-2012": {
+      "slug": "dcm-circular-04-2012",
+      "is_stub": false,
+      "label": "DCM Circular No. 04 (2012)",
+      "title_en": "DCM Circular No. 2012/04: Regarding Bangladesh Bank (Note Refund) Regulations-2012",
+      "family": "DCM",
+      "issuer": "DCM",
+      "type": "circular",
+      "number": 4,
       "year": 2012,
       "date_issued": "2012-12-10",
       "status": "active"
@@ -48647,8 +48660,8 @@
       "date_issued": "2012-11-07",
       "status": "active"
     },
-    "acd-circular-letter-04-2012": {
-      "slug": "acd-circular-letter-04-2012",
+    "acfid-circular-letter-04-2012": {
+      "slug": "acfid-circular-letter-04-2012",
       "is_stub": false,
       "label": "ACFID Circular Letter No. 04 (2012)",
       "title_en": "ACFID Circular Letter No. 04: To expedite transactions of 10 Taka A/Cs of marginal & poor farmers",
@@ -48725,8 +48738,8 @@
       "date_issued": "2012-10-22",
       "status": "active"
     },
-    "dfim-circular-letter-822-2012": {
-      "slug": "dfim-circular-letter-822-2012",
+    "dfim-circular-822-2012": {
+      "slug": "dfim-circular-822-2012",
       "is_stub": false,
       "label": "DFIM Circular No. 822 (2012)",
       "title_en": "DFIM Circular No. DFIM(S)1055/1/2012-822: Regarding Signature of Managing Director/Chief Executive in Different Letters/Documents Submitted to BB",
@@ -48946,8 +48959,8 @@
       "date_issued": "2012-09-23",
       "status": "active"
     },
-    "acd-circular-02-2012": {
-      "slug": "acd-circular-02-2012",
+    "acfid-circular-02-2012": {
+      "slug": "acfid-circular-02-2012",
       "is_stub": false,
       "label": "ACFID Circular No. 02 (2012)",
       "title_en": "ACFID Circular No. 02: Regarding financing of Brick. Kiln Efficiency Improvement Project",
@@ -49180,8 +49193,8 @@
       "date_issued": "2012-07-24",
       "status": "active"
     },
-    "acd-circular-01-2012": {
-      "slug": "acd-circular-01-2012",
+    "acfid-circular-01-2012": {
+      "slug": "acfid-circular-01-2012",
       "is_stub": false,
       "label": "ACFID Circular No. 01 (2012)",
       "title_en": "ACFID Circular No. 01: Agricultural & Rural Credit Policy and Programme",
@@ -49674,8 +49687,8 @@
       "date_issued": "2012-05-22",
       "status": "active"
     },
-    "acd-circular-letter-03-2012": {
-      "slug": "acd-circular-letter-03-2012",
+    "acfid-circular-letter-03-2012": {
+      "slug": "acfid-circular-letter-03-2012",
       "is_stub": false,
       "label": "ACFID Circular Letter No. 03 (2012)",
       "title_en": "ACFID Circular Letter No. 03: Re-fixation of Interest rate for Refinance scheme on Solar Energy, Bio-gas and Effluent Treatment Plant(ETP) Sector",
@@ -49804,8 +49817,8 @@
       "date_issued": "2012-04-17",
       "status": "active"
     },
-    "acd-circular-letter-02-2012": {
-      "slug": "acd-circular-letter-02-2012",
+    "acfid-circular-letter-02-2012": {
+      "slug": "acfid-circular-letter-02-2012",
       "is_stub": false,
       "label": "ACFID Circular Letter No. 02 (2012)",
       "title_en": "ACFID Circular Letter No. 02: Disbursement of Agricultural Credit in Apiculture",
@@ -49869,8 +49882,8 @@
       "date_issued": "2012-03-20",
       "status": "active"
     },
-    "acd-circular-letter-01-2012": {
-      "slug": "acd-circular-letter-01-2012",
+    "acfid-circular-letter-01-2012": {
+      "slug": "acfid-circular-letter-01-2012",
       "is_stub": false,
       "label": "ACFID Circular Letter No. 01 (2012)",
       "title_en": "ACFID Circular Letter No. 01: Formation of Agricultural Credit and Financial Inclusion Department (ACFID) by Restructuring Agricultural Credit Department (ACD)",
@@ -52612,8 +52625,8 @@
       "date_issued": "2010-11-02",
       "status": "active"
     },
-    "brpd-master-circular-10-2010": {
-      "slug": "brpd-master-circular-10-2010",
+    "brpd-circular-letter-10-2010": {
+      "slug": "brpd-circular-letter-10-2010",
       "is_stub": false,
       "label": "BRPD Circular Letter No. 10 (2010)",
       "title_en": "BRPD Circular Letter No. 10: Master Circular - Single Borrower Exposure Limit",
@@ -53015,8 +53028,8 @@
       "date_issued": "2010-08-26",
       "status": "active"
     },
-    "brpd-notice-26-2010": {
-      "slug": "brpd-notice-26-2010",
+    "brpd-circular-26-2010": {
+      "slug": "brpd-circular-26-2010",
       "is_stub": false,
       "label": "BRPD Circular No. 26 (2010)",
       "title_en": "BRPD Circular No. 26: Special Notice Deposit (SND) Account",
@@ -53587,8 +53600,8 @@
       "date_issued": "2010-05-17",
       "status": "active"
     },
-    "brpd-notice-20-2010": {
-      "slug": "brpd-notice-20-2010",
+    "brpd-circular-20-2010": {
+      "slug": "brpd-circular-20-2010",
       "is_stub": false,
       "label": "BRPD Circular No. 20 (2010)",
       "title_en": "BRPD Circular No. 20: Special Notice Deposit (SND) Account",
@@ -54952,6 +54965,19 @@
       "date_issued": "2009-10-18",
       "status": "active"
     },
+    "dmd-circular-92009-2009": {
+      "slug": "dmd-circular-92009-2009",
+      "is_stub": false,
+      "label": "DMD Circular No. 92009 (2009)",
+      "title_en": "DMD Circular: Clarification of \"Note\" of Rule-21 on re-investment according to the Sanchayapatra Rules,1977(Amended upto 30 June, 2002)",
+      "family": "DMD",
+      "issuer": "DMD",
+      "type": "circular",
+      "number": 92009,
+      "year": 2009,
+      "date_issued": "2009-10-15",
+      "status": "active"
+    },
     "dos-circular-letter-19-2009": {
       "slug": "dos-circular-letter-19-2009",
       "is_stub": false,
@@ -54991,19 +55017,6 @@
       "date_issued": "2009-10-15",
       "status": "active"
     },
-    "dmd-circular-09-2009": {
-      "slug": "dmd-circular-09-2009",
-      "is_stub": false,
-      "label": "DMD Circular No. 09 (2009)",
-      "title_en": "DMD Circular: Clarification of \"Note\" of Rule-21 on re-investment according to the Sanchayapatra Rules,1977(Amended upto 30 June, 2002)",
-      "family": "DMD",
-      "issuer": "DMD",
-      "type": "circular",
-      "number": 9,
-      "year": 2009,
-      "date_issued": "2009-10-15",
-      "status": "active"
-    },
     "brpd-circular-13-2009": {
       "slug": "brpd-circular-13-2009",
       "is_stub": false,
@@ -55030,6 +55043,19 @@
       "date_issued": "2009-10-14",
       "status": "active"
     },
+    "dmd-circular-22009-2009": {
+      "slug": "dmd-circular-22009-2009",
+      "is_stub": false,
+      "label": "DMD Circular No. 22009 (2009)",
+      "title_en": "DMD Circular: Re-determination of highest ceiling of investment in Pensioner Sanchayapatra",
+      "family": "DMD",
+      "issuer": "DMD",
+      "type": "circular",
+      "number": 22009,
+      "year": 2009,
+      "date_issued": "2009-10-12",
+      "status": "active"
+    },
     "fe-circular-20-2009": {
       "slug": "fe-circular-20-2009",
       "is_stub": false,
@@ -55052,19 +55078,6 @@
       "issuer": "DOS",
       "type": "circular-letter",
       "number": 18,
-      "year": 2009,
-      "date_issued": "2009-10-12",
-      "status": "active"
-    },
-    "dmd-circular-09-2009-20091012": {
-      "slug": "dmd-circular-09-2009-20091012",
-      "is_stub": false,
-      "label": "DMD Circular No. 09 (2009)",
-      "title_en": "DMD Circular: Re-determination of highest ceiling of investment in Pensioner Sanchayapatra",
-      "family": "DMD",
-      "issuer": "DMD",
-      "type": "circular",
-      "number": 9,
       "year": 2009,
       "date_issued": "2009-10-12",
       "status": "active"
@@ -57864,8 +57877,8 @@
       "date_issued": "2007-09-24",
       "status": "active"
     },
-    "brpd-master-circular-10-2007": {
-      "slug": "brpd-master-circular-10-2007",
+    "brpd-circular-letter-10-2007": {
+      "slug": "brpd-circular-letter-10-2007",
       "is_stub": false,
       "label": "BRPD Circular Letter No. 10 (2007)",
       "title_en": "BRPD Circular Letter No. 10: Master Circular- Loan Classification and Provisioning",
@@ -57968,8 +57981,8 @@
       "date_issued": "2007-08-09",
       "status": "active"
     },
-    "brpd-master-circular-08-2007": {
-      "slug": "brpd-master-circular-08-2007",
+    "brpd-circular-08-2007-20070807": {
+      "slug": "brpd-circular-08-2007-20070807",
       "is_stub": false,
       "label": "BRPD Circular No. 08 (2007)",
       "title_en": "BRPD Circular No. 08: Master Circular- Loan Classification and Provisioning",
@@ -58371,6 +58384,19 @@
       "date_issued": "2007-03-04",
       "status": "active"
     },
+    "brpd-circular-02-2007": {
+      "slug": "brpd-circular-02-2007",
+      "is_stub": false,
+      "label": "BRPD Circular No. 02 (2007)",
+      "title_en": "BRPD Circular No. 02: Master Circular- Single Borrower Exposure Limit",
+      "family": "BRPD",
+      "issuer": "BRPD",
+      "type": "circular",
+      "number": 2,
+      "year": 2007,
+      "date_issued": "2007-02-19",
+      "status": "active"
+    },
     "brpd-circular-letter-02-2007": {
       "slug": "brpd-circular-letter-02-2007",
       "is_stub": false,
@@ -58379,19 +58405,6 @@
       "family": "BRPD",
       "issuer": "BRPD",
       "type": "circular-letter",
-      "number": 2,
-      "year": 2007,
-      "date_issued": "2007-02-19",
-      "status": "active"
-    },
-    "brpd-master-circular-02-2007": {
-      "slug": "brpd-master-circular-02-2007",
-      "is_stub": false,
-      "label": "BRPD Circular No. 02 (2007)",
-      "title_en": "BRPD Circular No. 02: Master Circular- Single Borrower Exposure Limit",
-      "family": "BRPD",
-      "issuer": "BRPD",
-      "type": "circular",
       "number": 2,
       "year": 2007,
       "date_issued": "2007-02-19",
@@ -59476,8 +59489,8 @@
       "date_issued": "2005-12-01",
       "status": "active"
     },
-    "brpd-master-circular-16-2005": {
-      "slug": "brpd-master-circular-16-2005",
+    "brpd-circular-16-2005": {
+      "slug": "brpd-circular-16-2005",
       "is_stub": false,
       "label": "BRPD Circular No. 16 (2005)",
       "title_en": "BRPD Circular No. 16: Master-Circular-Single Borrower Exposure Limit.",
@@ -61403,12 +61416,12 @@
     "frtmd-circular-1312-2003": {
       "slug": "frtmd-circular-1312-2003",
       "is_stub": false,
-      "label": "FRTMD Circular No. 312 (2003)",
+      "label": "FRTMD Circular No. 1312 (2003)",
       "title_en": "Circular - 1312 - Bangladesh Government Treasury Bond (BGTB) Rules, 2003.Guidelines for enlistment and operations of Primary Dealers in Government Securities.Name and Address of Primary Dealers.",
       "family": "FRTMD",
       "issuer": "FRTMD",
       "type": "circular",
-      "number": 312,
+      "number": 1312,
       "year": 2003,
       "date_issued": "2003-12-11",
       "status": "active"
@@ -61517,15 +61530,15 @@
       "date_issued": "2003-11-02",
       "status": "active"
     },
-    "feid-circular-letter-1170-2003": {
-      "slug": "feid-circular-letter-1170-2003",
+    "feid-circular-letter-11702-2003": {
+      "slug": "feid-circular-letter-11702-2003",
       "is_stub": false,
-      "label": "FEID Circular Letter No. 1170 (2003)",
+      "label": "FEID Circular Letter No. 11702 (2003)",
       "title_en": "FEID Circular Letter No. 11702",
       "family": "FEID",
       "issuer": "FEID",
       "type": "circular-letter",
-      "number": 1170,
+      "number": 11702,
       "year": 2003,
       "date_issued": "2003-10-30",
       "status": "active"
@@ -62999,8 +63012,8 @@
       "date_issued": "2002-05-12",
       "status": "active"
     },
-    "acspd-circular-01-2002": {
-      "slug": "acspd-circular-01-2002",
+    "acpd-circular-01-2002": {
+      "slug": "acpd-circular-01-2002",
       "is_stub": false,
       "label": "ACPD Circular No. 01 (2002)",
       "title_en": "ACPD Circular No. 01",
@@ -63025,8 +63038,8 @@
       "date_issued": "2002-05-08",
       "status": "active"
     },
-    "acspd-circular-01-2002-20020508": {
-      "slug": "acspd-circular-01-2002-20020508",
+    "icd-circular-01-2002": {
+      "slug": "icd-circular-01-2002",
       "is_stub": false,
       "label": "ICD Circular No. 01 (2002)",
       "title_en": "ICD Circular No. 01",
@@ -63207,6 +63220,19 @@
       "date_issued": "2000-07-20",
       "status": "active"
     },
+    "stub-fid-circular-letter-06-2002": {
+      "slug": "stub-fid-circular-letter-06-2002",
+      "is_stub": true,
+      "label": "FID Circular Letter No. 06 (2002)",
+      "title_en": "FID Circular Letter No: 06, Dated 07 July, 2002",
+      "family": "FID",
+      "issuer": "FID",
+      "type": "circular-letter",
+      "number": 6,
+      "year": 2002,
+      "date_issued": "2002-07-07",
+      "status": "unknown"
+    },
     "stub-bfiu-circular-letter-01": {
       "slug": "stub-bfiu-circular-letter-01",
       "is_stub": true,
@@ -63229,58 +63255,6 @@
       "issuer": "DOS",
       "type": "circular-letter",
       "number": 20,
-      "year": null,
-      "date_issued": null,
-      "status": "unknown"
-    },
-    "stub-fepd-circular-13": {
-      "slug": "stub-fepd-circular-13",
-      "is_stub": true,
-      "label": "FE Circular No. 13",
-      "title_en": "FE Circular No-13",
-      "family": "FEPD",
-      "issuer": "FE",
-      "type": "circular",
-      "number": 13,
-      "year": null,
-      "date_issued": null,
-      "status": "unknown"
-    },
-    "stub-fepd-circular-31": {
-      "slug": "stub-fepd-circular-31",
-      "is_stub": true,
-      "label": "FE Circular No. 31",
-      "title_en": "FE Circular No. 31",
-      "family": "FEPD",
-      "issuer": "FE",
-      "type": "circular",
-      "number": 31,
-      "year": null,
-      "date_issued": null,
-      "status": "unknown"
-    },
-    "stub-fepd-circular-letter-03": {
-      "slug": "stub-fepd-circular-letter-03",
-      "is_stub": true,
-      "label": "FE Circular Letter No. 03",
-      "title_en": "FE Circular Letter no. 03",
-      "family": "FEPD",
-      "issuer": "FE",
-      "type": "circular-letter",
-      "number": 3,
-      "year": null,
-      "date_issued": null,
-      "status": "unknown"
-    },
-    "stub-fid-circular-letter-06": {
-      "slug": "stub-fid-circular-letter-06",
-      "is_stub": true,
-      "label": "FID Circular Letter No. 06",
-      "title_en": "FID Circular Letter No: 06",
-      "family": "FID",
-      "issuer": "FID",
-      "type": "circular-letter",
-      "number": 6,
       "year": null,
       "date_issued": null,
       "status": "unknown"
@@ -63309,28 +63283,28 @@
       "from": "bfiu-circular-letter-03-2017",
       "to": "bfiu-circular-letter-01-2017",
       "relation": "amends",
-      "raw_text": "BFIU Circular Letter No-01/2017 Dated-16/01/2017",
-      "raw_text_en": "BFIU Circular Letter No-01/2017 Dated-16/01/2017",
+      "raw_text": "BFIU Circular Letter No-01/2017",
+      "raw_text_en": "BFIU Circular Letter No-01/2017",
       "context_en": "Amendment of BFIU Circular Letter No-01/2017 Dated-16/01/2017",
       "is_stub": false
     },
     {
       "from": "fepd-1-circular-letter-03-2026",
-      "to": "stub-fepd-circular-31",
+      "to": "fepd-circular-31-2025",
       "relation": "amends",
-      "raw_text": "FE Circular No. 31",
-      "raw_text_en": "FE Circular No. 31",
+      "raw_text": "FE Circular No. 31, dated July 31, 2025",
+      "raw_text_en": "FE Circular No. 31, dated July 31, 2025",
       "context_en": "Modification of paragraph 7 of FE Circular No. 31, dated July 31, 2025",
-      "is_stub": true
+      "is_stub": false
     },
     {
-      "from": "fepd-circular-letter-03-2025",
-      "to": "stub-fepd-circular-letter-03",
+      "from": "fepd-circular-letter-1008-2025",
+      "to": "fepd-circular-letter-03-2025-20250119",
       "relation": "in_continuation_of",
-      "raw_text": "FE Circular Letter no. 03",
-      "raw_text_en": "FE Circular Letter no. 03",
+      "raw_text": "FE Circular Letter no. 03; Date; 19/01/2025",
+      "raw_text_en": "FE Circular Letter no. 03; Date; 19/01/2025",
       "context_en": "Time extension and clarification regarding FE Circular Letter no. 03; Date; 19/01/2025.",
-      "is_stub": true
+      "is_stub": false
     },
     {
       "from": "fid-circular-letter-01-2021",
@@ -63405,7 +63379,7 @@
       "is_stub": false
     },
     {
-      "from": "smespd-master-circular-03-2017",
+      "from": "smespd-circular-03-2017",
       "to": "smespd-master-circular-01-2016-20160107",
       "relation": "amends",
       "raw_text": "SMESPD Master Circular No. 01/2016",
@@ -63478,21 +63452,21 @@
     },
     {
       "from": "dfim-circular-letter-06-2011",
-      "to": "stub-fid-circular-letter-06",
+      "to": "stub-fid-circular-letter-06-2002",
       "relation": "repeals",
-      "raw_text": "FID Circular Letter No: 06",
-      "raw_text_en": "FID Circular Letter No: 06",
+      "raw_text": "FID Circular Letter No: 06, Dated 07 July, 2002",
+      "raw_text_en": "FID Circular Letter No: 06, Dated 07 July, 2002",
       "context_en": "Cancellation of FID Circular Letter No: 06, Dated 07 July, 2002",
       "is_stub": true
     },
     {
       "from": "fe-circular-14-2008",
-      "to": "stub-fepd-circular-13",
+      "to": "fe-circular-13-2008",
       "relation": "refers_to",
-      "raw_text": "FE Circular No-13",
-      "raw_text_en": "FE Circular No-13",
+      "raw_text": "FE Circular No-13, Date: 20-09-2008",
+      "raw_text_en": "FE Circular No-13, Date: 20-09-2008",
       "context_en": "Amendmant of FE Circular No-13, Date: 20-09-2008",
-      "is_stub": true
+      "is_stub": false
     }
   ],
   "outgoing": {
@@ -63551,8 +63525,8 @@
         "from": "bfiu-circular-letter-03-2017",
         "to": "bfiu-circular-letter-01-2017",
         "relation": "amends",
-        "raw_text": "BFIU Circular Letter No-01/2017 Dated-16/01/2017",
-        "raw_text_en": "BFIU Circular Letter No-01/2017 Dated-16/01/2017",
+        "raw_text": "BFIU Circular Letter No-01/2017",
+        "raw_text_en": "BFIU Circular Letter No-01/2017",
         "context_en": "Amendment of BFIU Circular Letter No-01/2017 Dated-16/01/2017",
         "is_stub": false
       }
@@ -63617,6 +63591,7 @@
     "aml-circular-01-2002": [],
     "brpd-1-circular-letter-43-2026": [],
     "ibrpd-circular-03-2026": [],
+    "pssd-circular-letter-01-2026": [],
     "smedp-2-circular-01-2026": [],
     "fepd-1-circular-46-2026": [],
     "feid-circular-letter-01-2026": [],
@@ -63917,12 +63892,12 @@
     "fepd-1-circular-letter-03-2026": [
       {
         "from": "fepd-1-circular-letter-03-2026",
-        "to": "stub-fepd-circular-31",
+        "to": "fepd-circular-31-2025",
         "relation": "amends",
-        "raw_text": "FE Circular No. 31",
-        "raw_text_en": "FE Circular No. 31",
+        "raw_text": "FE Circular No. 31, dated July 31, 2025",
+        "raw_text_en": "FE Circular No. 31, dated July 31, 2025",
         "context_en": "Modification of paragraph 7 of FE Circular No. 31, dated July 31, 2025",
-        "is_stub": true
+        "is_stub": false
       }
     ],
     "dmd-circular-02-2026": [],
@@ -64016,7 +63991,7 @@
     "fepd-circular-42-2025": [],
     "brd-circular-03-2025": [],
     "fepd-circular-41-2025": [],
-    "sd-circular-letter-05-2025": [],
+    "std-circular-letter-05-2025": [],
     "fepd-circular-40-2025": [],
     "brd-circular-02-2025": [],
     "spcd-circular-02-2025": [],
@@ -64083,7 +64058,7 @@
     "fepd-circular-letter-26-2025": [],
     "fepd-circular-28-2025": [],
     "smespd-master-circular-02-2025": [],
-    "smedp-2-master-circular-01-2025": [],
+    "smedp-2-circular-letter-01-2025": [],
     "dfim-circular-03-2025": [],
     "fepd-circular-27-2025": [],
     "fepd-circular-letter-25-2025": [],
@@ -64109,7 +64084,7 @@
     "dfim-circular-letter-14-2025": [],
     "dos-circular-letter-10-2025": [],
     "psd-circular-10-2025": [],
-    "sd-circular-letter-04-2025": [],
+    "std-circular-letter-04-2025": [],
     "dfim-circular-letter-13-2025": [],
     "abd-circular-01-2025": [],
     "psd-circular-09-2025": [],
@@ -64148,7 +64123,7 @@
     "fepd-circular-14-2025": [],
     "brpd-circular-letter-09-2025": [],
     "dfim-circular-letter-09-2025": [],
-    "sd-circular-letter-03-2025": [],
+    "std-circular-letter-03-2025": [],
     "fepd-circular-13-2025": [],
     "brpd-circular-letter-08-2025": [],
     "feod-circular-letter-01-2025": [],
@@ -64164,7 +64139,7 @@
     "feid-circular-02-2025": [],
     "psd-circular-letter-03-2025": [],
     "psd-circular-letter-02-2025": [],
-    "sd-circular-02-2025": [],
+    "std-circular-02-2025": [],
     "dmd-circular-letter-09-2025": [],
     "dfim-circular-letter-06-2025": [],
     "dfim-circular-letter-05-2025": [],
@@ -64182,24 +64157,24 @@
     "brpd-circular-letter-05-2025": [],
     "cib-circular-letter-01-2025": [],
     "mpd-circular-01-2025": [],
-    "sd-circular-letter-02-2025": [],
+    "std-circular-letter-02-2025": [],
     "dmd-circular-letter-08-2025": [],
     "dmd-circular-letter-07-2025": [],
     "psd-circular-letter-03-2025-20250226": [],
     "dfim-circular-letter-02-2025": [],
     "dos-circular-letter-01-2025": [],
-    "fepd-circular-letter-12-2025": [],
-    "fepd-circular-letter-03-2025": [
+    "fepd-circular-letter-1008-2025": [
       {
-        "from": "fepd-circular-letter-03-2025",
-        "to": "stub-fepd-circular-letter-03",
+        "from": "fepd-circular-letter-1008-2025",
+        "to": "fepd-circular-letter-03-2025-20250119",
         "relation": "in_continuation_of",
-        "raw_text": "FE Circular Letter no. 03",
-        "raw_text_en": "FE Circular Letter no. 03",
+        "raw_text": "FE Circular Letter no. 03; Date; 19/01/2025",
+        "raw_text_en": "FE Circular Letter no. 03; Date; 19/01/2025",
         "context_en": "Time extension and clarification regarding FE Circular Letter no. 03; Date; 19/01/2025.",
-        "is_stub": true
+        "is_stub": false
       }
     ],
+    "fepd-circular-letter-12-2025": [],
     "fepd-circular-12-2025": [],
     "brpd-circular-letter-04-2025": [],
     "fepd-circular-letter-11-2025": [],
@@ -64230,9 +64205,9 @@
     "psd-circular-01-2025": [],
     "dmd-circular-letter-03-2025": [],
     "brpd-circular-02-2025": [],
-    "sd-circular-01-2025": [],
+    "std-circular-01-2025": [],
     "fepd-circular-07-2025": [],
-    "fepd-circular-letter-06-2025-20250114": [],
+    "fepd-circular-06-2025": [],
     "fepd-circular-05-2025": [],
     "brpd-circular-01-2025": [],
     "fepd-circular-04-2025": [],
@@ -64240,9 +64215,9 @@
     "dfim-circular-letter-01-2025": [],
     "fepd-circular-letter-01-2025": [],
     "dmd-circular-letter-02-2025": [],
-    "fepd-circular-letter-02-2025-20250108": [],
-    "sd-circular-letter-01-2025": [],
+    "fepd-circular-02-2025": [],
     "smespd-circular-letter-01-2025": [],
+    "std-circular-letter-01-2025": [],
     "dmd-circular-letter-01-2025": [],
     "brpd-circular-letter-01-2025": [],
     "fepd-circular-01-2025": [],
@@ -64255,11 +64230,11 @@
     "brpd-circular-letter-56-2024": [],
     "dos-circular-letter-31-2024": [],
     "fsd-circular-01-2024": [],
-    "sd-circular-03-2024": [],
+    "std-circular-03-2024": [],
     "dfim-circular-letter-42-2024": [],
     "dos-circular-letter-30-2024": [],
-    "sd-circular-02-2024": [],
-    "sd-circular-01-2024": [],
+    "std-circular-02-2024": [],
+    "scd-circular-01-2024": [],
     "dos-circular-letter-29-2024": [],
     "dmd-circular-letter-15-2024": [],
     "dfim-circular-letter-41-2024": [],
@@ -64267,12 +64242,12 @@
     "brpd-circular-letter-55-2024": [],
     "brpd-circular-letter-54-2024": [],
     "dfim-circular-letter-40-2024": [],
-    "fepd-circular-letter-935-2024": [],
+    "fepd-circular-letter-6935-2024": [],
     "dfim-circular-letter-39-2024": [],
     "brpd-circular-letter-53-2024": [],
     "fepd-circular-36-2024": [],
     "dfim-circular-letter-38-2024": [],
-    "dfim-master-circular-37-2024": [],
+    "dfim-circular-letter-37-2024": [],
     "dos-circular-letter-27-2024": [],
     "dfim-circular-letter-36-2024": [],
     "brpd-circular-letter-52-2024": [],
@@ -64516,7 +64491,7 @@
     "dos-circular-letter-03-2024": [],
     "fepd-circular-03-2024": [],
     "fepd-circular-02-2024": [],
-    "ismd-master-circular-01-2024": [],
+    "ismd-circular-letter-01-2024": [],
     "brpd-circular-letter-06-2024": [],
     "psd-circular-03-2024": [],
     "dmd-circular-letter-02-2024": [],
@@ -64668,7 +64643,7 @@
     "brpd-circular-letter-31-2023": [],
     "brpd-circular-letter-30-2023": [],
     "feid-circular-letter-05-2023": [],
-    "feod-circular-03-2023": [],
+    "spa-circular-03-2023": [],
     "brpd-circular-letter-29-2023": [],
     "dfim-circular-09-2023": [],
     "fepd-circular-letter-08-2023": [],
@@ -64768,8 +64743,8 @@
     "fepd-circular-07-2023": [],
     "psd-circular-03-2023": [],
     "dos-circular-letter-10-2023": [],
-    "feod-circular-02-2023": [],
-    "feod-circular-01-2023": [],
+    "spa-circular-02-2023": [],
+    "spa-circular-01-2023": [],
     "fepd-circular-06-2023": [],
     "feid-circular-letter-04-2023": [],
     "psd-circular-02-2023": [],
@@ -64781,7 +64756,7 @@
     "acd-circular-letter-02-2023": [],
     "dmd-circular-letter-03-2023": [],
     "psd-circular-letter-02-2023": [],
-    "brpd-master-circular-09-2023": [],
+    "brpd-circular-letter-09-2023": [],
     "dfim-circular-letter-05-2023": [],
     "fepd-circular-05-2023": [],
     "dcm-circular-letter-01-2023": [],
@@ -64856,7 +64831,7 @@
     "fepd-circular-36-2022": [],
     "ismd-circular-letter-04-2022": [],
     "psd-circular-17-2022": [],
-    "feod-circular-letter-02-2022": [],
+    "spa-circular-letter-02-2022": [],
     "brpd-circular-letter-49-2022": [],
     "brpd-circular-letter-48-2022": [],
     "sfd-circular-07-2022": [],
@@ -64917,7 +64892,7 @@
     "psd-circular-15-2022": [],
     "brpd-circular-letter-38-2022": [],
     "sfd-circular-05-2022": [],
-    "ismd-master-circular-03-2022": [],
+    "ismd-circular-letter-03-2022": [],
     "fepd-circular-letter-35-2022": [],
     "fepd-circular-26-2022": [],
     "feod-circular-01-2022": [],
@@ -64931,7 +64906,7 @@
     "fepd-circular-23-2022": [],
     "fepd-circular-22-2022": [],
     "feid-circular-letter-03-2022": [],
-    "fepd-circular-letter-2022-2022": [],
+    "fepd-circular-letter-4706-2022": [],
     "brpd-circular-letter-37-2022": [],
     "brpd-circular-letter-36-2022": [],
     "fepd-circular-letter-32-2022": [],
@@ -64955,7 +64930,7 @@
     "smespd-circular-05-2022": [],
     "fepd-circular-20-2022": [],
     "cgd-circular-02-2022": [],
-    "fepd-circular-968-2022": [],
+    "fepd-circular-3968-2022": [],
     "dos-circular-letter-30-2022": [],
     "brpd-circular-letter-33-2022": [],
     "fepd-circular-letter-30-2022": [],
@@ -65107,7 +65082,7 @@
     "fepd-circular-letter-10-2022": [],
     "cib-circular-letter-02-2022": [],
     "sfd-circular-letter-01-2022": [],
-    "brpd-master-circular-09-2022": [],
+    "brpd-circular-letter-09-2022": [],
     "dfim-circular-letter-05-2022": [],
     "psd-circular-letter-02-2022": [],
     "dos-circular-letter-10-2022": [],
@@ -65202,14 +65177,14 @@
     "brpd-circular-letter-48-2021": [],
     "fepd-circular-letter-31-2021": [],
     "dos-circular-letter-50-2021": [],
-    "feod-circular-02-2021": [],
+    "spa-circular-02-2021": [],
     "fepd-circular-39-2021": [],
     "brpd-circular-letter-47-2021": [],
     "psd-circular-11-2021": [],
     "dmd-circular-02-2021": [],
     "fepd-circular-letter-30-2021": [],
     "dmd-circular-letter-06-2021": [],
-    "feod-circular-01-2021": [],
+    "spa-circular-01-2021": [],
     "fepd-circular-38-2021": [],
     "fepd-circular-37-2021": [],
     "fepd-circular-36-2021": [],
@@ -65426,13 +65401,13 @@
     "fepd-circular-letter-08-2021": [],
     "psd-circular-05-2021": [],
     "smespd-circular-letter-03-2021": [],
-    "brpd-master-circular-21-2021": [],
+    "brpd-circular-letter-21-2021": [],
     "dos-circular-letter-12-2021": [],
     "fepd-circular-letter-07-2021": [],
     "fepd-circular-16-2021": [],
-    "fepd-circular-letter-923-2021": [],
+    "fepd-circular-letter-1923-2021": [],
     "brpd-circular-letter-20-2021": [],
-    "fepd-circular-letter-15-2021-20210404": [],
+    "fepd-circular-15-2021": [],
     "dos-circular-letter-11-2021": [],
     "dfim-circular-letter-08-2021": [],
     "dfim-circular-letter-07-2021": [],
@@ -65624,7 +65599,7 @@
     "psd-circular-letter-11-2020": [],
     "brpd-circular-letter-45-2020": [],
     "smespd-circular-letter-08-2020": [],
-    "feod-circular-01-2020": [],
+    "spa-circular-01-2020": [],
     "brpd-circular-letter-44-2020": [],
     "brpd-circular-letter-43-2020": [],
     "smespd-circular-letter-07-2020": [],
@@ -65701,7 +65676,7 @@
     "brpd-circular-letter-31-2020": [],
     "brpd-circular-14-2020": [],
     "feid-circular-letter-01-2020": [],
-    "fepd-circular-letter-940-2020": [],
+    "fepd-circular-letter-2940-2020": [],
     "fepd-circular-letter-23-2020": [],
     "smespd-circular-letter-04-2020": [],
     "fepd-circular-22-2020": [],
@@ -65831,7 +65806,7 @@
     "brpd-circular-04-2020": [],
     "psd-circular-02-2020": [],
     "fepd-circular-11-2020": [],
-    "sd-circular-letter-01-2020": [],
+    "std-circular-letter-01-2020": [],
     "fepd-circular-10-2020": [],
     "fepd-circular-letter-08-2020": [],
     "brpd-circular-letter-06-2020": [],
@@ -65999,7 +65974,7 @@
     "dfim-circular-letter-10-2019": [],
     "brpd-circular-letter-12-2019": [],
     "fepd-circular-letter-12-2019": [],
-    "fepd-circular-01-2019": [],
+    "spa-circular-01-2019": [],
     "fepd-circular-25-2019": [],
     "dos-circular-letter-16-2019": [],
     "dos-circular-letter-15-2019": [],
@@ -66080,7 +66055,7 @@
     "dfim-circular-letter-03-2019": [],
     "fepd-circular-13-2019": [],
     "fepd-circular-12-2019": [],
-    "fepd-circular-letter-11-2019-20190311": [],
+    "fepd-circular-11-2019": [],
     "psd-circular-letter-01-2019": [],
     "dos-circular-01-2019": [],
     "dos-circular-letter-03-2019": [],
@@ -66094,7 +66069,7 @@
     "fepd-circular-letter-03-2019": [],
     "feod-circular-letter-03-2019": [],
     "brpd-circular-01-2019": [],
-    "fepd-circular-letter-10-2019-20190205": [],
+    "fepd-circular-10-2019": [],
     "dfim-circular-letter-01-2019": [],
     "brpd-circular-letter-02-2019": [],
     "fepd-circular-09-2019": [],
@@ -66306,7 +66281,7 @@
     "dos-circular-letter-04-2018": [],
     "dos-circular-letter-03-2018": [],
     "dfim-circular-letter-02-2018-20180315": [],
-    "ipff-circular-01-2018": [],
+    "ipffii-circular-01-2018": [],
     "dos-circular-letter-02-2018": [],
     "fepd-circular-letter-05-2018": [],
     "fepd-circular-letter-04-2018": [],
@@ -66314,7 +66289,7 @@
     "fepd-circular-08-2018": [],
     "fepd-circular-letter-03-2018": [],
     "sd-circular-01-2018": [],
-    "brpd-circular-letter-02-2018": [],
+    "brpd-circular-02-2018": [],
     "dos-circular-02-2018": [],
     "brpd-circular-01-2018": [],
     "fepd-circular-07-2018": [],
@@ -66427,9 +66402,9 @@
     "fepd-circular-26-2017": [],
     "dos-circular-letter-20-2017": [],
     "sfd-circular-letter-03-2017": [],
-    "smespd-master-circular-03-2017": [
+    "smespd-circular-03-2017": [
       {
-        "from": "smespd-master-circular-03-2017",
+        "from": "smespd-circular-03-2017",
         "to": "smespd-master-circular-01-2016-20160107",
         "relation": "amends",
         "raw_text": "SMESPD Master Circular No. 01/2016",
@@ -66528,7 +66503,7 @@
     "fepd-circular-08-2017": [],
     "fid-circular-letter-01-2017": [],
     "dos-circular-letter-02-2017": [],
-    "fepd-circular-letter-07-2017-20170214": [],
+    "fepd-circular-07-2017": [],
     "fepd-circular-06-2017": [],
     "ficsd-circular-letter-01-2017": [],
     "brpd-circular-letter-01-2017": [],
@@ -66679,7 +66654,7 @@
     "fepd-circular-letter-14-2016": [],
     "dfim-circular-05-2016": [],
     "feod-circular-letter-02-2016": [],
-    "smespd-master-circular-01-2016": [],
+    "smespd-circular-letter-01-2016": [],
     "fepd-circular-14-2016": [],
     "fepd-circular-13-2016": [],
     "fepd-circular-letter-13-2016": [],
@@ -66860,7 +66835,7 @@
     "acd-circular-04-2015": [],
     "sfd-circular-01-2015": [],
     "fepd-circular-letter-13-2015": [],
-    "acd-circular-letter-02-2015": [],
+    "acfid-circular-letter-02-2015": [],
     "dcm-circular-letter-05-2015": [],
     "psd-circular-04-2015": [],
     "smespd-master-circular-04-2015": [],
@@ -66896,14 +66871,14 @@
     "gbcsrd-circular-letter-08-2015": [],
     "gbcsrd-circular-letter-07-2015": [],
     "brpd-circular-letter-08-2015": [],
-    "acd-circular-03-2015": [],
+    "acfid-circular-03-2015": [],
     "dos-circular-letter-09-2015": [],
     "dfim-circular-letter-03-2015": [],
     "smespd-circular-letter-01-2015": [],
     "dos-circular-08-2015": [],
     "gbcsrd-circular-letter-06-2015": [],
     "smespd-circular-03-2015": [],
-    "acd-circular-02-2015": [],
+    "acfid-circular-02-2015": [],
     "dmd-circular-letter-02-2015": [],
     "feod-circular-letter-02-2015": [],
     "brpd-circular-letter-07-2015": [],
@@ -66931,7 +66906,7 @@
     "dfim-circular-03-2015": [],
     "fepd-circular-letter-05-2015": [],
     "feod-circular-letter-05-2015": [],
-    "sfd-circular-letter-03-2015-20150331": [],
+    "gbsrd-circular-letter-03-2015": [],
     "fepd-circular-letter-04-2015": [],
     "dos-circular-letter-05-2015": [],
     "dfim-circular-02-2015": [],
@@ -66949,7 +66924,7 @@
     "cib-circular-01-2015": [],
     "ismc-circular-letter-01-2015": [],
     "brpd-circular-05-2015": [],
-    "acd-circular-01-2015": [],
+    "acfid-circular-01-2015": [],
     "psd-circular-01-2015": [],
     "gbcsrd-circular-letter-02-2015": [],
     "fepd-circular-02-2015": [],
@@ -66973,7 +66948,7 @@
     "dcm-circular-01-2015": [],
     "dos-circular-letter-01-2015": [],
     "brpd-circular-letter-01-2015": [],
-    "acd-circular-letter-01-2015": [],
+    "acfid-circular-letter-01-2015": [],
     "brpd-circular-01-2015": [],
     "dos-circular-01-2015": [],
     "dos-circular-letter-31-2014": [],
@@ -67034,7 +67009,7 @@
     "sd-circular-05-2014": [],
     "fepd-circular-letter-18-2014": [],
     "sd-circular-letter-01-2014": [],
-    "acd-circular-02-2014": [],
+    "acfid-circular-02-2014": [],
     "fsd-circular-letter-01-2014": [],
     "fepd-circular-letter-17-2014": [],
     "gbcsrd-circular-04-2014": [],
@@ -67062,7 +67037,7 @@
     "dfim-circular-03-2014": [],
     "dos-circular-letter-21-2014": [],
     "fepd-circular-30-2014": [],
-    "acd-circular-01-2014": [],
+    "acfid-circular-01-2014": [],
     "dos-circular-letter-20-2014": [],
     "dos-circular-letter-19-2014": [],
     "fepd-circular-letter-15-2014": [],
@@ -67128,7 +67103,7 @@
     "dfim-circular-01-2014": [],
     "fepd-circular-19-2014": [],
     "fepd-circular-18-2014": [],
-    "fepd-circular-632-2014": [],
+    "fepd-circular-2632-2014": [],
     "dos-circular-letter-12-2014": [],
     "brpd-circular-08-2014": [],
     "sd-circular-02-2014": [],
@@ -67221,7 +67196,7 @@
     "dos-circular-letter-26-2013": [],
     "fepd-circular-16-2013": [],
     "brpd-circular-14-2013": [],
-    "acd-circular-02-2013": [],
+    "acfid-circular-02-2013": [],
     "fsd-circular-02-2013": [],
     "fepd-circular-15-2013": [],
     "fepd-circular-letter-35-2013": [],
@@ -67394,7 +67369,7 @@
     "dos-circular-01-2013": [],
     "dos-circular-letter-03-2013": [],
     "fepd-circular-letter-05-2013": [],
-    "acd-master-circular-01-2013": [],
+    "acfid-circular-letter-01-2013": [],
     "psd-circular-01-2013": [],
     "fepd-circular-letter-04-2013": [],
     "fepd-circular-05-2013": [],
@@ -67429,8 +67404,8 @@
     "dfim-circular-letter-11-2012": [],
     "dmd-circular-letter-05-2012": [],
     "fepd-circular-letter-28-2012": [],
-    "dcm-circular-2012-2012": [],
     "fepd-circular-letter-27-2012": [],
+    "dcm-circular-04-2012": [],
     "fepd-circular-letter-26-2012": [],
     "brpd-circular-letter-13-2012": [],
     "dmd-circular-letter-04-2012": [],
@@ -67448,13 +67423,13 @@
     "psd-circular-03-2012": [],
     "fepd-circular-letter-220-2012": [],
     "dos-circular-letter-17-2012": [],
-    "acd-circular-letter-04-2012": [],
+    "acfid-circular-letter-04-2012": [],
     "psd-circular-02-2012": [],
     "dos-circular-letter-16-2012": [],
     "brpd-circular-16-2012": [],
     "brpd-circular-letter-12-2012": [],
     "dos-circular-letter-15-2012": [],
-    "dfim-circular-letter-822-2012": [],
+    "dfim-circular-822-2012": [],
     "psd-circular-01-2012": [],
     "brpd-circular-letter-11-2012": [],
     "did-circular-03-2012": [],
@@ -67471,7 +67446,7 @@
     "fsd-circular-01-2012": [],
     "brpd-master-circular-15-2012": [],
     "brpd-master-circular-14-2012": [],
-    "acd-circular-02-2012": [],
+    "acfid-circular-02-2012": [],
     "brpd-circular-13-2012": [],
     "fepd-circular-09-2012": [],
     "sd-circular-01-2012": [],
@@ -67489,7 +67464,7 @@
     "dmd-circular-07-2012": [],
     "feod-circular-letter-02-2012": [],
     "dmd-circular-06-2012": [],
-    "acd-circular-01-2012": [],
+    "acfid-circular-01-2012": [],
     "fepd-circular-letter-17-2012": [],
     "brpd-circular-letter-08-2012": [],
     "brpd-circular-letter-07-2012": [],
@@ -67527,7 +67502,7 @@
     "fepd-circular-letter-06-2012": [],
     "fepd-circular-letter-05-2012": [],
     "dmd-circular-04-2012": [],
-    "acd-circular-letter-03-2012": [],
+    "acfid-circular-letter-03-2012": [],
     "fepd-circular-letter-04-2012": [],
     "dfim-circular-letter-05-2012": [],
     "dmd-circular-03-2012": [],
@@ -67537,12 +67512,12 @@
     "dfim-circular-letter-04-2012": [],
     "fepd-circular-04-2012": [],
     "brpd-circular-letter-04-2012": [],
-    "acd-circular-letter-02-2012": [],
+    "acfid-circular-letter-02-2012": [],
     "dfim-circular-04-2012": [],
     "brpd-circular-letter-03-2012": [],
     "feod-circular-letter-01-2012": [],
     "dcmps-circular-02-2012": [],
-    "acd-circular-letter-01-2012": [],
+    "acfid-circular-letter-01-2012": [],
     "smespd-circular-01-2012": [],
     "brpd-circular-letter-02-2012": [],
     "dmd-circular-01-2012": [],
@@ -67701,10 +67676,10 @@
     "dfim-circular-letter-06-2011": [
       {
         "from": "dfim-circular-letter-06-2011",
-        "to": "stub-fid-circular-letter-06",
+        "to": "stub-fid-circular-letter-06-2002",
         "relation": "repeals",
-        "raw_text": "FID Circular Letter No: 06",
-        "raw_text_en": "FID Circular Letter No: 06",
+        "raw_text": "FID Circular Letter No: 06, Dated 07 July, 2002",
+        "raw_text_en": "FID Circular Letter No: 06, Dated 07 July, 2002",
         "context_en": "Cancellation of FID Circular Letter No: 06, Dated 07 July, 2002",
         "is_stub": true
       }
@@ -67763,7 +67738,7 @@
     "brpd-circular-33-2010": [],
     "brpd-circular-letter-12-2010": [],
     "brpd-circular-letter-11-2010": [],
-    "brpd-master-circular-10-2010": [],
+    "brpd-circular-letter-10-2010": [],
     "dcmps-circular-12-2010": [],
     "feid-circular-letter-01-2010": [],
     "brpd-circular-32-2010": [],
@@ -67794,7 +67769,7 @@
     "brpd-circular-27-2010": [],
     "dfim-circular-letter-16-2010": [],
     "dos-circular-letter-09-2010": [],
-    "brpd-notice-26-2010": [],
+    "brpd-circular-26-2010": [],
     "brpd-circular-25-2010": [],
     "dcmps-circular-09-2010": [],
     "dos-circular-07-2010": [],
@@ -67838,7 +67813,7 @@
     "dos-circular-letter-05-2010": [],
     "dfim-circular-letter-12-2010": [],
     "fepd-circular-09-2010": [],
-    "brpd-notice-20-2010": [],
+    "brpd-circular-20-2010": [],
     "brpd-master-circular-19-2010": [],
     "mpd-circular-628-2010": [],
     "acd-circular-11-2010": [],
@@ -67943,15 +67918,15 @@
     "dos-circular-letter-20-2009": [],
     "dfim-circular-letter-15-2009": [],
     "dmd-circular-letter-03-2009": [],
+    "dmd-circular-92009-2009": [],
     "dos-circular-letter-19-2009": [],
     "dfim-circular-letter-14-2009": [],
     "dfim-circular-13-2009": [],
-    "dmd-circular-09-2009": [],
     "brpd-circular-13-2009": [],
     "brpd-circular-12-2009": [],
+    "dmd-circular-22009-2009": [],
     "fe-circular-20-2009": [],
     "dos-circular-letter-18-2009": [],
-    "dmd-circular-09-2009-20091012": [],
     "mpd-circular-01-2009": [],
     "acspd-circular-letter-08-2009": [],
     "fe-circular-19-2009": [],
@@ -68070,12 +68045,12 @@
     "fe-circular-14-2008": [
       {
         "from": "fe-circular-14-2008",
-        "to": "stub-fepd-circular-13",
+        "to": "fe-circular-13-2008",
         "relation": "refers_to",
-        "raw_text": "FE Circular No-13",
-        "raw_text_en": "FE Circular No-13",
+        "raw_text": "FE Circular No-13, Date: 20-09-2008",
+        "raw_text_en": "FE Circular No-13, Date: 20-09-2008",
         "context_en": "Amendmant of FE Circular No-13, Date: 20-09-2008",
-        "is_stub": true
+        "is_stub": false
       }
     ],
     "brpd-circular-08-2008": [],
@@ -68177,7 +68152,7 @@
     "dfim-circular-07-2007": [],
     "brpd-circular-08-2007": [],
     "feid-circular-01-2007": [],
-    "brpd-master-circular-10-2007": [],
+    "brpd-circular-letter-10-2007": [],
     "brpd-circular-letter-07-2007": [],
     "dos-circular-letter-10-2007": [],
     "acspd-circular-letter-04-2007": [],
@@ -68185,7 +68160,7 @@
     "fe-circular-03-2007": [],
     "brpd-circular-letter-09-2007-20070814": [],
     "brpd-circular-07-2007-20070709": [],
-    "brpd-master-circular-08-2007": [],
+    "brpd-circular-08-2007-20070807": [],
     "acspd-circular-04-2007": [],
     "dfim-circular-06-2007": [],
     "brpd-circular-letter-06-2007": [],
@@ -68216,8 +68191,8 @@
     "fid-circular-02-2007": [],
     "brpd-circular-03-2007": [],
     "acspd-circular-02-2007-20070304": [],
+    "brpd-circular-02-2007": [],
     "brpd-circular-letter-02-2007": [],
-    "brpd-master-circular-02-2007": [],
     "brpd-master-circular-01-2007": [],
     "fid-circular-01-2007": [],
     "dos-circular-01-2007": [],
@@ -68301,7 +68276,7 @@
     "acspd-circular-03-2005": [],
     "frtmd-circular-22-2005": [],
     "frtmd-circular-21-2005": [],
-    "brpd-master-circular-16-2005": [],
+    "brpd-circular-16-2005": [],
     "brpd-circular-letter-09-2005": [],
     "dos-circular-letter-15-2005": [],
     "brpd-circular-15-2005": [],
@@ -68458,7 +68433,7 @@
     "fid-circular-06-2003": [],
     "fepd-circular-13-2003": [],
     "fepd-circular-12-2003": [],
-    "feid-circular-letter-1170-2003": [],
+    "feid-circular-letter-11702-2003": [],
     "eef-circular-14-2003": [],
     "brpd-circular-20-2003": [],
     "dos-circular-letter-13-2003": [],
@@ -68572,9 +68547,9 @@
     "brpd-circular-letter-07-2002": [],
     "brpd-circular-letter-06-2002": [],
     "dbod-circular-letter-04-2002": [],
-    "acspd-circular-01-2002": [],
+    "acpd-circular-01-2002": [],
     "acspd-circular-01-2002-2": [],
-    "acspd-circular-01-2002-20020508": [],
+    "icd-circular-01-2002": [],
     "brpd-circular-letter-05-2002": [],
     "brpd-circular-letter-04-2002": [],
     "fe-circular-04-2002": [],
@@ -68588,12 +68563,9 @@
     "dbod-circular-01-2002": [],
     "dbod-circular-letter-01-2002": [],
     "cib-circular-01-2000": [],
+    "stub-fid-circular-letter-06-2002": [],
     "stub-bfiu-circular-letter-01": [],
-    "stub-dos-circular-letter-20": [],
-    "stub-fepd-circular-13": [],
-    "stub-fepd-circular-31": [],
-    "stub-fepd-circular-letter-03": [],
-    "stub-fid-circular-letter-06": []
+    "stub-dos-circular-letter-20": []
   },
   "incoming": {
     "bfiu-circular-34-2026": [],
@@ -68643,8 +68615,8 @@
         "from": "bfiu-circular-letter-03-2017",
         "to": "bfiu-circular-letter-01-2017",
         "relation": "amends",
-        "raw_text": "BFIU Circular Letter No-01/2017 Dated-16/01/2017",
-        "raw_text_en": "BFIU Circular Letter No-01/2017 Dated-16/01/2017",
+        "raw_text": "BFIU Circular Letter No-01/2017",
+        "raw_text_en": "BFIU Circular Letter No-01/2017",
         "context_en": "Amendment of BFIU Circular Letter No-01/2017 Dated-16/01/2017",
         "is_stub": false
       }
@@ -68707,6 +68679,7 @@
     "aml-circular-01-2002": [],
     "brpd-1-circular-letter-43-2026": [],
     "ibrpd-circular-03-2026": [],
+    "pssd-circular-letter-01-2026": [],
     "smedp-2-circular-01-2026": [],
     "fepd-1-circular-46-2026": [],
     "feid-circular-letter-01-2026": [],
@@ -69096,7 +69069,7 @@
     "fepd-circular-42-2025": [],
     "brd-circular-03-2025": [],
     "fepd-circular-41-2025": [],
-    "sd-circular-letter-05-2025": [],
+    "std-circular-letter-05-2025": [],
     "fepd-circular-40-2025": [],
     "brd-circular-02-2025": [],
     "spcd-circular-02-2025": [],
@@ -69150,7 +69123,17 @@
     "brpd-circular-letter-14-2025": [],
     "dmd-circular-letter-13-2025": [],
     "spcd-circular-01-2025": [],
-    "fepd-circular-31-2025": [],
+    "fepd-circular-31-2025": [
+      {
+        "from": "fepd-1-circular-letter-03-2026",
+        "to": "fepd-circular-31-2025",
+        "relation": "amends",
+        "raw_text": "FE Circular No. 31, dated July 31, 2025",
+        "raw_text_en": "FE Circular No. 31, dated July 31, 2025",
+        "context_en": "Modification of paragraph 7 of FE Circular No. 31, dated July 31, 2025",
+        "is_stub": false
+      }
+    ],
     "dmd-circular-letter-12-2025": [],
     "fepd-circular-30-2025": [],
     "fepd-circular-29-2025": [],
@@ -69163,7 +69146,7 @@
     "fepd-circular-letter-26-2025": [],
     "fepd-circular-28-2025": [],
     "smespd-master-circular-02-2025": [],
-    "smedp-2-master-circular-01-2025": [],
+    "smedp-2-circular-letter-01-2025": [],
     "dfim-circular-03-2025": [],
     "fepd-circular-27-2025": [],
     "fepd-circular-letter-25-2025": [],
@@ -69189,7 +69172,7 @@
     "dfim-circular-letter-14-2025": [],
     "dos-circular-letter-10-2025": [],
     "psd-circular-10-2025": [],
-    "sd-circular-letter-04-2025": [],
+    "std-circular-letter-04-2025": [],
     "dfim-circular-letter-13-2025": [],
     "abd-circular-01-2025": [],
     "psd-circular-09-2025": [],
@@ -69228,7 +69211,7 @@
     "fepd-circular-14-2025": [],
     "brpd-circular-letter-09-2025": [],
     "dfim-circular-letter-09-2025": [],
-    "sd-circular-letter-03-2025": [],
+    "std-circular-letter-03-2025": [],
     "fepd-circular-13-2025": [],
     "brpd-circular-letter-08-2025": [],
     "feod-circular-letter-01-2025": [],
@@ -69244,7 +69227,7 @@
     "feid-circular-02-2025": [],
     "psd-circular-letter-03-2025": [],
     "psd-circular-letter-02-2025": [],
-    "sd-circular-02-2025": [],
+    "std-circular-02-2025": [],
     "dmd-circular-letter-09-2025": [],
     "dfim-circular-letter-06-2025": [],
     "dfim-circular-letter-05-2025": [],
@@ -69262,14 +69245,14 @@
     "brpd-circular-letter-05-2025": [],
     "cib-circular-letter-01-2025": [],
     "mpd-circular-01-2025": [],
-    "sd-circular-letter-02-2025": [],
+    "std-circular-letter-02-2025": [],
     "dmd-circular-letter-08-2025": [],
     "dmd-circular-letter-07-2025": [],
     "psd-circular-letter-03-2025-20250226": [],
     "dfim-circular-letter-02-2025": [],
     "dos-circular-letter-01-2025": [],
+    "fepd-circular-letter-1008-2025": [],
     "fepd-circular-letter-12-2025": [],
-    "fepd-circular-letter-03-2025": [],
     "fepd-circular-12-2025": [],
     "brpd-circular-letter-04-2025": [],
     "fepd-circular-letter-11-2025": [],
@@ -69294,15 +69277,25 @@
     "dmd-circular-letter-04-2025": [],
     "fepd-circular-08-2025": [],
     "psd-circular-letter-01-2025": [],
-    "fepd-circular-letter-03-2025-20250119": [],
+    "fepd-circular-letter-03-2025-20250119": [
+      {
+        "from": "fepd-circular-letter-1008-2025",
+        "to": "fepd-circular-letter-03-2025-20250119",
+        "relation": "in_continuation_of",
+        "raw_text": "FE Circular Letter no. 03; Date; 19/01/2025",
+        "raw_text_en": "FE Circular Letter no. 03; Date; 19/01/2025",
+        "context_en": "Time extension and clarification regarding FE Circular Letter no. 03; Date; 19/01/2025.",
+        "is_stub": false
+      }
+    ],
     "brpd-circular-letter-02-2025": [],
     "fepd-circular-letter-02-2025": [],
     "psd-circular-01-2025": [],
     "dmd-circular-letter-03-2025": [],
     "brpd-circular-02-2025": [],
-    "sd-circular-01-2025": [],
+    "std-circular-01-2025": [],
     "fepd-circular-07-2025": [],
-    "fepd-circular-letter-06-2025-20250114": [],
+    "fepd-circular-06-2025": [],
     "fepd-circular-05-2025": [],
     "brpd-circular-01-2025": [],
     "fepd-circular-04-2025": [],
@@ -69310,9 +69303,9 @@
     "dfim-circular-letter-01-2025": [],
     "fepd-circular-letter-01-2025": [],
     "dmd-circular-letter-02-2025": [],
-    "fepd-circular-letter-02-2025-20250108": [],
-    "sd-circular-letter-01-2025": [],
+    "fepd-circular-02-2025": [],
     "smespd-circular-letter-01-2025": [],
+    "std-circular-letter-01-2025": [],
     "dmd-circular-letter-01-2025": [],
     "brpd-circular-letter-01-2025": [],
     "fepd-circular-01-2025": [],
@@ -69325,11 +69318,11 @@
     "brpd-circular-letter-56-2024": [],
     "dos-circular-letter-31-2024": [],
     "fsd-circular-01-2024": [],
-    "sd-circular-03-2024": [],
+    "std-circular-03-2024": [],
     "dfim-circular-letter-42-2024": [],
     "dos-circular-letter-30-2024": [],
-    "sd-circular-02-2024": [],
-    "sd-circular-01-2024": [],
+    "std-circular-02-2024": [],
+    "scd-circular-01-2024": [],
     "dos-circular-letter-29-2024": [],
     "dmd-circular-letter-15-2024": [],
     "dfim-circular-letter-41-2024": [],
@@ -69337,12 +69330,12 @@
     "brpd-circular-letter-55-2024": [],
     "brpd-circular-letter-54-2024": [],
     "dfim-circular-letter-40-2024": [],
-    "fepd-circular-letter-935-2024": [],
+    "fepd-circular-letter-6935-2024": [],
     "dfim-circular-letter-39-2024": [],
     "brpd-circular-letter-53-2024": [],
     "fepd-circular-36-2024": [],
     "dfim-circular-letter-38-2024": [],
-    "dfim-master-circular-37-2024": [],
+    "dfim-circular-letter-37-2024": [],
     "dos-circular-letter-27-2024": [],
     "dfim-circular-letter-36-2024": [],
     "brpd-circular-letter-52-2024": [],
@@ -69586,7 +69579,7 @@
     "dos-circular-letter-03-2024": [],
     "fepd-circular-03-2024": [],
     "fepd-circular-02-2024": [],
-    "ismd-master-circular-01-2024": [],
+    "ismd-circular-letter-01-2024": [],
     "brpd-circular-letter-06-2024": [],
     "psd-circular-03-2024": [],
     "dmd-circular-letter-02-2024": [],
@@ -69738,7 +69731,7 @@
     "brpd-circular-letter-31-2023": [],
     "brpd-circular-letter-30-2023": [],
     "feid-circular-letter-05-2023": [],
-    "feod-circular-03-2023": [],
+    "spa-circular-03-2023": [],
     "brpd-circular-letter-29-2023": [],
     "dfim-circular-09-2023": [],
     "fepd-circular-letter-08-2023": [],
@@ -69838,8 +69831,8 @@
     "fepd-circular-07-2023": [],
     "psd-circular-03-2023": [],
     "dos-circular-letter-10-2023": [],
-    "feod-circular-02-2023": [],
-    "feod-circular-01-2023": [],
+    "spa-circular-02-2023": [],
+    "spa-circular-01-2023": [],
     "fepd-circular-06-2023": [],
     "feid-circular-letter-04-2023": [],
     "psd-circular-02-2023": [],
@@ -69851,7 +69844,7 @@
     "acd-circular-letter-02-2023": [],
     "dmd-circular-letter-03-2023": [],
     "psd-circular-letter-02-2023": [],
-    "brpd-master-circular-09-2023": [],
+    "brpd-circular-letter-09-2023": [],
     "dfim-circular-letter-05-2023": [],
     "fepd-circular-05-2023": [],
     "dcm-circular-letter-01-2023": [],
@@ -69926,7 +69919,7 @@
     "fepd-circular-36-2022": [],
     "ismd-circular-letter-04-2022": [],
     "psd-circular-17-2022": [],
-    "feod-circular-letter-02-2022": [],
+    "spa-circular-letter-02-2022": [],
     "brpd-circular-letter-49-2022": [],
     "brpd-circular-letter-48-2022": [],
     "sfd-circular-07-2022": [],
@@ -69987,7 +69980,7 @@
     "psd-circular-15-2022": [],
     "brpd-circular-letter-38-2022": [],
     "sfd-circular-05-2022": [],
-    "ismd-master-circular-03-2022": [],
+    "ismd-circular-letter-03-2022": [],
     "fepd-circular-letter-35-2022": [],
     "fepd-circular-26-2022": [],
     "feod-circular-01-2022": [],
@@ -70001,7 +69994,7 @@
     "fepd-circular-23-2022": [],
     "fepd-circular-22-2022": [],
     "feid-circular-letter-03-2022": [],
-    "fepd-circular-letter-2022-2022": [],
+    "fepd-circular-letter-4706-2022": [],
     "brpd-circular-letter-37-2022": [],
     "brpd-circular-letter-36-2022": [],
     "fepd-circular-letter-32-2022": [],
@@ -70025,7 +70018,7 @@
     "smespd-circular-05-2022": [],
     "fepd-circular-20-2022": [],
     "cgd-circular-02-2022": [],
-    "fepd-circular-968-2022": [],
+    "fepd-circular-3968-2022": [],
     "dos-circular-letter-30-2022": [],
     "brpd-circular-letter-33-2022": [],
     "fepd-circular-letter-30-2022": [],
@@ -70177,7 +70170,7 @@
     "fepd-circular-letter-10-2022": [],
     "cib-circular-letter-02-2022": [],
     "sfd-circular-letter-01-2022": [],
-    "brpd-master-circular-09-2022": [],
+    "brpd-circular-letter-09-2022": [],
     "dfim-circular-letter-05-2022": [],
     "psd-circular-letter-02-2022": [],
     "dos-circular-letter-10-2022": [],
@@ -70272,14 +70265,14 @@
     "brpd-circular-letter-48-2021": [],
     "fepd-circular-letter-31-2021": [],
     "dos-circular-letter-50-2021": [],
-    "feod-circular-02-2021": [],
+    "spa-circular-02-2021": [],
     "fepd-circular-39-2021": [],
     "brpd-circular-letter-47-2021": [],
     "psd-circular-11-2021": [],
     "dmd-circular-02-2021": [],
     "fepd-circular-letter-30-2021": [],
     "dmd-circular-letter-06-2021": [],
-    "feod-circular-01-2021": [],
+    "spa-circular-01-2021": [],
     "fepd-circular-38-2021": [],
     "fepd-circular-37-2021": [],
     "fepd-circular-36-2021": [],
@@ -70486,13 +70479,13 @@
     "fepd-circular-letter-08-2021": [],
     "psd-circular-05-2021": [],
     "smespd-circular-letter-03-2021": [],
-    "brpd-master-circular-21-2021": [],
+    "brpd-circular-letter-21-2021": [],
     "dos-circular-letter-12-2021": [],
     "fepd-circular-letter-07-2021": [],
     "fepd-circular-16-2021": [],
-    "fepd-circular-letter-923-2021": [],
+    "fepd-circular-letter-1923-2021": [],
     "brpd-circular-letter-20-2021": [],
-    "fepd-circular-letter-15-2021-20210404": [],
+    "fepd-circular-15-2021": [],
     "dos-circular-letter-11-2021": [],
     "dfim-circular-letter-08-2021": [],
     "dfim-circular-letter-07-2021": [],
@@ -70684,7 +70677,7 @@
     "psd-circular-letter-11-2020": [],
     "brpd-circular-letter-45-2020": [],
     "smespd-circular-letter-08-2020": [],
-    "feod-circular-01-2020": [],
+    "spa-circular-01-2020": [],
     "brpd-circular-letter-44-2020": [],
     "brpd-circular-letter-43-2020": [],
     "smespd-circular-letter-07-2020": [],
@@ -70751,7 +70744,7 @@
     "brpd-circular-letter-31-2020": [],
     "brpd-circular-14-2020": [],
     "feid-circular-letter-01-2020": [],
-    "fepd-circular-letter-940-2020": [],
+    "fepd-circular-letter-2940-2020": [],
     "fepd-circular-letter-23-2020": [],
     "smespd-circular-letter-04-2020": [],
     "fepd-circular-22-2020": [],
@@ -70891,7 +70884,7 @@
     "brpd-circular-04-2020": [],
     "psd-circular-02-2020": [],
     "fepd-circular-11-2020": [],
-    "sd-circular-letter-01-2020": [],
+    "std-circular-letter-01-2020": [],
     "fepd-circular-10-2020": [],
     "fepd-circular-letter-08-2020": [],
     "brpd-circular-letter-06-2020": [],
@@ -71049,7 +71042,7 @@
     "dfim-circular-letter-10-2019": [],
     "brpd-circular-letter-12-2019": [],
     "fepd-circular-letter-12-2019": [],
-    "fepd-circular-01-2019": [],
+    "spa-circular-01-2019": [],
     "fepd-circular-25-2019": [],
     "dos-circular-letter-16-2019": [],
     "dos-circular-letter-15-2019": [],
@@ -71130,7 +71123,7 @@
     "dfim-circular-letter-03-2019": [],
     "fepd-circular-13-2019": [],
     "fepd-circular-12-2019": [],
-    "fepd-circular-letter-11-2019-20190311": [],
+    "fepd-circular-11-2019": [],
     "psd-circular-letter-01-2019": [],
     "dos-circular-01-2019": [],
     "dos-circular-letter-03-2019": [],
@@ -71144,7 +71137,7 @@
     "fepd-circular-letter-03-2019": [],
     "feod-circular-letter-03-2019": [],
     "brpd-circular-01-2019": [],
-    "fepd-circular-letter-10-2019-20190205": [],
+    "fepd-circular-10-2019": [],
     "dfim-circular-letter-01-2019": [],
     "brpd-circular-letter-02-2019": [],
     "fepd-circular-09-2019": [],
@@ -71336,7 +71329,7 @@
     "dos-circular-letter-04-2018": [],
     "dos-circular-letter-03-2018": [],
     "dfim-circular-letter-02-2018-20180315": [],
-    "ipff-circular-01-2018": [],
+    "ipffii-circular-01-2018": [],
     "dos-circular-letter-02-2018": [],
     "fepd-circular-letter-05-2018": [],
     "fepd-circular-letter-04-2018": [],
@@ -71344,7 +71337,7 @@
     "fepd-circular-08-2018": [],
     "fepd-circular-letter-03-2018": [],
     "sd-circular-01-2018": [],
-    "brpd-circular-letter-02-2018": [],
+    "brpd-circular-02-2018": [],
     "dos-circular-02-2018": [],
     "brpd-circular-01-2018": [],
     "fepd-circular-07-2018": [],
@@ -71484,7 +71477,7 @@
     "fepd-circular-26-2017": [],
     "dos-circular-letter-20-2017": [],
     "sfd-circular-letter-03-2017": [],
-    "smespd-master-circular-03-2017": [],
+    "smespd-circular-03-2017": [],
     "smespd-circular-02-2017": [],
     "dos-circular-letter-19-2017": [],
     "dos-circular-letter-18-2017": [],
@@ -71565,7 +71558,7 @@
     "fepd-circular-08-2017": [],
     "fid-circular-letter-01-2017": [],
     "dos-circular-letter-02-2017": [],
-    "fepd-circular-letter-07-2017-20170214": [],
+    "fepd-circular-07-2017": [],
     "fepd-circular-06-2017": [],
     "ficsd-circular-letter-01-2017": [],
     "brpd-circular-letter-01-2017": [],
@@ -71706,7 +71699,7 @@
     "fepd-circular-letter-14-2016": [],
     "dfim-circular-05-2016": [],
     "feod-circular-letter-02-2016": [],
-    "smespd-master-circular-01-2016": [],
+    "smespd-circular-letter-01-2016": [],
     "fepd-circular-14-2016": [],
     "fepd-circular-13-2016": [],
     "fepd-circular-letter-13-2016": [],
@@ -71776,7 +71769,7 @@
     "fepd-circular-letter-01-2016": [],
     "smespd-master-circular-01-2016-20160107": [
       {
-        "from": "smespd-master-circular-03-2017",
+        "from": "smespd-circular-03-2017",
         "to": "smespd-master-circular-01-2016-20160107",
         "relation": "amends",
         "raw_text": "SMESPD Master Circular No. 01/2016",
@@ -71916,7 +71909,7 @@
     "acd-circular-04-2015": [],
     "sfd-circular-01-2015": [],
     "fepd-circular-letter-13-2015": [],
-    "acd-circular-letter-02-2015": [],
+    "acfid-circular-letter-02-2015": [],
     "dcm-circular-letter-05-2015": [],
     "psd-circular-04-2015": [],
     "smespd-master-circular-04-2015": [],
@@ -71942,14 +71935,14 @@
     "gbcsrd-circular-letter-08-2015": [],
     "gbcsrd-circular-letter-07-2015": [],
     "brpd-circular-letter-08-2015": [],
-    "acd-circular-03-2015": [],
+    "acfid-circular-03-2015": [],
     "dos-circular-letter-09-2015": [],
     "dfim-circular-letter-03-2015": [],
     "smespd-circular-letter-01-2015": [],
     "dos-circular-08-2015": [],
     "gbcsrd-circular-letter-06-2015": [],
     "smespd-circular-03-2015": [],
-    "acd-circular-02-2015": [],
+    "acfid-circular-02-2015": [],
     "dmd-circular-letter-02-2015": [],
     "feod-circular-letter-02-2015": [],
     "brpd-circular-letter-07-2015": [],
@@ -71977,7 +71970,7 @@
     "dfim-circular-03-2015": [],
     "fepd-circular-letter-05-2015": [],
     "feod-circular-letter-05-2015": [],
-    "sfd-circular-letter-03-2015-20150331": [],
+    "gbsrd-circular-letter-03-2015": [],
     "fepd-circular-letter-04-2015": [],
     "dos-circular-letter-05-2015": [],
     "dfim-circular-02-2015": [],
@@ -72005,7 +71998,7 @@
     "cib-circular-01-2015": [],
     "ismc-circular-letter-01-2015": [],
     "brpd-circular-05-2015": [],
-    "acd-circular-01-2015": [],
+    "acfid-circular-01-2015": [],
     "psd-circular-01-2015": [],
     "gbcsrd-circular-letter-02-2015": [],
     "fepd-circular-02-2015": [],
@@ -72029,7 +72022,7 @@
     "dcm-circular-01-2015": [],
     "dos-circular-letter-01-2015": [],
     "brpd-circular-letter-01-2015": [],
-    "acd-circular-letter-01-2015": [],
+    "acfid-circular-letter-01-2015": [],
     "brpd-circular-01-2015": [],
     "dos-circular-01-2015": [],
     "dos-circular-letter-31-2014": [],
@@ -72090,7 +72083,7 @@
     "sd-circular-05-2014": [],
     "fepd-circular-letter-18-2014": [],
     "sd-circular-letter-01-2014": [],
-    "acd-circular-02-2014": [],
+    "acfid-circular-02-2014": [],
     "fsd-circular-letter-01-2014": [],
     "fepd-circular-letter-17-2014": [],
     "gbcsrd-circular-04-2014": [],
@@ -72108,7 +72101,7 @@
     "dfim-circular-03-2014": [],
     "dos-circular-letter-21-2014": [],
     "fepd-circular-30-2014": [],
-    "acd-circular-01-2014": [],
+    "acfid-circular-01-2014": [],
     "dos-circular-letter-20-2014": [],
     "dos-circular-letter-19-2014": [],
     "fepd-circular-letter-15-2014": [],
@@ -72174,7 +72167,7 @@
     "dfim-circular-01-2014": [],
     "fepd-circular-19-2014": [],
     "fepd-circular-18-2014": [],
-    "fepd-circular-632-2014": [],
+    "fepd-circular-2632-2014": [],
     "dos-circular-letter-12-2014": [],
     "brpd-circular-08-2014": [],
     "sd-circular-02-2014": [],
@@ -72257,7 +72250,7 @@
     "dos-circular-letter-26-2013": [],
     "fepd-circular-16-2013": [],
     "brpd-circular-14-2013": [],
-    "acd-circular-02-2013": [],
+    "acfid-circular-02-2013": [],
     "fsd-circular-02-2013": [],
     "fepd-circular-15-2013": [],
     "fepd-circular-letter-35-2013": [],
@@ -72430,7 +72423,7 @@
     "dos-circular-01-2013": [],
     "dos-circular-letter-03-2013": [],
     "fepd-circular-letter-05-2013": [],
-    "acd-master-circular-01-2013": [],
+    "acfid-circular-letter-01-2013": [],
     "psd-circular-01-2013": [],
     "fepd-circular-letter-04-2013": [],
     "fepd-circular-05-2013": [],
@@ -72475,8 +72468,8 @@
     "dfim-circular-letter-11-2012": [],
     "dmd-circular-letter-05-2012": [],
     "fepd-circular-letter-28-2012": [],
-    "dcm-circular-2012-2012": [],
     "fepd-circular-letter-27-2012": [],
+    "dcm-circular-04-2012": [],
     "fepd-circular-letter-26-2012": [],
     "brpd-circular-letter-13-2012": [],
     "dmd-circular-letter-04-2012": [],
@@ -72494,13 +72487,13 @@
     "psd-circular-03-2012": [],
     "fepd-circular-letter-220-2012": [],
     "dos-circular-letter-17-2012": [],
-    "acd-circular-letter-04-2012": [],
+    "acfid-circular-letter-04-2012": [],
     "psd-circular-02-2012": [],
     "dos-circular-letter-16-2012": [],
     "brpd-circular-16-2012": [],
     "brpd-circular-letter-12-2012": [],
     "dos-circular-letter-15-2012": [],
-    "dfim-circular-letter-822-2012": [],
+    "dfim-circular-822-2012": [],
     "psd-circular-01-2012": [],
     "brpd-circular-letter-11-2012": [],
     "did-circular-03-2012": [],
@@ -72517,7 +72510,7 @@
     "fsd-circular-01-2012": [],
     "brpd-master-circular-15-2012": [],
     "brpd-master-circular-14-2012": [],
-    "acd-circular-02-2012": [],
+    "acfid-circular-02-2012": [],
     "brpd-circular-13-2012": [],
     "fepd-circular-09-2012": [],
     "sd-circular-01-2012": [],
@@ -72535,7 +72528,7 @@
     "dmd-circular-07-2012": [],
     "feod-circular-letter-02-2012": [],
     "dmd-circular-06-2012": [],
-    "acd-circular-01-2012": [],
+    "acfid-circular-01-2012": [],
     "fepd-circular-letter-17-2012": [],
     "brpd-circular-letter-08-2012": [],
     "brpd-circular-letter-07-2012": [],
@@ -72573,7 +72566,7 @@
     "fepd-circular-letter-06-2012": [],
     "fepd-circular-letter-05-2012": [],
     "dmd-circular-04-2012": [],
-    "acd-circular-letter-03-2012": [],
+    "acfid-circular-letter-03-2012": [],
     "fepd-circular-letter-04-2012": [],
     "dfim-circular-letter-05-2012": [],
     "dmd-circular-03-2012": [],
@@ -72583,12 +72576,12 @@
     "dfim-circular-letter-04-2012": [],
     "fepd-circular-04-2012": [],
     "brpd-circular-letter-04-2012": [],
-    "acd-circular-letter-02-2012": [],
+    "acfid-circular-letter-02-2012": [],
     "dfim-circular-04-2012": [],
     "brpd-circular-letter-03-2012": [],
     "feod-circular-letter-01-2012": [],
     "dcmps-circular-02-2012": [],
-    "acd-circular-letter-01-2012": [],
+    "acfid-circular-letter-01-2012": [],
     "smespd-circular-01-2012": [],
     "brpd-circular-letter-02-2012": [],
     "dmd-circular-01-2012": [],
@@ -72799,7 +72792,7 @@
     "brpd-circular-33-2010": [],
     "brpd-circular-letter-12-2010": [],
     "brpd-circular-letter-11-2010": [],
-    "brpd-master-circular-10-2010": [],
+    "brpd-circular-letter-10-2010": [],
     "dcmps-circular-12-2010": [],
     "feid-circular-letter-01-2010": [],
     "brpd-circular-32-2010": [],
@@ -72830,7 +72823,7 @@
     "brpd-circular-27-2010": [],
     "dfim-circular-letter-16-2010": [],
     "dos-circular-letter-09-2010": [],
-    "brpd-notice-26-2010": [],
+    "brpd-circular-26-2010": [],
     "brpd-circular-25-2010": [],
     "dcmps-circular-09-2010": [],
     "dos-circular-07-2010": [],
@@ -72884,7 +72877,7 @@
     "dos-circular-letter-05-2010": [],
     "dfim-circular-letter-12-2010": [],
     "fepd-circular-09-2010": [],
-    "brpd-notice-20-2010": [],
+    "brpd-circular-20-2010": [],
     "brpd-master-circular-19-2010": [],
     "mpd-circular-628-2010": [],
     "acd-circular-11-2010": [],
@@ -72989,15 +72982,15 @@
     "dos-circular-letter-20-2009": [],
     "dfim-circular-letter-15-2009": [],
     "dmd-circular-letter-03-2009": [],
+    "dmd-circular-92009-2009": [],
     "dos-circular-letter-19-2009": [],
     "dfim-circular-letter-14-2009": [],
     "dfim-circular-13-2009": [],
-    "dmd-circular-09-2009": [],
     "brpd-circular-13-2009": [],
     "brpd-circular-12-2009": [],
+    "dmd-circular-22009-2009": [],
     "fe-circular-20-2009": [],
     "dos-circular-letter-18-2009": [],
-    "dmd-circular-09-2009-20091012": [],
     "mpd-circular-01-2009": [],
     "acspd-circular-letter-08-2009": [],
     "fe-circular-19-2009": [],
@@ -73121,7 +73114,17 @@
     "dos-circular-letter-09-2008": [],
     "dos-circular-letter-08-2008": [],
     "brpd-circular-07-2008": [],
-    "fe-circular-13-2008": [],
+    "fe-circular-13-2008": [
+      {
+        "from": "fe-circular-14-2008",
+        "to": "fe-circular-13-2008",
+        "relation": "refers_to",
+        "raw_text": "FE Circular No-13, Date: 20-09-2008",
+        "raw_text_en": "FE Circular No-13, Date: 20-09-2008",
+        "context_en": "Amendmant of FE Circular No-13, Date: 20-09-2008",
+        "is_stub": false
+      }
+    ],
     "fe-circular-12-2008": [],
     "fe-circular-11-2008": [],
     "fe-circular-10-2008": [],
@@ -73213,7 +73216,7 @@
     "dfim-circular-07-2007": [],
     "brpd-circular-08-2007": [],
     "feid-circular-01-2007": [],
-    "brpd-master-circular-10-2007": [],
+    "brpd-circular-letter-10-2007": [],
     "brpd-circular-letter-07-2007": [],
     "dos-circular-letter-10-2007": [],
     "acspd-circular-letter-04-2007": [],
@@ -73221,7 +73224,7 @@
     "fe-circular-03-2007": [],
     "brpd-circular-letter-09-2007-20070814": [],
     "brpd-circular-07-2007-20070709": [],
-    "brpd-master-circular-08-2007": [],
+    "brpd-circular-08-2007-20070807": [],
     "acspd-circular-04-2007": [],
     "dfim-circular-06-2007": [],
     "brpd-circular-letter-06-2007": [],
@@ -73252,8 +73255,8 @@
     "fid-circular-02-2007": [],
     "brpd-circular-03-2007": [],
     "acspd-circular-02-2007-20070304": [],
+    "brpd-circular-02-2007": [],
     "brpd-circular-letter-02-2007": [],
-    "brpd-master-circular-02-2007": [],
     "brpd-master-circular-01-2007": [],
     "fid-circular-01-2007": [],
     "dos-circular-01-2007": [],
@@ -73337,7 +73340,7 @@
     "acspd-circular-03-2005": [],
     "frtmd-circular-22-2005": [],
     "frtmd-circular-21-2005": [],
-    "brpd-master-circular-16-2005": [],
+    "brpd-circular-16-2005": [],
     "brpd-circular-letter-09-2005": [],
     "dos-circular-letter-15-2005": [],
     "brpd-circular-15-2005": [],
@@ -73494,7 +73497,7 @@
     "fid-circular-06-2003": [],
     "fepd-circular-13-2003": [],
     "fepd-circular-12-2003": [],
-    "feid-circular-letter-1170-2003": [],
+    "feid-circular-letter-11702-2003": [],
     "eef-circular-14-2003": [],
     "brpd-circular-20-2003": [],
     "dos-circular-letter-13-2003": [],
@@ -73608,9 +73611,9 @@
     "brpd-circular-letter-07-2002": [],
     "brpd-circular-letter-06-2002": [],
     "dbod-circular-letter-04-2002": [],
-    "acspd-circular-01-2002": [],
+    "acpd-circular-01-2002": [],
     "acspd-circular-01-2002-2": [],
-    "acspd-circular-01-2002-20020508": [],
+    "icd-circular-01-2002": [],
     "brpd-circular-letter-05-2002": [],
     "brpd-circular-letter-04-2002": [],
     "fe-circular-04-2002": [],
@@ -73624,6 +73627,17 @@
     "dbod-circular-01-2002": [],
     "dbod-circular-letter-01-2002": [],
     "cib-circular-01-2000": [],
+    "stub-fid-circular-letter-06-2002": [
+      {
+        "from": "dfim-circular-letter-06-2011",
+        "to": "stub-fid-circular-letter-06-2002",
+        "relation": "repeals",
+        "raw_text": "FID Circular Letter No: 06, Dated 07 July, 2002",
+        "raw_text_en": "FID Circular Letter No: 06, Dated 07 July, 2002",
+        "context_en": "Cancellation of FID Circular Letter No: 06, Dated 07 July, 2002",
+        "is_stub": true
+      }
+    ],
     "stub-bfiu-circular-letter-01": [
       {
         "from": "bfiu-circular-letter-04-2026",
@@ -73643,50 +73657,6 @@
         "raw_text": "DOS Circular Letter No. 20",
         "raw_text_en": "DOS Circular Letter No. 20",
         "context_en": "Clarification of DOS Circular Letter No. 20 & 21",
-        "is_stub": true
-      }
-    ],
-    "stub-fepd-circular-13": [
-      {
-        "from": "fe-circular-14-2008",
-        "to": "stub-fepd-circular-13",
-        "relation": "refers_to",
-        "raw_text": "FE Circular No-13",
-        "raw_text_en": "FE Circular No-13",
-        "context_en": "Amendmant of FE Circular No-13, Date: 20-09-2008",
-        "is_stub": true
-      }
-    ],
-    "stub-fepd-circular-31": [
-      {
-        "from": "fepd-1-circular-letter-03-2026",
-        "to": "stub-fepd-circular-31",
-        "relation": "amends",
-        "raw_text": "FE Circular No. 31",
-        "raw_text_en": "FE Circular No. 31",
-        "context_en": "Modification of paragraph 7 of FE Circular No. 31, dated July 31, 2025",
-        "is_stub": true
-      }
-    ],
-    "stub-fepd-circular-letter-03": [
-      {
-        "from": "fepd-circular-letter-03-2025",
-        "to": "stub-fepd-circular-letter-03",
-        "relation": "in_continuation_of",
-        "raw_text": "FE Circular Letter no. 03",
-        "raw_text_en": "FE Circular Letter no. 03",
-        "context_en": "Time extension and clarification regarding FE Circular Letter no. 03; Date; 19/01/2025.",
-        "is_stub": true
-      }
-    ],
-    "stub-fid-circular-letter-06": [
-      {
-        "from": "dfim-circular-letter-06-2011",
-        "to": "stub-fid-circular-letter-06",
-        "relation": "repeals",
-        "raw_text": "FID Circular Letter No: 06",
-        "raw_text_en": "FID Circular Letter No: 06",
-        "context_en": "Cancellation of FID Circular Letter No: 06, Dated 07 July, 2002",
         "is_stub": true
       }
     ]
@@ -74450,6 +74420,14 @@
     "ibrpd-circular-03-2026": [
       {
         "slug": "ibrpd-circular-03-2026",
+        "depth": 0,
+        "direction": "self",
+        "is_stub": false
+      }
+    ],
+    "pssd-circular-letter-01-2026": [
+      {
+        "slug": "pssd-circular-letter-01-2026",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -76839,11 +76817,11 @@
         "is_stub": false
       },
       {
-        "slug": "stub-fepd-circular-31",
+        "slug": "fepd-circular-31-2025",
         "depth": 1,
         "direction": "ancestor",
         "relation_to_next": "amends",
-        "is_stub": true
+        "is_stub": false
       }
     ],
     "dmd-circular-02-2026": [
@@ -77574,9 +77552,9 @@
         "is_stub": false
       }
     ],
-    "sd-circular-letter-05-2025": [
+    "std-circular-letter-05-2025": [
       {
-        "slug": "sd-circular-letter-05-2025",
+        "slug": "std-circular-letter-05-2025",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -78008,6 +77986,13 @@
     ],
     "fepd-circular-31-2025": [
       {
+        "slug": "fepd-1-circular-letter-03-2026",
+        "depth": 1,
+        "direction": "successor",
+        "relation_to_next": "amends",
+        "is_stub": false
+      },
+      {
         "slug": "fepd-circular-31-2025",
         "depth": 0,
         "direction": "self",
@@ -78110,9 +78095,9 @@
         "is_stub": false
       }
     ],
-    "smedp-2-master-circular-01-2025": [
+    "smedp-2-circular-letter-01-2025": [
       {
-        "slug": "smedp-2-master-circular-01-2025",
+        "slug": "smedp-2-circular-letter-01-2025",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -78318,9 +78303,9 @@
         "is_stub": false
       }
     ],
-    "sd-circular-letter-04-2025": [
+    "std-circular-letter-04-2025": [
       {
-        "slug": "sd-circular-letter-04-2025",
+        "slug": "std-circular-letter-04-2025",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -78630,9 +78615,9 @@
         "is_stub": false
       }
     ],
-    "sd-circular-letter-03-2025": [
+    "std-circular-letter-03-2025": [
       {
-        "slug": "sd-circular-letter-03-2025",
+        "slug": "std-circular-letter-03-2025",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -78758,9 +78743,9 @@
         "is_stub": false
       }
     ],
-    "sd-circular-02-2025": [
+    "std-circular-02-2025": [
       {
-        "slug": "sd-circular-02-2025",
+        "slug": "std-circular-02-2025",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -78902,9 +78887,9 @@
         "is_stub": false
       }
     ],
-    "sd-circular-letter-02-2025": [
+    "std-circular-letter-02-2025": [
       {
-        "slug": "sd-circular-letter-02-2025",
+        "slug": "std-circular-letter-02-2025",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -78950,27 +78935,27 @@
         "is_stub": false
       }
     ],
+    "fepd-circular-letter-1008-2025": [
+      {
+        "slug": "fepd-circular-letter-1008-2025",
+        "depth": 0,
+        "direction": "self",
+        "is_stub": false
+      },
+      {
+        "slug": "fepd-circular-letter-03-2025-20250119",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "in_continuation_of",
+        "is_stub": false
+      }
+    ],
     "fepd-circular-letter-12-2025": [
       {
         "slug": "fepd-circular-letter-12-2025",
         "depth": 0,
         "direction": "self",
         "is_stub": false
-      }
-    ],
-    "fepd-circular-letter-03-2025": [
-      {
-        "slug": "fepd-circular-letter-03-2025",
-        "depth": 0,
-        "direction": "self",
-        "is_stub": false
-      },
-      {
-        "slug": "stub-fepd-circular-letter-03",
-        "depth": 1,
-        "direction": "ancestor",
-        "relation_to_next": "in_continuation_of",
-        "is_stub": true
       }
     ],
     "fepd-circular-12-2025": [
@@ -79167,6 +79152,13 @@
     ],
     "fepd-circular-letter-03-2025-20250119": [
       {
+        "slug": "fepd-circular-letter-1008-2025",
+        "depth": 1,
+        "direction": "successor",
+        "relation_to_next": "in_continuation_of",
+        "is_stub": false
+      },
+      {
         "slug": "fepd-circular-letter-03-2025-20250119",
         "depth": 0,
         "direction": "self",
@@ -79213,9 +79205,9 @@
         "is_stub": false
       }
     ],
-    "sd-circular-01-2025": [
+    "std-circular-01-2025": [
       {
-        "slug": "sd-circular-01-2025",
+        "slug": "std-circular-01-2025",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -79229,9 +79221,9 @@
         "is_stub": false
       }
     ],
-    "fepd-circular-letter-06-2025-20250114": [
+    "fepd-circular-06-2025": [
       {
-        "slug": "fepd-circular-letter-06-2025-20250114",
+        "slug": "fepd-circular-06-2025",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -79293,17 +79285,9 @@
         "is_stub": false
       }
     ],
-    "fepd-circular-letter-02-2025-20250108": [
+    "fepd-circular-02-2025": [
       {
-        "slug": "fepd-circular-letter-02-2025-20250108",
-        "depth": 0,
-        "direction": "self",
-        "is_stub": false
-      }
-    ],
-    "sd-circular-letter-01-2025": [
-      {
-        "slug": "sd-circular-letter-01-2025",
+        "slug": "fepd-circular-02-2025",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -79312,6 +79296,14 @@
     "smespd-circular-letter-01-2025": [
       {
         "slug": "smespd-circular-letter-01-2025",
+        "depth": 0,
+        "direction": "self",
+        "is_stub": false
+      }
+    ],
+    "std-circular-letter-01-2025": [
+      {
+        "slug": "std-circular-letter-01-2025",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -79413,9 +79405,9 @@
         "is_stub": false
       }
     ],
-    "sd-circular-03-2024": [
+    "std-circular-03-2024": [
       {
-        "slug": "sd-circular-03-2024",
+        "slug": "std-circular-03-2024",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -79437,17 +79429,17 @@
         "is_stub": false
       }
     ],
-    "sd-circular-02-2024": [
+    "std-circular-02-2024": [
       {
-        "slug": "sd-circular-02-2024",
+        "slug": "std-circular-02-2024",
         "depth": 0,
         "direction": "self",
         "is_stub": false
       }
     ],
-    "sd-circular-01-2024": [
+    "scd-circular-01-2024": [
       {
-        "slug": "sd-circular-01-2024",
+        "slug": "scd-circular-01-2024",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -79509,9 +79501,9 @@
         "is_stub": false
       }
     ],
-    "fepd-circular-letter-935-2024": [
+    "fepd-circular-letter-6935-2024": [
       {
-        "slug": "fepd-circular-letter-935-2024",
+        "slug": "fepd-circular-letter-6935-2024",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -79549,9 +79541,9 @@
         "is_stub": false
       }
     ],
-    "dfim-master-circular-37-2024": [
+    "dfim-circular-letter-37-2024": [
       {
-        "slug": "dfim-master-circular-37-2024",
+        "slug": "dfim-circular-letter-37-2024",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -81501,9 +81493,9 @@
         "is_stub": false
       }
     ],
-    "ismd-master-circular-01-2024": [
+    "ismd-circular-letter-01-2024": [
       {
-        "slug": "ismd-master-circular-01-2024",
+        "slug": "ismd-circular-letter-01-2024",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -82717,9 +82709,9 @@
         "is_stub": false
       }
     ],
-    "feod-circular-03-2023": [
+    "spa-circular-03-2023": [
       {
-        "slug": "feod-circular-03-2023",
+        "slug": "spa-circular-03-2023",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -83517,17 +83509,17 @@
         "is_stub": false
       }
     ],
-    "feod-circular-02-2023": [
+    "spa-circular-02-2023": [
       {
-        "slug": "feod-circular-02-2023",
+        "slug": "spa-circular-02-2023",
         "depth": 0,
         "direction": "self",
         "is_stub": false
       }
     ],
-    "feod-circular-01-2023": [
+    "spa-circular-01-2023": [
       {
-        "slug": "feod-circular-01-2023",
+        "slug": "spa-circular-01-2023",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -83621,9 +83613,9 @@
         "is_stub": false
       }
     ],
-    "brpd-master-circular-09-2023": [
+    "brpd-circular-letter-09-2023": [
       {
-        "slug": "brpd-master-circular-09-2023",
+        "slug": "brpd-circular-letter-09-2023",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -84221,9 +84213,9 @@
         "is_stub": false
       }
     ],
-    "feod-circular-letter-02-2022": [
+    "spa-circular-letter-02-2022": [
       {
-        "slug": "feod-circular-letter-02-2022",
+        "slug": "spa-circular-letter-02-2022",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -84709,9 +84701,9 @@
         "is_stub": false
       }
     ],
-    "ismd-master-circular-03-2022": [
+    "ismd-circular-letter-03-2022": [
       {
-        "slug": "ismd-master-circular-03-2022",
+        "slug": "ismd-circular-letter-03-2022",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -84821,9 +84813,9 @@
         "is_stub": false
       }
     ],
-    "fepd-circular-letter-2022-2022": [
+    "fepd-circular-letter-4706-2022": [
       {
-        "slug": "fepd-circular-letter-2022-2022",
+        "slug": "fepd-circular-letter-4706-2022",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -85013,9 +85005,9 @@
         "is_stub": false
       }
     ],
-    "fepd-circular-968-2022": [
+    "fepd-circular-3968-2022": [
       {
-        "slug": "fepd-circular-968-2022",
+        "slug": "fepd-circular-3968-2022",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -86229,9 +86221,9 @@
         "is_stub": false
       }
     ],
-    "brpd-master-circular-09-2022": [
+    "brpd-circular-letter-09-2022": [
       {
-        "slug": "brpd-master-circular-09-2022",
+        "slug": "brpd-circular-letter-09-2022",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -86989,9 +86981,9 @@
         "is_stub": false
       }
     ],
-    "feod-circular-02-2021": [
+    "spa-circular-02-2021": [
       {
-        "slug": "feod-circular-02-2021",
+        "slug": "spa-circular-02-2021",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -87045,9 +87037,9 @@
         "is_stub": false
       }
     ],
-    "feod-circular-01-2021": [
+    "spa-circular-01-2021": [
       {
-        "slug": "feod-circular-01-2021",
+        "slug": "spa-circular-01-2021",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -88708,9 +88700,9 @@
         "is_stub": false
       }
     ],
-    "brpd-master-circular-21-2021": [
+    "brpd-circular-letter-21-2021": [
       {
-        "slug": "brpd-master-circular-21-2021",
+        "slug": "brpd-circular-letter-21-2021",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -88740,9 +88732,9 @@
         "is_stub": false
       }
     ],
-    "fepd-circular-letter-923-2021": [
+    "fepd-circular-letter-1923-2021": [
       {
-        "slug": "fepd-circular-letter-923-2021",
+        "slug": "fepd-circular-letter-1923-2021",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -88756,9 +88748,9 @@
         "is_stub": false
       }
     ],
-    "fepd-circular-letter-15-2021-20210404": [
+    "fepd-circular-15-2021": [
       {
-        "slug": "fepd-circular-letter-15-2021-20210404",
+        "slug": "fepd-circular-15-2021",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -90292,9 +90284,9 @@
         "is_stub": false
       }
     ],
-    "feod-circular-01-2020": [
+    "spa-circular-01-2020": [
       {
-        "slug": "feod-circular-01-2020",
+        "slug": "spa-circular-01-2020",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -90835,9 +90827,9 @@
         "is_stub": false
       }
     ],
-    "fepd-circular-letter-940-2020": [
+    "fepd-circular-letter-2940-2020": [
       {
-        "slug": "fepd-circular-letter-940-2020",
+        "slug": "fepd-circular-letter-2940-2020",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -91802,9 +91794,9 @@
         "is_stub": false
       }
     ],
-    "sd-circular-letter-01-2020": [
+    "std-circular-letter-01-2020": [
       {
-        "slug": "sd-circular-letter-01-2020",
+        "slug": "std-circular-letter-01-2020",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -93073,9 +93065,9 @@
         "is_stub": false
       }
     ],
-    "fepd-circular-01-2019": [
+    "spa-circular-01-2019": [
       {
-        "slug": "fepd-circular-01-2019",
+        "slug": "spa-circular-01-2019",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -93648,9 +93640,9 @@
         "is_stub": false
       }
     ],
-    "fepd-circular-letter-11-2019-20190311": [
+    "fepd-circular-11-2019": [
       {
-        "slug": "fepd-circular-letter-11-2019-20190311",
+        "slug": "fepd-circular-11-2019",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -93760,9 +93752,9 @@
         "is_stub": false
       }
     ],
-    "fepd-circular-letter-10-2019-20190205": [
+    "fepd-circular-10-2019": [
       {
-        "slug": "fepd-circular-letter-10-2019-20190205",
+        "slug": "fepd-circular-10-2019",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -95310,9 +95302,9 @@
         "is_stub": false
       }
     ],
-    "ipff-circular-01-2018": [
+    "ipffii-circular-01-2018": [
       {
-        "slug": "ipff-circular-01-2018",
+        "slug": "ipffii-circular-01-2018",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -95374,9 +95366,9 @@
         "is_stub": false
       }
     ],
-    "brpd-circular-letter-02-2018": [
+    "brpd-circular-02-2018": [
       {
-        "slug": "brpd-circular-letter-02-2018",
+        "slug": "brpd-circular-02-2018",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -96226,9 +96218,9 @@
         "is_stub": false
       }
     ],
-    "smespd-master-circular-03-2017": [
+    "smespd-circular-03-2017": [
       {
-        "slug": "smespd-master-circular-03-2017",
+        "slug": "smespd-circular-03-2017",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -96888,9 +96880,9 @@
         "is_stub": false
       }
     ],
-    "fepd-circular-letter-07-2017-20170214": [
+    "fepd-circular-07-2017": [
       {
-        "slug": "fepd-circular-letter-07-2017-20170214",
+        "slug": "fepd-circular-07-2017",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -98023,9 +98015,9 @@
         "is_stub": false
       }
     ],
-    "smespd-master-circular-01-2016": [
+    "smespd-circular-letter-01-2016": [
       {
-        "slug": "smespd-master-circular-01-2016",
+        "slug": "smespd-circular-letter-01-2016",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -98496,7 +98488,7 @@
     ],
     "smespd-master-circular-01-2016-20160107": [
       {
-        "slug": "smespd-master-circular-03-2017",
+        "slug": "smespd-circular-03-2017",
         "depth": 1,
         "direction": "successor",
         "relation_to_next": "amends",
@@ -99419,9 +99411,9 @@
         "is_stub": false
       }
     ],
-    "acd-circular-letter-02-2015": [
+    "acfid-circular-letter-02-2015": [
       {
-        "slug": "acd-circular-letter-02-2015",
+        "slug": "acfid-circular-letter-02-2015",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -99634,9 +99626,9 @@
         "is_stub": false
       }
     ],
-    "acd-circular-03-2015": [
+    "acfid-circular-03-2015": [
       {
-        "slug": "acd-circular-03-2015",
+        "slug": "acfid-circular-03-2015",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -99690,9 +99682,9 @@
         "is_stub": false
       }
     ],
-    "acd-circular-02-2015": [
+    "acfid-circular-02-2015": [
       {
-        "slug": "acd-circular-02-2015",
+        "slug": "acfid-circular-02-2015",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -99914,9 +99906,9 @@
         "is_stub": false
       }
     ],
-    "sfd-circular-letter-03-2015-20150331": [
+    "gbsrd-circular-letter-03-2015": [
       {
-        "slug": "sfd-circular-letter-03-2015-20150331",
+        "slug": "gbsrd-circular-letter-03-2015",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -100065,9 +100057,9 @@
         "is_stub": false
       }
     ],
-    "acd-circular-01-2015": [
+    "acfid-circular-01-2015": [
       {
-        "slug": "acd-circular-01-2015",
+        "slug": "acfid-circular-01-2015",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -100257,9 +100249,9 @@
         "is_stub": false
       }
     ],
-    "acd-circular-letter-01-2015": [
+    "acfid-circular-letter-01-2015": [
       {
-        "slug": "acd-circular-letter-01-2015",
+        "slug": "acfid-circular-letter-01-2015",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -100745,9 +100737,9 @@
         "is_stub": false
       }
     ],
-    "acd-circular-02-2014": [
+    "acfid-circular-02-2014": [
       {
-        "slug": "acd-circular-02-2014",
+        "slug": "acfid-circular-02-2014",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -100896,9 +100888,9 @@
         "is_stub": false
       }
     ],
-    "acd-circular-01-2014": [
+    "acfid-circular-01-2014": [
       {
-        "slug": "acd-circular-01-2014",
+        "slug": "acfid-circular-01-2014",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -101424,9 +101416,9 @@
         "is_stub": false
       }
     ],
-    "fepd-circular-632-2014": [
+    "fepd-circular-2632-2014": [
       {
-        "slug": "fepd-circular-632-2014",
+        "slug": "fepd-circular-2632-2014",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -102095,9 +102087,9 @@
         "is_stub": false
       }
     ],
-    "acd-circular-02-2013": [
+    "acfid-circular-02-2013": [
       {
-        "slug": "acd-circular-02-2013",
+        "slug": "acfid-circular-02-2013",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -103406,9 +103398,9 @@
         "is_stub": false
       }
     ],
-    "acd-master-circular-01-2013": [
+    "acfid-circular-letter-01-2013": [
       {
-        "slug": "acd-master-circular-01-2013",
+        "slug": "acfid-circular-letter-01-2013",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -103686,17 +103678,17 @@
         "is_stub": false
       }
     ],
-    "dcm-circular-2012-2012": [
+    "fepd-circular-letter-27-2012": [
       {
-        "slug": "dcm-circular-2012-2012",
+        "slug": "fepd-circular-letter-27-2012",
         "depth": 0,
         "direction": "self",
         "is_stub": false
       }
     ],
-    "fepd-circular-letter-27-2012": [
+    "dcm-circular-04-2012": [
       {
-        "slug": "fepd-circular-letter-27-2012",
+        "slug": "dcm-circular-04-2012",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -103838,9 +103830,9 @@
         "is_stub": false
       }
     ],
-    "acd-circular-letter-04-2012": [
+    "acfid-circular-letter-04-2012": [
       {
-        "slug": "acd-circular-letter-04-2012",
+        "slug": "acfid-circular-letter-04-2012",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -103886,9 +103878,9 @@
         "is_stub": false
       }
     ],
-    "dfim-circular-letter-822-2012": [
+    "dfim-circular-822-2012": [
       {
-        "slug": "dfim-circular-letter-822-2012",
+        "slug": "dfim-circular-822-2012",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -104022,9 +104014,9 @@
         "is_stub": false
       }
     ],
-    "acd-circular-02-2012": [
+    "acfid-circular-02-2012": [
       {
-        "slug": "acd-circular-02-2012",
+        "slug": "acfid-circular-02-2012",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -104166,9 +104158,9 @@
         "is_stub": false
       }
     ],
-    "acd-circular-01-2012": [
+    "acfid-circular-01-2012": [
       {
-        "slug": "acd-circular-01-2012",
+        "slug": "acfid-circular-01-2012",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -104470,9 +104462,9 @@
         "is_stub": false
       }
     ],
-    "acd-circular-letter-03-2012": [
+    "acfid-circular-letter-03-2012": [
       {
-        "slug": "acd-circular-letter-03-2012",
+        "slug": "acfid-circular-letter-03-2012",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -104550,9 +104542,9 @@
         "is_stub": false
       }
     ],
-    "acd-circular-letter-02-2012": [
+    "acfid-circular-letter-02-2012": [
       {
-        "slug": "acd-circular-letter-02-2012",
+        "slug": "acfid-circular-letter-02-2012",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -104590,9 +104582,9 @@
         "is_stub": false
       }
     ],
-    "acd-circular-letter-01-2012": [
+    "acfid-circular-letter-01-2012": [
       {
-        "slug": "acd-circular-letter-01-2012",
+        "slug": "acfid-circular-letter-01-2012",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -105846,7 +105838,7 @@
         "is_stub": false
       },
       {
-        "slug": "stub-fid-circular-letter-06",
+        "slug": "stub-fid-circular-letter-06-2002",
         "depth": 1,
         "direction": "ancestor",
         "relation_to_next": "repeals",
@@ -106285,9 +106277,9 @@
         "is_stub": false
       }
     ],
-    "brpd-master-circular-10-2010": [
+    "brpd-circular-letter-10-2010": [
       {
-        "slug": "brpd-master-circular-10-2010",
+        "slug": "brpd-circular-letter-10-2010",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -106533,9 +106525,9 @@
         "is_stub": false
       }
     ],
-    "brpd-notice-26-2010": [
+    "brpd-circular-26-2010": [
       {
-        "slug": "brpd-notice-26-2010",
+        "slug": "brpd-circular-26-2010",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -106885,9 +106877,9 @@
         "is_stub": false
       }
     ],
-    "brpd-notice-20-2010": [
+    "brpd-circular-20-2010": [
       {
-        "slug": "brpd-notice-20-2010",
+        "slug": "brpd-circular-20-2010",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -107725,6 +107717,14 @@
         "is_stub": false
       }
     ],
+    "dmd-circular-92009-2009": [
+      {
+        "slug": "dmd-circular-92009-2009",
+        "depth": 0,
+        "direction": "self",
+        "is_stub": false
+      }
+    ],
     "dos-circular-letter-19-2009": [
       {
         "slug": "dos-circular-letter-19-2009",
@@ -107749,14 +107749,6 @@
         "is_stub": false
       }
     ],
-    "dmd-circular-09-2009": [
-      {
-        "slug": "dmd-circular-09-2009",
-        "depth": 0,
-        "direction": "self",
-        "is_stub": false
-      }
-    ],
     "brpd-circular-13-2009": [
       {
         "slug": "brpd-circular-13-2009",
@@ -107773,6 +107765,14 @@
         "is_stub": false
       }
     ],
+    "dmd-circular-22009-2009": [
+      {
+        "slug": "dmd-circular-22009-2009",
+        "depth": 0,
+        "direction": "self",
+        "is_stub": false
+      }
+    ],
     "fe-circular-20-2009": [
       {
         "slug": "fe-circular-20-2009",
@@ -107784,14 +107784,6 @@
     "dos-circular-letter-18-2009": [
       {
         "slug": "dos-circular-letter-18-2009",
-        "depth": 0,
-        "direction": "self",
-        "is_stub": false
-      }
-    ],
-    "dmd-circular-09-2009-20091012": [
-      {
-        "slug": "dmd-circular-09-2009-20091012",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -108725,11 +108717,11 @@
         "is_stub": false
       },
       {
-        "slug": "stub-fepd-circular-13",
+        "slug": "fe-circular-13-2008",
         "depth": 1,
         "direction": "ancestor",
         "relation_to_next": "refers_to",
-        "is_stub": true
+        "is_stub": false
       }
     ],
     "brpd-circular-08-2008": [
@@ -109524,9 +109516,9 @@
         "is_stub": false
       }
     ],
-    "brpd-master-circular-10-2007": [
+    "brpd-circular-letter-10-2007": [
       {
-        "slug": "brpd-master-circular-10-2007",
+        "slug": "brpd-circular-letter-10-2007",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -109588,9 +109580,9 @@
         "is_stub": false
       }
     ],
-    "brpd-master-circular-08-2007": [
+    "brpd-circular-08-2007-20070807": [
       {
-        "slug": "brpd-master-circular-08-2007",
+        "slug": "brpd-circular-08-2007-20070807",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -109836,17 +109828,17 @@
         "is_stub": false
       }
     ],
-    "brpd-circular-letter-02-2007": [
+    "brpd-circular-02-2007": [
       {
-        "slug": "brpd-circular-letter-02-2007",
+        "slug": "brpd-circular-02-2007",
         "depth": 0,
         "direction": "self",
         "is_stub": false
       }
     ],
-    "brpd-master-circular-02-2007": [
+    "brpd-circular-letter-02-2007": [
       {
-        "slug": "brpd-master-circular-02-2007",
+        "slug": "brpd-circular-letter-02-2007",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -110516,9 +110508,9 @@
         "is_stub": false
       }
     ],
-    "brpd-master-circular-16-2005": [
+    "brpd-circular-16-2005": [
       {
-        "slug": "brpd-master-circular-16-2005",
+        "slug": "brpd-circular-16-2005",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -111772,9 +111764,9 @@
         "is_stub": false
       }
     ],
-    "feid-circular-letter-1170-2003": [
+    "feid-circular-letter-11702-2003": [
       {
-        "slug": "feid-circular-letter-1170-2003",
+        "slug": "feid-circular-letter-11702-2003",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -112684,9 +112676,9 @@
         "is_stub": false
       }
     ],
-    "acspd-circular-01-2002": [
+    "acpd-circular-01-2002": [
       {
-        "slug": "acspd-circular-01-2002",
+        "slug": "acpd-circular-01-2002",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -112700,9 +112692,9 @@
         "is_stub": false
       }
     ],
-    "acspd-circular-01-2002-20020508": [
+    "icd-circular-01-2002": [
       {
-        "slug": "acspd-circular-01-2002-20020508",
+        "slug": "icd-circular-01-2002",
         "depth": 0,
         "direction": "self",
         "is_stub": false
@@ -112905,6 +112897,7 @@
     "aml-circular-01-2002": "active",
     "brpd-1-circular-letter-43-2026": "active",
     "ibrpd-circular-03-2026": "active",
+    "pssd-circular-letter-01-2026": "active",
     "smedp-2-circular-01-2026": "active",
     "fepd-1-circular-46-2026": "active",
     "feid-circular-letter-01-2026": "active",
@@ -113294,7 +113287,7 @@
     "fepd-circular-42-2025": "active",
     "brd-circular-03-2025": "active",
     "fepd-circular-41-2025": "active",
-    "sd-circular-letter-05-2025": "active",
+    "std-circular-letter-05-2025": "active",
     "fepd-circular-40-2025": "active",
     "brd-circular-02-2025": "active",
     "spcd-circular-02-2025": "active",
@@ -113348,7 +113341,7 @@
     "brpd-circular-letter-14-2025": "active",
     "dmd-circular-letter-13-2025": "active",
     "spcd-circular-01-2025": "active",
-    "fepd-circular-31-2025": "active",
+    "fepd-circular-31-2025": "amended",
     "dmd-circular-letter-12-2025": "active",
     "fepd-circular-30-2025": "active",
     "fepd-circular-29-2025": "active",
@@ -113361,7 +113354,7 @@
     "fepd-circular-letter-26-2025": "active",
     "fepd-circular-28-2025": "active",
     "smespd-master-circular-02-2025": "active",
-    "smedp-2-master-circular-01-2025": "active",
+    "smedp-2-circular-letter-01-2025": "active",
     "dfim-circular-03-2025": "active",
     "fepd-circular-27-2025": "active",
     "fepd-circular-letter-25-2025": "active",
@@ -113387,7 +113380,7 @@
     "dfim-circular-letter-14-2025": "active",
     "dos-circular-letter-10-2025": "active",
     "psd-circular-10-2025": "active",
-    "sd-circular-letter-04-2025": "active",
+    "std-circular-letter-04-2025": "active",
     "dfim-circular-letter-13-2025": "active",
     "abd-circular-01-2025": "active",
     "psd-circular-09-2025": "active",
@@ -113426,7 +113419,7 @@
     "fepd-circular-14-2025": "active",
     "brpd-circular-letter-09-2025": "active",
     "dfim-circular-letter-09-2025": "active",
-    "sd-circular-letter-03-2025": "active",
+    "std-circular-letter-03-2025": "active",
     "fepd-circular-13-2025": "active",
     "brpd-circular-letter-08-2025": "active",
     "feod-circular-letter-01-2025": "active",
@@ -113442,7 +113435,7 @@
     "feid-circular-02-2025": "active",
     "psd-circular-letter-03-2025": "active",
     "psd-circular-letter-02-2025": "active",
-    "sd-circular-02-2025": "active",
+    "std-circular-02-2025": "active",
     "dmd-circular-letter-09-2025": "active",
     "dfim-circular-letter-06-2025": "active",
     "dfim-circular-letter-05-2025": "active",
@@ -113460,14 +113453,14 @@
     "brpd-circular-letter-05-2025": "active",
     "cib-circular-letter-01-2025": "active",
     "mpd-circular-01-2025": "active",
-    "sd-circular-letter-02-2025": "active",
+    "std-circular-letter-02-2025": "active",
     "dmd-circular-letter-08-2025": "active",
     "dmd-circular-letter-07-2025": "active",
     "psd-circular-letter-03-2025-20250226": "active",
     "dfim-circular-letter-02-2025": "active",
     "dos-circular-letter-01-2025": "active",
+    "fepd-circular-letter-1008-2025": "active",
     "fepd-circular-letter-12-2025": "active",
-    "fepd-circular-letter-03-2025": "active",
     "fepd-circular-12-2025": "active",
     "brpd-circular-letter-04-2025": "active",
     "fepd-circular-letter-11-2025": "active",
@@ -113498,9 +113491,9 @@
     "psd-circular-01-2025": "active",
     "dmd-circular-letter-03-2025": "active",
     "brpd-circular-02-2025": "active",
-    "sd-circular-01-2025": "active",
+    "std-circular-01-2025": "active",
     "fepd-circular-07-2025": "active",
-    "fepd-circular-letter-06-2025-20250114": "active",
+    "fepd-circular-06-2025": "active",
     "fepd-circular-05-2025": "active",
     "brpd-circular-01-2025": "active",
     "fepd-circular-04-2025": "active",
@@ -113508,9 +113501,9 @@
     "dfim-circular-letter-01-2025": "active",
     "fepd-circular-letter-01-2025": "active",
     "dmd-circular-letter-02-2025": "active",
-    "fepd-circular-letter-02-2025-20250108": "active",
-    "sd-circular-letter-01-2025": "active",
+    "fepd-circular-02-2025": "active",
     "smespd-circular-letter-01-2025": "active",
+    "std-circular-letter-01-2025": "active",
     "dmd-circular-letter-01-2025": "active",
     "brpd-circular-letter-01-2025": "active",
     "fepd-circular-01-2025": "active",
@@ -113523,11 +113516,11 @@
     "brpd-circular-letter-56-2024": "active",
     "dos-circular-letter-31-2024": "active",
     "fsd-circular-01-2024": "active",
-    "sd-circular-03-2024": "active",
+    "std-circular-03-2024": "active",
     "dfim-circular-letter-42-2024": "active",
     "dos-circular-letter-30-2024": "active",
-    "sd-circular-02-2024": "active",
-    "sd-circular-01-2024": "active",
+    "std-circular-02-2024": "active",
+    "scd-circular-01-2024": "active",
     "dos-circular-letter-29-2024": "active",
     "dmd-circular-letter-15-2024": "active",
     "dfim-circular-letter-41-2024": "active",
@@ -113535,12 +113528,12 @@
     "brpd-circular-letter-55-2024": "active",
     "brpd-circular-letter-54-2024": "active",
     "dfim-circular-letter-40-2024": "active",
-    "fepd-circular-letter-935-2024": "active",
+    "fepd-circular-letter-6935-2024": "active",
     "dfim-circular-letter-39-2024": "active",
     "brpd-circular-letter-53-2024": "active",
     "fepd-circular-36-2024": "active",
     "dfim-circular-letter-38-2024": "active",
-    "dfim-master-circular-37-2024": "active",
+    "dfim-circular-letter-37-2024": "active",
     "dos-circular-letter-27-2024": "active",
     "dfim-circular-letter-36-2024": "active",
     "brpd-circular-letter-52-2024": "active",
@@ -113784,7 +113777,7 @@
     "dos-circular-letter-03-2024": "active",
     "fepd-circular-03-2024": "active",
     "fepd-circular-02-2024": "active",
-    "ismd-master-circular-01-2024": "active",
+    "ismd-circular-letter-01-2024": "active",
     "brpd-circular-letter-06-2024": "active",
     "psd-circular-03-2024": "active",
     "dmd-circular-letter-02-2024": "active",
@@ -113936,7 +113929,7 @@
     "brpd-circular-letter-31-2023": "active",
     "brpd-circular-letter-30-2023": "active",
     "feid-circular-letter-05-2023": "active",
-    "feod-circular-03-2023": "active",
+    "spa-circular-03-2023": "active",
     "brpd-circular-letter-29-2023": "active",
     "dfim-circular-09-2023": "active",
     "fepd-circular-letter-08-2023": "active",
@@ -114036,8 +114029,8 @@
     "fepd-circular-07-2023": "active",
     "psd-circular-03-2023": "active",
     "dos-circular-letter-10-2023": "active",
-    "feod-circular-02-2023": "active",
-    "feod-circular-01-2023": "active",
+    "spa-circular-02-2023": "active",
+    "spa-circular-01-2023": "active",
     "fepd-circular-06-2023": "active",
     "feid-circular-letter-04-2023": "active",
     "psd-circular-02-2023": "active",
@@ -114049,7 +114042,7 @@
     "acd-circular-letter-02-2023": "active",
     "dmd-circular-letter-03-2023": "active",
     "psd-circular-letter-02-2023": "active",
-    "brpd-master-circular-09-2023": "active",
+    "brpd-circular-letter-09-2023": "active",
     "dfim-circular-letter-05-2023": "active",
     "fepd-circular-05-2023": "active",
     "dcm-circular-letter-01-2023": "active",
@@ -114124,7 +114117,7 @@
     "fepd-circular-36-2022": "active",
     "ismd-circular-letter-04-2022": "active",
     "psd-circular-17-2022": "active",
-    "feod-circular-letter-02-2022": "active",
+    "spa-circular-letter-02-2022": "active",
     "brpd-circular-letter-49-2022": "active",
     "brpd-circular-letter-48-2022": "active",
     "sfd-circular-07-2022": "active",
@@ -114185,7 +114178,7 @@
     "psd-circular-15-2022": "active",
     "brpd-circular-letter-38-2022": "active",
     "sfd-circular-05-2022": "active",
-    "ismd-master-circular-03-2022": "active",
+    "ismd-circular-letter-03-2022": "active",
     "fepd-circular-letter-35-2022": "active",
     "fepd-circular-26-2022": "active",
     "feod-circular-01-2022": "active",
@@ -114199,7 +114192,7 @@
     "fepd-circular-23-2022": "active",
     "fepd-circular-22-2022": "active",
     "feid-circular-letter-03-2022": "active",
-    "fepd-circular-letter-2022-2022": "active",
+    "fepd-circular-letter-4706-2022": "active",
     "brpd-circular-letter-37-2022": "active",
     "brpd-circular-letter-36-2022": "active",
     "fepd-circular-letter-32-2022": "active",
@@ -114223,7 +114216,7 @@
     "smespd-circular-05-2022": "active",
     "fepd-circular-20-2022": "active",
     "cgd-circular-02-2022": "active",
-    "fepd-circular-968-2022": "active",
+    "fepd-circular-3968-2022": "active",
     "dos-circular-letter-30-2022": "active",
     "brpd-circular-letter-33-2022": "active",
     "fepd-circular-letter-30-2022": "active",
@@ -114375,7 +114368,7 @@
     "fepd-circular-letter-10-2022": "active",
     "cib-circular-letter-02-2022": "active",
     "sfd-circular-letter-01-2022": "active",
-    "brpd-master-circular-09-2022": "active",
+    "brpd-circular-letter-09-2022": "active",
     "dfim-circular-letter-05-2022": "active",
     "psd-circular-letter-02-2022": "active",
     "dos-circular-letter-10-2022": "active",
@@ -114470,14 +114463,14 @@
     "brpd-circular-letter-48-2021": "active",
     "fepd-circular-letter-31-2021": "active",
     "dos-circular-letter-50-2021": "active",
-    "feod-circular-02-2021": "active",
+    "spa-circular-02-2021": "active",
     "fepd-circular-39-2021": "active",
     "brpd-circular-letter-47-2021": "active",
     "psd-circular-11-2021": "active",
     "dmd-circular-02-2021": "active",
     "fepd-circular-letter-30-2021": "active",
     "dmd-circular-letter-06-2021": "active",
-    "feod-circular-01-2021": "active",
+    "spa-circular-01-2021": "active",
     "fepd-circular-38-2021": "active",
     "fepd-circular-37-2021": "active",
     "fepd-circular-36-2021": "active",
@@ -114684,13 +114677,13 @@
     "fepd-circular-letter-08-2021": "active",
     "psd-circular-05-2021": "active",
     "smespd-circular-letter-03-2021": "active",
-    "brpd-master-circular-21-2021": "active",
+    "brpd-circular-letter-21-2021": "active",
     "dos-circular-letter-12-2021": "active",
     "fepd-circular-letter-07-2021": "active",
     "fepd-circular-16-2021": "active",
-    "fepd-circular-letter-923-2021": "active",
+    "fepd-circular-letter-1923-2021": "active",
     "brpd-circular-letter-20-2021": "active",
-    "fepd-circular-letter-15-2021-20210404": "active",
+    "fepd-circular-15-2021": "active",
     "dos-circular-letter-11-2021": "active",
     "dfim-circular-letter-08-2021": "active",
     "dfim-circular-letter-07-2021": "active",
@@ -114882,7 +114875,7 @@
     "psd-circular-letter-11-2020": "active",
     "brpd-circular-letter-45-2020": "active",
     "smespd-circular-letter-08-2020": "active",
-    "feod-circular-01-2020": "active",
+    "spa-circular-01-2020": "active",
     "brpd-circular-letter-44-2020": "active",
     "brpd-circular-letter-43-2020": "active",
     "smespd-circular-letter-07-2020": "active",
@@ -114949,7 +114942,7 @@
     "brpd-circular-letter-31-2020": "active",
     "brpd-circular-14-2020": "active",
     "feid-circular-letter-01-2020": "active",
-    "fepd-circular-letter-940-2020": "active",
+    "fepd-circular-letter-2940-2020": "active",
     "fepd-circular-letter-23-2020": "active",
     "smespd-circular-letter-04-2020": "active",
     "fepd-circular-22-2020": "active",
@@ -115069,7 +115062,7 @@
     "brpd-circular-04-2020": "active",
     "psd-circular-02-2020": "active",
     "fepd-circular-11-2020": "active",
-    "sd-circular-letter-01-2020": "active",
+    "std-circular-letter-01-2020": "active",
     "fepd-circular-10-2020": "active",
     "fepd-circular-letter-08-2020": "active",
     "brpd-circular-letter-06-2020": "active",
@@ -115227,7 +115220,7 @@
     "dfim-circular-letter-10-2019": "active",
     "brpd-circular-letter-12-2019": "active",
     "fepd-circular-letter-12-2019": "active",
-    "fepd-circular-01-2019": "active",
+    "spa-circular-01-2019": "active",
     "fepd-circular-25-2019": "active",
     "dos-circular-letter-16-2019": "active",
     "dos-circular-letter-15-2019": "active",
@@ -115298,7 +115291,7 @@
     "dfim-circular-letter-03-2019": "active",
     "fepd-circular-13-2019": "active",
     "fepd-circular-12-2019": "active",
-    "fepd-circular-letter-11-2019-20190311": "active",
+    "fepd-circular-11-2019": "active",
     "psd-circular-letter-01-2019": "active",
     "dos-circular-01-2019": "active",
     "dos-circular-letter-03-2019": "active",
@@ -115312,7 +115305,7 @@
     "fepd-circular-letter-03-2019": "active",
     "feod-circular-letter-03-2019": "active",
     "brpd-circular-01-2019": "active",
-    "fepd-circular-letter-10-2019-20190205": "active",
+    "fepd-circular-10-2019": "active",
     "dfim-circular-letter-01-2019": "active",
     "brpd-circular-letter-02-2019": "active",
     "fepd-circular-09-2019": "active",
@@ -115504,7 +115497,7 @@
     "dos-circular-letter-04-2018": "active",
     "dos-circular-letter-03-2018": "active",
     "dfim-circular-letter-02-2018-20180315": "active",
-    "ipff-circular-01-2018": "active",
+    "ipffii-circular-01-2018": "active",
     "dos-circular-letter-02-2018": "active",
     "fepd-circular-letter-05-2018": "active",
     "fepd-circular-letter-04-2018": "active",
@@ -115512,7 +115505,7 @@
     "fepd-circular-08-2018": "active",
     "fepd-circular-letter-03-2018": "active",
     "sd-circular-01-2018": "active",
-    "brpd-circular-letter-02-2018": "active",
+    "brpd-circular-02-2018": "active",
     "dos-circular-02-2018": "active",
     "brpd-circular-01-2018": "active",
     "fepd-circular-07-2018": "active",
@@ -115615,7 +115608,7 @@
     "fepd-circular-26-2017": "active",
     "dos-circular-letter-20-2017": "active",
     "sfd-circular-letter-03-2017": "active",
-    "smespd-master-circular-03-2017": "active",
+    "smespd-circular-03-2017": "active",
     "smespd-circular-02-2017": "active",
     "dos-circular-letter-19-2017": "active",
     "dos-circular-letter-18-2017": "active",
@@ -115696,7 +115689,7 @@
     "fepd-circular-08-2017": "active",
     "fid-circular-letter-01-2017": "active",
     "dos-circular-letter-02-2017": "active",
-    "fepd-circular-letter-07-2017-20170214": "active",
+    "fepd-circular-07-2017": "active",
     "fepd-circular-06-2017": "active",
     "ficsd-circular-letter-01-2017": "active",
     "brpd-circular-letter-01-2017": "active",
@@ -115837,7 +115830,7 @@
     "fepd-circular-letter-14-2016": "active",
     "dfim-circular-05-2016": "active",
     "feod-circular-letter-02-2016": "active",
-    "smespd-master-circular-01-2016": "active",
+    "smespd-circular-letter-01-2016": "active",
     "fepd-circular-14-2016": "active",
     "fepd-circular-13-2016": "active",
     "fepd-circular-letter-13-2016": "active",
@@ -116008,7 +116001,7 @@
     "acd-circular-04-2015": "active",
     "sfd-circular-01-2015": "active",
     "fepd-circular-letter-13-2015": "active",
-    "acd-circular-letter-02-2015": "active",
+    "acfid-circular-letter-02-2015": "active",
     "dcm-circular-letter-05-2015": "active",
     "psd-circular-04-2015": "active",
     "smespd-master-circular-04-2015": "active",
@@ -116034,14 +116027,14 @@
     "gbcsrd-circular-letter-08-2015": "active",
     "gbcsrd-circular-letter-07-2015": "active",
     "brpd-circular-letter-08-2015": "active",
-    "acd-circular-03-2015": "active",
+    "acfid-circular-03-2015": "active",
     "dos-circular-letter-09-2015": "active",
     "dfim-circular-letter-03-2015": "active",
     "smespd-circular-letter-01-2015": "active",
     "dos-circular-08-2015": "active",
     "gbcsrd-circular-letter-06-2015": "active",
     "smespd-circular-03-2015": "active",
-    "acd-circular-02-2015": "active",
+    "acfid-circular-02-2015": "active",
     "dmd-circular-letter-02-2015": "active",
     "feod-circular-letter-02-2015": "active",
     "brpd-circular-letter-07-2015": "active",
@@ -116069,7 +116062,7 @@
     "dfim-circular-03-2015": "active",
     "fepd-circular-letter-05-2015": "active",
     "feod-circular-letter-05-2015": "active",
-    "sfd-circular-letter-03-2015-20150331": "active",
+    "gbsrd-circular-letter-03-2015": "active",
     "fepd-circular-letter-04-2015": "active",
     "dos-circular-letter-05-2015": "active",
     "dfim-circular-02-2015": "active",
@@ -116087,7 +116080,7 @@
     "cib-circular-01-2015": "active",
     "ismc-circular-letter-01-2015": "active",
     "brpd-circular-05-2015": "active",
-    "acd-circular-01-2015": "active",
+    "acfid-circular-01-2015": "active",
     "psd-circular-01-2015": "active",
     "gbcsrd-circular-letter-02-2015": "active",
     "fepd-circular-02-2015": "active",
@@ -116111,7 +116104,7 @@
     "dcm-circular-01-2015": "active",
     "dos-circular-letter-01-2015": "active",
     "brpd-circular-letter-01-2015": "active",
-    "acd-circular-letter-01-2015": "active",
+    "acfid-circular-letter-01-2015": "active",
     "brpd-circular-01-2015": "active",
     "dos-circular-01-2015": "active",
     "dos-circular-letter-31-2014": "active",
@@ -116172,7 +116165,7 @@
     "sd-circular-05-2014": "active",
     "fepd-circular-letter-18-2014": "active",
     "sd-circular-letter-01-2014": "active",
-    "acd-circular-02-2014": "active",
+    "acfid-circular-02-2014": "active",
     "fsd-circular-letter-01-2014": "active",
     "fepd-circular-letter-17-2014": "active",
     "gbcsrd-circular-04-2014": "active",
@@ -116190,7 +116183,7 @@
     "dfim-circular-03-2014": "active",
     "dos-circular-letter-21-2014": "active",
     "fepd-circular-30-2014": "active",
-    "acd-circular-01-2014": "active",
+    "acfid-circular-01-2014": "active",
     "dos-circular-letter-20-2014": "active",
     "dos-circular-letter-19-2014": "active",
     "fepd-circular-letter-15-2014": "active",
@@ -116256,7 +116249,7 @@
     "dfim-circular-01-2014": "active",
     "fepd-circular-19-2014": "active",
     "fepd-circular-18-2014": "active",
-    "fepd-circular-632-2014": "active",
+    "fepd-circular-2632-2014": "active",
     "dos-circular-letter-12-2014": "active",
     "brpd-circular-08-2014": "active",
     "sd-circular-02-2014": "active",
@@ -116339,7 +116332,7 @@
     "dos-circular-letter-26-2013": "active",
     "fepd-circular-16-2013": "active",
     "brpd-circular-14-2013": "active",
-    "acd-circular-02-2013": "active",
+    "acfid-circular-02-2013": "active",
     "fsd-circular-02-2013": "active",
     "fepd-circular-15-2013": "active",
     "fepd-circular-letter-35-2013": "active",
@@ -116502,7 +116495,7 @@
     "dos-circular-01-2013": "active",
     "dos-circular-letter-03-2013": "active",
     "fepd-circular-letter-05-2013": "active",
-    "acd-master-circular-01-2013": "active",
+    "acfid-circular-letter-01-2013": "active",
     "psd-circular-01-2013": "active",
     "fepd-circular-letter-04-2013": "active",
     "fepd-circular-05-2013": "active",
@@ -116537,8 +116530,8 @@
     "dfim-circular-letter-11-2012": "active",
     "dmd-circular-letter-05-2012": "active",
     "fepd-circular-letter-28-2012": "active",
-    "dcm-circular-2012-2012": "active",
     "fepd-circular-letter-27-2012": "active",
+    "dcm-circular-04-2012": "active",
     "fepd-circular-letter-26-2012": "active",
     "brpd-circular-letter-13-2012": "active",
     "dmd-circular-letter-04-2012": "active",
@@ -116556,13 +116549,13 @@
     "psd-circular-03-2012": "active",
     "fepd-circular-letter-220-2012": "active",
     "dos-circular-letter-17-2012": "active",
-    "acd-circular-letter-04-2012": "active",
+    "acfid-circular-letter-04-2012": "active",
     "psd-circular-02-2012": "active",
     "dos-circular-letter-16-2012": "active",
     "brpd-circular-16-2012": "active",
     "brpd-circular-letter-12-2012": "active",
     "dos-circular-letter-15-2012": "active",
-    "dfim-circular-letter-822-2012": "active",
+    "dfim-circular-822-2012": "active",
     "psd-circular-01-2012": "active",
     "brpd-circular-letter-11-2012": "active",
     "did-circular-03-2012": "active",
@@ -116579,7 +116572,7 @@
     "fsd-circular-01-2012": "active",
     "brpd-master-circular-15-2012": "active",
     "brpd-master-circular-14-2012": "active",
-    "acd-circular-02-2012": "active",
+    "acfid-circular-02-2012": "active",
     "brpd-circular-13-2012": "active",
     "fepd-circular-09-2012": "active",
     "sd-circular-01-2012": "active",
@@ -116597,7 +116590,7 @@
     "dmd-circular-07-2012": "active",
     "feod-circular-letter-02-2012": "active",
     "dmd-circular-06-2012": "active",
-    "acd-circular-01-2012": "active",
+    "acfid-circular-01-2012": "active",
     "fepd-circular-letter-17-2012": "active",
     "brpd-circular-letter-08-2012": "active",
     "brpd-circular-letter-07-2012": "active",
@@ -116635,7 +116628,7 @@
     "fepd-circular-letter-06-2012": "active",
     "fepd-circular-letter-05-2012": "active",
     "dmd-circular-04-2012": "active",
-    "acd-circular-letter-03-2012": "active",
+    "acfid-circular-letter-03-2012": "active",
     "fepd-circular-letter-04-2012": "active",
     "dfim-circular-letter-05-2012": "active",
     "dmd-circular-03-2012": "active",
@@ -116645,12 +116638,12 @@
     "dfim-circular-letter-04-2012": "active",
     "fepd-circular-04-2012": "active",
     "brpd-circular-letter-04-2012": "active",
-    "acd-circular-letter-02-2012": "active",
+    "acfid-circular-letter-02-2012": "active",
     "dfim-circular-04-2012": "active",
     "brpd-circular-letter-03-2012": "active",
     "feod-circular-letter-01-2012": "active",
     "dcmps-circular-02-2012": "active",
-    "acd-circular-letter-01-2012": "active",
+    "acfid-circular-letter-01-2012": "active",
     "smespd-circular-01-2012": "active",
     "brpd-circular-letter-02-2012": "active",
     "dmd-circular-01-2012": "active",
@@ -116861,7 +116854,7 @@
     "brpd-circular-33-2010": "active",
     "brpd-circular-letter-12-2010": "active",
     "brpd-circular-letter-11-2010": "active",
-    "brpd-master-circular-10-2010": "active",
+    "brpd-circular-letter-10-2010": "active",
     "dcmps-circular-12-2010": "active",
     "feid-circular-letter-01-2010": "active",
     "brpd-circular-32-2010": "active",
@@ -116892,7 +116885,7 @@
     "brpd-circular-27-2010": "active",
     "dfim-circular-letter-16-2010": "active",
     "dos-circular-letter-09-2010": "active",
-    "brpd-notice-26-2010": "active",
+    "brpd-circular-26-2010": "active",
     "brpd-circular-25-2010": "active",
     "dcmps-circular-09-2010": "active",
     "dos-circular-07-2010": "active",
@@ -116936,7 +116929,7 @@
     "dos-circular-letter-05-2010": "active",
     "dfim-circular-letter-12-2010": "active",
     "fepd-circular-09-2010": "active",
-    "brpd-notice-20-2010": "active",
+    "brpd-circular-20-2010": "active",
     "brpd-master-circular-19-2010": "active",
     "mpd-circular-628-2010": "active",
     "acd-circular-11-2010": "active",
@@ -117041,15 +117034,15 @@
     "dos-circular-letter-20-2009": "active",
     "dfim-circular-letter-15-2009": "active",
     "dmd-circular-letter-03-2009": "active",
+    "dmd-circular-92009-2009": "active",
     "dos-circular-letter-19-2009": "active",
     "dfim-circular-letter-14-2009": "active",
     "dfim-circular-13-2009": "active",
-    "dmd-circular-09-2009": "active",
     "brpd-circular-13-2009": "active",
     "brpd-circular-12-2009": "active",
+    "dmd-circular-22009-2009": "active",
     "fe-circular-20-2009": "active",
     "dos-circular-letter-18-2009": "active",
-    "dmd-circular-09-2009-20091012": "active",
     "mpd-circular-01-2009": "active",
     "acspd-circular-letter-08-2009": "active",
     "fe-circular-19-2009": "active",
@@ -117265,7 +117258,7 @@
     "dfim-circular-07-2007": "active",
     "brpd-circular-08-2007": "active",
     "feid-circular-01-2007": "active",
-    "brpd-master-circular-10-2007": "active",
+    "brpd-circular-letter-10-2007": "active",
     "brpd-circular-letter-07-2007": "active",
     "dos-circular-letter-10-2007": "active",
     "acspd-circular-letter-04-2007": "active",
@@ -117273,7 +117266,7 @@
     "fe-circular-03-2007": "active",
     "brpd-circular-letter-09-2007-20070814": "active",
     "brpd-circular-07-2007-20070709": "active",
-    "brpd-master-circular-08-2007": "active",
+    "brpd-circular-08-2007-20070807": "active",
     "acspd-circular-04-2007": "active",
     "dfim-circular-06-2007": "active",
     "brpd-circular-letter-06-2007": "active",
@@ -117304,8 +117297,8 @@
     "fid-circular-02-2007": "active",
     "brpd-circular-03-2007": "active",
     "acspd-circular-02-2007-20070304": "active",
+    "brpd-circular-02-2007": "active",
     "brpd-circular-letter-02-2007": "active",
-    "brpd-master-circular-02-2007": "active",
     "brpd-master-circular-01-2007": "active",
     "fid-circular-01-2007": "active",
     "dos-circular-01-2007": "active",
@@ -117389,7 +117382,7 @@
     "acspd-circular-03-2005": "active",
     "frtmd-circular-22-2005": "active",
     "frtmd-circular-21-2005": "active",
-    "brpd-master-circular-16-2005": "active",
+    "brpd-circular-16-2005": "active",
     "brpd-circular-letter-09-2005": "active",
     "dos-circular-letter-15-2005": "active",
     "brpd-circular-15-2005": "active",
@@ -117546,7 +117539,7 @@
     "fid-circular-06-2003": "active",
     "fepd-circular-13-2003": "active",
     "fepd-circular-12-2003": "active",
-    "feid-circular-letter-1170-2003": "active",
+    "feid-circular-letter-11702-2003": "active",
     "eef-circular-14-2003": "active",
     "brpd-circular-20-2003": "active",
     "dos-circular-letter-13-2003": "active",
@@ -117660,9 +117653,9 @@
     "brpd-circular-letter-07-2002": "active",
     "brpd-circular-letter-06-2002": "active",
     "dbod-circular-letter-04-2002": "active",
-    "acspd-circular-01-2002": "active",
+    "acpd-circular-01-2002": "active",
     "acspd-circular-01-2002-2": "active",
-    "acspd-circular-01-2002-20020508": "active",
+    "icd-circular-01-2002": "active",
     "brpd-circular-letter-05-2002": "active",
     "brpd-circular-letter-04-2002": "active",
     "fe-circular-04-2002": "active",
@@ -117676,23 +117669,20 @@
     "dbod-circular-01-2002": "active",
     "dbod-circular-letter-01-2002": "active",
     "cib-circular-01-2000": "active",
+    "stub-fid-circular-letter-06-2002": "unknown",
     "stub-bfiu-circular-letter-01": "unknown",
-    "stub-dos-circular-letter-20": "unknown",
-    "stub-fepd-circular-13": "unknown",
-    "stub-fepd-circular-31": "unknown",
-    "stub-fepd-circular-letter-03": "unknown",
-    "stub-fid-circular-letter-06": "unknown"
+    "stub-dos-circular-letter-20": "unknown"
   },
   "stats": {
-    "total_circulars": 4862,
-    "total_stubs": 6,
+    "total_circulars": 4863,
+    "total_stubs": 3,
     "total_edges": 23,
     "by_status": {
       "active": 4856,
-      "amended": 6,
+      "amended": 7,
       "superseded": 0,
       "repealed": 0,
-      "unknown": 6
+      "unknown": 3
     }
   }
 }

@@ -1,14 +1,15 @@
 {
-  "generated_at": "2026-12-23T11:21:30.262Z",
-  "total_circulars": 4862,
+  "generated_at": "2026-12-24T04:17:50.924Z",
+  "total_circulars": 4863,
   "official_pdf_count": 76,
-  "official_portal_linked_count": 4786,
+  "official_portal_linked_count": 4787,
   "specimen_pdf_count": 0,
   "by_department": {
     "BRPD": 1053,
     "IBRPD": 6,
-    "SPCD": 24,
-    "FEPD": 1167,
+    "PSD": 220,
+    "SPCD": 32,
+    "FEPD": 1166,
     "FEID": 57,
     "DFIM": 536,
     "SFD": 116,
@@ -16,7 +17,6 @@
     "SDAD": 27,
     "SMESPD": 123,
     "DMD": 179,
-    "PSD": 219,
     "ICTD": 1,
     "BRD": 13,
     "ACD": 156,
@@ -27,7 +27,7 @@
     "DID": 12,
     "CIB": 35,
     "DCM": 81,
-    "FEOD": 52,
+    "FEOD": 45,
     "DOS": 667,
     "CGD": 8,
     "FSD": 10,
@@ -63,11 +63,11 @@
     "2023": 305,
     "2024": 291,
     "2025": 268,
-    "2026": 354
+    "2026": 355
   },
   "by_status": {
     "active": 4856,
-    "amended": 6
+    "amended": 7
   },
   "items": [
     {
@@ -145,6 +145,43 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
+      "slug": "pssd-circular-letter-01-2026",
+      "label": "PSSD Circular Letter No. 01 (2026)",
+      "key": {
+        "family": "PSD",
+        "issuer": "PSSD",
+        "type": "circular-letter",
+        "number": 1,
+        "year": 2026
+      },
+      "memo_no": null,
+      "title_en": "PSSD Circular Letter No. 01: MFS Template | PSP Template | PSO Template",
+      "title_bn": null,
+      "date_issued": "2026-12-23",
+      "date_effective": null,
+      "status": "active",
+      "original_language": "bn",
+      "provenance": "official-portal",
+      "topics": [
+        "payments-digital/mfs-psp"
+      ],
+      "tags": [
+        "psd",
+        "circular-letter",
+        "2026",
+        "official-catalog",
+        "bangla-pdf"
+      ],
+      "pdf_path": "",
+      "sha256": "",
+      "official_pdf_urls": {
+        "english": null,
+        "bangla": "https://www.bb.org.bd/mediaroom/circulars/pssd/dec232026pssdl01e.pdf",
+        "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+      },
+      "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+    },
+    {
       "slug": "smedp-2-circular-01-2026",
       "label": "SMEDP-2 Circular No. 01 (2026)",
       "key": {
@@ -155,7 +192,7 @@
         "year": 2026
       },
       "memo_no": null,
-      "title_en": "SMEDP-2 Circular No. 01",
+      "title_en": "SMEDP-2 Circular No. 01: CMSME Refinance Scheme Under SMEDP-2",
       "title_bn": null,
       "date_issued": "2026-12-23",
       "date_effective": null,
@@ -163,7 +200,7 @@
       "original_language": "bn",
       "provenance": "official-portal",
       "topics": [
-        "prudential-regulation/corporate-governance"
+        "credit-refinance/cmsme"
       ],
       "tags": [
         "spcd",
@@ -831,7 +868,7 @@
       "date_issued": "2026-12-02",
       "date_effective": null,
       "status": "active",
-      "original_language": "en",
+      "original_language": "bn",
       "provenance": "official-portal",
       "topics": [
         "prudential-regulation/corporate-governance"
@@ -841,13 +878,13 @@
         "circular-letter",
         "2026",
         "official-catalog",
-        "english-pdf"
+        "bangla-pdf"
       ],
       "pdf_path": "",
       "sha256": "",
       "official_pdf_urls": {
-        "english": "https://www.bb.org.bd/mediaroom/circulars/ibrpd/dec022026ibrpdl02e.pdf",
-        "bangla": null,
+        "english": null,
+        "bangla": "https://www.bb.org.bd/mediaroom/circulars/ibrpd/dec022026ibrpdl02.pdf",
         "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
       },
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
@@ -1947,7 +1984,7 @@
       "date_issued": "2026-11-10",
       "date_effective": null,
       "status": "active",
-      "original_language": "en",
+      "original_language": "bn",
       "provenance": "official-portal",
       "topics": [
         "prudential-regulation/corporate-governance"
@@ -1957,13 +1994,13 @@
         "circular-letter",
         "2026",
         "official-catalog",
-        "english-pdf"
+        "bangla-pdf"
       ],
       "pdf_path": "",
       "sha256": "",
       "official_pdf_urls": {
-        "english": "https://www.bb.org.bd/mediaroom/circulars/fid/nov102026fcrpdl20e.pdf",
-        "bangla": null,
+        "english": null,
+        "bangla": "https://www.bb.org.bd/mediaroom/circulars/fid/nov102026fcrpdl20.pdf",
         "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
       },
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
@@ -15020,7 +15057,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "sd-circular-letter-05-2025",
+      "slug": "std-circular-letter-05-2025",
       "label": "STD Circular Letter No. 05 (2025)",
       "key": {
         "family": "SD",
@@ -17048,7 +17085,7 @@
       "title_bn": null,
       "date_issued": "2025-07-31",
       "date_effective": null,
-      "status": "active",
+      "status": "amended",
       "original_language": "en",
       "provenance": "official-portal",
       "topics": [
@@ -17518,7 +17555,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "smedp-2-master-circular-01-2025",
+      "slug": "smedp-2-circular-letter-01-2025",
       "label": "SMEDP-2 Circular Letter No. 01 (2025)",
       "key": {
         "family": "SPCD",
@@ -18480,7 +18517,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "sd-circular-letter-04-2025",
+      "slug": "std-circular-letter-04-2025",
       "label": "STD Circular Letter No. 04 (2025)",
       "key": {
         "family": "SD",
@@ -19926,7 +19963,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "sd-circular-letter-03-2025",
+      "slug": "std-circular-letter-03-2025",
       "label": "STD Circular Letter No. 03 (2025)",
       "key": {
         "family": "SD",
@@ -20521,7 +20558,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "sd-circular-02-2025",
+      "slug": "std-circular-02-2025",
       "label": "STD Circular No. 02 (2025)",
       "key": {
         "family": "SD",
@@ -21190,7 +21227,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "sd-circular-letter-02-2025",
+      "slug": "std-circular-letter-02-2025",
       "label": "STD Circular Letter No. 02 (2025)",
       "key": {
         "family": "SD",
@@ -21415,6 +21452,43 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
+      "slug": "fepd-circular-letter-1008-2025",
+      "label": "FEPD Circular Letter No. 1008 (2025)",
+      "key": {
+        "family": "FEPD",
+        "issuer": "FEPD",
+        "type": "circular-letter",
+        "number": 1008,
+        "year": 2025
+      },
+      "memo_no": null,
+      "title_en": "FEPD Letter FEPD(LDA)147(1)/2025-1008: Time extension and clarification regarding FE Circular Letter no. 03; Date; 19/01/2025.",
+      "title_bn": null,
+      "date_issued": "2025-02-20",
+      "date_effective": null,
+      "status": "active",
+      "original_language": "en",
+      "provenance": "official-portal",
+      "topics": [
+        "foreign-exchange/trade-transactions"
+      ],
+      "tags": [
+        "fepd",
+        "circular-letter",
+        "2025",
+        "official-catalog",
+        "english-pdf"
+      ],
+      "pdf_path": "",
+      "sha256": "",
+      "official_pdf_urls": {
+        "english": "https://www.bb.org.bd/mediaroom/circulars/fepd/feb202025fepdl1008e.pdf",
+        "bangla": null,
+        "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+      },
+      "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+    },
+    {
       "slug": "fepd-circular-letter-12-2025",
       "label": "FEPD Circular Letter No. 12 (2025)",
       "key": {
@@ -21446,43 +21520,6 @@
       "sha256": "",
       "official_pdf_urls": {
         "english": "https://www.bb.org.bd/mediaroom/circulars/fepd/feb202025fepdl12e.pdf",
-        "bangla": null,
-        "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
-      },
-      "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
-    },
-    {
-      "slug": "fepd-circular-letter-03-2025",
-      "label": "FEPD Circular Letter No. 08 (2025)",
-      "key": {
-        "family": "FEPD",
-        "issuer": "FEPD",
-        "type": "circular-letter",
-        "number": 8,
-        "year": 2025
-      },
-      "memo_no": null,
-      "title_en": "FEPD Letter FEPD(LDA)147(1)/2025-1008: Time extension and clarification regarding FE Circular Letter no. 03; Date; 19/01/2025.",
-      "title_bn": null,
-      "date_issued": "2025-02-20",
-      "date_effective": null,
-      "status": "active",
-      "original_language": "en",
-      "provenance": "official-portal",
-      "topics": [
-        "foreign-exchange/trade-transactions"
-      ],
-      "tags": [
-        "fepd",
-        "circular-letter",
-        "2025",
-        "official-catalog",
-        "english-pdf"
-      ],
-      "pdf_path": "",
-      "sha256": "",
-      "official_pdf_urls": {
-        "english": "https://www.bb.org.bd/mediaroom/circulars/fepd/feb202025fepdl1008e.pdf",
         "bangla": null,
         "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
       },
@@ -22600,7 +22637,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "sd-circular-01-2025",
+      "slug": "std-circular-01-2025",
       "label": "STD Circular No. 01 (2025)",
       "key": {
         "family": "SD",
@@ -22674,7 +22711,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "fepd-circular-letter-06-2025-20250114",
+      "slug": "fepd-circular-06-2025",
       "label": "FEPD Circular No. 06 (2025)",
       "key": {
         "family": "FEPD",
@@ -22971,7 +23008,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "fepd-circular-letter-02-2025-20250108",
+      "slug": "fepd-circular-02-2025",
       "label": "FEPD Circular No. 02 (2025)",
       "key": {
         "family": "FEPD",
@@ -23003,43 +23040,6 @@
       "official_pdf_urls": {
         "english": "https://www.bb.org.bd/mediaroom/circulars/fepd/jan082025fepd02e.pdf",
         "bangla": null,
-        "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
-      },
-      "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
-    },
-    {
-      "slug": "sd-circular-letter-01-2025",
-      "label": "STD Circular Letter No. 01 (2025)",
-      "key": {
-        "family": "SD",
-        "issuer": "STD",
-        "type": "circular-letter",
-        "number": 1,
-        "year": 2025
-      },
-      "memo_no": null,
-      "title_en": "STD Circular Letter No. 01: Regarding updated format of NBFI-2 and NBFI-3 returns",
-      "title_bn": null,
-      "date_issued": "2025-01-08",
-      "date_effective": null,
-      "status": "active",
-      "original_language": "bn",
-      "provenance": "official-portal",
-      "topics": [
-        "general-admin/regulatory-returns"
-      ],
-      "tags": [
-        "sd",
-        "circular-letter",
-        "2025",
-        "official-catalog",
-        "bangla-pdf"
-      ],
-      "pdf_path": "",
-      "sha256": "",
-      "official_pdf_urls": {
-        "english": null,
-        "bangla": "https://www.bb.org.bd/mediaroom/circulars/sd/jan082025sdl01.pdf",
         "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
       },
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
@@ -23077,6 +23077,43 @@
       "official_pdf_urls": {
         "english": null,
         "bangla": "https://www.bb.org.bd/mediaroom/circulars/smespd/jan082025smespdl01.pdf",
+        "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+      },
+      "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+    },
+    {
+      "slug": "std-circular-letter-01-2025",
+      "label": "STD Circular Letter No. 01 (2025)",
+      "key": {
+        "family": "SD",
+        "issuer": "STD",
+        "type": "circular-letter",
+        "number": 1,
+        "year": 2025
+      },
+      "memo_no": null,
+      "title_en": "STD Circular Letter No. 01: Regarding updated format of NBFI-2 and NBFI-3 returns",
+      "title_bn": null,
+      "date_issued": "2025-01-08",
+      "date_effective": null,
+      "status": "active",
+      "original_language": "bn",
+      "provenance": "official-portal",
+      "topics": [
+        "general-admin/regulatory-returns"
+      ],
+      "tags": [
+        "sd",
+        "circular-letter",
+        "2025",
+        "official-catalog",
+        "bangla-pdf"
+      ],
+      "pdf_path": "",
+      "sha256": "",
+      "official_pdf_urls": {
+        "english": null,
+        "bangla": "https://www.bb.org.bd/mediaroom/circulars/sd/jan082025sdl01.pdf",
         "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
       },
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
@@ -23527,7 +23564,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "sd-circular-03-2024",
+      "slug": "std-circular-03-2024",
       "label": "STD Circular No. 03 (2024)",
       "key": {
         "family": "SD",
@@ -23638,7 +23675,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "sd-circular-02-2024",
+      "slug": "std-circular-02-2024",
       "label": "STD Circular No. 02 (2024)",
       "key": {
         "family": "SD",
@@ -23676,7 +23713,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "sd-circular-01-2024",
+      "slug": "scd-circular-01-2024",
       "label": "SCD Circular No. 01 (2024)",
       "key": {
         "family": "SCD",
@@ -23972,13 +24009,13 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "fepd-circular-letter-935-2024",
-      "label": "FEPD Circular Letter No. 935 (2024)",
+      "slug": "fepd-circular-letter-6935-2024",
+      "label": "FEPD Circular Letter No. 6935 (2024)",
       "key": {
         "family": "FEPD",
         "issuer": "FEPD",
         "type": "circular-letter",
-        "number": 935,
+        "number": 6935,
         "year": 2024
       },
       "memo_no": null,
@@ -24158,7 +24195,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "dfim-master-circular-37-2024",
+      "slug": "dfim-circular-letter-37-2024",
       "label": "DFIM Circular Letter No. 37 (2024)",
       "key": {
         "family": "DFIM",
@@ -33309,7 +33346,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "ismd-master-circular-01-2024",
+      "slug": "ismd-circular-letter-01-2024",
       "label": "ISMD Circular Letter No. 01 (2024)",
       "key": {
         "family": "ISMD",
@@ -36693,10 +36730,10 @@
     },
     {
       "slug": "ipffii-circular-01-2023",
-      "label": "IPFF Circular No. 01 (2023)",
+      "label": "IPFFII Circular No. 01 (2023)",
       "key": {
         "family": "SPCD",
-        "issuer": "IPFF",
+        "issuer": "IPFFII",
         "type": "circular",
         "number": 1,
         "year": 2023
@@ -38994,11 +39031,11 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "feod-circular-03-2023",
-      "label": "FEOD Circular No. 03 (2023)",
+      "slug": "spa-circular-03-2023",
+      "label": "SPA Circular No. 03 (2023)",
       "key": {
-        "family": "FEOD",
-        "issuer": "FEOD",
+        "family": "SPCD",
+        "issuer": "SPA",
         "type": "circular",
         "number": 3,
         "year": 2023
@@ -39012,10 +39049,10 @@
       "original_language": "en",
       "provenance": "official-portal",
       "topics": [
-        "foreign-exchange/trade-transactions"
+        "prudential-regulation/corporate-governance"
       ],
       "tags": [
-        "feod",
+        "spcd",
         "circular",
         "2023",
         "official-catalog",
@@ -42745,11 +42782,11 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "feod-circular-02-2023",
-      "label": "FEOD Circular No. 02 (2023)",
+      "slug": "spa-circular-02-2023",
+      "label": "SPA Circular No. 02 (2023)",
       "key": {
-        "family": "FEOD",
-        "issuer": "FEOD",
+        "family": "SPCD",
+        "issuer": "SPA",
         "type": "circular",
         "number": 2,
         "year": 2023
@@ -42767,7 +42804,7 @@
         "general-admin/operations-holidays"
       ],
       "tags": [
-        "feod",
+        "spcd",
         "circular",
         "2023",
         "official-catalog",
@@ -42783,11 +42820,11 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "feod-circular-01-2023",
-      "label": "FEOD Circular No. 01 (2023)",
+      "slug": "spa-circular-01-2023",
+      "label": "SPA Circular No. 01 (2023)",
       "key": {
-        "family": "FEOD",
-        "issuer": "FEOD",
+        "family": "SPCD",
+        "issuer": "SPA",
         "type": "circular",
         "number": 1,
         "year": 2023
@@ -42804,7 +42841,7 @@
         "general-admin/regulatory-returns"
       ],
       "tags": [
-        "feod",
+        "spcd",
         "circular",
         "2023",
         "official-catalog",
@@ -43230,7 +43267,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "brpd-master-circular-09-2023",
+      "slug": "brpd-circular-letter-09-2023",
       "label": "BRPD Circular Letter No. 09 (2023)",
       "key": {
         "family": "BRPD",
@@ -46011,11 +46048,11 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "feod-circular-letter-02-2022",
-      "label": "FEOD Circular Letter No. 02 (2022)",
+      "slug": "spa-circular-letter-02-2022",
+      "label": "SPA Circular Letter No. 02 (2022)",
       "key": {
-        "family": "FEOD",
-        "issuer": "FEOD",
+        "family": "SPCD",
+        "issuer": "SPA",
         "type": "circular-letter",
         "number": 2,
         "year": 2022
@@ -46032,7 +46069,7 @@
         "foreign-exchange/trade-transactions"
       ],
       "tags": [
-        "feod",
+        "spcd",
         "circular-letter",
         "2022",
         "official-catalog",
@@ -48278,7 +48315,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "ismd-master-circular-03-2022",
+      "slug": "ismd-circular-letter-03-2022",
       "label": "ISMD Circular Letter No. 03 (2022)",
       "key": {
         "family": "ISMD",
@@ -48799,13 +48836,13 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "fepd-circular-letter-2022-2022",
-      "label": "FEPD Circular Letter No. 2022 (2022)",
+      "slug": "fepd-circular-letter-4706-2022",
+      "label": "FEPD Circular Letter No. 4706 (2022)",
       "key": {
         "family": "FEPD",
         "issuer": "FEPD",
         "type": "circular-letter",
-        "number": 2022,
+        "number": 4706,
         "year": 2022
       },
       "memo_no": null,
@@ -49689,13 +49726,13 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "fepd-circular-968-2022",
-      "label": "FEPD Circular No. 968 (2022)",
+      "slug": "fepd-circular-3968-2022",
+      "label": "FEPD Circular No. 3968 (2022)",
       "key": {
         "family": "FEPD",
         "issuer": "FEPD",
         "type": "circular",
-        "number": 968,
+        "number": 3968,
         "year": 2022
       },
       "memo_no": null,
@@ -55423,7 +55460,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "brpd-master-circular-09-2022",
+      "slug": "brpd-circular-letter-09-2022",
       "label": "BRPD Circular Letter No. 09 (2022)",
       "key": {
         "family": "BRPD",
@@ -58947,11 +58984,11 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "feod-circular-02-2021",
-      "label": "FEOD Circular No. 02 (2021)",
+      "slug": "spa-circular-02-2021",
+      "label": "SPA Circular No. 02 (2021)",
       "key": {
-        "family": "FEOD",
-        "issuer": "FEOD",
+        "family": "SPCD",
+        "issuer": "SPA",
         "type": "circular",
         "number": 2,
         "year": 2021
@@ -58965,10 +59002,10 @@
       "original_language": "en",
       "provenance": "official-portal",
       "topics": [
-        "foreign-exchange/trade-transactions"
+        "prudential-regulation/corporate-governance"
       ],
       "tags": [
-        "feod",
+        "spcd",
         "circular",
         "2021",
         "official-catalog",
@@ -59206,11 +59243,11 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "feod-circular-01-2021",
-      "label": "FEOD Circular No. 01 (2021)",
+      "slug": "spa-circular-01-2021",
+      "label": "SPA Circular No. 01 (2021)",
       "key": {
-        "family": "FEOD",
-        "issuer": "FEOD",
+        "family": "SPCD",
+        "issuer": "SPA",
         "type": "circular",
         "number": 1,
         "year": 2021
@@ -59227,7 +59264,7 @@
         "foreign-exchange/trade-transactions"
       ],
       "tags": [
-        "feod",
+        "spcd",
         "circular",
         "2021",
         "official-catalog",
@@ -66884,7 +66921,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "brpd-master-circular-21-2021",
+      "slug": "brpd-circular-letter-21-2021",
       "label": "BRPD Circular Letter No. 21 (2021)",
       "key": {
         "family": "BRPD",
@@ -67033,13 +67070,13 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "fepd-circular-letter-923-2021",
-      "label": "FEPD Circular Letter No. 923 (2021)",
+      "slug": "fepd-circular-letter-1923-2021",
+      "label": "FEPD Circular Letter No. 1923 (2021)",
       "key": {
         "family": "FEPD",
         "issuer": "FEPD",
         "type": "circular-letter",
-        "number": 923,
+        "number": 1923,
         "year": 2021
       },
       "memo_no": null,
@@ -67108,7 +67145,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "fepd-circular-letter-15-2021-20210404",
+      "slug": "fepd-circular-15-2021",
       "label": "FEPD Circular No. 15 (2021)",
       "key": {
         "family": "FEPD",
@@ -74278,11 +74315,11 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "feod-circular-01-2020",
-      "label": "FEOD Circular No. 01 (2020)",
+      "slug": "spa-circular-01-2020",
+      "label": "SPA Circular No. 01 (2020)",
       "key": {
-        "family": "FEOD",
-        "issuer": "FEOD",
+        "family": "SPCD",
+        "issuer": "SPA",
         "type": "circular",
         "number": 1,
         "year": 2020
@@ -74296,10 +74333,10 @@
       "original_language": "en",
       "provenance": "official-portal",
       "topics": [
-        "foreign-exchange/trade-transactions"
+        "prudential-regulation/corporate-governance"
       ],
       "tags": [
-        "feod",
+        "spcd",
         "circular",
         "2020",
         "official-catalog",
@@ -76208,10 +76245,10 @@
     },
     {
       "slug": "ipffii-circular-01-2020",
-      "label": "IPFF Circular No. 01 (2020)",
+      "label": "IPFFII Circular No. 01 (2020)",
       "key": {
         "family": "SPCD",
-        "issuer": "IPFF",
+        "issuer": "IPFFII",
         "type": "circular",
         "number": 1,
         "year": 2020
@@ -76765,13 +76802,13 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "fepd-circular-letter-940-2020",
-      "label": "FEPD Circular Letter No. 940 (2020)",
+      "slug": "fepd-circular-letter-2940-2020",
+      "label": "FEPD Circular Letter No. 2940 (2020)",
       "key": {
         "family": "FEPD",
         "issuer": "FEPD",
         "type": "circular-letter",
-        "number": 940,
+        "number": 2940,
         "year": 2020
       },
       "memo_no": null,
@@ -81256,7 +81293,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "sd-circular-letter-01-2020",
+      "slug": "std-circular-letter-01-2020",
       "label": "STD Circular Letter No. 01 (2020)",
       "key": {
         "family": "SD",
@@ -87204,11 +87241,11 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "fepd-circular-01-2019",
-      "label": "FEPD Circular No. 01 (2019)",
+      "slug": "spa-circular-01-2019",
+      "label": "SPA Circular No. 01 (2019)",
       "key": {
-        "family": "FEPD",
-        "issuer": "FEPD",
+        "family": "SPCD",
+        "issuer": "SPA",
         "type": "circular",
         "number": 1,
         "year": 2019
@@ -87222,10 +87259,10 @@
       "original_language": "en",
       "provenance": "official-portal",
       "topics": [
-        "foreign-exchange/trade-transactions"
+        "prudential-regulation/corporate-governance"
       ],
       "tags": [
-        "fepd",
+        "spcd",
         "circular",
         "2019",
         "official-catalog",
@@ -89838,7 +89875,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "fepd-circular-letter-11-2019-20190311",
+      "slug": "fepd-circular-11-2019",
       "label": "FEPD Circular No. 11 (2019)",
       "key": {
         "family": "FEPD",
@@ -90393,7 +90430,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "fepd-circular-letter-10-2019-20190205",
+      "slug": "fepd-circular-10-2019",
       "label": "FEPD Circular No. 10 (2019)",
       "key": {
         "family": "FEPD",
@@ -97720,11 +97757,11 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "ipff-circular-01-2018",
-      "label": "IPFF Circular No. 01 (2018)",
+      "slug": "ipffii-circular-01-2018",
+      "label": "IPFFII Circular No. 01 (2018)",
       "key": {
         "family": "SPCD",
-        "issuer": "IPFF",
+        "issuer": "IPFFII",
         "type": "circular",
         "number": 1,
         "year": 2018
@@ -98018,7 +98055,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "brpd-circular-letter-02-2018",
+      "slug": "brpd-circular-02-2018",
       "label": "BRPD Circular No. 02 (2018)",
       "key": {
         "family": "BRPD",
@@ -101958,7 +101995,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "smespd-master-circular-03-2017",
+      "slug": "smespd-circular-03-2017",
       "label": "SMESPD Circular No. 03 (2017)",
       "key": {
         "family": "SMESPD",
@@ -104964,7 +105001,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "fepd-circular-letter-07-2017-20170214",
+      "slug": "fepd-circular-07-2017",
       "label": "FEPD Circular No. 07 (2017)",
       "key": {
         "family": "FEPD",
@@ -110312,7 +110349,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "smespd-master-circular-01-2016",
+      "slug": "smespd-circular-letter-01-2016",
       "label": "SMESPD Circular Letter No. 01 (2016)",
       "key": {
         "family": "SMESPD",
@@ -117030,7 +117067,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "acd-circular-letter-02-2015",
+      "slug": "acfid-circular-letter-02-2015",
       "label": "ACFID Circular Letter No. 02 (2015)",
       "key": {
         "family": "ACD",
@@ -118072,7 +118109,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "acd-circular-03-2015",
+      "slug": "acfid-circular-03-2015",
       "label": "ACFID Circular No. 03 (2015)",
       "key": {
         "family": "ACD",
@@ -118332,7 +118369,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "acd-circular-02-2015",
+      "slug": "acfid-circular-02-2015",
       "label": "ACFID Circular No. 02 (2015)",
       "key": {
         "family": "ACD",
@@ -119454,7 +119491,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "sfd-circular-letter-03-2015-20150331",
+      "slug": "gbsrd-circular-letter-03-2015",
       "label": "GBSRD Circular Letter No. 03 (2015)",
       "key": {
         "family": "SFD",
@@ -120163,7 +120200,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "acd-circular-01-2015",
+      "slug": "acfid-circular-01-2015",
       "label": "ACFID Circular No. 01 (2015)",
       "key": {
         "family": "ACD",
@@ -121096,7 +121133,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "acd-circular-letter-01-2015",
+      "slug": "acfid-circular-letter-01-2015",
       "label": "ACFID Circular Letter No. 01 (2015)",
       "key": {
         "family": "ACD",
@@ -123449,7 +123486,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "acd-circular-02-2014",
+      "slug": "acfid-circular-02-2014",
       "label": "ACFID Circular No. 02 (2014)",
       "key": {
         "family": "ACD",
@@ -124121,7 +124158,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "acd-circular-01-2014",
+      "slug": "acfid-circular-01-2014",
       "label": "ACFID Circular No. 01 (2014)",
       "key": {
         "family": "ACD",
@@ -126589,13 +126626,13 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "fepd-circular-632-2014",
-      "label": "FEPD Circular No. 632 (2014)",
+      "slug": "fepd-circular-2632-2014",
+      "label": "FEPD Circular No. 2632 (2014)",
       "key": {
         "family": "FEPD",
         "issuer": "FEPD",
         "type": "circular",
-        "number": 632,
+        "number": 2632,
         "year": 2014
       },
       "memo_no": null,
@@ -129694,7 +129731,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "acd-circular-02-2013",
+      "slug": "acfid-circular-02-2013",
       "label": "ACFID Circular No. 02 (2013)",
       "key": {
         "family": "ACD",
@@ -135915,7 +135952,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "acd-master-circular-01-2013",
+      "slug": "acfid-circular-letter-01-2013",
       "label": "ACFID Circular Letter No. 01 (2013)",
       "key": {
         "family": "ACD",
@@ -137300,43 +137337,6 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "dcm-circular-2012-2012",
-      "label": "DCM Circular No. 2012 (2012)",
-      "key": {
-        "family": "DCM",
-        "issuer": "DCM",
-        "type": "circular",
-        "number": 2012,
-        "year": 2012
-      },
-      "memo_no": null,
-      "title_en": "DCM Circular No. 2012/04: Regarding Bangladesh Bank (Note Refund) Regulations-2012",
-      "title_bn": null,
-      "date_issued": "2012-12-10",
-      "date_effective": null,
-      "status": "active",
-      "original_language": "bn",
-      "provenance": "official-portal",
-      "topics": [
-        "general-admin/operations-holidays"
-      ],
-      "tags": [
-        "dcm",
-        "circular",
-        "2012",
-        "official-catalog",
-        "bangla-pdf"
-      ],
-      "pdf_path": "",
-      "sha256": "",
-      "official_pdf_urls": {
-        "english": null,
-        "bangla": "https://www.bb.org.bd/mediaroom/circulars/dcmps/dec102012dcm04.pdf",
-        "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
-      },
-      "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
-    },
-    {
       "slug": "fepd-circular-letter-27-2012",
       "label": "FEPD Circular Letter No. 27 (2012)",
       "key": {
@@ -137371,6 +137371,43 @@
       "official_pdf_urls": {
         "english": "https://www.bb.org.bd/mediaroom/circulars/fepd/dec102012fepdl27e.pdf",
         "bangla": "https://www.bb.org.bd/mediaroom/circulars/fepd/dec102012fepdl27.pdf",
+        "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+      },
+      "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+    },
+    {
+      "slug": "dcm-circular-04-2012",
+      "label": "DCM Circular No. 04 (2012)",
+      "key": {
+        "family": "DCM",
+        "issuer": "DCM",
+        "type": "circular",
+        "number": 4,
+        "year": 2012
+      },
+      "memo_no": null,
+      "title_en": "DCM Circular No. 2012/04: Regarding Bangladesh Bank (Note Refund) Regulations-2012",
+      "title_bn": null,
+      "date_issued": "2012-12-10",
+      "date_effective": null,
+      "status": "active",
+      "original_language": "bn",
+      "provenance": "official-portal",
+      "topics": [
+        "general-admin/operations-holidays"
+      ],
+      "tags": [
+        "dcm",
+        "circular",
+        "2012",
+        "official-catalog",
+        "bangla-pdf"
+      ],
+      "pdf_path": "",
+      "sha256": "",
+      "official_pdf_urls": {
+        "english": null,
+        "bangla": "https://www.bb.org.bd/mediaroom/circulars/dcmps/dec102012dcm04.pdf",
         "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
       },
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
@@ -138007,7 +138044,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "acd-circular-letter-04-2012",
+      "slug": "acfid-circular-letter-04-2012",
       "label": "ACFID Circular Letter No. 04 (2012)",
       "key": {
         "family": "ACD",
@@ -138229,7 +138266,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "dfim-circular-letter-822-2012",
+      "slug": "dfim-circular-822-2012",
       "label": "DFIM Circular No. 822 (2012)",
       "key": {
         "family": "DFIM",
@@ -138940,7 +138977,7 @@
       "official_portal_url": "https://www.bfiu.org.bd/index.php/legislation/circular"
     },
     {
-      "slug": "acd-circular-02-2012",
+      "slug": "acfid-circular-02-2012",
       "label": "ACFID Circular No. 02 (2012)",
       "key": {
         "family": "ACD",
@@ -139648,7 +139685,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "acd-circular-01-2012",
+      "slug": "acfid-circular-01-2012",
       "label": "ACFID Circular No. 01 (2012)",
       "key": {
         "family": "ACD",
@@ -141057,7 +141094,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "acd-circular-letter-03-2012",
+      "slug": "acfid-circular-letter-03-2012",
       "label": "ACFID Circular Letter No. 03 (2012)",
       "key": {
         "family": "ACD",
@@ -141467,7 +141504,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "acd-circular-letter-02-2012",
+      "slug": "acfid-circular-letter-02-2012",
       "label": "ACFID Circular Letter No. 02 (2012)",
       "key": {
         "family": "ACD",
@@ -141652,7 +141689,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "acd-circular-letter-01-2012",
+      "slug": "acfid-circular-letter-01-2012",
       "label": "ACFID Circular Letter No. 01 (2012)",
       "key": {
         "family": "ACD",
@@ -149669,7 +149706,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "brpd-master-circular-10-2010",
+      "slug": "brpd-circular-letter-10-2010",
       "label": "BRPD Circular Letter No. 10 (2010)",
       "key": {
         "family": "BRPD",
@@ -150862,7 +150899,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "brpd-notice-26-2010",
+      "slug": "brpd-circular-26-2010",
       "label": "BRPD Circular No. 26 (2010)",
       "key": {
         "family": "BRPD",
@@ -152499,7 +152536,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "brpd-notice-20-2010",
+      "slug": "brpd-circular-20-2010",
       "label": "BRPD Circular No. 20 (2010)",
       "key": {
         "family": "BRPD",
@@ -156487,6 +156524,43 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
+      "slug": "dmd-circular-92009-2009",
+      "label": "DMD Circular No. 92009 (2009)",
+      "key": {
+        "family": "DMD",
+        "issuer": "DMD",
+        "type": "circular",
+        "number": 92009,
+        "year": 2009
+      },
+      "memo_no": null,
+      "title_en": "DMD Circular: Clarification of \"Note\" of Rule-21 on re-investment according to the Sanchayapatra Rules,1977(Amended upto 30 June, 2002)",
+      "title_bn": null,
+      "date_issued": "2009-10-15",
+      "date_effective": null,
+      "status": "active",
+      "original_language": "bn",
+      "provenance": "official-portal",
+      "topics": [
+        "debt-monetary/govt-securities"
+      ],
+      "tags": [
+        "dmd",
+        "circular",
+        "2009",
+        "official-catalog",
+        "bangla-pdf"
+      ],
+      "pdf_path": "",
+      "sha256": "",
+      "official_pdf_urls": {
+        "english": null,
+        "bangla": "https://www.bb.org.bd/mediaroom/circulars/dmd/oct192009dmd.pdf",
+        "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+      },
+      "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+    },
+    {
       "slug": "dos-circular-letter-19-2009",
       "label": "DOS Circular Letter No. 19 (2009)",
       "key": {
@@ -156598,43 +156672,6 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "dmd-circular-09-2009",
-      "label": "DMD Circular No. 09 (2009)",
-      "key": {
-        "family": "DMD",
-        "issuer": "DMD",
-        "type": "circular",
-        "number": 9,
-        "year": 2009
-      },
-      "memo_no": null,
-      "title_en": "DMD Circular: Clarification of \"Note\" of Rule-21 on re-investment according to the Sanchayapatra Rules,1977(Amended upto 30 June, 2002)",
-      "title_bn": null,
-      "date_issued": "2009-10-15",
-      "date_effective": null,
-      "status": "active",
-      "original_language": "bn",
-      "provenance": "official-portal",
-      "topics": [
-        "debt-monetary/govt-securities"
-      ],
-      "tags": [
-        "dmd",
-        "circular",
-        "2009",
-        "official-catalog",
-        "bangla-pdf"
-      ],
-      "pdf_path": "",
-      "sha256": "",
-      "official_pdf_urls": {
-        "english": null,
-        "bangla": "https://www.bb.org.bd/mediaroom/circulars/dmd/oct192009dmd.pdf",
-        "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
-      },
-      "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
-    },
-    {
       "slug": "brpd-circular-13-2009",
       "label": "BRPD Circular No. 13 (2009)",
       "key": {
@@ -156710,6 +156747,43 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
+      "slug": "dmd-circular-22009-2009",
+      "label": "DMD Circular No. 22009 (2009)",
+      "key": {
+        "family": "DMD",
+        "issuer": "DMD",
+        "type": "circular",
+        "number": 22009,
+        "year": 2009
+      },
+      "memo_no": null,
+      "title_en": "DMD Circular: Re-determination of highest ceiling of investment in Pensioner Sanchayapatra",
+      "title_bn": null,
+      "date_issued": "2009-10-12",
+      "date_effective": null,
+      "status": "active",
+      "original_language": "bn",
+      "provenance": "official-portal",
+      "topics": [
+        "debt-monetary/govt-securities"
+      ],
+      "tags": [
+        "dmd",
+        "circular",
+        "2009",
+        "official-catalog",
+        "bangla-pdf"
+      ],
+      "pdf_path": "",
+      "sha256": "",
+      "official_pdf_urls": {
+        "english": null,
+        "bangla": "https://www.bb.org.bd/mediaroom/circulars/dmd/oct122009dmd.pdf",
+        "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+      },
+      "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+    },
+    {
       "slug": "fe-circular-20-2009",
       "label": "FE Circular No. 20 (2009)",
       "key": {
@@ -156779,43 +156853,6 @@
       "official_pdf_urls": {
         "english": null,
         "bangla": "https://www.bb.org.bd/mediaroom/circulars/dos/oct122009dosl18.pdf",
-        "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
-      },
-      "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
-    },
-    {
-      "slug": "dmd-circular-09-2009-20091012",
-      "label": "DMD Circular No. 09 (2009)",
-      "key": {
-        "family": "DMD",
-        "issuer": "DMD",
-        "type": "circular",
-        "number": 9,
-        "year": 2009
-      },
-      "memo_no": null,
-      "title_en": "DMD Circular: Re-determination of highest ceiling of investment in Pensioner Sanchayapatra",
-      "title_bn": null,
-      "date_issued": "2009-10-12",
-      "date_effective": null,
-      "status": "active",
-      "original_language": "bn",
-      "provenance": "official-portal",
-      "topics": [
-        "debt-monetary/govt-securities"
-      ],
-      "tags": [
-        "dmd",
-        "circular",
-        "2009",
-        "official-catalog",
-        "bangla-pdf"
-      ],
-      "pdf_path": "",
-      "sha256": "",
-      "official_pdf_urls": {
-        "english": null,
-        "bangla": "https://www.bb.org.bd/mediaroom/circulars/dmd/oct122009dmd.pdf",
         "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
       },
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
@@ -165236,7 +165273,7 @@
       "official_portal_url": "https://www.bfiu.org.bd/index.php/legislation/circular"
     },
     {
-      "slug": "brpd-master-circular-10-2007",
+      "slug": "brpd-circular-letter-10-2007",
       "label": "BRPD Circular Letter No. 10 (2007)",
       "key": {
         "family": "BRPD",
@@ -165532,7 +165569,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "brpd-master-circular-08-2007",
+      "slug": "brpd-circular-08-2007-20070807",
       "label": "BRPD Circular No. 08 (2007)",
       "key": {
         "family": "BRPD",
@@ -166721,6 +166758,43 @@
       "official_portal_url": "https://www.bfiu.org.bd/index.php/legislation/circular"
     },
     {
+      "slug": "brpd-circular-02-2007",
+      "label": "BRPD Circular No. 02 (2007)",
+      "key": {
+        "family": "BRPD",
+        "issuer": "BRPD",
+        "type": "circular",
+        "number": 2,
+        "year": 2007
+      },
+      "memo_no": null,
+      "title_en": "BRPD Circular No. 02: Master Circular- Single Borrower Exposure Limit",
+      "title_bn": null,
+      "date_issued": "2007-02-19",
+      "date_effective": null,
+      "status": "active",
+      "original_language": "en",
+      "provenance": "official-portal",
+      "topics": [
+        "prudential-regulation/corporate-governance"
+      ],
+      "tags": [
+        "brpd",
+        "circular",
+        "2007",
+        "official-catalog",
+        "english-pdf"
+      ],
+      "pdf_path": "",
+      "sha256": "",
+      "official_pdf_urls": {
+        "english": "https://www.bb.org.bd/mediaroom/circulars/brpd/feb1907brpd02e.pdf",
+        "bangla": null,
+        "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+      },
+      "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+    },
+    {
       "slug": "brpd-circular-letter-02-2007",
       "label": "BRPD Circular Letter No. 02 (2007)",
       "key": {
@@ -166754,43 +166828,6 @@
       "official_pdf_urls": {
         "english": "https://www.bb.org.bd/mediaroom/circulars/brpd/feb1907brpdl02e.pdf",
         "bangla": "https://www.bb.org.bd/mediaroom/circulars/brpd/feb1907brpd02.pdf",
-        "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
-      },
-      "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
-    },
-    {
-      "slug": "brpd-master-circular-02-2007",
-      "label": "BRPD Circular No. 02 (2007)",
-      "key": {
-        "family": "BRPD",
-        "issuer": "BRPD",
-        "type": "circular",
-        "number": 2,
-        "year": 2007
-      },
-      "memo_no": null,
-      "title_en": "BRPD Circular No. 02: Master Circular- Single Borrower Exposure Limit",
-      "title_bn": null,
-      "date_issued": "2007-02-19",
-      "date_effective": null,
-      "status": "active",
-      "original_language": "en",
-      "provenance": "official-portal",
-      "topics": [
-        "prudential-regulation/corporate-governance"
-      ],
-      "tags": [
-        "brpd",
-        "circular",
-        "2007",
-        "official-catalog",
-        "english-pdf"
-      ],
-      "pdf_path": "",
-      "sha256": "",
-      "official_pdf_urls": {
-        "english": "https://www.bb.org.bd/mediaroom/circulars/brpd/feb1907brpd02e.pdf",
-        "bangla": null,
         "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
       },
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
@@ -169995,7 +170032,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "brpd-master-circular-16-2005",
+      "slug": "brpd-circular-16-2005",
       "label": "BRPD Circular No. 16 (2005)",
       "key": {
         "family": "BRPD",
@@ -175579,12 +175616,12 @@
     },
     {
       "slug": "frtmd-circular-1312-2003",
-      "label": "FRTMD Circular No. 312 (2003)",
+      "label": "FRTMD Circular No. 1312 (2003)",
       "key": {
         "family": "FRTMD",
         "issuer": "FRTMD",
         "type": "circular",
-        "number": 312,
+        "number": 1312,
         "year": 2003
       },
       "memo_no": null,
@@ -175921,13 +175958,13 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "feid-circular-letter-1170-2003",
-      "label": "FEID Circular Letter No. 1170 (2003)",
+      "slug": "feid-circular-letter-11702-2003",
+      "label": "FEID Circular Letter No. 11702 (2003)",
       "key": {
         "family": "FEID",
         "issuer": "FEID",
         "type": "circular-letter",
-        "number": 1170,
+        "number": 11702,
         "year": 2003
       },
       "memo_no": null,
@@ -180340,7 +180377,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "acspd-circular-01-2002",
+      "slug": "acpd-circular-01-2002",
       "label": "ACPD Circular No. 01 (2002)",
       "key": {
         "family": "ACD",
@@ -180414,7 +180451,7 @@
       "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
     },
     {
-      "slug": "acspd-circular-01-2002-20020508",
+      "slug": "icd-circular-01-2002",
       "label": "ICD Circular No. 01 (2002)",
       "key": {
         "family": "ACD",
