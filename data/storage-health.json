@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:26:00.589Z",
+  "generated_at": "2026-12-25T10:55:17.707Z",
   "verified_ok": true,
   "total_circulars": 4864,
   "official_pdf_count": 76,
@@ -18,25 +18,25 @@
       "name": "circulars.jsonl",
       "url": "/exports/circulars.jsonl",
       "storage_path": "storage/catalog/circulars.jsonl",
-      "bytes": 17892559
+      "bytes": 21369819
     },
     {
       "name": "archive-index.json",
       "url": "/exports/archive-index.json",
       "storage_path": "storage/catalog/archive-index.json",
-      "bytes": 5816040
+      "bytes": 6253235
     },
     {
       "name": "circulars.csv",
       "url": "/exports/circulars.csv",
       "storage_path": "storage/catalog/circulars.csv",
-      "bytes": 2052563
+      "bytes": 2053294
     },
     {
       "name": "graph.json",
       "url": "/exports/graph.json",
       "storage_path": "storage/catalog/graph.json",
-      "bytes": 4253857
+      "bytes": 4337996
     }
   ],
   "issues": []

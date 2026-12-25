@@ -33,18 +33,20 @@ async function main() {
   if (command === 'extract-text') {
     const limitArg = getArgValue(args, '--limit');
     const yearArg = getArgValue(args, '--year');
+    const langArg = (getArgValue(args, '--lang') ?? 'all') as 'en' | 'bn' | 'all';
     const vaultedOnly = args.includes('--vaulted-only');
     const delayArg = getArgValue(args, '--delay');
     const res = await extractLocalPdfTexts(paths, {
       limit: limitArg ? Number(limitArg) : 120,
       yearMin: yearArg ? Number(yearArg) : 2026,
+      lang: langArg,
       vaultedOnly,
-      delayMs: delayArg ? Number(delayArg) : 400,
+      delayMs: delayArg ? Number(delayArg) : 800,
     });
     console.log('=== Local PDF Text Extraction Complete ===');
     console.log(`Vaulted scanned  : ${res.vaultedScanned} (${res.vaultedExtracted} extracted)`);
     console.log(`Remote fetched   : ${res.fetchedCount} (${res.failedCount} failed)`);
-    console.log(`Total extracted  : ${res.extractedCount}`);
+    console.log(`Total extracted  : ${res.extractedCount} (EN: ${res.extractedEnglish}, BN: ${res.extractedBangla})`);
     console.log(`Skipped (scan/legacy): ${res.skippedGarbledOrEmpty}`);
     console.log(`New body refs    : ${res.newReferencesAdded}`);
     if (res.blocked) console.log(`BLOCKED cleanly  : ${res.blockReason}`);
@@ -164,6 +166,7 @@ async function main() {
     const forceBuild = args.includes('--force-build');
     const syncBfiu = !args.includes('--no-bfiu');
     const syncBb = !args.includes('--no-bb');
+    const extractText = !args.includes('--no-extract');
     const bbHtmlFile = getArgValue(args, '--bb-html') ?? null;
 
     const record = await runDailySync(paths, {
@@ -173,6 +176,7 @@ async function main() {
       syncBb,
       bbHtmlFile,
       syncBfiu,
+      extractText,
       build,
       forceBuild,
       apiKey: process.env.GEMINI_API_KEY?.trim() || null,

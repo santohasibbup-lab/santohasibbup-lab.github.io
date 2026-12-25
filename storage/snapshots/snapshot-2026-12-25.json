@@ -1,12 +1,12 @@
 {
   "snapshot_date": "2026-12-25",
-  "generated_at": "2026-12-25T11:25:04.104Z",
+  "generated_at": "2026-12-25T10:54:40.101Z",
   "total_circulars": 4864,
   "official_pdf_count": 76,
   "official_portal_linked_count": 4788,
   "specimen_pdf_count": 0,
-  "total_edges": 216,
-  "total_stubs": 10,
+  "total_edges": 247,
+  "total_stubs": 20,
   "records": [
     {
       "slug": "fepd-1-circular-47-2026",
@@ -14,7 +14,7 @@
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2026-12-24",
-      "edges_out": 0
+      "edges_out": 1
     },
     {
       "slug": "brpd-1-circular-letter-43-2026",
@@ -22,7 +22,7 @@
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2026-12-23",
-      "edges_out": 0
+      "edges_out": 1
     },
     {
       "slug": "ibrpd-circular-03-2026",
@@ -46,7 +46,7 @@
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2026-12-23",
-      "edges_out": 0
+      "edges_out": 1
     },
     {
       "slug": "fepd-1-circular-46-2026",
@@ -70,7 +70,7 @@
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2026-12-21",
-      "edges_out": 0
+      "edges_out": 1
     },
     {
       "slug": "brpd-2-circular-letter-20-2026",
@@ -134,7 +134,7 @@
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2026-12-08",
-      "edges_out": 0
+      "edges_out": 4
     },
     {
       "slug": "fepd-1-circular-letter-26-2026",
@@ -174,7 +174,7 @@
       "provenance": "official-portal",
       "status": "active",
       "date_issued": "2026-12-03",
-      "edges_out": 0
+      "edges_out": 2
     },
     {
       "slug": "fepd-1-circular-45-2026",
@@ -198,7 +198,7 @@
       "provenance": "official-vaulted",
       "status": "active",
       "date_issued": "2026-12-01",
-      "edges_out": 0
+      "edges_out": 1
     },
     {
       "slug": "brpd-1-circular-letter-41-2026",
@@ -1772,7 +1772,7 @@
       "slug": "smespd-circular-04-2026",
       "sha256": "",
       "provenance": "official-portal",
-      "status": "active",
+      "status": "amended",
       "date_issued": "2026-06-08",
       "edges_out": 0
     },
@@ -14742,7 +14742,7 @@
       "provenance": "official-vaulted",
       "status": "active",
       "date_issued": "2021-03-07",
-      "edges_out": 0
+      "edges_out": 1
     },
     {
       "slug": "dos-circular-letter-05-2021",
@@ -21172,9 +21172,9 @@
       "slug": "fepd-circular-03-2018",
       "sha256": "15a8a0cb089c086c6b5dc023d3ad319de3549a177ea99f13cfe053d7e6b12718",
       "provenance": "official-vaulted",
-      "status": "active",
+      "status": "amended",
       "date_issued": "2018-02-08",
-      "edges_out": 0
+      "edges_out": 2
     },
     {
       "slug": "brpd-circular-letter-02-2018-20180207",
@@ -22726,7 +22726,7 @@
       "provenance": "official-vaulted",
       "status": "active",
       "date_issued": "2017-01-19",
-      "edges_out": 0
+      "edges_out": 1
     },
     {
       "slug": "bfiu-circular-letter-01-2017",
@@ -22734,7 +22734,7 @@
       "provenance": "official-vaulted",
       "status": "amended",
       "date_issued": "2017-01-16",
-      "edges_out": 0
+      "edges_out": 2
     },
     {
       "slug": "dfim-circular-letter-01-2017",
@@ -24654,7 +24654,7 @@
       "provenance": "official-vaulted",
       "status": "active",
       "date_issued": "2015-10-19",
-      "edges_out": 0
+      "edges_out": 4
     },
     {
       "slug": "psd-circular-letter-11-2015",
@@ -24894,7 +24894,7 @@
       "provenance": "official-vaulted",
       "status": "active",
       "date_issued": "2015-09-10",
-      "edges_out": 0
+      "edges_out": 3
     },
     {
       "slug": "bfiu-circular-letter-05-2015",
@@ -24998,7 +24998,7 @@
       "provenance": "official-vaulted",
       "status": "active",
       "date_issued": "2015-09-02",
-      "edges_out": 0
+      "edges_out": 1
     },
     {
       "slug": "fepd-circular-letter-16-2015",
@@ -25358,7 +25358,7 @@
       "provenance": "official-vaulted",
       "status": "active",
       "date_issued": "2015-06-29",
-      "edges_out": 0
+      "edges_out": 5
     },
     {
       "slug": "fepd-circular-letter-09-2015",
@@ -28628,7 +28628,7 @@
       "slug": "bfiu-circular-07-2013",
       "sha256": "b8998efa294bcf6b485ba34be718a1ea6edd3d34487fa0566e86dee5af551695",
       "provenance": "official-vaulted",
-      "status": "active",
+      "status": "amended",
       "date_issued": "2013-07-14",
       "edges_out": 0
     },
@@ -30492,9 +30492,9 @@
       "slug": "bfiu-circular-02-2012",
       "sha256": "37760cbdd003afdbec88221ecf5e3d8e182dd8977bf4f62f514d546d41d6fc93",
       "provenance": "official-vaulted",
-      "status": "active",
+      "status": "amended",
       "date_issued": "2012-03-15",
-      "edges_out": 0
+      "edges_out": 1
     },
     {
       "slug": "smespd-circular-01-2012",
@@ -31316,7 +31316,7 @@
       "slug": "fepd-circular-12-2011",
       "sha256": "",
       "provenance": "official-portal",
-      "status": "active",
+      "status": "amended",
       "date_issued": "2011-07-17",
       "edges_out": 0
     },

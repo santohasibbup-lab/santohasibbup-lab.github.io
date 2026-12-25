@@ -89,6 +89,9 @@ function isPortalLinkedOfficial(c: Circular): boolean {
       c.pipeline.model === 'official-bfiu-catalog' ||
       c.pipeline.model === 'official-bfiu-portal' ||
       c.pipeline.model === 'local-pdf-extract' ||
+      c.pipeline.model === 'local-pdf-extract-bn' ||
+      c.pipeline.model === 'verified-literal-translation' ||
+      c.pipeline.model.startsWith('gemini') ||
       c.source.provenance_tier === 'official-portal-linked')
   );
 }
@@ -320,10 +323,17 @@ export function syncStorageVault(
       provenance: prov,
       has_full_text:
         (c.pipeline.model === 'local-pdf-extract' ||
+          c.pipeline.model === 'local-pdf-extract-bn' ||
+          c.pipeline.model === 'verified-literal-translation' ||
           c.pipeline.model.startsWith('gemini') ||
           c.pipeline.model === 'official-pdf-attached') &&
         !c.body_en.includes('Indexed from the live official') &&
         !c.body_en.includes('Full text extraction and literal Bangla'),
+      has_bilingual_translation:
+        (c.pipeline.model === 'verified-literal-translation' ||
+          c.pipeline.model.startsWith('gemini')) &&
+        c.body_en.trim() !== c.body_original.trim(),
+      extract_model: c.pipeline.model,
       topics: c.topics,
       tags: c.tags,
       pdf_path: c.source.pdf_path,

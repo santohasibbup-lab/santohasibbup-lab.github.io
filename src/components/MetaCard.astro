@@ -5,7 +5,9 @@ import {
   getCircularProvenance,
   getDepartmentByFamily,
   getTopicLabel,
+  hasBilingualTranslation,
   hasExtractedFullText,
+  isBanglaExtractedOnly,
 } from '../lib/data.js';
 import StatusBadge from './StatusBadge.astro';
 
@@ -16,14 +18,16 @@ interface Props {
 const { circular } = Astro.props;
 const dept = getDepartmentByFamily(circular.key.family);
 const fullText = hasExtractedFullText(circular);
+const bilingual = hasBilingualTranslation(circular);
+const bnOnly = isBanglaExtractedOnly(circular);
 const langLabel = fullText
-  ? circular.original_language === 'en'
-    ? 'English (full text extracted)'
-    : circular.original_language === 'mixed'
-      ? 'Bilingual (EN + BN)'
-      : circular.body_en.trim() !== circular.body_original.trim()
-        ? 'Bangla (translated to English)'
-        : 'Bangla (text extracted)'
+  ? bilingual
+    ? 'Bangla (literal English + বাংলা)'
+    : bnOnly
+      ? 'Bangla (Unicode text extracted)'
+      : circular.original_language === 'mixed'
+        ? 'Bilingual (EN + BN)'
+        : 'English (full text extracted)'
   : circular.original_language === 'en'
     ? 'English PDF (index metadata)'
     : circular.original_language === 'mixed'
@@ -91,7 +95,11 @@ const downloadName = circular.source.original_filename?.toLowerCase().endsWith('
       <tr>
         <th>Content</th>
         <td>
-          {fullText ? (
+          {bilingual ? (
+            <span style="color: var(--c-accent); font-weight: 600;">Full text (EN + বাংলা)</span>
+          ) : bnOnly ? (
+            <span style="color: var(--c-accent); font-weight: 600;">Full text (বাংলা decoded)</span>
+          ) : fullText ? (
             <span style="color: var(--c-accent); font-weight: 600;">Full text extracted</span>
           ) : (
             <span style="color: var(--c-muted);">Catalog metadata + PDF link</span>

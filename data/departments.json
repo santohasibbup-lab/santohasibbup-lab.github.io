@@ -443,7 +443,9 @@
       "BRRU",
       "Bank Resolution Department",
       "Banking Reform and Research Department",
-      "Bank Restructuring and Resolution Unit"
+      "Bank Restructuring and Resolution Unit",
+      "বিআরডি",
+      "ব্যাংক রেজোলিউশন বিভাগ"
     ]
   },
   {
@@ -468,7 +470,12 @@
       "GO",
       "DFEI",
       "Supervisory Policy and Coordination Department",
-      "Special Programmes and Project Departments"
+      "Special Programmes and Project Departments",
+      "এসপিসিডি",
+      "এসএমইডিপি",
+      "এসএমইডিপি-২",
+      "এসএমইডিপি-2",
+      "এফডিআইপিপি"
     ]
   }
 ]

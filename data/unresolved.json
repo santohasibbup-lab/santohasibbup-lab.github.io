@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-25T11:25:42.184Z",
-  "total_missing": 10,
+  "generated_at": "2026-12-25T10:54:37.519Z",
+  "total_missing": 20,
   "stubs": [
+    {
+      "slug": "stub-bfiu-circular-14-2013",
+      "family": "BFIU",
+      "issuer": "BFIU",
+      "type": "circular",
+      "number": 14,
+      "year": 2013,
+      "date": "2013-07-14",
+      "raw_texts": [
+        "বিএফআইইউ সার্কুলার নং- 14, dated 14 জুলাই, 2013"
+      ],
+      "raw_texts_en": [
+        "বিএফআইইউ সার্কুলার নং- 14, dated 14 জুলাই, 2013"
+      ],
+      "cited_by": [
+        {
+          "slug": "bfiu-master-circular-16-2015",
+          "label": "BFIU Master Circular No. 16 (2015)",
+          "relation": "amends",
+          "context_en": "বিএফআইইউ সার্কুলার নং- ১৪ জুলাই, ২০১৩ সন্ত্রাস বিরোধী (সংশোধন) আইন, ২০১৩ জারী ০৭ প্রসঙ্গে।",
+          "date_issued": "2015-09-10"
+        },
+        {
+          "slug": "bfiu-master-circular-12-2015",
+          "label": "BFIU Master Circular No. 12 (2015)",
+          "relation": "amends",
+          "context_en": "বিএফআইইউ সার্কুলার নং- ১৪ জুলাই, ২০১৩ সন্ত্রাস বিরোধী (সংশোধন) আইন, ২০১৩ জারী প্রসঙ্গে।",
+          "date_issued": "2015-06-29"
+        }
+      ],
+      "citation_count": 2
+    },
     {
       "slug": "stub-bfiu-circular-08",
       "family": "BFIU",
@@ -35,6 +67,156 @@
         }
       ],
       "citation_count": 2
+    },
+    {
+      "slug": "stub-bfiu-circular-09-2015",
+      "family": "BFIU",
+      "issuer": "BFIU",
+      "type": "circular",
+      "number": 9,
+      "year": 2015,
+      "date": "2015-04-09",
+      "raw_texts": [
+        "বিএফআইইউ সার্কুলার 09, dated 09 এপ্রিল, 2015"
+      ],
+      "raw_texts_en": [
+        "বিএফআইইউ সার্কুলার 09, dated 09 এপ্রিল, 2015"
+      ],
+      "cited_by": [
+        {
+          "slug": "bfiu-master-circular-12-2015",
+          "label": "BFIU Master Circular No. 12 (2015)",
+          "relation": "refers_to",
+          "context_en": "বিএফআইইউ সার্কুলার ০৯ এপ্রিল, ২০১৫ মানিলন্ডারিং প্রতিরোধ বিধিমালা, ২০১৩ এবং সন্ত্রাস লেটার-০৩/২০১৫ বিরোধী বিধিমালা, ২০১৩ জারী প্রসঙ্গে।",
+          "date_issued": "2015-06-29"
+        }
+      ],
+      "citation_count": 1
+    },
+    {
+      "slug": "stub-bfiu-circular-letter-09-2015",
+      "family": "BFIU",
+      "issuer": "BFIU",
+      "type": "circular-letter",
+      "number": 9,
+      "year": 2015,
+      "date": "2015-04-09",
+      "raw_texts": [
+        "বিএফআইইউ সার্কুলার লেটার 09, dated 09 এপ্রিল, 2015"
+      ],
+      "raw_texts_en": [
+        "বিএফআইইউ সার্কুলার লেটার 09, dated 09 এপ্রিল, 2015"
+      ],
+      "cited_by": [
+        {
+          "slug": "bfiu-master-circular-18-2015",
+          "label": "BFIU Master Circular No. 18 (2015)",
+          "relation": "refers_to",
+          "context_en": "বিএফআইইউ সার্কুলার লেটার ০৯ এপ্রিল, ২০১৫ মানিলন্ডারিং প্রতিরোধ বিধিমালা, ২০১৩ এবং সন্ত্রাস নং-০৩/২০১৫ বিরোধী বিধিমালা, ২০১৩ প্রসঙ্গে 13| অনুচ্ছেদ ১২ এ উল্লিখিত সার্কুলার ও সার্কুলার লেটার ব্যতীত এ সার্কুলার জারীর পূর্বে পুঁজি বাজার সংশ্লিষ্ট প্রতিষ্ঠানসমূহের জন্য বিএফআইইউ কর্ত...",
+          "date_issued": "2015-10-19"
+        }
+      ],
+      "citation_count": 1
+    },
+    {
+      "slug": "stub-bfiu-circular-01-2012",
+      "family": "BFIU",
+      "issuer": "BFIU",
+      "type": "circular",
+      "number": 1,
+      "year": 2012,
+      "date": null,
+      "raw_texts": [
+        "বিএফআইইউ সার্কুলার নং-1/2012"
+      ],
+      "raw_texts_en": [
+        "বিএফআইইউ সার্কুলার নং-1/2012"
+      ],
+      "cited_by": [
+        {
+          "slug": "bfiu-circular-02-2012",
+          "label": "BFIU Circular No. 02 (2012)",
+          "relation": "repeals",
+          "context_en": "**০৩.** গত ৩০ জানুয়ারি, ২০১২ তারিখে বাংলাদেশ ফাইন্যান্সিয়াল ইন্টেলিজেন্স ইউনিট হতে জারীকৃত মানিলন্ডারিং প্রতিরোধ অধ্যাদেশ ,২০১২ ও সন্ত্রাস বিরোধী (সংশোধন) অধ্যাদেশ, ২০১২ বিষয়ক বিএফআইইউ সার্কুলার নং-১/২০১২ এতদসংগে বাতিল বলে গণ্য হবে।",
+          "date_issued": "2012-03-15"
+        }
+      ],
+      "citation_count": 1
+    },
+    {
+      "slug": "stub-bfiu-circular-15-2012",
+      "family": "BFIU",
+      "issuer": "BFIU",
+      "type": "circular",
+      "number": 15,
+      "year": 2012,
+      "date": "2012-03-15",
+      "raw_texts": [
+        "বিএফআইইউ সার্কুলার নং- 15, dated 15 মার্চ, 2012"
+      ],
+      "raw_texts_en": [
+        "বিএফআইইউ সার্কুলার নং- 15, dated 15 মার্চ, 2012"
+      ],
+      "cited_by": [
+        {
+          "slug": "bfiu-master-circular-16-2015",
+          "label": "BFIU Master Circular No. 16 (2015)",
+          "relation": "amends",
+          "context_en": "লেটার-০১ ২০১২ বিএফআইইউ সার্কুলার নং- ১৫ মার্চ, ২০১২ মানিলন্ডারিং প্রতিরোধ আইন, ২০১২ ও সন্ত্রাস ০২ বিরোধী (সংশোধন) আইন, ২০১২ জারী প্রসঙ্গে।",
+          "date_issued": "2015-09-10"
+        }
+      ],
+      "citation_count": 1
+    },
+    {
+      "slug": "stub-bfiu-circular-16-2012",
+      "family": "BFIU",
+      "issuer": "BFIU",
+      "type": "circular",
+      "number": 16,
+      "year": 2012,
+      "date": "2012-09-16",
+      "raw_texts": [
+        "বিএফআইইউ সার্কুলার নং- 16, dated 16 সেপ্টেম্বর, 2012"
+      ],
+      "raw_texts_en": [
+        "বিএফআইইউ সার্কুলার নং- 16, dated 16 সেপ্টেম্বর, 2012"
+      ],
+      "cited_by": [
+        {
+          "slug": "bfiu-master-circular-12-2015",
+          "label": "BFIU Master Circular No. 12 (2015)",
+          "relation": "refers_to",
+          "context_en": "বিএফআইইউ সার্কুলার নং- ১৬ সেপ্টেম্বর, ২০১২ আর্থিক প্রতিষ্ঠানের জন্য Guidance Notes on ০৪ Prevention of Money Laundering and Terrorist Financing জারীকরণ প্রসংগে।",
+          "date_issued": "2015-06-29"
+        }
+      ],
+      "citation_count": 1
+    },
+    {
+      "slug": "stub-bfiu-circular-30-2012",
+      "family": "BFIU",
+      "issuer": "BFIU",
+      "type": "circular",
+      "number": 30,
+      "year": 2012,
+      "date": "2012-01-30",
+      "raw_texts": [
+        "বিএফআইইউ সার্কুলার 30, dated 30 জানুয়ারি, 2012"
+      ],
+      "raw_texts_en": [
+        "বিএফআইইউ সার্কুলার 30, dated 30 জানুয়ারি, 2012"
+      ],
+      "cited_by": [
+        {
+          "slug": "bfiu-master-circular-12-2015",
+          "label": "BFIU Master Circular No. 12 (2015)",
+          "relation": "refers_to",
+          "context_en": "বিএফআইইউ সার্কুলার ৩০ জানুয়ারি, ২০১২ বিএফআইইউ নামকরণ প্রসঙ্গে।",
+          "date_issued": "2015-06-29"
+        }
+      ],
+      "citation_count": 1
     },
     {
       "slug": "stub-fid-circular-letter-06-2002",
@@ -87,6 +269,31 @@
       "citation_count": 1
     },
     {
+      "slug": "stub-bfiu-circular-06",
+      "family": "BFIU",
+      "issuer": "BFIU",
+      "type": "circular",
+      "number": 6,
+      "year": null,
+      "date": null,
+      "raw_texts": [
+        "বিএফআইইউ সার্কুলার-6"
+      ],
+      "raw_texts_en": [
+        "বিএফআইইউ সার্কুলার-6"
+      ],
+      "cited_by": [
+        {
+          "slug": "bfiu-master-circular-18-2015",
+          "label": "BFIU Master Circular No. 18 (2015)",
+          "relation": "refers_to",
+          "context_en": "এছাড়াও, এ সার্কুলারে বর্ণিত নির্দেশনার বিশদ ব্যাখ্যার ক্ষেত্রে বিগত ৩০/১২/২০১২ তারিখে বিএফআইইউ সার্কুলার-৬ এর মাধ্যমে জারীকৃত গাইডলাইন্সের বিধানাবলীও অনুসরণ করতে হবে।",
+          "date_issued": "2015-10-19"
+        }
+      ],
+      "citation_count": 1
+    },
+    {
       "slug": "stub-bfiu-circular-07",
       "family": "BFIU",
       "issuer": "AML",
@@ -107,6 +314,31 @@
           "relation": "refers_to",
           "context_en": "adversely. **03.** The following instruction in addition to the instructions of AML circular no. 07 shall have to be followed: - **(Ka)** Enhanced due diligence shall have to be ensured regarding respondent banks that maintain corresponden",
           "date_issued": "2008-08-14"
+        }
+      ],
+      "citation_count": 1
+    },
+    {
+      "slug": "stub-bfiu-circular-24",
+      "family": "BFIU",
+      "issuer": "BFIU",
+      "type": "circular",
+      "number": 24,
+      "year": null,
+      "date": null,
+      "raw_texts": [
+        "বিএফআইইউ সার্কুলার নং-24"
+      ],
+      "raw_texts_en": [
+        "বিএফআইইউ সার্কুলার নং-24"
+      ],
+      "cited_by": [
+        {
+          "slug": "bfiu-circular-letter-01-2021",
+          "label": "BFIU Circular Letter No. 01 (2021)",
+          "relation": "refers_to",
+          "context_en": "শিরোনামোক্ত বিষয়ে এ ইউনিট কর্তৃক ১০ ডিসেম্বর ২০১৯ তারিখে জারীকৃত বিএফআইইউ সার্কুলার নং-২৪ এর প্রতি আপনাদের দৃষ্টি আকর্ষণ করা যাচ্ছে।",
+          "date_issued": "2021-03-07"
         }
       ],
       "citation_count": 1
@@ -157,6 +389,31 @@
           "relation": "repeals",
           "context_en": "Cancellation of BFIU Circular Letter No. 1",
           "date_issued": "2026-02-26"
+        }
+      ],
+      "citation_count": 1
+    },
+    {
+      "slug": "stub-brpd-circular-02",
+      "family": "BRPD",
+      "issuer": "BRPD",
+      "type": "circular",
+      "number": 2,
+      "year": null,
+      "date": null,
+      "raw_texts": [
+        "বিআরপিডি সার্কুলার নং-2"
+      ],
+      "raw_texts_en": [
+        "বিআরপিডি সার্কুলার নং-2"
+      ],
+      "cited_by": [
+        {
+          "slug": "brpd-1-circular-19-2026",
+          "label": "BRPD-1 Circular No. 19 (2026)",
+          "relation": "refers_to",
+          "context_en": "এছাড়াও, ৩১/০১/২০০৮ তারিখে জারিকৃত বিআরপিডি সার্কুলার নং-২ এর মাধ্যমে লকারের যথাযথ নিরাপত্তা বিধানে করণীয় বিষয়ে দিকনির্দেশনা প্রদান করা হয়েছে।",
+          "date_issued": "2026-12-08"
         }
       ],
       "citation_count": 1

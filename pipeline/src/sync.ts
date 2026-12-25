@@ -16,6 +16,7 @@ import {
   type PipelinePaths,
 } from './ingest.js';
 import { syncLiveBfiuPortal, syncLiveBbPortal } from './catalog.js';
+import { extractLocalPdfTexts } from './pdf-extract.js';
 import { syncStorageVault } from './storage.js';
 import type { ManifestEntry } from './schema.js';
 
@@ -60,6 +61,15 @@ export interface BfiuChannelResult {
   reason: string | null;
 }
 
+export interface LocalExtractSummary {
+  status: 'ok' | 'skipped' | 'blocked' | 'error';
+  extracted: number;
+  english: number;
+  bangla: number;
+  new_refs: number;
+  reason: string | null;
+}
+
 export interface SyncRunRecord {
   run_id: string;
   ran_at: string;
@@ -69,6 +79,7 @@ export interface SyncRunRecord {
   feed: FeedCheckResult;
   bb?: BbChannelResult;
   bfiu?: BfiuChannelResult;
+  local_extract?: LocalExtractSummary;
   ingested: string[];
   pending_pdfs: number;
   failed_pdfs: number;
@@ -104,6 +115,8 @@ export interface DailySyncOptions {
   syncBb?: boolean;
   bbHtmlFile?: string | null;
   syncBfiu?: boolean;
+  extractText?: boolean;
+  extractLimit?: number;
   build?: boolean;
   forceBuild?: boolean;
   apiKey?: string | null;
@@ -393,6 +406,7 @@ export function renderDailyReportMarkdown(record: SyncRunRecord): string {
     '',
     `- **Live BB portal:** ${record.bb ? `${record.bb.status} (${record.bb.total_listed} listed, ${record.bb.added} added, ${record.bb.updated} updated, ${record.bb.pdfs_vaulted} PDFs vaulted${record.bb.latest_date_issued ? `, latest ${record.bb.latest_date_issued}` : ''})${record.bb.reason ? ` - ${record.bb.reason}` : ''}` : 'Skipped'}`,
     `- **Live BFIU portal:** ${record.bfiu ? `${record.bfiu.status} (${record.bfiu.total_listed} listed, ${record.bfiu.added} added, ${record.bfiu.pdfs_vaulted} PDFs vaulted)${record.bfiu.reason ? ` - ${record.bfiu.reason}` : ''}` : 'Skipped'}`,
+    `- **Auto PDF extraction:** ${record.local_extract ? `${record.local_extract.status} (${record.local_extract.extracted} extracted: ${record.local_extract.english} EN, ${record.local_extract.bangla} BN, ${record.local_extract.new_refs} new citation refs)${record.local_extract.reason ? ` - ${record.local_extract.reason}` : ''}` : 'Skipped'}`,
     `- **Watch folder:** ${record.watch_folder.configured ? `${record.watch_folder.status} (${record.watch_folder.imported.length} imported, ${record.watch_folder.skipped} skipped)` : 'Not configured (`CIRCULAR_WATCH_DIR` unset)'}`,
     `- **Optional feed:** ${record.feed.configured ? `${record.feed.status} (${record.feed.downloaded.length} PDFs downloaded, ${record.feed.notices.length} notices)${record.feed.reason ? ` - ${record.feed.reason}` : ''}` : 'Not configured (`CIRCULAR_FEED_URL` unset)'}`,
     `- **Newly ingested circulars:** ${record.ingested.length}`,
@@ -544,6 +558,51 @@ export async function runDailySync(
     }
   }
 
+  // 2d. Polite local PDF text extraction (English + Bijoy Bangla -> Unicode)
+  let localExtractSummary: LocalExtractSummary = {
+    status: 'skipped',
+    extracted: 0,
+    english: 0,
+    bangla: 0,
+    new_refs: 0,
+    reason: null,
+  };
+  if ((options.syncBb || options.syncBfiu) && options.extractText !== false) {
+    try {
+      const extRes = await extractLocalPdfTexts(paths, {
+        limit: options.extractLimit ?? 20,
+        yearMin: now.getUTCFullYear() - 1,
+        lang: 'all',
+        delayMs: 900,
+        fetchImpl: options.fetchImpl,
+      });
+      localExtractSummary = {
+        status: extRes.blocked ? 'blocked' : 'ok',
+        extracted: extRes.extractedCount,
+        english: extRes.extractedEnglish,
+        bangla: extRes.extractedBangla,
+        new_refs: extRes.newReferencesAdded,
+        reason: extRes.blockReason,
+      };
+      if (extRes.extractedCount > 0 || extRes.newReferencesAdded > 0) {
+        bbChanged = true;
+      }
+      notes.push(
+        `Local PDF extraction (${localExtractSummary.status}): ${extRes.extractedCount} extracted (${extRes.extractedEnglish} EN, ${extRes.extractedBangla} BN), ${extRes.newReferencesAdded} new citation ref(s).`
+      );
+    } catch (err) {
+      localExtractSummary = {
+        status: 'error',
+        extracted: 0,
+        english: 0,
+        bangla: 0,
+        new_refs: 0,
+        reason: err instanceof Error ? err.message : String(err),
+      };
+      notes.push(`Local PDF extraction error: ${localExtractSummary.reason}`);
+    }
+  }
+
   // 3. Check pending PDFs in inbox/
   const dry = await runDryRun(paths);
   let ingested: string[] = [];
@@ -614,6 +673,7 @@ export async function runDailySync(
     feed: feedRes,
     bb: bbRes,
     bfiu: bfiuRes,
+    local_extract: localExtractSummary,
     ingested,
     pending_pdfs: pendingPdfs,
     failed_pdfs: failedPdfs,

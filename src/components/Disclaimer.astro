@@ -3,6 +3,8 @@ interface Props {
   originalLanguage: 'bn' | 'en' | 'mixed';
   provenance?: 'official-pdf-vaulted' | 'official-portal-linked' | 'bilingual-specimen';
   hasFullText?: boolean;
+  isBilingual?: boolean;
+  isBanglaOnly?: boolean;
   isSample?: boolean;
   pdfPath?: string;
   officialPortalUrl?: string | null;
@@ -13,6 +15,8 @@ const {
   originalLanguage,
   provenance,
   hasFullText = false,
+  isBilingual = false,
+  isBanglaOnly = false,
   isSample = false,
   pdfPath,
   officialPortalUrl = 'https://www.bb.org.bd/en/index.php/mediaroom/circular',
@@ -30,8 +34,13 @@ const tier = provenance ?? (isSample ? 'bilingual-specimen' : 'official-pdf-vaul
 
 {tier === 'official-portal-linked' && hasFullText && (
   <div class="notice-box" role="note">
-    <strong>Extracted from official PDF:</strong>{' '}
-    Text extracted automatically from the official {originalLanguage === 'bn' ? 'Bangla' : 'English'} PDF. Always verify compliance details against the original PDF from{' '}
+    <strong>{isBilingual ? 'Bilingual circular (literal English + বাংলা):' : isBanglaOnly ? 'Decoded Bangla PDF (Unicode):' : 'Extracted from official PDF:'}</strong>{' '}
+    {isBilingual
+      ? 'Literal clause-by-clause English translation paired with the authoritative decoded Unicode Bangla text.'
+      : isBanglaOnly
+        ? 'Clean Unicode Bangla text decoded from the official Bijoy/SutonnyMJ PDF. Literal English translation is pending.'
+        : `Text extracted automatically from the official ${originalLanguage === 'bn' ? 'Bangla' : 'English'} PDF.`}{' '}
+    Always verify compliance details against the original PDF from{' '}
     <a class="inline-link" href={officialPortalUrl ?? 'https://www.bb.org.bd/en/index.php/mediaroom/circular'} target="_blank" rel="noopener noreferrer">the official portal</a>.
   </div>
 )}

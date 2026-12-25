@@ -1425,13 +1425,21 @@ export async function syncLiveBbPortal(
 
     const preserveExtracted =
       prev?.pipeline.model === 'local-pdf-extract' ||
-      prev?.pipeline.prompt_version === 'pdf-text-v1';
+      prev?.pipeline.model === 'local-pdf-extract-bn' ||
+      prev?.pipeline.model === 'verified-literal-translation' ||
+      prev?.pipeline.model === 'official-pdf-attached' ||
+      Boolean(prev?.pipeline.model?.startsWith('gemini')) ||
+      prev?.pipeline.prompt_version === 'pdf-text-v1' ||
+      prev?.pipeline.prompt_version === 'pdf-text-v2';
+    const preserveTitle =
+      prev?.pipeline.model === 'verified-literal-translation' ||
+      Boolean(prev?.pipeline.model?.startsWith('gemini'));
 
     const circular = CircularSchema.parse({
       slug,
       key: { family, issuer, type, number, year },
       memo_no: preserveExtracted ? prev!.memo_no : null,
-      title_en: title,
+      title_en: preserveTitle ? prev!.title_en : title,
       title_bn: preserveExtracted ? prev!.title_bn : null,
       date_issued: dateIssued,
       date_effective: preserveExtracted ? prev!.date_effective : null,
@@ -1917,13 +1925,21 @@ export async function syncLiveBfiuPortal(
 
     const preserveExtracted =
       prev?.pipeline.model === 'local-pdf-extract' ||
-      prev?.pipeline.prompt_version === 'pdf-text-v1';
+      prev?.pipeline.model === 'local-pdf-extract-bn' ||
+      prev?.pipeline.model === 'verified-literal-translation' ||
+      prev?.pipeline.model === 'official-pdf-attached' ||
+      Boolean(prev?.pipeline.model?.startsWith('gemini')) ||
+      prev?.pipeline.prompt_version === 'pdf-text-v1' ||
+      prev?.pipeline.prompt_version === 'pdf-text-v2';
+    const preserveTitle =
+      prev?.pipeline.model === 'verified-literal-translation' ||
+      Boolean(prev?.pipeline.model?.startsWith('gemini'));
 
     const circular = CircularSchema.parse({
       slug,
       key: { family, issuer, type, number, year },
       memo_no: preserveExtracted ? prev!.memo_no : null,
-      title_en: row.title,
+      title_en: preserveTitle ? prev!.title_en : row.title,
       title_bn: preserveExtracted ? prev!.title_bn : null,
       date_issued: dateIssued,
       date_effective: preserveExtracted ? prev!.date_effective : null,

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:25:42.022Z",
+  "generated_at": "2026-12-25T10:54:37.058Z",
   "nodes": {
     "bfiu-circular-34-2026": {
       "slug": "bfiu-circular-34-2026",
@@ -701,7 +701,7 @@
       "number": 7,
       "year": 2013,
       "date_issued": "2013-07-14",
-      "status": "active"
+      "status": "amended"
     },
     "bfiu-circular-06-2012": {
       "slug": "bfiu-circular-06-2012",
@@ -792,7 +792,7 @@
       "number": 2,
       "year": 2012,
       "date_issued": "2012-03-15",
-      "status": "active"
+      "status": "amended"
     },
     "aml-circular-29-2011": {
       "slug": "aml-circular-29-2011",
@@ -3951,7 +3951,7 @@
       "number": 4,
       "year": 2026,
       "date_issued": "2026-06-08",
-      "status": "active"
+      "status": "amended"
     },
     "sfd-circular-03-2026": {
       "slug": "sfd-circular-03-2026",
@@ -35203,7 +35203,7 @@
       "number": 3,
       "year": 2018,
       "date_issued": "2018-02-08",
-      "status": "active"
+      "status": "amended"
     },
     "brpd-circular-letter-02-2018-20180207": {
       "slug": "brpd-circular-letter-02-2018-20180207",
@@ -51232,7 +51232,7 @@
       "number": 12,
       "year": 2011,
       "date_issued": "2011-07-17",
-      "status": "active"
+      "status": "amended"
     },
     "fepd-circular-11-2011": {
       "slug": "fepd-circular-11-2011",
@@ -63233,6 +63233,19 @@
       "date_issued": "2000-07-20",
       "status": "active"
     },
+    "stub-bfiu-circular-14-2013": {
+      "slug": "stub-bfiu-circular-14-2013",
+      "is_stub": true,
+      "label": "BFIU Circular No. 14 (2013)",
+      "title_en": "বিএফআইইউ সার্কুলার নং- 14, dated 14 জুলাই, 2013",
+      "family": "BFIU",
+      "issuer": "BFIU",
+      "type": "circular",
+      "number": 14,
+      "year": 2013,
+      "date_issued": "2013-07-14",
+      "status": "unknown"
+    },
     "stub-bfiu-circular-08": {
       "slug": "stub-bfiu-circular-08",
       "is_stub": true,
@@ -63244,6 +63257,84 @@
       "number": 8,
       "year": null,
       "date_issued": null,
+      "status": "unknown"
+    },
+    "stub-bfiu-circular-09-2015": {
+      "slug": "stub-bfiu-circular-09-2015",
+      "is_stub": true,
+      "label": "BFIU Circular No. 09 (2015)",
+      "title_en": "বিএফআইইউ সার্কুলার 09, dated 09 এপ্রিল, 2015",
+      "family": "BFIU",
+      "issuer": "BFIU",
+      "type": "circular",
+      "number": 9,
+      "year": 2015,
+      "date_issued": "2015-04-09",
+      "status": "unknown"
+    },
+    "stub-bfiu-circular-letter-09-2015": {
+      "slug": "stub-bfiu-circular-letter-09-2015",
+      "is_stub": true,
+      "label": "BFIU Circular Letter No. 09 (2015)",
+      "title_en": "বিএফআইইউ সার্কুলার লেটার 09, dated 09 এপ্রিল, 2015",
+      "family": "BFIU",
+      "issuer": "BFIU",
+      "type": "circular-letter",
+      "number": 9,
+      "year": 2015,
+      "date_issued": "2015-04-09",
+      "status": "unknown"
+    },
+    "stub-bfiu-circular-01-2012": {
+      "slug": "stub-bfiu-circular-01-2012",
+      "is_stub": true,
+      "label": "BFIU Circular No. 01 (2012)",
+      "title_en": "বিএফআইইউ সার্কুলার নং-1/2012",
+      "family": "BFIU",
+      "issuer": "BFIU",
+      "type": "circular",
+      "number": 1,
+      "year": 2012,
+      "date_issued": null,
+      "status": "unknown"
+    },
+    "stub-bfiu-circular-15-2012": {
+      "slug": "stub-bfiu-circular-15-2012",
+      "is_stub": true,
+      "label": "BFIU Circular No. 15 (2012)",
+      "title_en": "বিএফআইইউ সার্কুলার নং- 15, dated 15 মার্চ, 2012",
+      "family": "BFIU",
+      "issuer": "BFIU",
+      "type": "circular",
+      "number": 15,
+      "year": 2012,
+      "date_issued": "2012-03-15",
+      "status": "unknown"
+    },
+    "stub-bfiu-circular-16-2012": {
+      "slug": "stub-bfiu-circular-16-2012",
+      "is_stub": true,
+      "label": "BFIU Circular No. 16 (2012)",
+      "title_en": "বিএফআইইউ সার্কুলার নং- 16, dated 16 সেপ্টেম্বর, 2012",
+      "family": "BFIU",
+      "issuer": "BFIU",
+      "type": "circular",
+      "number": 16,
+      "year": 2012,
+      "date_issued": "2012-09-16",
+      "status": "unknown"
+    },
+    "stub-bfiu-circular-30-2012": {
+      "slug": "stub-bfiu-circular-30-2012",
+      "is_stub": true,
+      "label": "BFIU Circular No. 30 (2012)",
+      "title_en": "বিএফআইইউ সার্কুলার 30, dated 30 জানুয়ারি, 2012",
+      "family": "BFIU",
+      "issuer": "BFIU",
+      "type": "circular",
+      "number": 30,
+      "year": 2012,
+      "date_issued": "2012-01-30",
       "status": "unknown"
     },
     "stub-fid-circular-letter-06-2002": {
@@ -63272,6 +63363,19 @@
       "date_issued": null,
       "status": "unknown"
     },
+    "stub-bfiu-circular-06": {
+      "slug": "stub-bfiu-circular-06",
+      "is_stub": true,
+      "label": "BFIU Circular No. 06",
+      "title_en": "বিএফআইইউ সার্কুলার-6",
+      "family": "BFIU",
+      "issuer": "BFIU",
+      "type": "circular",
+      "number": 6,
+      "year": null,
+      "date_issued": null,
+      "status": "unknown"
+    },
     "stub-bfiu-circular-07": {
       "slug": "stub-bfiu-circular-07",
       "is_stub": true,
@@ -63281,6 +63385,19 @@
       "issuer": "AML",
       "type": "circular",
       "number": 7,
+      "year": null,
+      "date_issued": null,
+      "status": "unknown"
+    },
+    "stub-bfiu-circular-24": {
+      "slug": "stub-bfiu-circular-24",
+      "is_stub": true,
+      "label": "BFIU Circular No. 24",
+      "title_en": "বিএফআইইউ সার্কুলার নং-24",
+      "family": "BFIU",
+      "issuer": "BFIU",
+      "type": "circular",
+      "number": 24,
       "year": null,
       "date_issued": null,
       "status": "unknown"
@@ -63307,6 +63424,19 @@
       "issuer": "BFIU",
       "type": "circular-letter",
       "number": 1,
+      "year": null,
+      "date_issued": null,
+      "status": "unknown"
+    },
+    "stub-brpd-circular-02": {
+      "slug": "stub-brpd-circular-02",
+      "is_stub": true,
+      "label": "BRPD Circular No. 02",
+      "title_en": "বিআরপিডি সার্কুলার নং-2",
+      "family": "BRPD",
+      "issuer": "BRPD",
+      "type": "circular",
+      "number": 2,
       "year": null,
       "date_issued": null,
       "status": "unknown"
@@ -63375,6 +63505,15 @@
       "is_stub": true
     },
     {
+      "from": "bfiu-circular-letter-01-2021",
+      "to": "stub-bfiu-circular-24",
+      "relation": "refers_to",
+      "raw_text": "বিএফআইইউ সার্কুলার নং-24",
+      "raw_text_en": "বিএফআইইউ সার্কুলার নং-24",
+      "context_en": "শিরোনামোক্ত বিষয়ে এ ইউনিট কর্তৃক ১০ ডিসেম্বর ২০১৯ তারিখে জারীকৃত বিএফআইইউ সার্কুলার নং-২৪ এর প্রতি আপনাদের দৃষ্টি আকর্ষণ করা যাচ্ছে।",
+      "is_stub": true
+    },
+    {
       "from": "bfiu-circular-21-2019",
       "to": "bfiu-circular-19-2017",
       "relation": "amends",
@@ -63393,6 +63532,150 @@
       "is_stub": false
     },
     {
+      "from": "bfiu-circular-letter-02-2017",
+      "to": "aml-circular-16-2008",
+      "relation": "refers_to",
+      "raw_text": "বিএফআইইউ সার্কুলার-16",
+      "raw_text_en": "বিএফআইইউ সার্কুলার-16",
+      "context_en": "বাংলাদেশ ফাইন্যান্সিয়াল ইন্টেলিজেন্স ইউনিটের ১০ সেপ্টেম্বর, ২০১৫ তারিখের বিএফআইইউ সার্কুলার-১৬ এর অনুচ্ছেদ ১.৩(১)(ক) এ প্রত্যেক বীমা প্রতিষ্ঠানের প্রধান মানিলন্ডারিং প্রতিরোধ পরিপালন কর্মকর্তা/Chief Anti Money Laundering Compliance Officer (CAMLCO) হিসেবে একজন ‘ঊর্ধ্বতন কর্মক...",
+      "is_stub": false
+    },
+    {
+      "from": "bfiu-circular-letter-01-2017",
+      "to": "aml-circular-10-2006",
+      "relation": "refers_to",
+      "raw_text": "বিএফআইইউ সার্কুলার নং-10",
+      "raw_text_en": "বিএফআইইউ সার্কুলার নং-10",
+      "context_en": "**১.** মানিলন্ডারিং ও সন্ত্রাসী কার্যে অর্থায়ন প্রতিরোধ ও এ সংক্রান্ত ঝুঁকি মোকবেলায় গত ৩০ জুন, ২০০৮ তারিখের পত্র নং-এএমএলডি-১ (পলিসি)/২০০৮-২৩২৪ এবং পরবর্তীতে ২৮ ডিসেম্বর, ২০১৪ তারিখের বিএফআইইউ সার্কুলার নং-১০ এর মাধ্যমে বাংলাদেশে কার্যরত সকল তফসিলি ব্যাংকের জন্য জারীকৃত \"Un...",
+      "is_stub": false
+    },
+    {
+      "from": "bfiu-circular-letter-01-2017",
+      "to": "bfiu-circular-letter-03-2017",
+      "relation": "refers_to",
+      "raw_text": "বিএফআইইউ সার্কুলার লেটার নং- 03/2017, dated 30 জানুয়ারি, 2017",
+      "raw_text_en": "বিএফআইইউ সার্কুলার লেটার নং- 03/2017, dated 30 জানুয়ারি, 2017",
+      "context_en": "* বিএফআইইউ সার্কুলার লেটার নং- ০৩/২০১৭, তারিখ: ৩০ জানুয়ারি, ২০১৭ এর মাধ্যমে প্রতিস্থাপিত।",
+      "is_stub": false
+    },
+    {
+      "from": "bfiu-master-circular-18-2015",
+      "to": "bfiu-circular-02-2012",
+      "relation": "amends",
+      "raw_text": "বিএফআইইউ সার্কুলার নং-02, dated 15 মার্চ, 2012",
+      "raw_text_en": "বিএফআইইউ সার্কুলার নং-02, dated 15 মার্চ, 2012",
+      "context_en": "**১২.** পুঁজি বাজার সংশ্লিষ্ট প্রতিষ্ঠানের জন্য ইতঃপূর্বে জারীকৃত নিম্নোক্ত সার্কুলার/সার্কুলার লেটারসমূহের নির্দেশনা বলবৎ থাকবেঃ সার্কুলার/সার্কুলার লেটার নং জারীর তারিখ বিষয় বিএফআইইউ সার্কুলার নং-০২ ১৫ মার্চ, ২০১২ মানিলন্ডারিং প্রতিরোধ আইন, ২০১২ ও সন্ত্রাস বিরোধী (সংশোধন) আ...",
+      "is_stub": false
+    },
+    {
+      "from": "bfiu-master-circular-18-2015",
+      "to": "bfiu-circular-07-2013",
+      "relation": "amends",
+      "raw_text": "বিএফআইইউ সার্কুলার নং-07, dated 14 জুলাই, 2013",
+      "raw_text_en": "বিএফআইইউ সার্কুলার নং-07, dated 14 জুলাই, 2013",
+      "context_en": "বিএফআইইউ সার্কুলার নং-০৭ ১৪ জুলাই, ২০১৩ সন্ত্রাস বিরোধী (সংশোধন) আইন, ২০১৩ জারী প্রসঙ্গে।",
+      "is_stub": false
+    },
+    {
+      "from": "bfiu-master-circular-18-2015",
+      "to": "stub-bfiu-circular-letter-09-2015",
+      "relation": "refers_to",
+      "raw_text": "বিএফআইইউ সার্কুলার লেটার 09, dated 09 এপ্রিল, 2015",
+      "raw_text_en": "বিএফআইইউ সার্কুলার লেটার 09, dated 09 এপ্রিল, 2015",
+      "context_en": "বিএফআইইউ সার্কুলার লেটার ০৯ এপ্রিল, ২০১৫ মানিলন্ডারিং প্রতিরোধ বিধিমালা, ২০১৩ এবং সন্ত্রাস নং-০৩/২০১৫ বিরোধী বিধিমালা, ২০১৩ প্রসঙ্গে 13| অনুচ্ছেদ ১২ এ উল্লিখিত সার্কুলার ও সার্কুলার লেটার ব্যতীত এ সার্কুলার জারীর পূর্বে পুঁজি বাজার সংশ্লিষ্ট প্রতিষ্ঠানসমূহের জন্য বিএফআইইউ কর্ত...",
+      "is_stub": true
+    },
+    {
+      "from": "bfiu-master-circular-18-2015",
+      "to": "stub-bfiu-circular-06",
+      "relation": "refers_to",
+      "raw_text": "বিএফআইইউ সার্কুলার-6",
+      "raw_text_en": "বিএফআইইউ সার্কুলার-6",
+      "context_en": "এছাড়াও, এ সার্কুলারে বর্ণিত নির্দেশনার বিশদ ব্যাখ্যার ক্ষেত্রে বিগত ৩০/১২/২০১২ তারিখে বিএফআইইউ সার্কুলার-৬ এর মাধ্যমে জারীকৃত গাইডলাইন্সের বিধানাবলীও অনুসরণ করতে হবে।",
+      "is_stub": true
+    },
+    {
+      "from": "bfiu-master-circular-16-2015",
+      "to": "bfiu-circular-30-2026",
+      "relation": "refers_to",
+      "raw_text": "বিএফআইইউ সার্কুলার 30",
+      "raw_text_en": "বিএফআইইউ সার্কুলার 30",
+      "context_en": "এএমএল সার্কুলার নং-২৮ ০৫ জুলাই, ২০১১ Guidance Notes on AML&CFT for Insurance Companies বিএফআইইউ সার্কুলার ৩০ জানুয়ারি, বিএফআইইউ নামকরণ প্রসঙ্গে।",
+      "is_stub": false
+    },
+    {
+      "from": "bfiu-master-circular-16-2015",
+      "to": "stub-bfiu-circular-15-2012",
+      "relation": "amends",
+      "raw_text": "বিএফআইইউ সার্কুলার নং- 15, dated 15 মার্চ, 2012",
+      "raw_text_en": "বিএফআইইউ সার্কুলার নং- 15, dated 15 মার্চ, 2012",
+      "context_en": "লেটার-০১ ২০১২ বিএফআইইউ সার্কুলার নং- ১৫ মার্চ, ২০১২ মানিলন্ডারিং প্রতিরোধ আইন, ২০১২ ও সন্ত্রাস ০২ বিরোধী (সংশোধন) আইন, ২০১২ জারী প্রসঙ্গে।",
+      "is_stub": true
+    },
+    {
+      "from": "bfiu-master-circular-16-2015",
+      "to": "stub-bfiu-circular-14-2013",
+      "relation": "amends",
+      "raw_text": "বিএফআইইউ সার্কুলার নং- 14, dated 14 জুলাই, 2013",
+      "raw_text_en": "বিএফআইইউ সার্কুলার নং- 14, dated 14 জুলাই, 2013",
+      "context_en": "বিএফআইইউ সার্কুলার নং- ১৪ জুলাই, ২০১৩ সন্ত্রাস বিরোধী (সংশোধন) আইন, ২০১৩ জারী ০৭ প্রসঙ্গে।",
+      "is_stub": true
+    },
+    {
+      "from": "bfiu-circular-14-2015",
+      "to": "bfiu-circular-09-2013",
+      "relation": "refers_to",
+      "raw_text": "বিএফআইইউ সার্কুলার নং- 09, dated 20 নভেম্বর, 2013",
+      "raw_text_en": "বিএফআইইউ সার্কুলার নং- 09, dated 20 নভেম্বর, 2013",
+      "context_en": "পরবর্তীতে এনজিও/এনপিওসমূহের জন্য বাংলাদেশ ফাইন্যান্সিয়াল ইন্টেলিজেন্স ইউনিট কর্তৃক বিএফআইইউ সার্কুলার নং- ০৯, তারিখ: ২০ নভেম্বর, ২০১৩ এর মাধ্যমে 'Guidelines on Prevention of Money Laundering and Terrorist Financing for NGO/NPO Sector' জারী করা হয়।",
+      "is_stub": false
+    },
+    {
+      "from": "bfiu-master-circular-12-2015",
+      "to": "stub-bfiu-circular-30-2012",
+      "relation": "refers_to",
+      "raw_text": "বিএফআইইউ সার্কুলার 30, dated 30 জানুয়ারি, 2012",
+      "raw_text_en": "বিএফআইইউ সার্কুলার 30, dated 30 জানুয়ারি, 2012",
+      "context_en": "বিএফআইইউ সার্কুলার ৩০ জানুয়ারি, ২০১২ বিএফআইইউ নামকরণ প্রসঙ্গে।",
+      "is_stub": true
+    },
+    {
+      "from": "bfiu-master-circular-12-2015",
+      "to": "bfiu-circular-02-2012",
+      "relation": "amends",
+      "raw_text": "বিএফআইইউ সার্কুলার নং-02, dated 15 মার্চ, 2012",
+      "raw_text_en": "বিএফআইইউ সার্কুলার নং-02, dated 15 মার্চ, 2012",
+      "context_en": "লেটার-০১ বিএফআইইউ সার্কুলার নং-০২ ১৫ মার্চ, ২০১২ মানিলন্ডারিং প্রতিরোধ আইন, ২০১২ ও সন্ত্রাস বিরোধী (সংশোধন) আইন, ২০১২ জারী প্রসঙ্গে।",
+      "is_stub": false
+    },
+    {
+      "from": "bfiu-master-circular-12-2015",
+      "to": "stub-bfiu-circular-16-2012",
+      "relation": "refers_to",
+      "raw_text": "বিএফআইইউ সার্কুলার নং- 16, dated 16 সেপ্টেম্বর, 2012",
+      "raw_text_en": "বিএফআইইউ সার্কুলার নং- 16, dated 16 সেপ্টেম্বর, 2012",
+      "context_en": "বিএফআইইউ সার্কুলার নং- ১৬ সেপ্টেম্বর, ২০১২ আর্থিক প্রতিষ্ঠানের জন্য Guidance Notes on ০৪ Prevention of Money Laundering and Terrorist Financing জারীকরণ প্রসংগে।",
+      "is_stub": true
+    },
+    {
+      "from": "bfiu-master-circular-12-2015",
+      "to": "stub-bfiu-circular-14-2013",
+      "relation": "amends",
+      "raw_text": "বিএফআইইউ সার্কুলার নং- 14, dated 14 জুলাই, 2013",
+      "raw_text_en": "বিএফআইইউ সার্কুলার নং- 14, dated 14 জুলাই, 2013",
+      "context_en": "বিএফআইইউ সার্কুলার নং- ১৪ জুলাই, ২০১৩ সন্ত্রাস বিরোধী (সংশোধন) আইন, ২০১৩ জারী প্রসঙ্গে।",
+      "is_stub": true
+    },
+    {
+      "from": "bfiu-master-circular-12-2015",
+      "to": "stub-bfiu-circular-09-2015",
+      "relation": "refers_to",
+      "raw_text": "বিএফআইইউ সার্কুলার 09, dated 09 এপ্রিল, 2015",
+      "raw_text_en": "বিএফআইইউ সার্কুলার 09, dated 09 এপ্রিল, 2015",
+      "context_en": "বিএফআইইউ সার্কুলার ০৯ এপ্রিল, ২০১৫ মানিলন্ডারিং প্রতিরোধ বিধিমালা, ২০১৩ এবং সন্ত্রাস লেটার-০৩/২০১৫ বিরোধী বিধিমালা, ২০১৩ জারী প্রসঙ্গে।",
+      "is_stub": true
+    },
+    {
       "from": "bfiu-circular-09-2013",
       "to": "aml-circular-27-2011",
       "relation": "refers_to",
@@ -63408,6 +63691,15 @@
       "raw_text": "AML Circular No. 26",
       "raw_text_en": "AML Circular No. 26",
       "context_en": "dian and (4) Asset Manager have been included as Reporting Organizations by the AML Circular No. 26 issued on 30/09/2010 and the associated gazette-AMLD-01/2010 BB dated 30 September. These reporting organizations subsequently have been in",
+      "is_stub": true
+    },
+    {
+      "from": "bfiu-circular-02-2012",
+      "to": "stub-bfiu-circular-01-2012",
+      "relation": "repeals",
+      "raw_text": "বিএফআইইউ সার্কুলার নং-1/2012",
+      "raw_text_en": "বিএফআইইউ সার্কুলার নং-1/2012",
+      "context_en": "**০৩.** গত ৩০ জানুয়ারি, ২০১২ তারিখে বাংলাদেশ ফাইন্যান্সিয়াল ইন্টেলিজেন্স ইউনিট হতে জারীকৃত মানিলন্ডারিং প্রতিরোধ অধ্যাদেশ ,২০১২ ও সন্ত্রাস বিরোধী (সংশোধন) অধ্যাদেশ, ২০১২ বিষয়ক বিএফআইইউ সার্কুলার নং-১/২০১২ এতদসংগে বাতিল বলে গণ্য হবে।",
       "is_stub": true
     },
     {
@@ -63555,6 +63847,33 @@
       "is_stub": false
     },
     {
+      "from": "fepd-1-circular-47-2026",
+      "to": "fepd-circular-12-2011",
+      "relation": "amends",
+      "raw_text": "এফই সার্কুলার নম্বর ১২, তারিখ: জুলাই ১৭, ২০১১",
+      "raw_text_en": "FE Circular No. 12, dated July 17, 2011",
+      "context_en": "Substitutes paragraph (gha) of FE Circular No. 12 dated July 17, 2011 governing export subsidy/cash assistance for jute goods.",
+      "is_stub": false
+    },
+    {
+      "from": "brpd-1-circular-letter-43-2026",
+      "to": "brpd-1-circular-13-2026",
+      "relation": "refers_to",
+      "raw_text": "বিআরপিডি-১ সার্কুলার নং-১৩/২০২৬",
+      "raw_text_en": "BRPD-1 Circular No. 13/2026",
+      "context_en": "Term loan wage assistance for active export-oriented RMG factories shall be extended under BRPD-1 Circular No. 13/2026, including compliance with paragraph 9(ga).",
+      "is_stub": false
+    },
+    {
+      "from": "smedp-2-circular-01-2026",
+      "to": "smespd-master-circular-01-2025",
+      "relation": "refers_to",
+      "raw_text": "এসএমইএসপিডি সার্কুলার নং-০১, তারিখ: ১৭ মার্চ ২০২৫",
+      "raw_text_en": "SMESPD Circular No. 01, dated March 17, 2025",
+      "context_en": "CMSME definition and maximum per-borrower loan limits under paragraph 2.1 of SMESPD Circular No. 01/2025 govern refinancing eligibility under SMEDP-2 Phase-2.",
+      "is_stub": false
+    },
+    {
       "from": "fepd-1-circular-46-2026",
       "to": "fepd-1-circular-30-2026",
       "relation": "refers_to",
@@ -63579,6 +63898,15 @@
       "raw_text": "FEPD-2 Circular No. 12, dated November 12, 2026",
       "raw_text_en": "FEPD-2 Circular No. 12, dated November 12, 2026",
       "context_en": "h Merchant Banks. Attention of Authorized Dealers (ADs) is invited to Part-K of FEPD-2 Circular No. 12 dated November 12, 2026 regarding the rules and regulations for transactions in Non-Resident Investor’s Taka Account (NITA). **2.** In orde",
+      "is_stub": false
+    },
+    {
+      "from": "brpd-1-circular-letter-42-2026",
+      "to": "brpd-1-circular-08-2026",
+      "relation": "refers_to",
+      "raw_text": "বিআরপিডি-১ সার্কুলার নং ০৮, তারিখ: ১১ মার্চ ২০২৬",
+      "raw_text_en": "BRPD-1 Circular No. 08, dated March 11, 2026",
+      "context_en": "Reinforces mandatory e-KYC identity verification, NID check, biometric authentication, and risk grading under BRPD-1 Circular No. 08/2026.",
       "is_stub": false
     },
     {
@@ -63609,6 +63937,42 @@
       "is_stub": false
     },
     {
+      "from": "brpd-1-circular-19-2026",
+      "to": "stub-brpd-circular-02",
+      "relation": "refers_to",
+      "raw_text": "বিআরপিডি সার্কুলার নং-2",
+      "raw_text_en": "বিআরপিডি সার্কুলার নং-2",
+      "context_en": "এছাড়াও, ৩১/০১/২০০৮ তারিখে জারিকৃত বিআরপিডি সার্কুলার নং-২ এর মাধ্যমে লকারের যথাযথ নিরাপত্তা বিধানে করণীয় বিষয়ে দিকনির্দেশনা প্রদান করা হয়েছে।",
+      "is_stub": true
+    },
+    {
+      "from": "brpd-1-circular-19-2026",
+      "to": "brpd-circular-02-2020",
+      "relation": "refers_to",
+      "raw_text": "বিআরপিডি সার্কুলার নং-02/2020",
+      "raw_text_en": "বিআরপিডি সার্কুলার নং-02/2020",
+      "context_en": "পৃষ্ঠা ১ **২.৫.** বিআরপিডি সার্কুলার নং-০২/২০২০, বিএফআইইউ সার্কুলার নং-১০/২০১৪ ও সময় সময় এ কার্যালয় কর্তৃক জারিকৃত এতদ্সংক্রান্ত নির্দেশনা অনুযায়ী লকার সেবা গ্রহণে ইচ্ছুক গ্রাহকের KYC (Know Your Customer) এবং Customer Due Diligence (CDD) যথাযথভাবে সম্পাদন করতে হবে।",
+      "is_stub": false
+    },
+    {
+      "from": "brpd-1-circular-19-2026",
+      "to": "bfiu-master-circular-10-2014",
+      "relation": "refers_to",
+      "raw_text": "বিএফআইইউ সার্কুলার নং-10/2014",
+      "raw_text_en": "বিএফআইইউ সার্কুলার নং-10/2014",
+      "context_en": "পৃষ্ঠা ১ **২.৫.** বিআরপিডি সার্কুলার নং-০২/২০২০, বিএফআইইউ সার্কুলার নং-১০/২০১৪ ও সময় সময় এ কার্যালয় কর্তৃক জারিকৃত এতদ্সংক্রান্ত নির্দেশনা অনুযায়ী লকার সেবা গ্রহণে ইচ্ছুক গ্রাহকের KYC (Know Your Customer) এবং Customer Due Diligence (CDD) যথাযথভাবে সম্পাদন করতে হবে।",
+      "is_stub": false
+    },
+    {
+      "from": "brpd-1-circular-19-2026",
+      "to": "brpd-circular-02-2008",
+      "relation": "refers_to",
+      "raw_text": "বিআরপিডি সার্কুলার নং-02/2008",
+      "raw_text_en": "বিআরপিডি সার্কুলার নং-02/2008",
+      "context_en": "লকারের নিরাপত্তা নিশ্চিতকরণের লক্ষ্যে বিআরপিডি সার্কুলার নং-০২/২০০৮ এবং সময় সময় বাংলাদেশ ব্যাংক কর্তৃক জারিকৃত নির্দেশনাসমূহ অবশ্যই অনুসরণ করতে হবে।",
+      "is_stub": false
+    },
+    {
       "from": "fepd-1-circular-letter-26-2026",
       "to": "fepd-1-circular-40-2026",
       "relation": "refers_to",
@@ -63624,6 +63988,33 @@
       "raw_text": "FEPD-1 Circular No. 30, dated August 13, 2026",
       "raw_text_en": "FEPD-1 Circular No. 30, dated August 13, 2026",
       "context_en": "Please refer to paragraph 13(2), Part-A of FEPD-1 Circular No. 30, dated August 13, 2026 in terms of which Authorized Dealers (ADs) are required to retire import bills, unless forward cover has been taken,",
+      "is_stub": false
+    },
+    {
+      "from": "smespd-circular-letter-05-2026",
+      "to": "smespd-circular-04-2026",
+      "relation": "amends",
+      "raw_text": "এসএমইএসপিডি সার্কুলার নং-০৪, তারিখ: ০৮ জুন ২০২৬",
+      "raw_text_en": "SMESPD Circular No. 04, dated June 08, 2026",
+      "context_en": "Substitutes paragraphs 2.7 and 2.8.1 of SMESPD Circular No. 04 dated June 08, 2026 refixing refinance rate to 3% and customer rate cap to 8%.",
+      "is_stub": false
+    },
+    {
+      "from": "smespd-circular-letter-05-2026",
+      "to": "smespd-circular-letter-04-2026",
+      "relation": "refers_to",
+      "raw_text": "এসএমইএসপিডি সার্কুলার লেটার নং-০৪, তারিখ: ২০ সেপ্টেম্বর ২০২৬",
+      "raw_text_en": "SMESPD Circular Letter No. 04, dated September 20, 2026",
+      "context_en": "Referenced in the preamble alongside SMESPD Circular No. 04/2026 regarding the CMSME Working Capital Refinance Fund.",
+      "is_stub": false
+    },
+    {
+      "from": "fepd-1-circular-44-2026",
+      "to": "fepd-circular-03-2018",
+      "relation": "amends",
+      "raw_text": "এফই সার্কুলার নম্বর ০৩, তারিখ: ফেব্রুয়ারি ০৮, ২০১৮",
+      "raw_text_en": "FE Circular No. 03, dated February 08, 2018",
+      "context_en": "Includes Semiconductor Design Service under sub-paragraph 3(kha) ITES list and adds BSIA to Form-B certification under FE Circular No. 03/2018.",
       "is_stub": false
     },
     {
@@ -65211,6 +65602,24 @@
       "is_stub": false
     },
     {
+      "from": "fepd-circular-03-2018",
+      "to": "fepd-circular-12-2012",
+      "relation": "refers_to",
+      "raw_text": "এফই সার্কুলার নং ১২, তারিখ ডিসেম্বর ২০, ২০১২",
+      "raw_text_en": "FE Circular No. 12, dated December 20, 2012",
+      "context_en": "Rules for submitting subsidy claims across multiple shipments under a single export follow FE Circular No. 12 dated December 20, 2012.",
+      "is_stub": false
+    },
+    {
+      "from": "fepd-circular-03-2018",
+      "to": "fepd-circular-30-2017",
+      "relation": "refers_to",
+      "raw_text": "এফই সার্কুলার নং ৩০, তারিখ আগষ্ট ১৬, ২০১৭",
+      "raw_text_en": "FE Circular No. 30, dated August 16, 2017",
+      "context_en": "Before processing claims, AD banks must verify no overdue un-repatriated export proceeds via BB Online Export Monitoring System per FE Circular No. 30 dated August 16, 2017.",
+      "is_stub": false
+    },
+    {
       "from": "psd-circular-letter-02-2017",
       "to": "psd-circular-04-2017",
       "relation": "amends",
@@ -65338,7 +65747,17 @@
     "bfiu-circular-28-2023": [],
     "bfiu-circular-letter-01-2022": [],
     "bfiu-circular-27-2022": [],
-    "bfiu-circular-letter-01-2021": [],
+    "bfiu-circular-letter-01-2021": [
+      {
+        "from": "bfiu-circular-letter-01-2021",
+        "to": "stub-bfiu-circular-24",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার নং-24",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং-24",
+        "context_en": "শিরোনামোক্ত বিষয়ে এ ইউনিট কর্তৃক ১০ ডিসেম্বর ২০১৯ তারিখে জারীকৃত বিএফআইইউ সার্কুলার নং-২৪ এর প্রতি আপনাদের দৃষ্টি আকর্ষণ করা যাচ্ছে।",
+        "is_stub": true
+      }
+    ],
     "bfiu-circular-26-2020": [],
     "bfiu-circular-25-2020": [],
     "bfiu-circular-24-2019": [],
@@ -65372,19 +65791,169 @@
         "is_stub": false
       }
     ],
-    "bfiu-circular-letter-02-2017": [],
-    "bfiu-circular-letter-01-2017": [],
+    "bfiu-circular-letter-02-2017": [
+      {
+        "from": "bfiu-circular-letter-02-2017",
+        "to": "aml-circular-16-2008",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার-16",
+        "raw_text_en": "বিএফআইইউ সার্কুলার-16",
+        "context_en": "বাংলাদেশ ফাইন্যান্সিয়াল ইন্টেলিজেন্স ইউনিটের ১০ সেপ্টেম্বর, ২০১৫ তারিখের বিএফআইইউ সার্কুলার-১৬ এর অনুচ্ছেদ ১.৩(১)(ক) এ প্রত্যেক বীমা প্রতিষ্ঠানের প্রধান মানিলন্ডারিং প্রতিরোধ পরিপালন কর্মকর্তা/Chief Anti Money Laundering Compliance Officer (CAMLCO) হিসেবে একজন ‘ঊর্ধ্বতন কর্মক...",
+        "is_stub": false
+      }
+    ],
+    "bfiu-circular-letter-01-2017": [
+      {
+        "from": "bfiu-circular-letter-01-2017",
+        "to": "aml-circular-10-2006",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার নং-10",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং-10",
+        "context_en": "**১.** মানিলন্ডারিং ও সন্ত্রাসী কার্যে অর্থায়ন প্রতিরোধ ও এ সংক্রান্ত ঝুঁকি মোকবেলায় গত ৩০ জুন, ২০০৮ তারিখের পত্র নং-এএমএলডি-১ (পলিসি)/২০০৮-২৩২৪ এবং পরবর্তীতে ২৮ ডিসেম্বর, ২০১৪ তারিখের বিএফআইইউ সার্কুলার নং-১০ এর মাধ্যমে বাংলাদেশে কার্যরত সকল তফসিলি ব্যাংকের জন্য জারীকৃত \"Un...",
+        "is_stub": false
+      },
+      {
+        "from": "bfiu-circular-letter-01-2017",
+        "to": "bfiu-circular-letter-03-2017",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার লেটার নং- 03/2017, dated 30 জানুয়ারি, 2017",
+        "raw_text_en": "বিএফআইইউ সার্কুলার লেটার নং- 03/2017, dated 30 জানুয়ারি, 2017",
+        "context_en": "* বিএফআইইউ সার্কুলার লেটার নং- ০৩/২০১৭, তারিখ: ৩০ জানুয়ারি, ২০১৭ এর মাধ্যমে প্রতিস্থাপিত।",
+        "is_stub": false
+      }
+    ],
     "bfiu-circular-letter-01-2016": [],
     "bfiu-circular-letter-06-2015": [],
-    "bfiu-master-circular-18-2015": [],
+    "bfiu-master-circular-18-2015": [
+      {
+        "from": "bfiu-master-circular-18-2015",
+        "to": "bfiu-circular-02-2012",
+        "relation": "amends",
+        "raw_text": "বিএফআইইউ সার্কুলার নং-02, dated 15 মার্চ, 2012",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং-02, dated 15 মার্চ, 2012",
+        "context_en": "**১২.** পুঁজি বাজার সংশ্লিষ্ট প্রতিষ্ঠানের জন্য ইতঃপূর্বে জারীকৃত নিম্নোক্ত সার্কুলার/সার্কুলার লেটারসমূহের নির্দেশনা বলবৎ থাকবেঃ সার্কুলার/সার্কুলার লেটার নং জারীর তারিখ বিষয় বিএফআইইউ সার্কুলার নং-০২ ১৫ মার্চ, ২০১২ মানিলন্ডারিং প্রতিরোধ আইন, ২০১২ ও সন্ত্রাস বিরোধী (সংশোধন) আ...",
+        "is_stub": false
+      },
+      {
+        "from": "bfiu-master-circular-18-2015",
+        "to": "bfiu-circular-07-2013",
+        "relation": "amends",
+        "raw_text": "বিএফআইইউ সার্কুলার নং-07, dated 14 জুলাই, 2013",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং-07, dated 14 জুলাই, 2013",
+        "context_en": "বিএফআইইউ সার্কুলার নং-০৭ ১৪ জুলাই, ২০১৩ সন্ত্রাস বিরোধী (সংশোধন) আইন, ২০১৩ জারী প্রসঙ্গে।",
+        "is_stub": false
+      },
+      {
+        "from": "bfiu-master-circular-18-2015",
+        "to": "stub-bfiu-circular-letter-09-2015",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার লেটার 09, dated 09 এপ্রিল, 2015",
+        "raw_text_en": "বিএফআইইউ সার্কুলার লেটার 09, dated 09 এপ্রিল, 2015",
+        "context_en": "বিএফআইইউ সার্কুলার লেটার ০৯ এপ্রিল, ২০১৫ মানিলন্ডারিং প্রতিরোধ বিধিমালা, ২০১৩ এবং সন্ত্রাস নং-০৩/২০১৫ বিরোধী বিধিমালা, ২০১৩ প্রসঙ্গে 13| অনুচ্ছেদ ১২ এ উল্লিখিত সার্কুলার ও সার্কুলার লেটার ব্যতীত এ সার্কুলার জারীর পূর্বে পুঁজি বাজার সংশ্লিষ্ট প্রতিষ্ঠানসমূহের জন্য বিএফআইইউ কর্ত...",
+        "is_stub": true
+      },
+      {
+        "from": "bfiu-master-circular-18-2015",
+        "to": "stub-bfiu-circular-06",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার-6",
+        "raw_text_en": "বিএফআইইউ সার্কুলার-6",
+        "context_en": "এছাড়াও, এ সার্কুলারে বর্ণিত নির্দেশনার বিশদ ব্যাখ্যার ক্ষেত্রে বিগত ৩০/১২/২০১২ তারিখে বিএফআইইউ সার্কুলার-৬ এর মাধ্যমে জারীকৃত গাইডলাইন্সের বিধানাবলীও অনুসরণ করতে হবে।",
+        "is_stub": true
+      }
+    ],
     "bfiu-circular-17-2015": [],
-    "bfiu-master-circular-16-2015": [],
+    "bfiu-master-circular-16-2015": [
+      {
+        "from": "bfiu-master-circular-16-2015",
+        "to": "bfiu-circular-30-2026",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার 30",
+        "raw_text_en": "বিএফআইইউ সার্কুলার 30",
+        "context_en": "এএমএল সার্কুলার নং-২৮ ০৫ জুলাই, ২০১১ Guidance Notes on AML&CFT for Insurance Companies বিএফআইইউ সার্কুলার ৩০ জানুয়ারি, বিএফআইইউ নামকরণ প্রসঙ্গে।",
+        "is_stub": false
+      },
+      {
+        "from": "bfiu-master-circular-16-2015",
+        "to": "stub-bfiu-circular-15-2012",
+        "relation": "amends",
+        "raw_text": "বিএফআইইউ সার্কুলার নং- 15, dated 15 মার্চ, 2012",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং- 15, dated 15 মার্চ, 2012",
+        "context_en": "লেটার-০১ ২০১২ বিএফআইইউ সার্কুলার নং- ১৫ মার্চ, ২০১২ মানিলন্ডারিং প্রতিরোধ আইন, ২০১২ ও সন্ত্রাস ০২ বিরোধী (সংশোধন) আইন, ২০১২ জারী প্রসঙ্গে।",
+        "is_stub": true
+      },
+      {
+        "from": "bfiu-master-circular-16-2015",
+        "to": "stub-bfiu-circular-14-2013",
+        "relation": "amends",
+        "raw_text": "বিএফআইইউ সার্কুলার নং- 14, dated 14 জুলাই, 2013",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং- 14, dated 14 জুলাই, 2013",
+        "context_en": "বিএফআইইউ সার্কুলার নং- ১৪ জুলাই, ২০১৩ সন্ত্রাস বিরোধী (সংশোধন) আইন, ২০১৩ জারী ০৭ প্রসঙ্গে।",
+        "is_stub": true
+      }
+    ],
     "bfiu-circular-letter-05-2015": [],
     "bfiu-circular-15-2015": [],
-    "bfiu-circular-14-2015": [],
+    "bfiu-circular-14-2015": [
+      {
+        "from": "bfiu-circular-14-2015",
+        "to": "bfiu-circular-09-2013",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার নং- 09, dated 20 নভেম্বর, 2013",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং- 09, dated 20 নভেম্বর, 2013",
+        "context_en": "পরবর্তীতে এনজিও/এনপিওসমূহের জন্য বাংলাদেশ ফাইন্যান্সিয়াল ইন্টেলিজেন্স ইউনিট কর্তৃক বিএফআইইউ সার্কুলার নং- ০৯, তারিখ: ২০ নভেম্বর, ২০১৩ এর মাধ্যমে 'Guidelines on Prevention of Money Laundering and Terrorist Financing for NGO/NPO Sector' জারী করা হয়।",
+        "is_stub": false
+      }
+    ],
     "bfiu-circular-letter-04-2015": [],
     "bfiu-circular-13-2015": [],
-    "bfiu-master-circular-12-2015": [],
+    "bfiu-master-circular-12-2015": [
+      {
+        "from": "bfiu-master-circular-12-2015",
+        "to": "stub-bfiu-circular-30-2012",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার 30, dated 30 জানুয়ারি, 2012",
+        "raw_text_en": "বিএফআইইউ সার্কুলার 30, dated 30 জানুয়ারি, 2012",
+        "context_en": "বিএফআইইউ সার্কুলার ৩০ জানুয়ারি, ২০১২ বিএফআইইউ নামকরণ প্রসঙ্গে।",
+        "is_stub": true
+      },
+      {
+        "from": "bfiu-master-circular-12-2015",
+        "to": "bfiu-circular-02-2012",
+        "relation": "amends",
+        "raw_text": "বিএফআইইউ সার্কুলার নং-02, dated 15 মার্চ, 2012",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং-02, dated 15 মার্চ, 2012",
+        "context_en": "লেটার-০১ বিএফআইইউ সার্কুলার নং-০২ ১৫ মার্চ, ২০১২ মানিলন্ডারিং প্রতিরোধ আইন, ২০১২ ও সন্ত্রাস বিরোধী (সংশোধন) আইন, ২০১২ জারী প্রসঙ্গে।",
+        "is_stub": false
+      },
+      {
+        "from": "bfiu-master-circular-12-2015",
+        "to": "stub-bfiu-circular-16-2012",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার নং- 16, dated 16 সেপ্টেম্বর, 2012",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং- 16, dated 16 সেপ্টেম্বর, 2012",
+        "context_en": "বিএফআইইউ সার্কুলার নং- ১৬ সেপ্টেম্বর, ২০১২ আর্থিক প্রতিষ্ঠানের জন্য Guidance Notes on ০৪ Prevention of Money Laundering and Terrorist Financing জারীকরণ প্রসংগে।",
+        "is_stub": true
+      },
+      {
+        "from": "bfiu-master-circular-12-2015",
+        "to": "stub-bfiu-circular-14-2013",
+        "relation": "amends",
+        "raw_text": "বিএফআইইউ সার্কুলার নং- 14, dated 14 জুলাই, 2013",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং- 14, dated 14 জুলাই, 2013",
+        "context_en": "বিএফআইইউ সার্কুলার নং- ১৪ জুলাই, ২০১৩ সন্ত্রাস বিরোধী (সংশোধন) আইন, ২০১৩ জারী প্রসঙ্গে।",
+        "is_stub": true
+      },
+      {
+        "from": "bfiu-master-circular-12-2015",
+        "to": "stub-bfiu-circular-09-2015",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার 09, dated 09 এপ্রিল, 2015",
+        "raw_text_en": "বিএফআইইউ সার্কুলার 09, dated 09 এপ্রিল, 2015",
+        "context_en": "বিএফআইইউ সার্কুলার ০৯ এপ্রিল, ২০১৫ মানিলন্ডারিং প্রতিরোধ বিধিমালা, ২০১৩ এবং সন্ত্রাস লেটার-০৩/২০১৫ বিরোধী বিধিমালা, ২০১৩ জারী প্রসঙ্গে।",
+        "is_stub": true
+      }
+    ],
     "bfiu-circular-11-2015": [],
     "bfiu-circular-letter-03-2015": [],
     "bfiu-circular-letter-02-2015": [],
@@ -65421,7 +65990,17 @@
     "bfiu-circular-04-2012": [],
     "bfiu-circular-03-2012": [],
     "bfiu-circular-letter-02-2012": [],
-    "bfiu-circular-02-2012": [],
+    "bfiu-circular-02-2012": [
+      {
+        "from": "bfiu-circular-02-2012",
+        "to": "stub-bfiu-circular-01-2012",
+        "relation": "repeals",
+        "raw_text": "বিএফআইইউ সার্কুলার নং-1/2012",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং-1/2012",
+        "context_en": "**০৩.** গত ৩০ জানুয়ারি, ২০১২ তারিখে বাংলাদেশ ফাইন্যান্সিয়াল ইন্টেলিজেন্স ইউনিট হতে জারীকৃত মানিলন্ডারিং প্রতিরোধ অধ্যাদেশ ,২০১২ ও সন্ত্রাস বিরোধী (সংশোধন) অধ্যাদেশ, ২০১২ বিষয়ক বিএফআইইউ সার্কুলার নং-১/২০১২ এতদসংগে বাতিল বলে গণ্য হবে।",
+        "is_stub": true
+      }
+    ],
     "aml-circular-29-2011": [],
     "aml-circular-28-2011": [],
     "aml-circular-27-2011": [
@@ -65602,11 +66181,41 @@
     "aml-circular-03-2002": [],
     "aml-circular-02-2002": [],
     "aml-circular-01-2002": [],
-    "fepd-1-circular-47-2026": [],
-    "brpd-1-circular-letter-43-2026": [],
+    "fepd-1-circular-47-2026": [
+      {
+        "from": "fepd-1-circular-47-2026",
+        "to": "fepd-circular-12-2011",
+        "relation": "amends",
+        "raw_text": "এফই সার্কুলার নম্বর ১২, তারিখ: জুলাই ১৭, ২০১১",
+        "raw_text_en": "FE Circular No. 12, dated July 17, 2011",
+        "context_en": "Substitutes paragraph (gha) of FE Circular No. 12 dated July 17, 2011 governing export subsidy/cash assistance for jute goods.",
+        "is_stub": false
+      }
+    ],
+    "brpd-1-circular-letter-43-2026": [
+      {
+        "from": "brpd-1-circular-letter-43-2026",
+        "to": "brpd-1-circular-13-2026",
+        "relation": "refers_to",
+        "raw_text": "বিআরপিডি-১ সার্কুলার নং-১৩/২০২৬",
+        "raw_text_en": "BRPD-1 Circular No. 13/2026",
+        "context_en": "Term loan wage assistance for active export-oriented RMG factories shall be extended under BRPD-1 Circular No. 13/2026, including compliance with paragraph 9(ga).",
+        "is_stub": false
+      }
+    ],
     "ibrpd-circular-03-2026": [],
     "pssd-circular-letter-01-2026": [],
-    "smedp-2-circular-01-2026": [],
+    "smedp-2-circular-01-2026": [
+      {
+        "from": "smedp-2-circular-01-2026",
+        "to": "smespd-master-circular-01-2025",
+        "relation": "refers_to",
+        "raw_text": "এসএমইএসপিডি সার্কুলার নং-০১, তারিখ: ১৭ মার্চ ২০২৫",
+        "raw_text_en": "SMESPD Circular No. 01, dated March 17, 2025",
+        "context_en": "CMSME definition and maximum per-borrower loan limits under paragraph 2.1 of SMESPD Circular No. 01/2025 govern refinancing eligibility under SMEDP-2 Phase-2.",
+        "is_stub": false
+      }
+    ],
     "fepd-1-circular-46-2026": [
       {
         "from": "fepd-1-circular-46-2026",
@@ -65638,7 +66247,17 @@
         "is_stub": false
       }
     ],
-    "brpd-1-circular-letter-42-2026": [],
+    "brpd-1-circular-letter-42-2026": [
+      {
+        "from": "brpd-1-circular-letter-42-2026",
+        "to": "brpd-1-circular-08-2026",
+        "relation": "refers_to",
+        "raw_text": "বিআরপিডি-১ সার্কুলার নং ০৮, তারিখ: ১১ মার্চ ২০২৬",
+        "raw_text_en": "BRPD-1 Circular No. 08, dated March 11, 2026",
+        "context_en": "Reinforces mandatory e-KYC identity verification, NID check, biometric authentication, and risk grading under BRPD-1 Circular No. 08/2026.",
+        "is_stub": false
+      }
+    ],
     "brpd-2-circular-letter-20-2026": [
       {
         "from": "brpd-2-circular-letter-20-2026",
@@ -65675,7 +66294,44 @@
     "fcrpd-circular-letter-22-2026": [],
     "sfd-circular-letter-03-2026": [],
     "std-master-circular-04-2026": [],
-    "brpd-1-circular-19-2026": [],
+    "brpd-1-circular-19-2026": [
+      {
+        "from": "brpd-1-circular-19-2026",
+        "to": "stub-brpd-circular-02",
+        "relation": "refers_to",
+        "raw_text": "বিআরপিডি সার্কুলার নং-2",
+        "raw_text_en": "বিআরপিডি সার্কুলার নং-2",
+        "context_en": "এছাড়াও, ৩১/০১/২০০৮ তারিখে জারিকৃত বিআরপিডি সার্কুলার নং-২ এর মাধ্যমে লকারের যথাযথ নিরাপত্তা বিধানে করণীয় বিষয়ে দিকনির্দেশনা প্রদান করা হয়েছে।",
+        "is_stub": true
+      },
+      {
+        "from": "brpd-1-circular-19-2026",
+        "to": "brpd-circular-02-2020",
+        "relation": "refers_to",
+        "raw_text": "বিআরপিডি সার্কুলার নং-02/2020",
+        "raw_text_en": "বিআরপিডি সার্কুলার নং-02/2020",
+        "context_en": "পৃষ্ঠা ১ **২.৫.** বিআরপিডি সার্কুলার নং-০২/২০২০, বিএফআইইউ সার্কুলার নং-১০/২০১৪ ও সময় সময় এ কার্যালয় কর্তৃক জারিকৃত এতদ্সংক্রান্ত নির্দেশনা অনুযায়ী লকার সেবা গ্রহণে ইচ্ছুক গ্রাহকের KYC (Know Your Customer) এবং Customer Due Diligence (CDD) যথাযথভাবে সম্পাদন করতে হবে।",
+        "is_stub": false
+      },
+      {
+        "from": "brpd-1-circular-19-2026",
+        "to": "bfiu-master-circular-10-2014",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার নং-10/2014",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং-10/2014",
+        "context_en": "পৃষ্ঠা ১ **২.৫.** বিআরপিডি সার্কুলার নং-০২/২০২০, বিএফআইইউ সার্কুলার নং-১০/২০১৪ ও সময় সময় এ কার্যালয় কর্তৃক জারিকৃত এতদ্সংক্রান্ত নির্দেশনা অনুযায়ী লকার সেবা গ্রহণে ইচ্ছুক গ্রাহকের KYC (Know Your Customer) এবং Customer Due Diligence (CDD) যথাযথভাবে সম্পাদন করতে হবে।",
+        "is_stub": false
+      },
+      {
+        "from": "brpd-1-circular-19-2026",
+        "to": "brpd-circular-02-2008",
+        "relation": "refers_to",
+        "raw_text": "বিআরপিডি সার্কুলার নং-02/2008",
+        "raw_text_en": "বিআরপিডি সার্কুলার নং-02/2008",
+        "context_en": "লকারের নিরাপত্তা নিশ্চিতকরণের লক্ষ্যে বিআরপিডি সার্কুলার নং-০২/২০০৮ এবং সময় সময় বাংলাদেশ ব্যাংক কর্তৃক জারিকৃত নির্দেশনাসমূহ অবশ্যই অনুসরণ করতে হবে।",
+        "is_stub": false
+      }
+    ],
     "fepd-1-circular-letter-26-2026": [
       {
         "from": "fepd-1-circular-letter-26-2026",
@@ -65700,10 +66356,39 @@
         "is_stub": false
       }
     ],
-    "smespd-circular-letter-05-2026": [],
+    "smespd-circular-letter-05-2026": [
+      {
+        "from": "smespd-circular-letter-05-2026",
+        "to": "smespd-circular-04-2026",
+        "relation": "amends",
+        "raw_text": "এসএমইএসপিডি সার্কুলার নং-০৪, তারিখ: ০৮ জুন ২০২৬",
+        "raw_text_en": "SMESPD Circular No. 04, dated June 08, 2026",
+        "context_en": "Substitutes paragraphs 2.7 and 2.8.1 of SMESPD Circular No. 04 dated June 08, 2026 refixing refinance rate to 3% and customer rate cap to 8%.",
+        "is_stub": false
+      },
+      {
+        "from": "smespd-circular-letter-05-2026",
+        "to": "smespd-circular-letter-04-2026",
+        "relation": "refers_to",
+        "raw_text": "এসএমইএসপিডি সার্কুলার লেটার নং-০৪, তারিখ: ২০ সেপ্টেম্বর ২০২৬",
+        "raw_text_en": "SMESPD Circular Letter No. 04, dated September 20, 2026",
+        "context_en": "Referenced in the preamble alongside SMESPD Circular No. 04/2026 regarding the CMSME Working Capital Refinance Fund.",
+        "is_stub": false
+      }
+    ],
     "fepd-1-circular-45-2026": [],
     "ibrpd-circular-letter-02-2026": [],
-    "fepd-1-circular-44-2026": [],
+    "fepd-1-circular-44-2026": [
+      {
+        "from": "fepd-1-circular-44-2026",
+        "to": "fepd-circular-03-2018",
+        "relation": "amends",
+        "raw_text": "এফই সার্কুলার নম্বর ০৩, তারিখ: ফেব্রুয়ারি ০৮, ২০১৮",
+        "raw_text_en": "FE Circular No. 03, dated February 08, 2018",
+        "context_en": "Includes Semiconductor Design Service under sub-paragraph 3(kha) ITES list and adds BSIA to Form-B certification under FE Circular No. 03/2018.",
+        "is_stub": false
+      }
+    ],
     "brpd-1-circular-letter-41-2026": [],
     "sdad-circular-letter-26-2026": [],
     "fcrpd-circular-letter-21-2026": [],
@@ -69949,7 +70634,26 @@
     "fepd-circular-06-2018": [],
     "fepd-circular-05-2018": [],
     "fepd-circular-04-2018": [],
-    "fepd-circular-03-2018": [],
+    "fepd-circular-03-2018": [
+      {
+        "from": "fepd-circular-03-2018",
+        "to": "fepd-circular-12-2012",
+        "relation": "refers_to",
+        "raw_text": "এফই সার্কুলার নং ১২, তারিখ ডিসেম্বর ২০, ২০১২",
+        "raw_text_en": "FE Circular No. 12, dated December 20, 2012",
+        "context_en": "Rules for submitting subsidy claims across multiple shipments under a single export follow FE Circular No. 12 dated December 20, 2012.",
+        "is_stub": false
+      },
+      {
+        "from": "fepd-circular-03-2018",
+        "to": "fepd-circular-30-2017",
+        "relation": "refers_to",
+        "raw_text": "এফই সার্কুলার নং ৩০, তারিখ আগষ্ট ১৬, ২০১৭",
+        "raw_text_en": "FE Circular No. 30, dated August 16, 2017",
+        "context_en": "Before processing claims, AD banks must verify no overdue un-repatriated export proceeds via BB Online Export Monitoring System per FE Circular No. 30 dated August 16, 2017.",
+        "is_stub": false
+      }
+    ],
     "brpd-circular-letter-02-2018-20180207": [],
     "fepd-circular-letter-02-2018": [],
     "ismc-circular-01-2018": [],
@@ -72216,12 +72920,22 @@
     "dbod-circular-01-2002": [],
     "dbod-circular-letter-01-2002": [],
     "cib-circular-01-2000": [],
+    "stub-bfiu-circular-14-2013": [],
     "stub-bfiu-circular-08": [],
+    "stub-bfiu-circular-09-2015": [],
+    "stub-bfiu-circular-letter-09-2015": [],
+    "stub-bfiu-circular-01-2012": [],
+    "stub-bfiu-circular-15-2012": [],
+    "stub-bfiu-circular-16-2012": [],
+    "stub-bfiu-circular-30-2012": [],
     "stub-fid-circular-letter-06-2002": [],
     "stub-bfiu-circular-02": [],
+    "stub-bfiu-circular-06": [],
     "stub-bfiu-circular-07": [],
+    "stub-bfiu-circular-24": [],
     "stub-bfiu-circular-26": [],
     "stub-bfiu-circular-letter-01": [],
+    "stub-brpd-circular-02": [],
     "stub-dos-circular-letter-20": [],
     "stub-fepd-circular-39": [],
     "stub-fepd-circular-47": [],
@@ -72233,7 +72947,17 @@
     "bfiu-circular-32-2026": [],
     "bfiu-circular-31-2026": [],
     "bfiu-circular-letter-05-2026": [],
-    "bfiu-circular-30-2026": [],
+    "bfiu-circular-30-2026": [
+      {
+        "from": "bfiu-master-circular-16-2015",
+        "to": "bfiu-circular-30-2026",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার 30",
+        "raw_text_en": "বিএফআইইউ সার্কুলার 30",
+        "context_en": "এএমএল সার্কুলার নং-২৮ ০৫ জুলাই, ২০১১ Guidance Notes on AML&CFT for Insurance Companies বিএফআইইউ সার্কুলার ৩০ জানুয়ারি, বিএফআইইউ নামকরণ প্রসঙ্গে।",
+        "is_stub": false
+      }
+    ],
     "bfiu-circular-29-2026": [],
     "bfiu-circular-letter-04-2026": [],
     "bfiu-circular-letter-03-2026": [],
@@ -72288,7 +73012,17 @@
         "is_stub": false
       }
     ],
-    "bfiu-circular-letter-03-2017": [],
+    "bfiu-circular-letter-03-2017": [
+      {
+        "from": "bfiu-circular-letter-01-2017",
+        "to": "bfiu-circular-letter-03-2017",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার লেটার নং- 03/2017, dated 30 জানুয়ারি, 2017",
+        "raw_text_en": "বিএফআইইউ সার্কুলার লেটার নং- 03/2017, dated 30 জানুয়ারি, 2017",
+        "context_en": "* বিএফআইইউ সার্কুলার লেটার নং- ০৩/২০১৭, তারিখ: ৩০ জানুয়ারি, ২০১৭ এর মাধ্যমে প্রতিস্থাপিত।",
+        "is_stub": false
+      }
+    ],
     "bfiu-circular-letter-02-2017": [],
     "bfiu-circular-letter-01-2017": [
       {
@@ -72316,19 +73050,68 @@
     "bfiu-circular-letter-03-2015": [],
     "bfiu-circular-letter-02-2015": [],
     "bfiu-circular-letter-01-2015": [],
-    "bfiu-master-circular-10-2014": [],
+    "bfiu-master-circular-10-2014": [
+      {
+        "from": "brpd-1-circular-19-2026",
+        "to": "bfiu-master-circular-10-2014",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার নং-10/2014",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং-10/2014",
+        "context_en": "পৃষ্ঠা ১ **২.৫.** বিআরপিডি সার্কুলার নং-০২/২০২০, বিএফআইইউ সার্কুলার নং-১০/২০১৪ ও সময় সময় এ কার্যালয় কর্তৃক জারিকৃত এতদ্সংক্রান্ত নির্দেশনা অনুযায়ী লকার সেবা গ্রহণে ইচ্ছুক গ্রাহকের KYC (Know Your Customer) এবং Customer Due Diligence (CDD) যথাযথভাবে সম্পাদন করতে হবে।",
+        "is_stub": false
+      }
+    ],
     "bfiu-circular-letter-05-2014": [],
-    "bfiu-circular-09-2013": [],
+    "bfiu-circular-09-2013": [
+      {
+        "from": "bfiu-circular-14-2015",
+        "to": "bfiu-circular-09-2013",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার নং- 09, dated 20 নভেম্বর, 2013",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং- 09, dated 20 নভেম্বর, 2013",
+        "context_en": "পরবর্তীতে এনজিও/এনপিওসমূহের জন্য বাংলাদেশ ফাইন্যান্সিয়াল ইন্টেলিজেন্স ইউনিট কর্তৃক বিএফআইইউ সার্কুলার নং- ০৯, তারিখ: ২০ নভেম্বর, ২০১৩ এর মাধ্যমে 'Guidelines on Prevention of Money Laundering and Terrorist Financing for NGO/NPO Sector' জারী করা হয়।",
+        "is_stub": false
+      }
+    ],
     "bfiu-circular-letter-04-2013": [],
     "bfiu-circular-08-2013": [],
-    "bfiu-circular-07-2013": [],
+    "bfiu-circular-07-2013": [
+      {
+        "from": "bfiu-master-circular-18-2015",
+        "to": "bfiu-circular-07-2013",
+        "relation": "amends",
+        "raw_text": "বিএফআইইউ সার্কুলার নং-07, dated 14 জুলাই, 2013",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং-07, dated 14 জুলাই, 2013",
+        "context_en": "বিএফআইইউ সার্কুলার নং-০৭ ১৪ জুলাই, ২০১৩ সন্ত্রাস বিরোধী (সংশোধন) আইন, ২০১৩ জারী প্রসঙ্গে।",
+        "is_stub": false
+      }
+    ],
     "bfiu-circular-06-2012": [],
     "bfiu-circular-05-2012": [],
     "bfiu-circular-letter-03-2012": [],
     "bfiu-circular-04-2012": [],
     "bfiu-circular-03-2012": [],
     "bfiu-circular-letter-02-2012": [],
-    "bfiu-circular-02-2012": [],
+    "bfiu-circular-02-2012": [
+      {
+        "from": "bfiu-master-circular-18-2015",
+        "to": "bfiu-circular-02-2012",
+        "relation": "amends",
+        "raw_text": "বিএফআইইউ সার্কুলার নং-02, dated 15 মার্চ, 2012",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং-02, dated 15 মার্চ, 2012",
+        "context_en": "**১২.** পুঁজি বাজার সংশ্লিষ্ট প্রতিষ্ঠানের জন্য ইতঃপূর্বে জারীকৃত নিম্নোক্ত সার্কুলার/সার্কুলার লেটারসমূহের নির্দেশনা বলবৎ থাকবেঃ সার্কুলার/সার্কুলার লেটার নং জারীর তারিখ বিষয় বিএফআইইউ সার্কুলার নং-০২ ১৫ মার্চ, ২০১২ মানিলন্ডারিং প্রতিরোধ আইন, ২০১২ ও সন্ত্রাস বিরোধী (সংশোধন) আ...",
+        "is_stub": false
+      },
+      {
+        "from": "bfiu-master-circular-12-2015",
+        "to": "bfiu-circular-02-2012",
+        "relation": "amends",
+        "raw_text": "বিএফআইইউ সার্কুলার নং-02, dated 15 মার্চ, 2012",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং-02, dated 15 মার্চ, 2012",
+        "context_en": "লেটার-০১ বিএফআইইউ সার্কুলার নং-০২ ১৫ মার্চ, ২০১২ মানিলন্ডারিং প্রতিরোধ আইন, ২০১২ ও সন্ত্রাস বিরোধী (সংশোধন) আইন, ২০১২ জারী প্রসঙ্গে।",
+        "is_stub": false
+      }
+    ],
     "aml-circular-29-2011": [],
     "aml-circular-28-2011": [],
     "aml-circular-27-2011": [
@@ -72373,6 +73156,15 @@
     "aml-circular-17-2008": [],
     "aml-circular-16-2008": [
       {
+        "from": "bfiu-circular-letter-02-2017",
+        "to": "aml-circular-16-2008",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার-16",
+        "raw_text_en": "বিএফআইইউ সার্কুলার-16",
+        "context_en": "বাংলাদেশ ফাইন্যান্সিয়াল ইন্টেলিজেন্স ইউনিটের ১০ সেপ্টেম্বর, ২০১৫ তারিখের বিএফআইইউ সার্কুলার-১৬ এর অনুচ্ছেদ ১.৩(১)(ক) এ প্রত্যেক বীমা প্রতিষ্ঠানের প্রধান মানিলন্ডারিং প্রতিরোধ পরিপালন কর্মকর্তা/Chief Anti Money Laundering Compliance Officer (CAMLCO) হিসেবে একজন ‘ঊর্ধ্বতন কর্মক...",
+        "is_stub": false
+      },
+      {
         "from": "aml-circular-20-2008",
         "to": "aml-circular-16-2008",
         "relation": "refers_to",
@@ -72416,6 +73208,15 @@
     "aml-circular-12-2007": [],
     "aml-circular-11-2007": [],
     "aml-circular-10-2006": [
+      {
+        "from": "bfiu-circular-letter-01-2017",
+        "to": "aml-circular-10-2006",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার নং-10",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং-10",
+        "context_en": "**১.** মানিলন্ডারিং ও সন্ত্রাসী কার্যে অর্থায়ন প্রতিরোধ ও এ সংক্রান্ত ঝুঁকি মোকবেলায় গত ৩০ জুন, ২০০৮ তারিখের পত্র নং-এএমএলডি-১ (পলিসি)/২০০৮-২৩২৪ এবং পরবর্তীতে ২৮ ডিসেম্বর, ২০১৪ তারিখের বিএফআইইউ সার্কুলার নং-১০ এর মাধ্যমে বাংলাদেশে কার্যরত সকল তফসিলি ব্যাংকের জন্য জারীকৃত \"Un...",
+        "is_stub": false
+      },
       {
         "from": "aml-circular-19-2008",
         "to": "aml-circular-10-2006",
@@ -72686,7 +73487,17 @@
     "fepd-2-circular-05-2026": [],
     "fepd-1-circular-37-2026": [],
     "amld-circular-01-2026": [],
-    "smespd-circular-letter-04-2026": [],
+    "smespd-circular-letter-04-2026": [
+      {
+        "from": "smespd-circular-letter-05-2026",
+        "to": "smespd-circular-letter-04-2026",
+        "relation": "refers_to",
+        "raw_text": "এসএমইএসপিডি সার্কুলার লেটার নং-০৪, তারিখ: ২০ সেপ্টেম্বর ২০২৬",
+        "raw_text_en": "SMESPD Circular Letter No. 04, dated September 20, 2026",
+        "context_en": "Referenced in the preamble alongside SMESPD Circular No. 04/2026 regarding the CMSME Working Capital Refinance Fund.",
+        "is_stub": false
+      }
+    ],
     "std-circular-letter-01-2026": [],
     "brpd-1-circular-letter-32-2026": [],
     "fepd-1-circular-letter-18-2026": [],
@@ -73267,11 +74078,31 @@
     ],
     "brd-circular-01-2026-20260610": [],
     "fepd-2-circular-04-2026": [],
-    "smespd-circular-04-2026": [],
+    "smespd-circular-04-2026": [
+      {
+        "from": "smespd-circular-letter-05-2026",
+        "to": "smespd-circular-04-2026",
+        "relation": "amends",
+        "raw_text": "এসএমইএসপিডি সার্কুলার নং-০৪, তারিখ: ০৮ জুন ২০২৬",
+        "raw_text_en": "SMESPD Circular No. 04, dated June 08, 2026",
+        "context_en": "Substitutes paragraphs 2.7 and 2.8.1 of SMESPD Circular No. 04 dated June 08, 2026 refixing refinance rate to 3% and customer rate cap to 8%.",
+        "is_stub": false
+      }
+    ],
     "sfd-circular-03-2026": [],
     "acd-1-circular-01-2026": [],
     "sfd-circular-02-2026": [],
-    "brpd-1-circular-13-2026": [],
+    "brpd-1-circular-13-2026": [
+      {
+        "from": "brpd-1-circular-letter-43-2026",
+        "to": "brpd-1-circular-13-2026",
+        "relation": "refers_to",
+        "raw_text": "বিআরপিডি-১ সার্কুলার নং-১৩/২০২৬",
+        "raw_text_en": "BRPD-1 Circular No. 13/2026",
+        "context_en": "Term loan wage assistance for active export-oriented RMG factories shall be extended under BRPD-1 Circular No. 13/2026, including compliance with paragraph 9(ga).",
+        "is_stub": false
+      }
+    ],
     "fid-circular-letter-01-2026": [],
     "dmd-circular-letter-08-2026": [],
     "brpd-1-circular-letter-19-2026": [],
@@ -73465,7 +74296,17 @@
     "brpd-2-circular-letter-03-2026": [],
     "psd-2-circular-letter-02-2026": [],
     "brpd-1-circular-letter-10-2026": [],
-    "brpd-1-circular-08-2026": [],
+    "brpd-1-circular-08-2026": [
+      {
+        "from": "brpd-1-circular-letter-42-2026",
+        "to": "brpd-1-circular-08-2026",
+        "relation": "refers_to",
+        "raw_text": "বিআরপিডি-১ সার্কুলার নং ০৮, তারিখ: ১১ মার্চ ২০২৬",
+        "raw_text_en": "BRPD-1 Circular No. 08, dated March 11, 2026",
+        "context_en": "Reinforces mandatory e-KYC identity verification, NID check, biometric authentication, and risk grading under BRPD-1 Circular No. 08/2026.",
+        "is_stub": false
+      }
+    ],
     "brpd-1-circular-07-2026": [],
     "brpd-2-circular-letter-02-2026": [],
     "feod-1-circular-letter-01-2026": [],
@@ -74323,7 +75164,17 @@
     "dfim-circular-letter-04-2025": [],
     "dfim-circular-letter-03-2025": [],
     "sfd-circular-letter-02-2025": [],
-    "smespd-master-circular-01-2025": [],
+    "smespd-master-circular-01-2025": [
+      {
+        "from": "smedp-2-circular-01-2026",
+        "to": "smespd-master-circular-01-2025",
+        "relation": "refers_to",
+        "raw_text": "এসএমইএসপিডি সার্কুলার নং-০১, তারিখ: ১৭ মার্চ ২০২৫",
+        "raw_text_en": "SMESPD Circular No. 01, dated March 17, 2025",
+        "context_en": "CMSME definition and maximum per-borrower loan limits under paragraph 2.1 of SMESPD Circular No. 01/2025 govern refinancing eligibility under SMEDP-2 Phase-2.",
+        "is_stub": false
+      }
+    ],
     "fid-circular-letter-01-2025": [],
     "brpd-circular-letter-06-2025": [],
     "dos-circular-01-2025": [],
@@ -76158,6 +77009,15 @@
     "brpd-circular-letter-04-2020": [],
     "brpd-circular-02-2020": [
       {
+        "from": "brpd-1-circular-19-2026",
+        "to": "brpd-circular-02-2020",
+        "relation": "refers_to",
+        "raw_text": "বিআরপিডি সার্কুলার নং-02/2020",
+        "raw_text_en": "বিআরপিডি সার্কুলার নং-02/2020",
+        "context_en": "পৃষ্ঠা ১ **২.৫.** বিআরপিডি সার্কুলার নং-০২/২০২০, বিএফআইইউ সার্কুলার নং-১০/২০১৪ ও সময় সময় এ কার্যালয় কর্তৃক জারিকৃত এতদ্সংক্রান্ত নির্দেশনা অনুযায়ী লকার সেবা গ্রহণে ইচ্ছুক গ্রাহকের KYC (Know Your Customer) এবং Customer Due Diligence (CDD) যথাযথভাবে সম্পাদন করতে হবে।",
+        "is_stub": false
+      },
+      {
         "from": "fepd-2-circular-12-2026",
         "to": "brpd-circular-02-2020",
         "relation": "refers_to",
@@ -76646,7 +77506,17 @@
     "fepd-circular-06-2018": [],
     "fepd-circular-05-2018": [],
     "fepd-circular-04-2018": [],
-    "fepd-circular-03-2018": [],
+    "fepd-circular-03-2018": [
+      {
+        "from": "fepd-1-circular-44-2026",
+        "to": "fepd-circular-03-2018",
+        "relation": "amends",
+        "raw_text": "এফই সার্কুলার নম্বর ০৩, তারিখ: ফেব্রুয়ারি ০৮, ২০১৮",
+        "raw_text_en": "FE Circular No. 03, dated February 08, 2018",
+        "context_en": "Includes Semiconductor Design Service under sub-paragraph 3(kha) ITES list and adds BSIA to Form-B certification under FE Circular No. 03/2018.",
+        "is_stub": false
+      }
+    ],
     "brpd-circular-letter-02-2018-20180207": [],
     "fepd-circular-letter-02-2018": [],
     "ismc-circular-01-2018": [],
@@ -76771,7 +77641,17 @@
     "fepd-circular-31-2017": [],
     "dos-circular-letter-22-2017": [],
     "fepd-circular-letter-13-2017": [],
-    "fepd-circular-30-2017": [],
+    "fepd-circular-30-2017": [
+      {
+        "from": "fepd-circular-03-2018",
+        "to": "fepd-circular-30-2017",
+        "relation": "refers_to",
+        "raw_text": "এফই সার্কুলার নং ৩০, তারিখ আগষ্ট ১৬, ২০১৭",
+        "raw_text_en": "FE Circular No. 30, dated August 16, 2017",
+        "context_en": "Before processing claims, AD banks must verify no overdue un-repatriated export proceeds via BB Online Export Monitoring System per FE Circular No. 30 dated August 16, 2017.",
+        "is_stub": false
+      }
+    ],
     "feid-circular-letter-02-2017": [],
     "fepd-circular-29-2017": [],
     "sfd-circular-letter-04-2017": [],
@@ -77848,7 +78728,17 @@
     "fepd-circular-14-2012": [],
     "psd-circular-04-2012": [],
     "fepd-circular-13-2012": [],
-    "fepd-circular-12-2012": [],
+    "fepd-circular-12-2012": [
+      {
+        "from": "fepd-circular-03-2018",
+        "to": "fepd-circular-12-2012",
+        "relation": "refers_to",
+        "raw_text": "এফই সার্কুলার নং ১২, তারিখ ডিসেম্বর ২০, ২০১২",
+        "raw_text_en": "FE Circular No. 12, dated December 20, 2012",
+        "context_en": "Rules for submitting subsidy claims across multiple shipments under a single export follow FE Circular No. 12 dated December 20, 2012.",
+        "is_stub": false
+      }
+    ],
     "dfim-circular-12-2012": [],
     "fepd-circular-letter-29-2012": [],
     "dos-circular-letter-22-2012": [],
@@ -78072,7 +78962,17 @@
     "dfim-circular-05-2011": [],
     "acd-circular-03-2011": [],
     "fepd-circular-13-2011": [],
-    "fepd-circular-12-2011": [],
+    "fepd-circular-12-2011": [
+      {
+        "from": "fepd-1-circular-47-2026",
+        "to": "fepd-circular-12-2011",
+        "relation": "amends",
+        "raw_text": "এফই সার্কুলার নম্বর ১২, তারিখ: জুলাই ১৭, ২০১১",
+        "raw_text_en": "FE Circular No. 12, dated July 17, 2011",
+        "context_en": "Substitutes paragraph (gha) of FE Circular No. 12 dated July 17, 2011 governing export subsidy/cash assistance for jute goods.",
+        "is_stub": false
+      }
+    ],
     "fepd-circular-11-2011": [],
     "dfim-circular-letter-11-2011": [],
     "dfim-circular-letter-10-2011": [],
@@ -78581,7 +79481,17 @@
     "dfim-circular-letter-04-2008": [],
     "fepd-circular-01-2008": [],
     "acspd-circular-01-2008": [],
-    "brpd-circular-02-2008": [],
+    "brpd-circular-02-2008": [
+      {
+        "from": "brpd-1-circular-19-2026",
+        "to": "brpd-circular-02-2008",
+        "relation": "refers_to",
+        "raw_text": "বিআরপিডি সার্কুলার নং-02/2008",
+        "raw_text_en": "বিআরপিডি সার্কুলার নং-02/2008",
+        "context_en": "লকারের নিরাপত্তা নিশ্চিতকরণের লক্ষ্যে বিআরপিডি সার্কুলার নং-০২/২০০৮ এবং সময় সময় বাংলাদেশ ব্যাংক কর্তৃক জারিকৃত নির্দেশনাসমূহ অবশ্যই অনুসরণ করতে হবে।",
+        "is_stub": false
+      }
+    ],
     "dfim-circular-02-2008": [],
     "dfim-circular-01-2008": [],
     "brpd-circular-01-2008": [],
@@ -79054,6 +79964,26 @@
     "dbod-circular-01-2002": [],
     "dbod-circular-letter-01-2002": [],
     "cib-circular-01-2000": [],
+    "stub-bfiu-circular-14-2013": [
+      {
+        "from": "bfiu-master-circular-16-2015",
+        "to": "stub-bfiu-circular-14-2013",
+        "relation": "amends",
+        "raw_text": "বিএফআইইউ সার্কুলার নং- 14, dated 14 জুলাই, 2013",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং- 14, dated 14 জুলাই, 2013",
+        "context_en": "বিএফআইইউ সার্কুলার নং- ১৪ জুলাই, ২০১৩ সন্ত্রাস বিরোধী (সংশোধন) আইন, ২০১৩ জারী ০৭ প্রসঙ্গে।",
+        "is_stub": true
+      },
+      {
+        "from": "bfiu-master-circular-12-2015",
+        "to": "stub-bfiu-circular-14-2013",
+        "relation": "amends",
+        "raw_text": "বিএফআইইউ সার্কুলার নং- 14, dated 14 জুলাই, 2013",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং- 14, dated 14 জুলাই, 2013",
+        "context_en": "বিএফআইইউ সার্কুলার নং- ১৪ জুলাই, ২০১৩ সন্ত্রাস বিরোধী (সংশোধন) আইন, ২০১৩ জারী প্রসঙ্গে।",
+        "is_stub": true
+      }
+    ],
     "stub-bfiu-circular-08": [
       {
         "from": "aml-circular-19-2008",
@@ -79071,6 +80001,72 @@
         "raw_text": "AML circular no-08",
         "raw_text_en": "AML circular no-08",
         "context_en": "Please refer to AML circular no-08 issued on 21-12-2005 on the above subject.",
+        "is_stub": true
+      }
+    ],
+    "stub-bfiu-circular-09-2015": [
+      {
+        "from": "bfiu-master-circular-12-2015",
+        "to": "stub-bfiu-circular-09-2015",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার 09, dated 09 এপ্রিল, 2015",
+        "raw_text_en": "বিএফআইইউ সার্কুলার 09, dated 09 এপ্রিল, 2015",
+        "context_en": "বিএফআইইউ সার্কুলার ০৯ এপ্রিল, ২০১৫ মানিলন্ডারিং প্রতিরোধ বিধিমালা, ২০১৩ এবং সন্ত্রাস লেটার-০৩/২০১৫ বিরোধী বিধিমালা, ২০১৩ জারী প্রসঙ্গে।",
+        "is_stub": true
+      }
+    ],
+    "stub-bfiu-circular-letter-09-2015": [
+      {
+        "from": "bfiu-master-circular-18-2015",
+        "to": "stub-bfiu-circular-letter-09-2015",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার লেটার 09, dated 09 এপ্রিল, 2015",
+        "raw_text_en": "বিএফআইইউ সার্কুলার লেটার 09, dated 09 এপ্রিল, 2015",
+        "context_en": "বিএফআইইউ সার্কুলার লেটার ০৯ এপ্রিল, ২০১৫ মানিলন্ডারিং প্রতিরোধ বিধিমালা, ২০১৩ এবং সন্ত্রাস নং-০৩/২০১৫ বিরোধী বিধিমালা, ২০১৩ প্রসঙ্গে 13| অনুচ্ছেদ ১২ এ উল্লিখিত সার্কুলার ও সার্কুলার লেটার ব্যতীত এ সার্কুলার জারীর পূর্বে পুঁজি বাজার সংশ্লিষ্ট প্রতিষ্ঠানসমূহের জন্য বিএফআইইউ কর্ত...",
+        "is_stub": true
+      }
+    ],
+    "stub-bfiu-circular-01-2012": [
+      {
+        "from": "bfiu-circular-02-2012",
+        "to": "stub-bfiu-circular-01-2012",
+        "relation": "repeals",
+        "raw_text": "বিএফআইইউ সার্কুলার নং-1/2012",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং-1/2012",
+        "context_en": "**০৩.** গত ৩০ জানুয়ারি, ২০১২ তারিখে বাংলাদেশ ফাইন্যান্সিয়াল ইন্টেলিজেন্স ইউনিট হতে জারীকৃত মানিলন্ডারিং প্রতিরোধ অধ্যাদেশ ,২০১২ ও সন্ত্রাস বিরোধী (সংশোধন) অধ্যাদেশ, ২০১২ বিষয়ক বিএফআইইউ সার্কুলার নং-১/২০১২ এতদসংগে বাতিল বলে গণ্য হবে।",
+        "is_stub": true
+      }
+    ],
+    "stub-bfiu-circular-15-2012": [
+      {
+        "from": "bfiu-master-circular-16-2015",
+        "to": "stub-bfiu-circular-15-2012",
+        "relation": "amends",
+        "raw_text": "বিএফআইইউ সার্কুলার নং- 15, dated 15 মার্চ, 2012",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং- 15, dated 15 মার্চ, 2012",
+        "context_en": "লেটার-০১ ২০১২ বিএফআইইউ সার্কুলার নং- ১৫ মার্চ, ২০১২ মানিলন্ডারিং প্রতিরোধ আইন, ২০১২ ও সন্ত্রাস ০২ বিরোধী (সংশোধন) আইন, ২০১২ জারী প্রসঙ্গে।",
+        "is_stub": true
+      }
+    ],
+    "stub-bfiu-circular-16-2012": [
+      {
+        "from": "bfiu-master-circular-12-2015",
+        "to": "stub-bfiu-circular-16-2012",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার নং- 16, dated 16 সেপ্টেম্বর, 2012",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং- 16, dated 16 সেপ্টেম্বর, 2012",
+        "context_en": "বিএফআইইউ সার্কুলার নং- ১৬ সেপ্টেম্বর, ২০১২ আর্থিক প্রতিষ্ঠানের জন্য Guidance Notes on ০৪ Prevention of Money Laundering and Terrorist Financing জারীকরণ প্রসংগে।",
+        "is_stub": true
+      }
+    ],
+    "stub-bfiu-circular-30-2012": [
+      {
+        "from": "bfiu-master-circular-12-2015",
+        "to": "stub-bfiu-circular-30-2012",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার 30, dated 30 জানুয়ারি, 2012",
+        "raw_text_en": "বিএফআইইউ সার্কুলার 30, dated 30 জানুয়ারি, 2012",
+        "context_en": "বিএফআইইউ সার্কুলার ৩০ জানুয়ারি, ২০১২ বিএফআইইউ নামকরণ প্রসঙ্গে।",
         "is_stub": true
       }
     ],
@@ -79096,6 +80092,17 @@
         "is_stub": true
       }
     ],
+    "stub-bfiu-circular-06": [
+      {
+        "from": "bfiu-master-circular-18-2015",
+        "to": "stub-bfiu-circular-06",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার-6",
+        "raw_text_en": "বিএফআইইউ সার্কুলার-6",
+        "context_en": "এছাড়াও, এ সার্কুলারে বর্ণিত নির্দেশনার বিশদ ব্যাখ্যার ক্ষেত্রে বিগত ৩০/১২/২০১২ তারিখে বিএফআইইউ সার্কুলার-৬ এর মাধ্যমে জারীকৃত গাইডলাইন্সের বিধানাবলীও অনুসরণ করতে হবে।",
+        "is_stub": true
+      }
+    ],
     "stub-bfiu-circular-07": [
       {
         "from": "aml-circular-19-2008",
@@ -79104,6 +80111,17 @@
         "raw_text": "AML circular no. 07",
         "raw_text_en": "AML circular no. 07",
         "context_en": "adversely. **03.** The following instruction in addition to the instructions of AML circular no. 07 shall have to be followed: - **(Ka)** Enhanced due diligence shall have to be ensured regarding respondent banks that maintain corresponden",
+        "is_stub": true
+      }
+    ],
+    "stub-bfiu-circular-24": [
+      {
+        "from": "bfiu-circular-letter-01-2021",
+        "to": "stub-bfiu-circular-24",
+        "relation": "refers_to",
+        "raw_text": "বিএফআইইউ সার্কুলার নং-24",
+        "raw_text_en": "বিএফআইইউ সার্কুলার নং-24",
+        "context_en": "শিরোনামোক্ত বিষয়ে এ ইউনিট কর্তৃক ১০ ডিসেম্বর ২০১৯ তারিখে জারীকৃত বিএফআইইউ সার্কুলার নং-২৪ এর প্রতি আপনাদের দৃষ্টি আকর্ষণ করা যাচ্ছে।",
         "is_stub": true
       }
     ],
@@ -79126,6 +80144,17 @@
         "raw_text": "BFIU Circular Letter No. 1",
         "raw_text_en": "BFIU Circular Letter No. 1",
         "context_en": "Cancellation of BFIU Circular Letter No. 1",
+        "is_stub": true
+      }
+    ],
+    "stub-brpd-circular-02": [
+      {
+        "from": "brpd-1-circular-19-2026",
+        "to": "stub-brpd-circular-02",
+        "relation": "refers_to",
+        "raw_text": "বিআরপিডি সার্কুলার নং-2",
+        "raw_text_en": "বিআরপিডি সার্কুলার নং-2",
+        "context_en": "এছাড়াও, ৩১/০১/২০০৮ তারিখে জারিকৃত বিআরপিডি সার্কুলার নং-২ এর মাধ্যমে লকারের যথাযথ নিরাপত্তা বিধানে করণীয় বিষয়ে দিকনির্দেশনা প্রদান করা হয়েছে।",
         "is_stub": true
       }
     ],
@@ -79324,6 +80353,13 @@
         "depth": 0,
         "direction": "self",
         "is_stub": false
+      },
+      {
+        "slug": "stub-bfiu-circular-24",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": true
       }
     ],
     "bfiu-circular-26-2020": [
@@ -79449,6 +80485,34 @@
         "direction": "ancestor",
         "relation_to_next": "amends",
         "is_stub": false
+      },
+      {
+        "slug": "aml-circular-10-2006",
+        "depth": 2,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": false
+      },
+      {
+        "slug": "stub-bfiu-circular-08",
+        "depth": 3,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": true
+      },
+      {
+        "slug": "aml-circular-08-2005",
+        "depth": 3,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": false
+      },
+      {
+        "slug": "aml-circular-09-2005",
+        "depth": 3,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": false
       }
     ],
     "bfiu-circular-letter-02-2017": [
@@ -79456,6 +80520,13 @@
         "slug": "bfiu-circular-letter-02-2017",
         "depth": 0,
         "direction": "self",
+        "is_stub": false
+      },
+      {
+        "slug": "aml-circular-16-2008",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
         "is_stub": false
       }
     ],
@@ -79471,6 +80542,34 @@
         "slug": "bfiu-circular-letter-01-2017",
         "depth": 0,
         "direction": "self",
+        "is_stub": false
+      },
+      {
+        "slug": "aml-circular-10-2006",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": false
+      },
+      {
+        "slug": "stub-bfiu-circular-08",
+        "depth": 2,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": true
+      },
+      {
+        "slug": "aml-circular-08-2005",
+        "depth": 2,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": false
+      },
+      {
+        "slug": "aml-circular-09-2005",
+        "depth": 2,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
         "is_stub": false
       }
     ],
@@ -79496,6 +80595,41 @@
         "depth": 0,
         "direction": "self",
         "is_stub": false
+      },
+      {
+        "slug": "bfiu-circular-02-2012",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "amends",
+        "is_stub": false
+      },
+      {
+        "slug": "stub-bfiu-circular-01-2012",
+        "depth": 2,
+        "direction": "ancestor",
+        "relation_to_next": "repeals",
+        "is_stub": true
+      },
+      {
+        "slug": "bfiu-circular-07-2013",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "amends",
+        "is_stub": false
+      },
+      {
+        "slug": "stub-bfiu-circular-letter-09-2015",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": true
+      },
+      {
+        "slug": "stub-bfiu-circular-06",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": true
       }
     ],
     "bfiu-circular-17-2015": [
@@ -79511,6 +80645,27 @@
         "slug": "bfiu-master-circular-16-2015",
         "depth": 0,
         "direction": "self",
+        "is_stub": false
+      },
+      {
+        "slug": "stub-bfiu-circular-15-2012",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "amends",
+        "is_stub": true
+      },
+      {
+        "slug": "stub-bfiu-circular-14-2013",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "amends",
+        "is_stub": true
+      },
+      {
+        "slug": "bfiu-circular-30-2026",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
         "is_stub": false
       }
     ],
@@ -79536,6 +80691,27 @@
         "depth": 0,
         "direction": "self",
         "is_stub": false
+      },
+      {
+        "slug": "bfiu-circular-09-2013",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": false
+      },
+      {
+        "slug": "aml-circular-27-2011",
+        "depth": 2,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": false
+      },
+      {
+        "slug": "aml-circular-26-2010",
+        "depth": 3,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": false
       }
     ],
     "bfiu-circular-letter-04-2015": [
@@ -79560,6 +80736,48 @@
         "depth": 0,
         "direction": "self",
         "is_stub": false
+      },
+      {
+        "slug": "bfiu-circular-02-2012",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "amends",
+        "is_stub": false
+      },
+      {
+        "slug": "stub-bfiu-circular-01-2012",
+        "depth": 2,
+        "direction": "ancestor",
+        "relation_to_next": "repeals",
+        "is_stub": true
+      },
+      {
+        "slug": "stub-bfiu-circular-14-2013",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "amends",
+        "is_stub": true
+      },
+      {
+        "slug": "stub-bfiu-circular-30-2012",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": true
+      },
+      {
+        "slug": "stub-bfiu-circular-16-2012",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": true
+      },
+      {
+        "slug": "stub-bfiu-circular-09-2015",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": true
       }
     ],
     "bfiu-circular-11-2015": [
@@ -79650,6 +80868,13 @@
     ],
     "bfiu-circular-07-2013": [
       {
+        "slug": "bfiu-master-circular-18-2015",
+        "depth": 1,
+        "direction": "successor",
+        "relation_to_next": "amends",
+        "is_stub": false
+      },
+      {
         "slug": "bfiu-circular-07-2013",
         "depth": 0,
         "direction": "self",
@@ -79713,10 +80938,31 @@
     ],
     "bfiu-circular-02-2012": [
       {
+        "slug": "bfiu-master-circular-18-2015",
+        "depth": 1,
+        "direction": "successor",
+        "relation_to_next": "amends",
+        "is_stub": false
+      },
+      {
+        "slug": "bfiu-master-circular-12-2015",
+        "depth": 1,
+        "direction": "successor",
+        "relation_to_next": "amends",
+        "is_stub": false
+      },
+      {
         "slug": "bfiu-circular-02-2012",
         "depth": 0,
         "direction": "self",
         "is_stub": false
+      },
+      {
+        "slug": "stub-bfiu-circular-01-2012",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "repeals",
+        "is_stub": true
       }
     ],
     "aml-circular-29-2011": [
@@ -80124,6 +81370,13 @@
         "depth": 0,
         "direction": "self",
         "is_stub": false
+      },
+      {
+        "slug": "fepd-circular-12-2011",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "amends",
+        "is_stub": false
       }
     ],
     "brpd-1-circular-letter-43-2026": [
@@ -80131,6 +81384,13 @@
         "slug": "brpd-1-circular-letter-43-2026",
         "depth": 0,
         "direction": "self",
+        "is_stub": false
+      },
+      {
+        "slug": "brpd-1-circular-13-2026",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
         "is_stub": false
       }
     ],
@@ -80155,6 +81415,13 @@
         "slug": "smedp-2-circular-01-2026",
         "depth": 0,
         "direction": "self",
+        "is_stub": false
+      },
+      {
+        "slug": "smespd-master-circular-01-2025",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
         "is_stub": false
       }
     ],
@@ -80915,6 +82182,13 @@
         "depth": 0,
         "direction": "self",
         "is_stub": false
+      },
+      {
+        "slug": "brpd-1-circular-08-2026",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": false
       }
     ],
     "brpd-2-circular-letter-20-2026": [
@@ -81433,6 +82707,34 @@
         "slug": "brpd-1-circular-19-2026",
         "depth": 0,
         "direction": "self",
+        "is_stub": false
+      },
+      {
+        "slug": "stub-brpd-circular-02",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": true
+      },
+      {
+        "slug": "brpd-circular-02-2020",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": false
+      },
+      {
+        "slug": "bfiu-master-circular-10-2014",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": false
+      },
+      {
+        "slug": "brpd-circular-02-2008",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
         "is_stub": false
       }
     ],
@@ -82146,6 +83448,20 @@
         "depth": 0,
         "direction": "self",
         "is_stub": false
+      },
+      {
+        "slug": "smespd-circular-04-2026",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "amends",
+        "is_stub": false
+      },
+      {
+        "slug": "smespd-circular-letter-04-2026",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": false
       }
     ],
     "fepd-1-circular-45-2026": [
@@ -82169,6 +83485,27 @@
         "slug": "fepd-1-circular-44-2026",
         "depth": 0,
         "direction": "self",
+        "is_stub": false
+      },
+      {
+        "slug": "fepd-circular-03-2018",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "amends",
+        "is_stub": false
+      },
+      {
+        "slug": "fepd-circular-12-2012",
+        "depth": 2,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": false
+      },
+      {
+        "slug": "fepd-circular-30-2017",
+        "depth": 2,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
         "is_stub": false
       }
     ],
@@ -90266,6 +91603,13 @@
       }
     ],
     "smespd-circular-04-2026": [
+      {
+        "slug": "smespd-circular-letter-05-2026",
+        "depth": 1,
+        "direction": "successor",
+        "relation_to_next": "amends",
+        "is_stub": false
+      },
       {
         "slug": "smespd-circular-04-2026",
         "depth": 0,
@@ -109716,9 +111060,30 @@
     ],
     "fepd-circular-03-2018": [
       {
+        "slug": "fepd-1-circular-44-2026",
+        "depth": 1,
+        "direction": "successor",
+        "relation_to_next": "amends",
+        "is_stub": false
+      },
+      {
         "slug": "fepd-circular-03-2018",
         "depth": 0,
         "direction": "self",
+        "is_stub": false
+      },
+      {
+        "slug": "fepd-circular-12-2012",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": false
+      },
+      {
+        "slug": "fepd-circular-30-2017",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
         "is_stub": false
       }
     ],
@@ -119706,6 +121071,13 @@
     ],
     "fepd-circular-12-2011": [
       {
+        "slug": "fepd-1-circular-47-2026",
+        "depth": 1,
+        "direction": "successor",
+        "relation_to_next": "amends",
+        "is_stub": false
+      },
+      {
         "slug": "fepd-circular-12-2011",
         "depth": 0,
         "direction": "self",
@@ -127165,14 +128537,14 @@
     "bfiu-circular-09-2013": "active",
     "bfiu-circular-letter-04-2013": "active",
     "bfiu-circular-08-2013": "active",
-    "bfiu-circular-07-2013": "active",
+    "bfiu-circular-07-2013": "amended",
     "bfiu-circular-06-2012": "active",
     "bfiu-circular-05-2012": "active",
     "bfiu-circular-letter-03-2012": "active",
     "bfiu-circular-04-2012": "active",
     "bfiu-circular-03-2012": "active",
     "bfiu-circular-letter-02-2012": "active",
-    "bfiu-circular-02-2012": "active",
+    "bfiu-circular-02-2012": "amended",
     "aml-circular-29-2011": "active",
     "aml-circular-28-2011": "active",
     "aml-circular-27-2011": "active",
@@ -127415,7 +128787,7 @@
     "fepd-1-circular-11-2026": "active",
     "brd-circular-01-2026-20260610": "active",
     "fepd-2-circular-04-2026": "active",
-    "smespd-circular-04-2026": "active",
+    "smespd-circular-04-2026": "amended",
     "sfd-circular-03-2026": "active",
     "acd-1-circular-01-2026": "active",
     "sfd-circular-02-2026": "active",
@@ -129819,7 +131191,7 @@
     "fepd-circular-06-2018": "active",
     "fepd-circular-05-2018": "active",
     "fepd-circular-04-2018": "active",
-    "fepd-circular-03-2018": "active",
+    "fepd-circular-03-2018": "amended",
     "brpd-circular-letter-02-2018-20180207": "active",
     "fepd-circular-letter-02-2018": "active",
     "ismc-circular-01-2018": "active",
@@ -131052,7 +132424,7 @@
     "dfim-circular-05-2011": "active",
     "acd-circular-03-2011": "active",
     "fepd-circular-13-2011": "active",
-    "fepd-circular-12-2011": "active",
+    "fepd-circular-12-2011": "amended",
     "fepd-circular-11-2011": "active",
     "dfim-circular-letter-11-2011": "active",
     "dfim-circular-letter-10-2011": "active",
@@ -131976,12 +133348,22 @@
     "dbod-circular-01-2002": "active",
     "dbod-circular-letter-01-2002": "active",
     "cib-circular-01-2000": "active",
+    "stub-bfiu-circular-14-2013": "unknown",
     "stub-bfiu-circular-08": "unknown",
+    "stub-bfiu-circular-09-2015": "unknown",
+    "stub-bfiu-circular-letter-09-2015": "unknown",
+    "stub-bfiu-circular-01-2012": "unknown",
+    "stub-bfiu-circular-15-2012": "unknown",
+    "stub-bfiu-circular-16-2012": "unknown",
+    "stub-bfiu-circular-30-2012": "unknown",
     "stub-fid-circular-letter-06-2002": "unknown",
     "stub-bfiu-circular-02": "unknown",
+    "stub-bfiu-circular-06": "unknown",
     "stub-bfiu-circular-07": "unknown",
+    "stub-bfiu-circular-24": "unknown",
     "stub-bfiu-circular-26": "unknown",
     "stub-bfiu-circular-letter-01": "unknown",
+    "stub-brpd-circular-02": "unknown",
     "stub-dos-circular-letter-20": "unknown",
     "stub-fepd-circular-39": "unknown",
     "stub-fepd-circular-47": "unknown",
@@ -131989,14 +133371,14 @@
   },
   "stats": {
     "total_circulars": 4864,
-    "total_stubs": 10,
-    "total_edges": 216,
+    "total_stubs": 20,
+    "total_edges": 247,
     "by_status": {
-      "active": 4850,
-      "amended": 13,
+      "active": 4845,
+      "amended": 18,
       "superseded": 0,
       "repealed": 1,
-      "unknown": 10
+      "unknown": 20
     }
   }
 }

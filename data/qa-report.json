@@ -1,9 +1,29 @@
 {
-  "generated_at": "2026-12-25T11:25:42.190Z",
+  "generated_at": "2026-12-25T10:54:37.558Z",
   "total_circulars": 4864,
-  "circulars_with_warnings": 2,
-  "total_warnings": 2,
+  "circulars_with_warnings": 6,
+  "total_warnings": 8,
   "entries": [
+    {
+      "slug": "fepd-circular-03-2018",
+      "title_en": "FEPD Circular No. 03: Export subsidy against export of Software, ITES and Hardware.",
+      "warnings": [
+        "Translation length ratio is low (0.50: 1245 EN words vs 2504 original words) — check for summarization or omitted clauses.",
+        "Missing numerals in English translation: 18, 9530142, 11."
+      ],
+      "human_reviewed": true,
+      "model": "verified-literal-translation"
+    },
+    {
+      "slug": "ibrpd-circular-02-2026",
+      "title_en": "IBRPD Circular No. 02: Regarding issuance of uniform ‘Shariah complied Personal Guarantee Form’",
+      "warnings": [
+        "Translation length ratio is low (0.53: 975 EN words vs 1828 original words) — check for summarization or omitted clauses.",
+        "Missing numerals in English translation: 55093713."
+      ],
+      "human_reviewed": true,
+      "model": "verified-literal-translation"
+    },
     {
       "slug": "fe-circular-14-2008",
       "title_en": "FE Circular No. 14: Amendmant of FE Circular No-13, Date: 20-09-2008",
@@ -21,6 +41,24 @@
       ],
       "human_reviewed": false,
       "model": "local-pdf-extract"
+    },
+    {
+      "slug": "smedp-2-circular-01-2026",
+      "title_en": "SMEDP-2 Circular No. 01: CMSME Refinance Scheme Under SMEDP-2",
+      "warnings": [
+        "Missing numerals in English translation: 88, 47113322, 129."
+      ],
+      "human_reviewed": true,
+      "model": "verified-literal-translation"
+    },
+    {
+      "slug": "smespd-circular-letter-05-2026",
+      "title_en": "SMESPD Circular Letter No. 05: Interest Rate Refixation of CMSME Working Capital Refinance Fund",
+      "warnings": [
+        "Missing numerals in English translation: 1000, 18, 1433, 9530502."
+      ],
+      "human_reviewed": true,
+      "model": "verified-literal-translation"
     },
     {
       "slug": "abd-circular-01-2025",
@@ -1217,21 +1255,21 @@
       "title_en": "AML Circular No 15: Instruction to be followed regarding compliance of Self Assessment and Independent Testing Procedures Under Para 6.5 and 6.6 respectively of Guidance Notes on Prevention of Money Laundering.",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "aml-circular-16-2008",
       "title_en": "AML Circular No 16: Money Laundaring Prevention Ordinance, 2008",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "aml-circular-17-2008",
       "title_en": "AML Circular No. 17: Anti Terrorism Ordinance, 2008",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "aml-circular-18-2008",
@@ -1259,14 +1297,14 @@
       "title_en": "AML Circular No. 21: \"Money Laundering Prevention Act, 2009\"",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "aml-circular-22-2009",
       "title_en": "AML Circular No. 22: \"Anti Terrorism Act, 2009\"",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "aml-circular-23-2010",
@@ -1301,14 +1339,14 @@
       "title_en": "AML Circular No. 28: Guidance notes on AML&CFT for insurance companies",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "aml-circular-29-2011",
       "title_en": "AML Circular No. 29: Guidance notes on anti money laundering and combating financing of terrorism for money changers",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "amld-circular-01-2026",
@@ -1322,7 +1360,7 @@
       "title_en": "BFIU Circular No. 02: Regarding \"Money Laundering Prevention Act, 2012\" and Amendment of \"Anti Terrorism Act, 2012\"",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-03-2012",
@@ -1343,7 +1381,7 @@
       "title_en": "BFIU Circular No.05: Instructions to be followed for international and domestic wire transfer",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-06-2012",
@@ -1357,14 +1395,14 @@
       "title_en": "BFIU Circular No. 07: Anti Terrorism (Amendment) Act, 2013",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-08-2013",
       "title_en": "BFIU Circular No. 08: Guidelines on Prevention of Money laundering & Combating Financing of Terrorism for Designated Non- Financial Businesses and Professions",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-09-2013",
@@ -1378,35 +1416,35 @@
       "title_en": "BFIU Circular No. 11: Submission of cash transaction report (CTR) - Financial Institutions",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-13-2015",
       "title_en": "BFIU Circular No. 13: Circular regarding Instructions to be followed by the real estate developer, dealer in precious metals or stones, trust and company service provider and lawyer, notary, other legal professional and accountant for the prevention of Money Laundering & Terrorist Financing",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-14-2015",
       "title_en": "BFIU Circular No. 14: Instructions to be followed by NGO/NPOs to comply with the provisions contained in MLPA, 2012 & ATA, 2009",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-15-2015",
       "title_en": "BFIU Circular No. 15: Instructions to be followed by Money Changers to comply with the provisions contained in MLPA, 2012 & ATA, 2009",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-17-2015",
       "title_en": "BFIU Circular No. 17: Instructions to be followed by co-operative societies on preventing money laundering & terrorist financing",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-19-2017",
@@ -1420,7 +1458,7 @@
       "title_en": "BFIU Circular No. 20: Instructions to be followed by the institutions engaged in the mobile financial services for prevention of money laundering, terrorist financing and proliferation financing.",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-21-2019",
@@ -1448,7 +1486,7 @@
       "title_en": "BFIU Circular No. 24: Regarding Guidelines for Prevention of Trade Based Money Laundering",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-25-2020",
@@ -1525,49 +1563,49 @@
       "title_en": "BFIU Circular Letter No. 01: Money Laundering and Terrorist Financing Risk Assessment Guidelines for Banking Sector",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-letter-01-2016",
       "title_en": "BFIU Circular Letter No. 01: Instructions to be followed for the compliance of Freezing Accounts of listed Individuals or Institutions and Other Issues under the Sanction List of Different Resolutions of United Nations Security Council",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-letter-01-2017",
       "title_en": "BFIU Circular Letter No. 01: Issuance of \"Uniform Account Opening Form & KYC Profile Form\" for Banks",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-letter-01-2018",
       "title_en": "BFIU Circular Letter No. 01: Instructions to be followed by the schedule banks for preserving secrecy of information.",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-letter-01-2019",
       "title_en": "BFIU Circular Letter No. 01: Regarding Money laundering Prevention Rules 2019",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-letter-01-2021",
       "title_en": "BFIU Circular Letter No. 01: Regarding extension of time to implement guidelines for prevention of Trade Based Money Laundering",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-letter-01-2022",
       "title_en": "BFIU Circular Letter No. 01: Regarding Account Opening in the Scheduled Banks by Non-Resident Bangladeshis",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-letter-01-2023",
@@ -1602,21 +1640,21 @@
       "title_en": "BFIU Circular Letter No. 2: Introduction of Uniform Account Opening Form & KYC Form for Financial Institutions",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-letter-02-2017",
       "title_en": "BFIU Circular Letter No. 02: Instructions to be followed by Insurance Companies to nominate Chief Anti Money Laundering Compliance Officer (CAMLCO)",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-letter-02-2018",
       "title_en": "BFIU Circular Letter No. 02: Instructions to be followed by the financial institutions for preserving secrecy of information.",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-letter-02-2024",
@@ -1644,14 +1682,14 @@
       "title_en": "BFIU Circular Letter No. 03: Circulation of Money Laundering Prevention Rules, 2013 and Anti Terrorism Rules, 2013",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-letter-03-2017",
       "title_en": "BFIU Circular Letter No. 03: Amendment of BFIU Circular Letter No-01/2017 Dated-16/01/2017",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-letter-03-2026",
@@ -1672,14 +1710,14 @@
       "title_en": "BFIU Circular Letter No. 04: Money Laundering and Terrorist Financing Risk Assessment Guidelines for Financial Institutions",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-letter-04-2017",
       "title_en": "BFIU Circular Letter No. 04: Issuance of \"Uniform KYC Profile Form\" for Insurance Companies.",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-letter-04-2026",
@@ -1693,14 +1731,14 @@
       "title_en": "BFIU Circular Letter No. 05: KYC Procedures for accounts opened before 30th April, 2002",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-letter-05-2015",
       "title_en": "BFIU Circular Letter No. 05: Issuance of Money Laundering & Terrorist Financing Risk Management Guidelines for Banks",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-circular-letter-05-2026",
@@ -1714,35 +1752,35 @@
       "title_en": "BFIU Circular Letter No. 06: Circulation of Money Laundering Prevention (Amendment) Act, 2015",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-master-circular-10-2014",
       "title_en": "BFIU Circular No. 10: Master Circular regarding Instructions to be followed by the Scheduled banks for the prevention of Money Laundering & Terrorist Financing",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "bfiu-master-circular-12-2015",
       "title_en": "BFIU Circular No. 12: Master Circular regarding Instructions to be followed by the Financial Institutions for the prevention of Money Laundering & Terrorist Financing",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-master-circular-16-2015",
       "title_en": "BFIU Circular No. 16: Master Circular regarding Instructions to be followed by the Insurance Companies on preventing Money Laundering & Terrorist Financing",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "bfiu-master-circular-18-2015",
       "title_en": "BFIU Circular No. 18: Master Circular regarding Instructions to be followed by Capital market Intermediaries on preventing Money Laundering & Terrorist Financing.",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bfiu-portal"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "brd-circular-01-2025",
@@ -1959,7 +1997,7 @@
       "title_en": "BRPD-1 Circular No. 19: Formulation of policies for the operation of safe deposit lockers by banking companies.",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "brpd-1-circular-letter-01-2026",
@@ -2252,15 +2290,15 @@
       "slug": "brpd-1-circular-letter-42-2026",
       "title_en": "BRPD-1 Circular Letter No. 42: Regarding Compliance with the Guidelines on Electronic Know Your Customer(e-KYC)",
       "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "human_reviewed": true,
+      "model": "verified-literal-translation"
     },
     {
       "slug": "brpd-1-circular-letter-43-2026",
       "title_en": "BRPD-1 Circular Letter No. 43: Special policy support for the financial protection (wage assistance) of the workers of active export-oriented readymade garments (RMG) industries",
       "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "human_reviewed": true,
+      "model": "verified-literal-translation"
     },
     {
       "slug": "brpd-2-circular-01-2026",
@@ -19949,7 +19987,7 @@
       "title_en": "FCRPD Circular Letter No. 22: List of Holidays for the Year 2027",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract"
     },
     {
       "slug": "fdipp-circular-letter-01-2026",
@@ -21390,8 +21428,8 @@
       "slug": "fepd-1-circular-44-2026",
       "title_en": "FEPD-1 Circular No. 44: Export subsidy/cash incentive against export of software, ITES (Information Technology Enabled Services) and hardware from Bangladesh.",
       "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-portal"
+      "human_reviewed": true,
+      "model": "verified-literal-translation"
     },
     {
       "slug": "fepd-1-circular-45-2026",
@@ -21411,8 +21449,8 @@
       "slug": "fepd-1-circular-47-2026",
       "title_en": "FEPD-1 Circular No. 47: Cash subsidy against export of jute goods",
       "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "human_reviewed": true,
+      "model": "verified-literal-translation"
     },
     {
       "slug": "fepd-1-circular-letter-01-2026",
@@ -22078,13 +22116,6 @@
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
-    },
-    {
-      "slug": "fepd-circular-03-2018",
-      "title_en": "FEPD Circular No. 03: Export subsidy against export of Software, ITES and Hardware.",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-portal"
     },
     {
       "slug": "fepd-circular-03-2019",
@@ -29997,13 +30028,6 @@
       "model": "local-pdf-extract"
     },
     {
-      "slug": "ibrpd-circular-02-2026",
-      "title_en": "IBRPD Circular No. 02: Regarding issuance of uniform ‘Shariah complied Personal Guarantee Form’",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "ibrpd-circular-03-2026",
       "title_en": "IBRPD Circular No. 03: Circular on Bai-Murabahah Financing",
       "warnings": [],
@@ -32986,13 +33010,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "smedp-2-circular-01-2026",
-      "title_en": "SMEDP-2 Circular No. 01: CMSME Refinance Scheme Under SMEDP-2",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "smedp-2-circular-letter-01-2020",
       "title_en": "SMEDP-2 Circular Letter No. 01: Reduction of Interest Rate under Second Small and Medium Sized Enterprise Development Project (SMEDP2).",
       "warnings": [],
@@ -33644,13 +33661,6 @@
       "model": "official-bb-catalog"
     },
     {
-      "slug": "smespd-circular-letter-05-2026",
-      "title_en": "SMESPD Circular Letter No. 05: Interest Rate Refixation of CMSME Working Capital Refinance Fund",
-      "warnings": [],
-      "human_reviewed": false,
-      "model": "official-bb-catalog"
-    },
-    {
       "slug": "smespd-circular-letter-06-2015",
       "title_en": "SMESPD Circular Letter No. 06: Regarding correction of Refinancing Fund for New Entrepreneurs in Cottage, Micro & Small sector",
       "warnings": [],
@@ -34047,7 +34057,7 @@
       "title_en": "STD Circular No. 04: Master Circular for Reporting SBS-1, SBS-2, SBS-3 and other Returns related to Money & Banking",
       "warnings": [],
       "human_reviewed": false,
-      "model": "official-bb-catalog"
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "trds-circular-01-2026",

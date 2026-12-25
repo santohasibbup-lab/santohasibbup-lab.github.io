@@ -9,6 +9,8 @@ import {
   getCircularProvenance,
   getDepartments,
   getTaxonomy,
+  hasBilingualTranslation,
+  hasExtractedFullText,
 } from '../../lib/data.js';
 
 const circulars = getAllCirculars();
@@ -110,6 +112,7 @@ const tierLabel = (tier: ReturnType<typeof getCircularProvenance>) => {
           <span class="mono">Provenance / content</span>
           <select id="cat-tier">
             <option value="">All tiers</option>
+            <option value="bilingual">Translated (EN + বাংলা)</option>
             <option value="full-text">Full text extracted</option>
             <option value="official-vaulted">Official PDF vaulted</option>
             <option value="official-portal">Official portal PDF link</option>
@@ -136,7 +139,7 @@ const tierLabel = (tier: ReturnType<typeof getCircularProvenance>) => {
               <span class="index-row__code">
                 {label}
                 <span style="display: block; color: var(--c-muted); font-size: 0.75rem;">
-                  {formatTypeLabel(c.key.type)} · {tierLabel(tier)}
+                  {formatTypeLabel(c.key.type)} · {tierLabel(tier)}{hasBilingualTranslation(c) ? ' · EN + বাংলা' : hasExtractedFullText(c) ? ' · Full text' : ''}
                 </span>
               </span>
               <span class="index-row__main">
@@ -179,6 +182,8 @@ const tierLabel = (tier: ReturnType<typeof getCircularProvenance>) => {
       original_language: string;
       provenance: string;
       has_full_text?: boolean;
+      has_bilingual_translation?: boolean;
+      extract_model?: string;
       topics: string[];
       tags: string[];
     }
@@ -268,8 +273,9 @@ const tierLabel = (tier: ReturnType<typeof getCircularProvenance>) => {
           if (sv && item.status !== sv) return false;
           if (yv && String(item.key.year) !== yv) return false;
           if (lv && item.original_language !== lv) return false;
+          if (pv === 'bilingual' && !item.has_bilingual_translation) return false;
           if (pv === 'full-text' && !item.has_full_text) return false;
-          if (pv && pv !== 'full-text' && item.provenance !== pv) return false;
+          if (pv && pv !== 'full-text' && pv !== 'bilingual' && item.provenance !== pv) return false;
           if (tv && !item.topics.some((t) => t === tv || t.startsWith(`${tv}/`))) return false;
           if (qv) {
             const hay = `${item.label} ${item.title_en} ${item.title_bn ?? ''} ${item.key.family} ${item.memo_no ?? ''} ${(item.tags || []).join(' ')}`.toLowerCase();
@@ -291,7 +297,7 @@ const tierLabel = (tier: ReturnType<typeof getCircularProvenance>) => {
                 <span class="index-row__code">
                   ${esc(c.label)}
                   <span style="display: block; color: var(--c-muted); font-size: 0.75rem;">
-                    ${esc(typeLabel(c.key.type))} · ${esc(provLabel(c.provenance))}${c.has_full_text ? ' · Full text' : ''}
+                    ${esc(typeLabel(c.key.type))} · ${esc(provLabel(c.provenance))}${c.has_bilingual_translation ? ' · EN + বাংলা' : c.has_full_text ? ' · Full text' : ''}
                   </span>
                 </span>
                 <span class="index-row__main">

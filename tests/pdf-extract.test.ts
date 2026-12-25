@@ -58,6 +58,12 @@ describe('isGarbledLegacyBangla', () => {
         'বাংলাদেশ ব্যাংকের বৈদেশিক মুদ্রা নীতি বিভাগ কর্তৃক জারিকৃত নির্দেশনা অনুযায়ী সকল তফসিলি ব্যাংককে সফটওয়্যার ও আইটিইএস রপ্তানির বিপরীতে নগদ সহায়তা প্রদানের বিষয়ে অবহিত করা যাচ্ছে।'
       )
     ).toBe(false);
+    // Shifted ToUnicode CMap font garble must be rejected
+    expect(
+      isGarbledLegacyBangla(
+        'এ঳এপরি ঳ার্কবরায করোয নাং-০৩/২০২৬ ২৮ অগ্রহায়ণ ১৪৩৩ র্ারযখ ১৩ ডিসেম্বর ২০২৬ ব্যফস্থা঩না ঩রযচারক/প্রধান রনফ বা঴ী কভবকর্বা ফাাংরাদেদ঱ কাম বযর্ ঳কর র্পর঳রর ব্যাাংক ও পাইন্যান্স ককাম্পারন।'
+      )
+    ).toBe(true);
   });
 });
 
@@ -143,6 +149,77 @@ describe('parseStructuredCircularText', () => {
         (r) => r.target.number === 3 && r.target.year === 2025 && r.relation === 'partially_amends'
       )
     ).toBe(true);
+  });
+
+  it('extracts Bangla circular memo no, subject, clauses, signatory, and predecessor citations', () => {
+    const { departments } = makeTempWorkspace();
+    const baseBnCircular = CircularSchema.parse({
+      slug: 'fepd-1-circular-44-2026',
+      key: { family: 'FEPD', issuer: 'FEPD-1', type: 'circular', number: 44, year: 2026 },
+      memo_no: null,
+      title_en: 'FEPD-1 Circular No. 44: Export subsidy for software and ITES',
+      title_bn: null,
+      date_issued: '2026-12-01',
+      date_effective: null,
+      original_language: 'bn',
+      addressees: ['Authorized Dealers'],
+      signatory: null,
+      body_en: 'placeholder',
+      body_original: 'placeholder',
+      summary_en: 'placeholder',
+      key_points_en: [],
+      annexures: [],
+      topics: ['export/cash-incentive'],
+      tags: ['fepd'],
+      applies_to: ['Scheduled banks'],
+      references: [],
+      status: 'active',
+      source: {
+        sha256: '',
+        pdf_path: '',
+        original_filename: 'dec012026fepd-144.pdf',
+        pages: 1,
+        official_pdf_urls: {
+          bangla: 'https://www.bb.org.bd/mediaroom/circulars/fepd/dec012026fepd-144.pdf',
+          portal_page: 'https://www.bb.org.bd/en/index.php/mediaroom/circular',
+        },
+        provenance_tier: 'official-portal-linked',
+      },
+      pipeline: {
+        model: 'official-bb-catalog',
+        prompt_version: 'bb-live-v1',
+        extracted_at: '2026-12-23T00:00:00.000Z',
+        qa_warnings: [],
+        human_reviewed: false,
+      },
+    });
+
+    const bnText = [
+      'ফরেন এক্সচেঞ্জ পলিসি ডিপার্টমেন্ট-১',
+      'বাংলাদেশ ব্যাংক',
+      'প্রধান কার্যালয়, ঢাকা',
+      'স্মারক নং: এফইপিডি-১(১৪৭)/২০২৬-৪৪',
+      'সকল অনুমোদিত ডিলার ব্যাংকের প্রধান কার্যালয়/প্রিন্সিপাল অফিস।',
+      'বিষয়: বাংলাদেশ হতে সফটওয়্যার, আইটিইএস ও হার্ডওয়্যার রপ্তানির বিপরীতে রপ্তানি ভর্তুকি প্রদান প্রসঙ্গে।',
+      'প্রিয় মহোদয়,',
+      'শিরোনামোক্ত বিষয়ে এফই সার্কুলার নম্বর ০৩, তারিখ: ফেব্রুয়ারি ০৮, ২০১৮ এবং এতদসংশ্লিষ্ট অন্যান্য সার্কুলারের প্রতি আপনাদের দৃষ্টি আকর্ষণ করা হলো।',
+      '০২। এফই সার্কুলার নম্বর ০৩/২০১৮ এর নির্দেশনা আংশিক সংশোধন করা হলো এবং অন্যান্য সকল নির্দেশনা অপরিবর্তিত থাকবে।',
+      '(ক) আবেদনসমূহ নির্ধারিত ফরমে দাখিল করতে হবে।',
+      'আপনাদের বিশ্বস্ত,',
+      'মোঃ রফিকুল ইসলাম',
+      'পরিচালক (এফইপিডি-১)',
+    ].join('\n');
+
+    const parsed = parseStructuredCircularText(bnText, baseBnCircular, departments);
+    expect(parsed).not.toBeNull();
+    expect(parsed!.is_bangla_body).toBe(true);
+    expect(parsed!.memo_no).toContain('এফইপিডি-১');
+    expect(parsed!.subject_bn).toContain('সফটওয়্যার');
+    expect(parsed!.body_original).toContain('**০২.**');
+    expect(parsed!.body_original).toContain('- **(ক)**');
+    expect(parsed!.signatory?.name).toContain('মোঃ রফিকুল ইসলাম');
+    expect(parsed!.signatory?.designation).toContain('পরিচালক');
+    expect(parsed!.references.some((r) => r.target.number === 3 && r.target.year === 2018)).toBe(true);
   });
 });
 

@@ -113,6 +113,8 @@ export function getCircularBySlug(slug: string): Circular | null {
 export function hasExtractedFullText(c: Circular): boolean {
   const isRichModel =
     c.pipeline.model === 'local-pdf-extract' ||
+    c.pipeline.model === 'local-pdf-extract-bn' ||
+    c.pipeline.model === 'verified-literal-translation' ||
     c.pipeline.model.startsWith('gemini') ||
     c.pipeline.model === 'official-pdf-attached';
   if (!isRichModel) return false;
@@ -122,7 +124,24 @@ export function hasExtractedFullText(c: Circular): boolean {
   ) {
     return false;
   }
-  return c.body_en.trim().length > 60;
+  return c.body_en.trim().length > 60 || c.body_original.trim().length > 60;
+}
+
+export function hasBilingualTranslation(c: Circular): boolean {
+  return (
+    hasExtractedFullText(c) &&
+    c.body_en.trim().length > 60 &&
+    c.body_original.trim().length > 60 &&
+    c.body_en.trim() !== c.body_original.trim()
+  );
+}
+
+export function isBanglaExtractedOnly(c: Circular): boolean {
+  return (
+    hasExtractedFullText(c) &&
+    c.pipeline.model === 'local-pdf-extract-bn' &&
+    c.body_en.trim() === c.body_original.trim()
+  );
 }
 
 export function getCircularProvenance(
@@ -138,6 +157,9 @@ export function getCircularProvenance(
       c.pipeline.model === 'official-bfiu-catalog' ||
       c.pipeline.model === 'official-bfiu-portal' ||
       c.pipeline.model === 'local-pdf-extract' ||
+      c.pipeline.model === 'local-pdf-extract-bn' ||
+      c.pipeline.model === 'verified-literal-translation' ||
+      c.pipeline.model.startsWith('gemini') ||
       c.source.provenance_tier === 'official-portal-linked')
   ) {
     return 'official-portal-linked';

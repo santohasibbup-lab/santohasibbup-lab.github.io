@@ -18,7 +18,9 @@ import {
   getGraph,
   getTopicLabel,
   getUnresolved,
+  hasBilingualTranslation,
   hasExtractedFullText,
+  isBanglaExtractedOnly,
   renderMarkdownSafe,
 } from '../../lib/data.js';
 import type { Circular, StubRecord } from '../../../pipeline/src/schema.js';
@@ -48,6 +50,8 @@ const graph = getGraph();
   const label = getCircularLabel(circular);
   const dept = getDepartmentByFamily(circular.key.family);
   const fullText = hasExtractedFullText(circular);
+  const bilingual = hasBilingualTranslation(circular);
+  const bnOnly = isBanglaExtractedOnly(circular);
   const outgoing = graph.outgoing[circular.slug] ?? [];
   const incoming = graph.incoming[circular.slug] ?? [];
   const lineageEntries = graph.lineage[circular.slug] ?? [];
@@ -130,7 +134,11 @@ const graph = getGraph();
                 <StatusBadge status={circular.status} />
                 <span class="tag-chip">{formatTypeLabel(circular.key.type)}</span>
                 <span class="tag-chip mono">Issued {circular.date_issued}</span>
-                {fullText && <span class="tag-chip" style="color: var(--c-accent); border-color: var(--c-accent);">Full text</span>}
+                {fullText && (
+                  <span class="tag-chip" style="color: var(--c-accent); border-color: var(--c-accent);">
+                    {bilingual ? 'EN + বাংলা' : bnOnly ? 'বাংলা text' : 'Full text'}
+                  </span>
+                )}
               </div>
               <h1 style="font-size: clamp(1.55rem, 2.8vw, 2.35rem);">{circular.title_en}</h1>
               {circular.title_bn && (
@@ -162,6 +170,8 @@ const graph = getGraph();
               originalLanguage={circular.original_language}
               provenance={tier}
               hasFullText={fullText}
+              isBilingual={bilingual}
+              isBanglaOnly={bnOnly}
               pdfPath={circular.source.pdf_path}
               officialPortalUrl={officialPortalUrl}
               catalogSource={circular.source.catalog_source}
@@ -217,12 +227,13 @@ const graph = getGraph();
                     bodyOriginal={circular.body_original}
                     originalLanguage={circular.original_language}
                     fullText={true}
+                    banglaOnly={bnOnly}
                     idPrefix="body"
                   />
 
                   {circular.signatory && (
                     <div class="folio-signatory">
-                      <div class="folio-signatory__closing">Yours faithfully,</div>
+                      <div class="folio-signatory__closing">{bnOnly ? 'আপনাদের বিশ্বস্ত,' : 'Yours faithfully,'}</div>
                       <div class="folio-signatory__name">{circular.signatory.name}</div>
                       <div class="folio-signatory__role">{circular.signatory.designation}</div>
                     </div>

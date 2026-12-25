@@ -6,13 +6,21 @@ interface Props {
   bodyOriginal: string;
   originalLanguage: 'bn' | 'en' | 'mixed';
   fullText?: boolean;
+  banglaOnly?: boolean;
   idPrefix?: string;
 }
 
-const { bodyEn, bodyOriginal, originalLanguage, fullText = false, idPrefix = 'main' } = Astro.props;
+const {
+  bodyEn,
+  bodyOriginal,
+  originalLanguage,
+  fullText = false,
+  banglaOnly = false,
+  idPrefix = 'main',
+} = Astro.props;
 const htmlEn = renderMarkdownSafe(bodyEn);
 const htmlOrig = renderMarkdownSafe(bodyOriginal);
-const showToggle = bodyEn.trim() !== bodyOriginal.trim();
+const showToggle = !banglaOnly && bodyEn.trim() !== bodyOriginal.trim();
 const isSingleCatalog = !showToggle;
 ---
 
@@ -32,18 +40,30 @@ const isSingleCatalog = !showToggle;
   )}
 
   <div class="bilingual-grid" data-mode="en">
-    <div class="pane-en">
-      <div class="pane-label">
-        {isSingleCatalog
-          ? fullText
-            ? 'Circular text (extracted from official PDF)'
-            : 'Official circular record (English metadata)'
-          : originalLanguage === 'en'
-            ? 'Circular text (English)'
-            : 'Literal English translation'}
+    {banglaOnly ? (
+      <div class="pane-en" lang="bn">
+        <div class="pane-label">
+          Original circular text (বাংলা, decoded from official PDF)
+        </div>
+        <div class="prose prose-bn" set:html={htmlOrig} />
+        <p class="folio-status-note" style="margin-top: 0.9rem;">
+          Full Unicode Bangla text was decoded directly from the official Bangladesh Bank PDF. Literal English translation is queued (enable automated translation for all remaining Bangla circulars by adding <code>GEMINI_API_KEY</code> in GitHub Secrets).
+        </p>
       </div>
-      <div class="prose" set:html={htmlEn} />
-    </div>
+    ) : (
+      <div class="pane-en">
+        <div class="pane-label">
+          {isSingleCatalog
+            ? fullText
+              ? 'Circular text (extracted from official PDF)'
+              : 'Official circular record (English metadata)'
+            : originalLanguage === 'en'
+              ? 'Circular text (English)'
+              : 'Literal English translation'}
+        </div>
+        <div class="prose" set:html={htmlEn} />
+      </div>
+    )}
 
     {showToggle && (
       <div class="pane-original" lang={originalLanguage === 'bn' ? 'bn' : undefined}>
