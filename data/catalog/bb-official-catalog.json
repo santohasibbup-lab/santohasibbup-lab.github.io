@@ -40,9 +40,8 @@
       "circular",
       "2026",
       "official-catalog",
-      "bangla-pdf",
       "full-text",
-      "bilingual-translated"
+      "bangla-pdf"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -129,9 +128,8 @@
       "circular-letter",
       "2026",
       "official-catalog",
-      "bangla-pdf",
       "full-text",
-      "bilingual-translated"
+      "bangla-pdf"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -261,8 +259,8 @@
       "Scheduled Banks and Financial Institutions in Bangladesh"
     ],
     "signatory": null,
-    "body_en": "**PSSD Circular Letter No. 01 (2026)** (issued 2026-12-23, department family PSD).\n\n**Official subject:** PSSD Circular Letter No. 01: Self-Assessment of Payment System Operators and Payment Service Providers. MFS Template | PSP Template | PSO Template\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/pssd/dec232026pssdl01e.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- pssd-circular-letter-01-2026 \"path/to/official.pdf\"`.",
-    "body_original": "**PSSD Circular Letter No. 01 (2026)** (issued 2026-12-23, department family PSD).\n\n**Official subject:** PSSD Circular Letter No. 01: Self-Assessment of Payment System Operators and Payment Service Providers. MFS Template | PSP Template | PSO Template\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/pssd/dec232026pssdl01e.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- pssd-circular-letter-01-2026 \"path/to/official.pdf\"`.",
+    "body_en": "**PSSD Circular Letter No. 01 (2026)** (issued 2026-12-23, department family `PSD`).\n\n**Official subject:** PSSD Circular Letter No. 01: Self-Assessment of Payment System Operators and Payment Service Providers. MFS Template | PSP Template | PSO Template\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/pssd/dec232026pssdl01e.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- pssd-circular-letter-01-2026 \"path/to/official.pdf\"`.",
+    "body_original": "**PSSD Circular Letter No. 01 (2026)** (issued 2026-12-23, department family `PSD`).\n\n**Official subject:** PSSD Circular Letter No. 01: Self-Assessment of Payment System Operators and Payment Service Providers. MFS Template | PSP Template | PSO Template\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/pssd/dec232026pssdl01e.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- pssd-circular-letter-01-2026 \"path/to/official.pdf\"`.",
     "summary_en": "Official PSSD Circular Letter No. 01 (2026) issued on 2026-12-23 by PSD. PSSD Circular Letter No. 01: Self-Assessment of Payment System Operators and Payment Service Providers. MFS Template | PSP Template | PSO Template. Direct official PDF link provided from bb.org.bd.",
     "key_points_en": [
       "Official portal links: Bangla PDF.",
@@ -346,9 +344,8 @@
       "circular",
       "2026",
       "official-catalog",
-      "bangla-pdf",
       "full-text",
-      "bilingual-translated"
+      "bangla-pdf"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -629,9 +626,8 @@
       "circular-letter",
       "2026",
       "official-catalog",
-      "bangla-pdf",
       "full-text",
-      "bilingual-translated"
+      "bangla-pdf"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -971,9 +967,8 @@
       "circular",
       "2026",
       "official-catalog",
-      "bangla-pdf",
       "full-text",
-      "bilingual-translated"
+      "bangla-pdf"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -1041,8 +1036,8 @@
       "circular-letter",
       "2026",
       "official-catalog",
-      "bangla-pdf",
-      "full-text"
+      "full-text",
+      "bangla-pdf"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -1090,8 +1085,8 @@
       "Scheduled Banks and Financial Institutions in Bangladesh"
     ],
     "signatory": null,
-    "body_en": "**SFD Circular Letter No. 03 (2026)** (issued 2026-12-13, department family SFD).\n\n**Official subject:** SFD Circular Letter No. 03: Clarification and Harmonization of the Circular and Circular Letters Concerning Refinance Schemes of Sustainable Finance Department\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/gbcrd/dec132026sfdl03.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- sfd-circular-letter-03-2026 \"path/to/official.pdf\"`.",
-    "body_original": "**SFD Circular Letter No. 03 (2026)** (issued 2026-12-13, department family SFD).\n\n**Official subject:** SFD Circular Letter No. 03: Clarification and Harmonization of the Circular and Circular Letters Concerning Refinance Schemes of Sustainable Finance Department\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/gbcrd/dec132026sfdl03.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- sfd-circular-letter-03-2026 \"path/to/official.pdf\"`.",
+    "body_en": "**SFD Circular Letter No. 03 (2026)** (issued 2026-12-13, department family `SFD`).\n\n**Official subject:** SFD Circular Letter No. 03: Clarification and Harmonization of the Circular and Circular Letters Concerning Refinance Schemes of Sustainable Finance Department\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/gbcrd/dec132026sfdl03.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- sfd-circular-letter-03-2026 \"path/to/official.pdf\"`.",
+    "body_original": "**SFD Circular Letter No. 03 (2026)** (issued 2026-12-13, department family `SFD`).\n\n**Official subject:** SFD Circular Letter No. 03: Clarification and Harmonization of the Circular and Circular Letters Concerning Refinance Schemes of Sustainable Finance Department\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/gbcrd/dec132026sfdl03.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- sfd-circular-letter-03-2026 \"path/to/official.pdf\"`.",
     "summary_en": "Official SFD Circular Letter No. 03 (2026) issued on 2026-12-13 by SFD. SFD Circular Letter No. 03: Clarification and Harmonization of the Circular and Circular Letters Concerning Refinance Schemes of Sustainable Finance Department. Direct official PDF link provided from bb.org.bd.",
     "key_points_en": [
       "Official portal links: Bangla PDF.",
@@ -1174,8 +1169,8 @@
       "master-circular",
       "2026",
       "official-catalog",
-      "bangla-pdf",
-      "full-text"
+      "full-text",
+      "bangla-pdf"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -1243,8 +1238,8 @@
       "circular",
       "2026",
       "official-catalog",
-      "bangla-pdf",
-      "full-text"
+      "full-text",
+      "bangla-pdf"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -1514,8 +1509,8 @@
       "Scheduled Banks and Financial Institutions in Bangladesh"
     ],
     "signatory": null,
-    "body_en": "**SDAD Circular Letter No. 27 (2026)** (issued 2026-12-06, department family SDAD).\n\n**Official subject:** SDAD Circular Letter No. 27: Regarding the Submission of Information in the Integrated Supervision System.\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/sdad/dec062026sdadl27.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- sdad-circular-letter-27-2026 \"path/to/official.pdf\"`.",
-    "body_original": "**SDAD Circular Letter No. 27 (2026)** (issued 2026-12-06, department family SDAD).\n\n**Official subject:** SDAD Circular Letter No. 27: Regarding the Submission of Information in the Integrated Supervision System.\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/sdad/dec062026sdadl27.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- sdad-circular-letter-27-2026 \"path/to/official.pdf\"`.",
+    "body_en": "**SDAD Circular Letter No. 27 (2026)** (issued 2026-12-06, department family `SDAD`).\n\n**Official subject:** SDAD Circular Letter No. 27: Regarding the Submission of Information in the Integrated Supervision System.\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/sdad/dec062026sdadl27.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- sdad-circular-letter-27-2026 \"path/to/official.pdf\"`.",
+    "body_original": "**SDAD Circular Letter No. 27 (2026)** (issued 2026-12-06, department family `SDAD`).\n\n**Official subject:** SDAD Circular Letter No. 27: Regarding the Submission of Information in the Integrated Supervision System.\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/sdad/dec062026sdadl27.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- sdad-circular-letter-27-2026 \"path/to/official.pdf\"`.",
     "summary_en": "Official SDAD Circular Letter No. 27 (2026) issued on 2026-12-06 by SDAD. SDAD Circular Letter No. 27: Regarding the Submission of Information in the Integrated Supervision System.. Direct official PDF link provided from bb.org.bd.",
     "key_points_en": [
       "Official portal links: Bangla PDF.",
@@ -1687,9 +1682,8 @@
       "circular-letter",
       "2026",
       "official-catalog",
-      "bangla-pdf",
       "full-text",
-      "bilingual-translated"
+      "bangla-pdf"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -1926,9 +1920,8 @@
       "circular",
       "2026",
       "official-vaulted-pdf",
-      "bangla-pdf",
       "full-text",
-      "bilingual-translated"
+      "bangla-pdf"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -171761,9 +171754,8 @@
       "circular",
       "2018",
       "official-vaulted-pdf",
-      "bangla-pdf",
       "full-text",
-      "bilingual-translated"
+      "bangla-pdf"
     ],
     "applies_to": [
       "Scheduled banks",
