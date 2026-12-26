@@ -1,7 +1,78 @@
 {
-  "updated_at": "2026-12-25T11:39:25.164Z",
-  "total_runs": 15,
+  "updated_at": "2026-12-26T10:52:43.707Z",
+  "total_runs": 16,
   "runs": [
+    {
+      "run_id": "sync-2026-12-26-105243",
+      "ran_at": "2026-12-26T10:52:43.707Z",
+      "date": "2026-12-26",
+      "status": "ok",
+      "watch_folder": {
+        "configured": false,
+        "dir": null,
+        "status": "skipped",
+        "imported": [],
+        "skipped": 0
+      },
+      "feed": {
+        "configured": false,
+        "url": null,
+        "status": "skipped",
+        "reason": null,
+        "downloaded": [],
+        "notices": []
+      },
+      "bb": {
+        "status": "ok",
+        "total_listed": 4861,
+        "added": 0,
+        "updated": 0,
+        "pdfs_vaulted": 0,
+        "latest_date_issued": "2026-12-24",
+        "reason": null
+      },
+      "bfiu": {
+        "status": "ok",
+        "total_listed": 89,
+        "added": 0,
+        "pdfs_vaulted": 0,
+        "reason": null
+      },
+      "local_extract": {
+        "status": "blocked",
+        "extracted": 0,
+        "english": 0,
+        "bangla": 0,
+        "new_refs": 0,
+        "reason": "WAF/anti-bot response on https://www.bb.org.bd/mediaroom/circulars/ibrpd/dec022026ibrpdl02.pdf"
+      },
+      "ingested": [],
+      "pending_pdfs": 0,
+      "failed_pdfs": 0,
+      "archive": {
+        "total_circulars": 4864,
+        "official_vaulted": 76,
+        "official_portal_linked": 4788,
+        "specimen_pdfs": 0,
+        "active_departments": 31,
+        "total_departments": 31,
+        "covered_subtopics": 27,
+        "total_subtopics": 27,
+        "total_edges": 247,
+        "total_stubs": 20,
+        "qa_warnings": 8
+      },
+      "build_status": "ok",
+      "link_check_status": "ok",
+      "report_path": "reports/daily-sync-2026-12-26.md",
+      "notes": [
+        "Live BFIU portal synced: 89 listed, 0 added, 0 new PDF(s) vaulted.",
+        "Live BB portal synced: 4861 listed, 0 added, 0 updated, 0 new PDF(s) vaulted, latest 2026-12-24.",
+        "Local PDF extraction (blocked): 0 extracted (0 EN, 0 BN), 0 new citation ref(s).",
+        "No new unprocessed PDFs found in inbox/; citation graph and QA report verified.",
+        "Storage vault synced: 4864 circulars, 76 vaulted official / 4788 portal-linked official / 0 specimen, integrity=OK."
+      ]
+    },
     {
       "run_id": "sync-2026-12-25-113925",
       "ran_at": "2026-12-25T11:39:25.164Z",

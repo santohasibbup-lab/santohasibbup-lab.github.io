@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:40:28.989Z",
+  "generated_at": "2026-12-26T10:54:06.043Z",
   "verified_ok": true,
   "total_circulars": 4864,
   "official_pdf_count": 76,
@@ -12,7 +12,7 @@
   "covered_subtopics": 27,
   "total_subtopics": 27,
   "latest_date_issued": "2026-12-24",
-  "latest_snapshot": "snapshot-2026-12-25.json",
+  "latest_snapshot": "snapshot-2026-12-26.json",
   "exports": [
     {
       "name": "circulars.jsonl",
