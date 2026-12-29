@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T12:56:00.397Z",
-  "total_circulars": 4864,
+  "generated_at": "2026-12-29T12:10:59.618Z",
+  "total_circulars": 4865,
   "circulars_with_warnings": 6,
   "total_warnings": 8,
   "entries": [
@@ -2481,6 +2481,13 @@
       "warnings": [],
       "human_reviewed": false,
       "model": "local-pdf-extract"
+    },
+    {
+      "slug": "brpd-2-circular-letter-21-2026",
+      "title_en": "BRPD-2 Circular Letter No. 21: Revised Vehicle Purchase Limits for the Chairman and MD/CEO of Bank Companies",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "brpd-3-circular-01-2026",

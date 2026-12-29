@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:56:00.251Z",
+  "generated_at": "2026-12-29T12:10:59.464Z",
   "nodes": {
     "bfiu-circular-34-2026": {
       "slug": "bfiu-circular-34-2026",
@@ -1156,6 +1156,19 @@
       "number": 1,
       "year": 2002,
       "date_issued": "2002-05-18",
+      "status": "active"
+    },
+    "brpd-2-circular-letter-21-2026": {
+      "slug": "brpd-2-circular-letter-21-2026",
+      "is_stub": false,
+      "label": "BRPD-2 Circular Letter No. 21 (2026)",
+      "title_en": "BRPD-2 Circular Letter No. 21: Revised Vehicle Purchase Limits for the Chairman and MD/CEO of Bank Companies",
+      "family": "BRPD",
+      "issuer": "BRPD-2",
+      "type": "circular-letter",
+      "number": 21,
+      "year": 2026,
+      "date_issued": "2026-12-29",
       "status": "active"
     },
     "fepd-1-circular-47-2026": {
@@ -63847,6 +63860,33 @@
       "is_stub": false
     },
     {
+      "from": "brpd-2-circular-letter-21-2026",
+      "to": "brpd-circular-letter-18-2019",
+      "relation": "refers_to",
+      "raw_text": "বিআরপিডি সার্কুলার লেটার নং-18, dated 20 আগস্ট 2019",
+      "raw_text_en": "বিআরপিডি সার্কুলার লেটার নং-18, dated 20 আগস্ট 2019",
+      "context_en": "বিআরপিডি সার্কুলার লেটার নং-১৮ তারিখ: ২০ আগস্ট ২০১৯, বিআরপিডি সার্কুলার লেটার নং-৪৮ তারিখ: ০৭ ডিসেম্বর ২০২২ এবং বিআরপিডি-২ সার্কুলার লেটার নং-০১ তারিখ: ২৪ ফেব্রুয়ারি ২০২৬ এর প্রতি আপনাদের দৃষ্টি আকর্ষণ করা যাচ্ছে।",
+      "is_stub": false
+    },
+    {
+      "from": "brpd-2-circular-letter-21-2026",
+      "to": "brpd-circular-letter-48-2022",
+      "relation": "refers_to",
+      "raw_text": "বিআরপিডি সার্কুলার লেটার নং-48, dated 07 ডিসেম্বর 2022",
+      "raw_text_en": "বিআরপিডি সার্কুলার লেটার নং-48, dated 07 ডিসেম্বর 2022",
+      "context_en": "বিআরপিডি সার্কুলার লেটার নং-১৮ তারিখ: ২০ আগস্ট ২০১৯, বিআরপিডি সার্কুলার লেটার নং-৪৮ তারিখ: ০৭ ডিসেম্বর ২০২২ এবং বিআরপিডি-২ সার্কুলার লেটার নং-০১ তারিখ: ২৪ ফেব্রুয়ারি ২০২৬ এর প্রতি আপনাদের দৃষ্টি আকর্ষণ করা যাচ্ছে।",
+      "is_stub": false
+    },
+    {
+      "from": "brpd-2-circular-letter-21-2026",
+      "to": "brpd-2-circular-letter-01-2026",
+      "relation": "refers_to",
+      "raw_text": "বিআরপিডি-2 সার্কুলার লেটার নং-01, dated 24 ফেব্রুয়ারি 2026",
+      "raw_text_en": "বিআরপিডি-2 সার্কুলার লেটার নং-01, dated 24 ফেব্রুয়ারি 2026",
+      "context_en": "বিআরপিডি সার্কুলার লেটার নং-১৮ তারিখ: ২০ আগস্ট ২০১৯, বিআরপিডি সার্কুলার লেটার নং-৪৮ তারিখ: ০৭ ডিসেম্বর ২০২২ এবং বিআরপিডি-২ সার্কুলার লেটার নং-০১ তারিখ: ২৪ ফেব্রুয়ারি ২০২৬ এর প্রতি আপনাদের দৃষ্টি আকর্ষণ করা যাচ্ছে।",
+      "is_stub": false
+    },
+    {
       "from": "fepd-1-circular-47-2026",
       "to": "fepd-circular-12-2011",
       "relation": "amends",
@@ -66181,6 +66221,35 @@
     "aml-circular-03-2002": [],
     "aml-circular-02-2002": [],
     "aml-circular-01-2002": [],
+    "brpd-2-circular-letter-21-2026": [
+      {
+        "from": "brpd-2-circular-letter-21-2026",
+        "to": "brpd-circular-letter-18-2019",
+        "relation": "refers_to",
+        "raw_text": "বিআরপিডি সার্কুলার লেটার নং-18, dated 20 আগস্ট 2019",
+        "raw_text_en": "বিআরপিডি সার্কুলার লেটার নং-18, dated 20 আগস্ট 2019",
+        "context_en": "বিআরপিডি সার্কুলার লেটার নং-১৮ তারিখ: ২০ আগস্ট ২০১৯, বিআরপিডি সার্কুলার লেটার নং-৪৮ তারিখ: ০৭ ডিসেম্বর ২০২২ এবং বিআরপিডি-২ সার্কুলার লেটার নং-০১ তারিখ: ২৪ ফেব্রুয়ারি ২০২৬ এর প্রতি আপনাদের দৃষ্টি আকর্ষণ করা যাচ্ছে।",
+        "is_stub": false
+      },
+      {
+        "from": "brpd-2-circular-letter-21-2026",
+        "to": "brpd-circular-letter-48-2022",
+        "relation": "refers_to",
+        "raw_text": "বিআরপিডি সার্কুলার লেটার নং-48, dated 07 ডিসেম্বর 2022",
+        "raw_text_en": "বিআরপিডি সার্কুলার লেটার নং-48, dated 07 ডিসেম্বর 2022",
+        "context_en": "বিআরপিডি সার্কুলার লেটার নং-১৮ তারিখ: ২০ আগস্ট ২০১৯, বিআরপিডি সার্কুলার লেটার নং-৪৮ তারিখ: ০৭ ডিসেম্বর ২০২২ এবং বিআরপিডি-২ সার্কুলার লেটার নং-০১ তারিখ: ২৪ ফেব্রুয়ারি ২০২৬ এর প্রতি আপনাদের দৃষ্টি আকর্ষণ করা যাচ্ছে।",
+        "is_stub": false
+      },
+      {
+        "from": "brpd-2-circular-letter-21-2026",
+        "to": "brpd-2-circular-letter-01-2026",
+        "relation": "refers_to",
+        "raw_text": "বিআরপিডি-2 সার্কুলার লেটার নং-01, dated 24 ফেব্রুয়ারি 2026",
+        "raw_text_en": "বিআরপিডি-2 সার্কুলার লেটার নং-01, dated 24 ফেব্রুয়ারি 2026",
+        "context_en": "বিআরপিডি সার্কুলার লেটার নং-১৮ তারিখ: ২০ আগস্ট ২০১৯, বিআরপিডি সার্কুলার লেটার নং-৪৮ তারিখ: ০৭ ডিসেম্বর ২০২২ এবং বিআরপিডি-২ সার্কুলার লেটার নং-০১ তারিখ: ২৪ ফেব্রুয়ারি ২০২৬ এর প্রতি আপনাদের দৃষ্টি আকর্ষণ করা যাচ্ছে।",
+        "is_stub": false
+      }
+    ],
     "fepd-1-circular-47-2026": [
       {
         "from": "fepd-1-circular-47-2026",
@@ -73285,6 +73354,7 @@
     "aml-circular-03-2002": [],
     "aml-circular-02-2002": [],
     "aml-circular-01-2002": [],
+    "brpd-2-circular-letter-21-2026": [],
     "fepd-1-circular-47-2026": [],
     "brpd-1-circular-letter-43-2026": [],
     "ibrpd-circular-03-2026": [],
@@ -74343,7 +74413,17 @@
       }
     ],
     "spcd-circular-04-2026": [],
-    "brpd-2-circular-letter-01-2026": [],
+    "brpd-2-circular-letter-01-2026": [
+      {
+        "from": "brpd-2-circular-letter-21-2026",
+        "to": "brpd-2-circular-letter-01-2026",
+        "relation": "refers_to",
+        "raw_text": "বিআরপিডি-2 সার্কুলার লেটার নং-01, dated 24 ফেব্রুয়ারি 2026",
+        "raw_text_en": "বিআরপিডি-2 সার্কুলার লেটার নং-01, dated 24 ফেব্রুয়ারি 2026",
+        "context_en": "বিআরপিডি সার্কুলার লেটার নং-১৮ তারিখ: ২০ আগস্ট ২০১৯, বিআরপিডি সার্কুলার লেটার নং-৪৮ তারিখ: ০৭ ডিসেম্বর ২০২২ এবং বিআরপিডি-২ সার্কুলার লেটার নং-০১ তারিখ: ২৪ ফেব্রুয়ারি ২০২৬ এর প্রতি আপনাদের দৃষ্টি আকর্ষণ করা যাচ্ছে।",
+        "is_stub": false
+      }
+    ],
     "dfim-circular-letter-04-2026": [],
     "brpd-1-circular-letter-06-2026": [],
     "dmd-circular-letter-03-2026": [],
@@ -75954,7 +76034,17 @@
     "psd-circular-17-2022": [],
     "spa-circular-letter-02-2022": [],
     "brpd-circular-letter-49-2022": [],
-    "brpd-circular-letter-48-2022": [],
+    "brpd-circular-letter-48-2022": [
+      {
+        "from": "brpd-2-circular-letter-21-2026",
+        "to": "brpd-circular-letter-48-2022",
+        "relation": "refers_to",
+        "raw_text": "বিআরপিডি সার্কুলার লেটার নং-48, dated 07 ডিসেম্বর 2022",
+        "raw_text_en": "বিআরপিডি সার্কুলার লেটার নং-48, dated 07 ডিসেম্বর 2022",
+        "context_en": "বিআরপিডি সার্কুলার লেটার নং-১৮ তারিখ: ২০ আগস্ট ২০১৯, বিআরপিডি সার্কুলার লেটার নং-৪৮ তারিখ: ০৭ ডিসেম্বর ২০২২ এবং বিআরপিডি-২ সার্কুলার লেটার নং-০১ তারিখ: ২৪ ফেব্রুয়ারি ২০২৬ এর প্রতি আপনাদের দৃষ্টি আকর্ষণ করা যাচ্ছে।",
+        "is_stub": false
+      }
+    ],
     "sfd-circular-07-2022": [],
     "dmd-circular-03-2022": [],
     "fepd-circular-letter-45-2022": [],
@@ -77134,7 +77224,17 @@
     "brpd-circular-letter-19-2019": [],
     "fepd-circular-letter-20-2019": [],
     "fepd-circular-32-2019": [],
-    "brpd-circular-letter-18-2019": [],
+    "brpd-circular-letter-18-2019": [
+      {
+        "from": "brpd-2-circular-letter-21-2026",
+        "to": "brpd-circular-letter-18-2019",
+        "relation": "refers_to",
+        "raw_text": "বিআরপিডি সার্কুলার লেটার নং-18, dated 20 আগস্ট 2019",
+        "raw_text_en": "বিআরপিডি সার্কুলার লেটার নং-18, dated 20 আগস্ট 2019",
+        "context_en": "বিআরপিডি সার্কুলার লেটার নং-১৮ তারিখ: ২০ আগস্ট ২০১৯, বিআরপিডি সার্কুলার লেটার নং-৪৮ তারিখ: ০৭ ডিসেম্বর ২০২২ এবং বিআরপিডি-২ সার্কুলার লেটার নং-০১ তারিখ: ২৪ ফেব্রুয়ারি ২০২৬ এর প্রতি আপনাদের দৃষ্টি আকর্ষণ করা যাচ্ছে।",
+        "is_stub": false
+      }
+    ],
     "dos-circular-letter-26-2019": [],
     "dmd-circular-letter-05-2019": [],
     "brpd-circular-letter-17-2019": [],
@@ -81361,6 +81461,35 @@
         "slug": "aml-circular-01-2002",
         "depth": 0,
         "direction": "self",
+        "is_stub": false
+      }
+    ],
+    "brpd-2-circular-letter-21-2026": [
+      {
+        "slug": "brpd-2-circular-letter-21-2026",
+        "depth": 0,
+        "direction": "self",
+        "is_stub": false
+      },
+      {
+        "slug": "brpd-circular-letter-18-2019",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": false
+      },
+      {
+        "slug": "brpd-circular-letter-48-2022",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": false
+      },
+      {
+        "slug": "brpd-2-circular-letter-01-2026",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
         "is_stub": false
       }
     ],
@@ -128573,6 +128702,7 @@
     "aml-circular-03-2002": "active",
     "aml-circular-02-2002": "active",
     "aml-circular-01-2002": "active",
+    "brpd-2-circular-letter-21-2026": "active",
     "fepd-1-circular-47-2026": "active",
     "brpd-1-circular-letter-43-2026": "active",
     "ibrpd-circular-03-2026": "active",
@@ -133370,11 +133500,11 @@
     "stub-fepd-circular-48": "unknown"
   },
   "stats": {
-    "total_circulars": 4864,
+    "total_circulars": 4865,
     "total_stubs": 20,
-    "total_edges": 247,
+    "total_edges": 250,
     "by_status": {
-      "active": 4845,
+      "active": 4846,
       "amended": 18,
       "superseded": 0,
       "repealed": 1,

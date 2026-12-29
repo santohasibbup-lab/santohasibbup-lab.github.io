@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T12:55:17.529Z",
-  "total_circulars": 4864,
+  "generated_at": "2026-12-29T12:09:58.068Z",
+  "total_circulars": 4865,
   "official_pdf_count": 76,
-  "official_portal_linked_count": 4788,
+  "official_portal_linked_count": 4789,
   "specimen_pdf_count": 0,
   "by_department": {
+    "BRPD": 1054,
     "FEPD": 1167,
-    "BRPD": 1053,
     "IBRPD": 6,
     "PSD": 220,
     "SPCD": 32,
@@ -63,14 +63,55 @@
     "2023": 305,
     "2024": 291,
     "2025": 268,
-    "2026": 356
+    "2026": 357
   },
   "by_status": {
-    "active": 4845,
+    "active": 4846,
     "amended": 18,
     "repealed": 1
   },
   "items": [
+    {
+      "slug": "brpd-2-circular-letter-21-2026",
+      "label": "BRPD-2 Circular Letter No. 21 (2026)",
+      "key": {
+        "family": "BRPD",
+        "issuer": "BRPD-2",
+        "type": "circular-letter",
+        "number": 21,
+        "year": 2026
+      },
+      "memo_no": null,
+      "title_en": "BRPD-2 Circular Letter No. 21: Revised Vehicle Purchase Limits for the Chairman and MD/CEO of Bank Companies",
+      "title_bn": "ব্যাংক কোম্পানীর পর্ষদ চেয়ারম্যান ও প্রধান নির্বাহীর জন্য গাড়ি ক্রয়ের বিদ্যমান নির্ধারিত সীমা পরিবর্তন প্রসঙ্গে",
+      "date_issued": "2026-12-29",
+      "date_effective": null,
+      "status": "active",
+      "original_language": "bn",
+      "provenance": "official-portal",
+      "has_full_text": true,
+      "has_bilingual_translation": false,
+      "extract_model": "local-pdf-extract-bn",
+      "topics": [
+        "prudential-regulation/corporate-governance"
+      ],
+      "tags": [
+        "brpd",
+        "circular-letter",
+        "2026",
+        "official-catalog",
+        "bangla-pdf",
+        "full-text"
+      ],
+      "pdf_path": "",
+      "sha256": "",
+      "official_pdf_urls": {
+        "english": null,
+        "bangla": "https://www.bb.org.bd/mediaroom/circulars/brpd-2/dec292026brpd-2l21.pdf",
+        "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+      },
+      "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+    },
     {
       "slug": "fepd-1-circular-47-2026",
       "label": "FEPD-1 Circular No. 47 (2026)",
