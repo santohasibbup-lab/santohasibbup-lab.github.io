@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T12:10:59.618Z",
-  "total_circulars": 4865,
+  "generated_at": "2026-12-30T11:40:43.419Z",
+  "total_circulars": 4867,
   "circulars_with_warnings": 6,
   "total_warnings": 8,
   "entries": [
@@ -2299,6 +2299,13 @@
       "warnings": [],
       "human_reviewed": true,
       "model": "verified-literal-translation"
+    },
+    {
+      "slug": "brpd-1-circular-letter-44-2026",
+      "title_en": "BRPD-1 Circular Letter No. 44: Special Exit Policy for Recovery/Settlement of Loans.",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "brpd-2-circular-01-2026",
@@ -19995,6 +20002,13 @@
       "warnings": [],
       "human_reviewed": false,
       "model": "local-pdf-extract"
+    },
+    {
+      "slug": "fcrpd-circular-letter-23-2026",
+      "title_en": "FCRPD Circular Letter No. 23: Special Policy on Loan Repayment through One Time Exit",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "local-pdf-extract-bn"
     },
     {
       "slug": "fdipp-circular-letter-01-2026",

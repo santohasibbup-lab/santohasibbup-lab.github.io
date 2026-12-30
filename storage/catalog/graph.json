@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:10:59.464Z",
+  "generated_at": "2026-12-30T11:40:43.237Z",
   "nodes": {
     "bfiu-circular-34-2026": {
       "slug": "bfiu-circular-34-2026",
@@ -1156,6 +1156,32 @@
       "number": 1,
       "year": 2002,
       "date_issued": "2002-05-18",
+      "status": "active"
+    },
+    "brpd-1-circular-letter-44-2026": {
+      "slug": "brpd-1-circular-letter-44-2026",
+      "is_stub": false,
+      "label": "BRPD-1 Circular Letter No. 44 (2026)",
+      "title_en": "BRPD-1 Circular Letter No. 44: Special Exit Policy for Recovery/Settlement of Loans.",
+      "family": "BRPD",
+      "issuer": "BRPD-1",
+      "type": "circular-letter",
+      "number": 44,
+      "year": 2026,
+      "date_issued": "2026-12-30",
+      "status": "active"
+    },
+    "fcrpd-circular-letter-23-2026": {
+      "slug": "fcrpd-circular-letter-23-2026",
+      "is_stub": false,
+      "label": "FCRPD Circular Letter No. 23 (2026)",
+      "title_en": "FCRPD Circular Letter No. 23: Special Policy on Loan Repayment through One Time Exit",
+      "family": "DFIM",
+      "issuer": "FCRPD",
+      "type": "circular-letter",
+      "number": 23,
+      "year": 2026,
+      "date_issued": "2026-12-30",
       "status": "active"
     },
     "brpd-2-circular-letter-21-2026": {
@@ -63860,6 +63886,33 @@
       "is_stub": false
     },
     {
+      "from": "brpd-1-circular-letter-44-2026",
+      "to": "brpd-1-circular-letter-23-2026",
+      "relation": "refers_to",
+      "raw_text": "বিআরপিডি-1 সার্কুলার লেটার নং-23, dated 29 জুন 2026",
+      "raw_text_en": "বিআরপিডি-1 সার্কুলার লেটার নং-23, dated 29 জুন 2026",
+      "context_en": "অনাদায়ী ঋণ আদায়/সমন্বয়ে বিশেষ এক্সিট সংক্রান্ত নীতিমালা উপর্যুক্ত বিষয়ে বিআরপিডি-১ সার্কুলার লেটার নং-২৩ তারিখ: ২৯ জুন ২০২৬ এবং বিআরপিডি-১ সার্কুলার লেটার নং-৩৯ তারিখ: ১৯ নভেম্বর ২০২৬ এর প্রতি আপনাদের দৃষ্টি আকর্ষণ করা যাচ্ছে।",
+      "is_stub": false
+    },
+    {
+      "from": "brpd-1-circular-letter-44-2026",
+      "to": "brpd-1-circular-letter-39-2026",
+      "relation": "refers_to",
+      "raw_text": "বিআরপিডি-1 সার্কুলার লেটার নং-39, dated 19 নভেম্বর 2026",
+      "raw_text_en": "বিআরপিডি-1 সার্কুলার লেটার নং-39, dated 19 নভেম্বর 2026",
+      "context_en": "অনাদায়ী ঋণ আদায়/সমন্বয়ে বিশেষ এক্সিট সংক্রান্ত নীতিমালা উপর্যুক্ত বিষয়ে বিআরপিডি-১ সার্কুলার লেটার নং-২৩ তারিখ: ২৯ জুন ২০২৬ এবং বিআরপিডি-১ সার্কুলার লেটার নং-৩৯ তারিখ: ১৯ নভেম্বর ২০২৬ এর প্রতি আপনাদের দৃষ্টি আকর্ষণ করা যাচ্ছে।",
+      "is_stub": false
+    },
+    {
+      "from": "fcrpd-circular-letter-23-2026",
+      "to": "fcrpd-circular-04-2026",
+      "relation": "refers_to",
+      "raw_text": "এফসিআরপিডি সার্কুলার নং-04, dated 16 জুলাই 2026",
+      "raw_text_en": "এফসিআরপিডি সার্কুলার নং-04, dated 16 জুলাই 2026",
+      "context_en": "উপর্যুক্ত বিষয়ে এফসিআরপিডি সার্কুলার নং-০৪, তারিখ: ১৬ জুলাই ২০২৬ এর প্রতি আপনাদের দৃষ্টি আকর্ষণ করা যাচ্ছে।",
+      "is_stub": false
+    },
+    {
       "from": "brpd-2-circular-letter-21-2026",
       "to": "brpd-circular-letter-18-2019",
       "relation": "refers_to",
@@ -66221,6 +66274,37 @@
     "aml-circular-03-2002": [],
     "aml-circular-02-2002": [],
     "aml-circular-01-2002": [],
+    "brpd-1-circular-letter-44-2026": [
+      {
+        "from": "brpd-1-circular-letter-44-2026",
+        "to": "brpd-1-circular-letter-23-2026",
+        "relation": "refers_to",
+        "raw_text": "বিআরপিডি-1 সার্কুলার লেটার নং-23, dated 29 জুন 2026",
+        "raw_text_en": "বিআরপিডি-1 সার্কুলার লেটার নং-23, dated 29 জুন 2026",
+        "context_en": "অনাদায়ী ঋণ আদায়/সমন্বয়ে বিশেষ এক্সিট সংক্রান্ত নীতিমালা উপর্যুক্ত বিষয়ে বিআরপিডি-১ সার্কুলার লেটার নং-২৩ তারিখ: ২৯ জুন ২০২৬ এবং বিআরপিডি-১ সার্কুলার লেটার নং-৩৯ তারিখ: ১৯ নভেম্বর ২০২৬ এর প্রতি আপনাদের দৃষ্টি আকর্ষণ করা যাচ্ছে।",
+        "is_stub": false
+      },
+      {
+        "from": "brpd-1-circular-letter-44-2026",
+        "to": "brpd-1-circular-letter-39-2026",
+        "relation": "refers_to",
+        "raw_text": "বিআরপিডি-1 সার্কুলার লেটার নং-39, dated 19 নভেম্বর 2026",
+        "raw_text_en": "বিআরপিডি-1 সার্কুলার লেটার নং-39, dated 19 নভেম্বর 2026",
+        "context_en": "অনাদায়ী ঋণ আদায়/সমন্বয়ে বিশেষ এক্সিট সংক্রান্ত নীতিমালা উপর্যুক্ত বিষয়ে বিআরপিডি-১ সার্কুলার লেটার নং-২৩ তারিখ: ২৯ জুন ২০২৬ এবং বিআরপিডি-১ সার্কুলার লেটার নং-৩৯ তারিখ: ১৯ নভেম্বর ২০২৬ এর প্রতি আপনাদের দৃষ্টি আকর্ষণ করা যাচ্ছে।",
+        "is_stub": false
+      }
+    ],
+    "fcrpd-circular-letter-23-2026": [
+      {
+        "from": "fcrpd-circular-letter-23-2026",
+        "to": "fcrpd-circular-04-2026",
+        "relation": "refers_to",
+        "raw_text": "এফসিআরপিডি সার্কুলার নং-04, dated 16 জুলাই 2026",
+        "raw_text_en": "এফসিআরপিডি সার্কুলার নং-04, dated 16 জুলাই 2026",
+        "context_en": "উপর্যুক্ত বিষয়ে এফসিআরপিডি সার্কুলার নং-০৪, তারিখ: ১৬ জুলাই ২০২৬ এর প্রতি আপনাদের দৃষ্টি আকর্ষণ করা যাচ্ছে।",
+        "is_stub": false
+      }
+    ],
     "brpd-2-circular-letter-21-2026": [
       {
         "from": "brpd-2-circular-letter-21-2026",
@@ -73354,6 +73438,8 @@
     "aml-circular-03-2002": [],
     "aml-circular-02-2002": [],
     "aml-circular-01-2002": [],
+    "brpd-1-circular-letter-44-2026": [],
+    "fcrpd-circular-letter-23-2026": [],
     "brpd-2-circular-letter-21-2026": [],
     "fepd-1-circular-47-2026": [],
     "brpd-1-circular-letter-43-2026": [],
@@ -73397,7 +73483,17 @@
     "fdipp-circular-letter-01-2026": [],
     "sdad-circular-letter-22-2026": [],
     "brpd-1-circular-letter-40-2026": [],
-    "brpd-1-circular-letter-39-2026": [],
+    "brpd-1-circular-letter-39-2026": [
+      {
+        "from": "brpd-1-circular-letter-44-2026",
+        "to": "brpd-1-circular-letter-39-2026",
+        "relation": "refers_to",
+        "raw_text": "বিআরপিডি-1 সার্কুলার লেটার নং-39, dated 19 নভেম্বর 2026",
+        "raw_text_en": "বিআরপিডি-1 সার্কুলার লেটার নং-39, dated 19 নভেম্বর 2026",
+        "context_en": "অনাদায়ী ঋণ আদায়/সমন্বয়ে বিশেষ এক্সিট সংক্রান্ত নীতিমালা উপর্যুক্ত বিষয়ে বিআরপিডি-১ সার্কুলার লেটার নং-২৩ তারিখ: ২৯ জুন ২০২৬ এবং বিআরপিডি-১ সার্কুলার লেটার নং-৩৯ তারিখ: ১৯ নভেম্বর ২০২৬ এর প্রতি আপনাদের দৃষ্টি আকর্ষণ করা যাচ্ছে।",
+        "is_stub": false
+      }
+    ],
     "acd-1-circular-letter-05-2026": [],
     "fepd-1-circular-43-2026": [],
     "fepd-1-circular-letter-22-2026": [],
@@ -73977,7 +74073,17 @@
       }
     ],
     "fcrpd-circular-05-2026": [],
-    "fcrpd-circular-04-2026": [],
+    "fcrpd-circular-04-2026": [
+      {
+        "from": "fcrpd-circular-letter-23-2026",
+        "to": "fcrpd-circular-04-2026",
+        "relation": "refers_to",
+        "raw_text": "এফসিআরপিডি সার্কুলার নং-04, dated 16 জুলাই 2026",
+        "raw_text_en": "এফসিআরপিডি সার্কুলার নং-04, dated 16 জুলাই 2026",
+        "context_en": "উপর্যুক্ত বিষয়ে এফসিআরপিডি সার্কুলার নং-০৪, তারিখ: ১৬ জুলাই ২০২৬ এর প্রতি আপনাদের দৃষ্টি আকর্ষণ করা যাচ্ছে।",
+        "is_stub": false
+      }
+    ],
     "fcrpd-circular-03-2026": [],
     "feid-circular-03-2026": [
       {
@@ -74061,7 +74167,17 @@
     "sdad-circular-letter-09-2026": [],
     "psd-2-circular-letter-05-2026": [],
     "acd-1-circular-letter-02-2026": [],
-    "brpd-1-circular-letter-23-2026": [],
+    "brpd-1-circular-letter-23-2026": [
+      {
+        "from": "brpd-1-circular-letter-44-2026",
+        "to": "brpd-1-circular-letter-23-2026",
+        "relation": "refers_to",
+        "raw_text": "বিআরপিডি-1 সার্কুলার লেটার নং-23, dated 29 জুন 2026",
+        "raw_text_en": "বিআরপিডি-1 সার্কুলার লেটার নং-23, dated 29 জুন 2026",
+        "context_en": "অনাদায়ী ঋণ আদায়/সমন্বয়ে বিশেষ এক্সিট সংক্রান্ত নীতিমালা উপর্যুক্ত বিষয়ে বিআরপিডি-১ সার্কুলার লেটার নং-২৩ তারিখ: ২৯ জুন ২০২৬ এবং বিআরপিডি-১ সার্কুলার লেটার নং-৩৯ তারিখ: ১৯ নভেম্বর ২০২৬ এর প্রতি আপনাদের দৃষ্টি আকর্ষণ করা যাচ্ছে।",
+        "is_stub": false
+      }
+    ],
     "brpd-1-circular-letter-22-2026": [],
     "fcrpd-circular-letter-14-2026": [],
     "fcrpd-circular-letter-13-2026": [],
@@ -81461,6 +81577,43 @@
         "slug": "aml-circular-01-2002",
         "depth": 0,
         "direction": "self",
+        "is_stub": false
+      }
+    ],
+    "brpd-1-circular-letter-44-2026": [
+      {
+        "slug": "brpd-1-circular-letter-44-2026",
+        "depth": 0,
+        "direction": "self",
+        "is_stub": false
+      },
+      {
+        "slug": "brpd-1-circular-letter-23-2026",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": false
+      },
+      {
+        "slug": "brpd-1-circular-letter-39-2026",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
+        "is_stub": false
+      }
+    ],
+    "fcrpd-circular-letter-23-2026": [
+      {
+        "slug": "fcrpd-circular-letter-23-2026",
+        "depth": 0,
+        "direction": "self",
+        "is_stub": false
+      },
+      {
+        "slug": "fcrpd-circular-04-2026",
+        "depth": 1,
+        "direction": "ancestor",
+        "relation_to_next": "refers_to",
         "is_stub": false
       }
     ],
@@ -128702,6 +128855,8 @@
     "aml-circular-03-2002": "active",
     "aml-circular-02-2002": "active",
     "aml-circular-01-2002": "active",
+    "brpd-1-circular-letter-44-2026": "active",
+    "fcrpd-circular-letter-23-2026": "active",
     "brpd-2-circular-letter-21-2026": "active",
     "fepd-1-circular-47-2026": "active",
     "brpd-1-circular-letter-43-2026": "active",
@@ -133500,11 +133655,11 @@
     "stub-fepd-circular-48": "unknown"
   },
   "stats": {
-    "total_circulars": 4865,
+    "total_circulars": 4867,
     "total_stubs": 20,
-    "total_edges": 250,
+    "total_edges": 253,
     "by_status": {
-      "active": 4846,
+      "active": 4848,
       "amended": 18,
       "superseded": 0,
       "repealed": 1,

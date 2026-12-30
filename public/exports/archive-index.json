@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-29T12:09:58.068Z",
-  "total_circulars": 4865,
+  "generated_at": "2026-12-30T11:39:55.440Z",
+  "total_circulars": 4867,
   "official_pdf_count": 76,
-  "official_portal_linked_count": 4789,
+  "official_portal_linked_count": 4791,
   "specimen_pdf_count": 0,
   "by_department": {
-    "BRPD": 1054,
+    "BRPD": 1055,
+    "DFIM": 537,
     "FEPD": 1167,
     "IBRPD": 6,
     "PSD": 220,
     "SPCD": 32,
     "FEID": 57,
-    "DFIM": 536,
     "SFD": 116,
     "SD": 51,
     "SDAD": 27,
@@ -63,14 +63,96 @@
     "2023": 305,
     "2024": 291,
     "2025": 268,
-    "2026": 357
+    "2026": 359
   },
   "by_status": {
-    "active": 4846,
+    "active": 4848,
     "amended": 18,
     "repealed": 1
   },
   "items": [
+    {
+      "slug": "brpd-1-circular-letter-44-2026",
+      "label": "BRPD-1 Circular Letter No. 44 (2026)",
+      "key": {
+        "family": "BRPD",
+        "issuer": "BRPD-1",
+        "type": "circular-letter",
+        "number": 44,
+        "year": 2026
+      },
+      "memo_no": null,
+      "title_en": "BRPD-1 Circular Letter No. 44: Special Exit Policy for Recovery/Settlement of Loans.",
+      "title_bn": null,
+      "date_issued": "2026-12-30",
+      "date_effective": null,
+      "status": "active",
+      "original_language": "bn",
+      "provenance": "official-portal",
+      "has_full_text": true,
+      "has_bilingual_translation": false,
+      "extract_model": "local-pdf-extract-bn",
+      "topics": [
+        "payments-digital/rtgs-clearing"
+      ],
+      "tags": [
+        "brpd",
+        "circular-letter",
+        "2026",
+        "official-catalog",
+        "bangla-pdf",
+        "full-text"
+      ],
+      "pdf_path": "",
+      "sha256": "",
+      "official_pdf_urls": {
+        "english": null,
+        "bangla": "https://www.bb.org.bd/mediaroom/circulars/brpd/dec302026brpd-1l44.pdf",
+        "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+      },
+      "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+    },
+    {
+      "slug": "fcrpd-circular-letter-23-2026",
+      "label": "FCRPD Circular Letter No. 23 (2026)",
+      "key": {
+        "family": "DFIM",
+        "issuer": "FCRPD",
+        "type": "circular-letter",
+        "number": 23,
+        "year": 2026
+      },
+      "memo_no": null,
+      "title_en": "FCRPD Circular Letter No. 23: Special Policy on Loan Repayment through One Time Exit",
+      "title_bn": null,
+      "date_issued": "2026-12-30",
+      "date_effective": null,
+      "status": "active",
+      "original_language": "bn",
+      "provenance": "official-portal",
+      "has_full_text": true,
+      "has_bilingual_translation": false,
+      "extract_model": "local-pdf-extract-bn",
+      "topics": [
+        "prudential-regulation/corporate-governance"
+      ],
+      "tags": [
+        "dfim",
+        "circular-letter",
+        "2026",
+        "official-catalog",
+        "bangla-pdf",
+        "full-text"
+      ],
+      "pdf_path": "",
+      "sha256": "",
+      "official_pdf_urls": {
+        "english": null,
+        "bangla": "https://www.bb.org.bd/mediaroom/circulars/fid/dec302026fcrpdl23.pdf",
+        "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+      },
+      "official_portal_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+    },
     {
       "slug": "brpd-2-circular-letter-21-2026",
       "label": "BRPD-2 Circular Letter No. 21 (2026)",
@@ -100,8 +182,8 @@
         "circular-letter",
         "2026",
         "official-catalog",
-        "bangla-pdf",
-        "full-text"
+        "full-text",
+        "bangla-pdf"
       ],
       "pdf_path": "",
       "sha256": "",
