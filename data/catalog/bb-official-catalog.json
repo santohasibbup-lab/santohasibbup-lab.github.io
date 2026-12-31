@@ -1,5 +1,134 @@
 [
   {
+    "slug": "psd-1-circular-letter-04-2026",
+    "key": {
+      "family": "PSD",
+      "issuer": "PSD-1",
+      "type": "circular-letter",
+      "number": 4,
+      "year": 2026
+    },
+    "memo_no": null,
+    "title_en": "PSD-1 Circular Letter No. 04: Regarding \"Add Money\" from Card to MFS Personal Account",
+    "title_bn": null,
+    "date_issued": "2026-12-31",
+    "date_effective": null,
+    "original_language": "bn",
+    "addressees": [
+      "Scheduled Banks and Financial Institutions in Bangladesh"
+    ],
+    "signatory": null,
+    "body_en": "**PSD-1 Circular Letter No. 04 (2026)** (issued 2026-12-31, department family `PSD`).\n\n**Official subject:** PSD-1 Circular Letter No. 04: Regarding \"Add Money\" from Card to MFS Personal Account\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/psd/dec312026psd-1l04.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- psd-1-circular-letter-04-2026 \"path/to/official.pdf\"`.",
+    "body_original": "**PSD-1 Circular Letter No. 04 (2026)** (issued 2026-12-31, department family `PSD`).\n\n**Official subject:** PSD-1 Circular Letter No. 04: Regarding \"Add Money\" from Card to MFS Personal Account\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/psd/dec312026psd-1l04.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- psd-1-circular-letter-04-2026 \"path/to/official.pdf\"`.",
+    "summary_en": "Official PSD-1 Circular Letter No. 04 (2026) issued on 2026-12-31 by PSD. PSD-1 Circular Letter No. 04: Regarding \"Add Money\" from Card to MFS Personal Account. Direct official PDF link provided from bb.org.bd.",
+    "key_points_en": [
+      "Official portal links: Bangla PDF.",
+      "Department family: PSD (issuer PSD-1)."
+    ],
+    "annexures": [],
+    "topics": [
+      "payments-digital/mfs-psp"
+    ],
+    "tags": [
+      "psd",
+      "circular-letter",
+      "2026",
+      "official-catalog",
+      "bangla-pdf"
+    ],
+    "applies_to": [
+      "Scheduled banks",
+      "Financial institutions"
+    ],
+    "references": [],
+    "status": "active",
+    "source": {
+      "sha256": "",
+      "pdf_path": "",
+      "original_filename": "dec312026psd-1l04.pdf",
+      "pages": 0,
+      "official_pdf_urls": {
+        "english": null,
+        "bangla": "https://www.bb.org.bd/mediaroom/circulars/psd/dec312026psd-1l04.pdf",
+        "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+      },
+      "provenance_tier": "official-portal-linked",
+      "catalog_source": "Official Bangladesh Bank Portal (bb.org.bd)"
+    },
+    "pipeline": {
+      "model": "official-bb-catalog",
+      "prompt_version": "bb-live-v1",
+      "extracted_at": "2026-12-31T12:00:36.001Z",
+      "qa_warnings": [],
+      "human_reviewed": false
+    }
+  },
+  {
+    "slug": "mpd-circular-03-2026",
+    "key": {
+      "family": "MPD",
+      "issuer": "MPD",
+      "type": "circular",
+      "number": 3,
+      "year": 2026
+    },
+    "memo_no": null,
+    "title_en": "MPD Circular No. 3: Re-fixation of Interest Rate Corridor (IRC)",
+    "title_bn": null,
+    "date_issued": "2026-12-31",
+    "date_effective": null,
+    "original_language": "bn",
+    "addressees": [
+      "Scheduled Banks and Financial Institutions in Bangladesh"
+    ],
+    "signatory": null,
+    "body_en": "বাাংলাদেশ ব্াাংক প্রধান কার্ যালয়, ঢাকা। মননটানি পনলনি নিপাট যদমন্ট website: www.bb.org.bd\n\n৩১ নিদিম্বি ২০২৬ এমনপনি িার্কযলাি নাং-০৩ তানিখঃ ১৬ পপৌষ ১৪৩৩\n\nব্বস্থাপনা পনিচালক/প্রধান ননব যাহী কমযকতযা/প্রশািক বাাংলাদেদশ কার্ যিত িকল তফনিনল ব্াাংক ও ফাইন্যান্স পকাম্পানন।\n\nনীনত সুেহাি কনিদিাি পুনঃননধ যািণ প্রিদে\n\nনপ্রয় মদহােয়, অত্র নিপাট যদমন্ট কর্তযক বনণ যত নবষদয় গত ০২ আগস্ট ২০২৬ তানিদখ জানিকৃত এমনপনি িার্কযলাি নাং-০২ এি প্রনত আপনাদেি দৃনি আকষ যণ কিা র্াদে।\n\n**০২.** এক্ষদণ, গত ২৩ নিদিম্বি ২০২৬ তানিদখ অনুনিত মননটানি পনলনি কনমটি’ি ১৫তম িভাি নিদ্ধান্ত পমাতাদবক পেদশি নবদ্যমান মূল্যস্ফীনত নকছুটা িহনীয় পর্ যাদয় পনদম আিাদক নবদবচনায় ননদয় পবিিকানি খাদত ঋণ প্রবাহ ও নবননদয়াগ বৃনদ্ধি মাধ্যদম অর্ যনননতক পুনরুদ্ধাি পজািোিকিণ ও কমযিাংস্থান সৃনিি লদক্ষে নীনত সুেহাি (পিদপা পিট) নবদ্যমান শতকিা ৯.৫০ শতাাংশ হদত ৫০ পবনিি পদয়ন্ট হ্রাি কদি ৯.০০ শতাাংদশ এবাং নীনত সুেহাি কনিদিাদিি ঊর্ধ্যিীমা স্টোনডাং পলনডাং ফোনিনলটি (এিএলএফ) পিট নবদ্যমান শতকিা ১১.০০ শতাাংশ হদত ১০০ পবনিি পদয়ন্ট হ্রাি কদি ১০.০ শতাাংদশ পুনঃননধ যািণ কিা হদলা। তদব, নীনত সুেহাি কনিদিাদিি ননম্নিীমা স্টোনডাং নিদপানজট ফোনিনলটি (এিনিএফ) পিট নবদ্যমান শতকিা ৭.৫০ শতাাংদশ অপনিবনতযত িাখা হদলা।\n\n**০৩.** বনণ যত নিদ্ধান্ত ০৩ জানুয়ানি ২০২৭ তানিখ হদত কার্ যকি হদব।\n\nআপনাদেি নবশ্বস্ত,\n\n(ি. পমাহাম্মে মননরুল ইিলাম িিকাি) পনিচালক (এমনপনি) পফানঃ ৯৫৩০০৫৯",
+    "body_original": "বাাংলাদেশ ব্াাংক প্রধান কার্ যালয়, ঢাকা। মননটানি পনলনি নিপাট যদমন্ট website: www.bb.org.bd\n\n৩১ নিদিম্বি ২০২৬ এমনপনি িার্কযলাি নাং-০৩ তানিখঃ ১৬ পপৌষ ১৪৩৩\n\nব্বস্থাপনা পনিচালক/প্রধান ননব যাহী কমযকতযা/প্রশািক বাাংলাদেদশ কার্ যিত িকল তফনিনল ব্াাংক ও ফাইন্যান্স পকাম্পানন।\n\nনীনত সুেহাি কনিদিাি পুনঃননধ যািণ প্রিদে\n\nনপ্রয় মদহােয়, অত্র নিপাট যদমন্ট কর্তযক বনণ যত নবষদয় গত ০২ আগস্ট ২০২৬ তানিদখ জানিকৃত এমনপনি িার্কযলাি নাং-০২ এি প্রনত আপনাদেি দৃনি আকষ যণ কিা র্াদে।\n\n**০২.** এক্ষদণ, গত ২৩ নিদিম্বি ২০২৬ তানিদখ অনুনিত মননটানি পনলনি কনমটি’ি ১৫তম িভাি নিদ্ধান্ত পমাতাদবক পেদশি নবদ্যমান মূল্যস্ফীনত নকছুটা িহনীয় পর্ যাদয় পনদম আিাদক নবদবচনায় ননদয় পবিিকানি খাদত ঋণ প্রবাহ ও নবননদয়াগ বৃনদ্ধি মাধ্যদম অর্ যনননতক পুনরুদ্ধাি পজািোিকিণ ও কমযিাংস্থান সৃনিি লদক্ষে নীনত সুেহাি (পিদপা পিট) নবদ্যমান শতকিা ৯.৫০ শতাাংশ হদত ৫০ পবনিি পদয়ন্ট হ্রাি কদি ৯.০০ শতাাংদশ এবাং নীনত সুেহাি কনিদিাদিি ঊর্ধ্যিীমা স্টোনডাং পলনডাং ফোনিনলটি (এিএলএফ) পিট নবদ্যমান শতকিা ১১.০০ শতাাংশ হদত ১০০ পবনিি পদয়ন্ট হ্রাি কদি ১০.০ শতাাংদশ পুনঃননধ যািণ কিা হদলা। তদব, নীনত সুেহাি কনিদিাদিি ননম্নিীমা স্টোনডাং নিদপানজট ফোনিনলটি (এিনিএফ) পিট নবদ্যমান শতকিা ৭.৫০ শতাাংদশ অপনিবনতযত িাখা হদলা।\n\n**০৩.** বনণ যত নিদ্ধান্ত ০৩ জানুয়ানি ২০২৭ তানিখ হদত কার্ যকি হদব।\n\nআপনাদেি নবশ্বস্ত,\n\n(ি. পমাহাম্মে মননরুল ইিলাম িিকাি) পনিচালক (এমনপনি) পফানঃ ৯৫৩০০৫৯",
+    "summary_en": "Official MPD Circular No. 03 (2026) issued on 2026-12-31. Clean Unicode Bangla text decoded from the official PDF. Literal English translation is pending.",
+    "key_points_en": [
+      "Original Unicode Bangla text decoded locally from the official Bangladesh Bank PDF."
+    ],
+    "annexures": [],
+    "topics": [
+      "prudential-regulation/interest-rate",
+      "debt-monetary/policy-rates"
+    ],
+    "tags": [
+      "mpd",
+      "circular",
+      "2026",
+      "official-catalog",
+      "bangla-pdf",
+      "full-text"
+    ],
+    "applies_to": [
+      "Scheduled banks",
+      "Financial institutions"
+    ],
+    "references": [],
+    "status": "active",
+    "source": {
+      "sha256": "",
+      "pdf_path": "",
+      "original_filename": "dec312026mpd3.pdf",
+      "pages": 1,
+      "official_pdf_urls": {
+        "english": null,
+        "bangla": "https://www.bb.org.bd/mediaroom/circulars/mpd/dec312026mpd3.pdf",
+        "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+      },
+      "provenance_tier": "official-portal-linked",
+      "catalog_source": "Official Bangladesh Bank Portal (bb.org.bd)"
+    },
+    "pipeline": {
+      "model": "local-pdf-extract-bn",
+      "prompt_version": "pdf-text-v2",
+      "extracted_at": "2026-12-31T12:01:15.519Z",
+      "qa_warnings": [],
+      "human_reviewed": false
+    }
+  },
+  {
     "slug": "brpd-1-circular-letter-44-2026",
     "key": {
       "family": "BRPD",
@@ -38,8 +167,8 @@
       "circular-letter",
       "2026",
       "official-catalog",
-      "bangla-pdf",
-      "full-text"
+      "full-text",
+      "bangla-pdf"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -104,6 +233,70 @@
     }
   },
   {
+    "slug": "sdad-circular-letter-28-2026",
+    "key": {
+      "family": "SDAD",
+      "issuer": "SDAD",
+      "type": "circular-letter",
+      "number": 28,
+      "year": 2026
+    },
+    "memo_no": null,
+    "title_en": "SDAD Circular Letter No. 28: Regarding Approval for the Temporary Suspension of the Core Banking System (CBS) and Related Sub-Systems as Part of the Conversion of Sonagazi Branch of National Credit and Commerce Bank PLC. from Conventional Banking to a Full-Fledged Islamic Banking Branch.",
+    "title_bn": null,
+    "date_issued": "2026-12-30",
+    "date_effective": null,
+    "original_language": "bn",
+    "addressees": [
+      "Scheduled Banks and Financial Institutions in Bangladesh"
+    ],
+    "signatory": null,
+    "body_en": "**SDAD Circular Letter No. 28 (2026)** (issued 2026-12-30, department family `SDAD`).\n\n**Official subject:** SDAD Circular Letter No. 28: Regarding Approval for the Temporary Suspension of the Core Banking System (CBS) and Related Sub-Systems as Part of the Conversion of Sonagazi Branch of National Credit and Commerce Bank PLC. from Conventional Banking to a Full-Fledged Islamic Banking Branch.\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/sdad/dec302026sdadl28.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- sdad-circular-letter-28-2026 \"path/to/official.pdf\"`.",
+    "body_original": "**SDAD Circular Letter No. 28 (2026)** (issued 2026-12-30, department family `SDAD`).\n\n**Official subject:** SDAD Circular Letter No. 28: Regarding Approval for the Temporary Suspension of the Core Banking System (CBS) and Related Sub-Systems as Part of the Conversion of Sonagazi Branch of National Credit and Commerce Bank PLC. from Conventional Banking to a Full-Fledged Islamic Banking Branch.\n\n**Direct official PDF source(s):**\n- Bangla PDF: https://www.bb.org.bd/mediaroom/circulars/sdad/dec302026sdadl28.pdf\n- Official portal: https://www.bb.org.bd/en/index.php/mediaroom/circular\n\nIndexed from the live official Bangladesh Bank portal (bb.org.bd/en/index.php/mediaroom/circular). Full text extraction and literal Bangla-to-English translation are generated once the authentic PDF is downloaded and attached locally via `npm.cmd run attach:pdf -- sdad-circular-letter-28-2026 \"path/to/official.pdf\"`.",
+    "summary_en": "Official SDAD Circular Letter No. 28 (2026) issued on 2026-12-30 by SDAD. SDAD Circular Letter No. 28: Regarding Approval for the Temporary Suspension of the Core Banking System (CBS) and Related Sub-Systems as Part of the Conversion of Sonagazi Branch of National Credit and Commerce Bank PLC. from Conventional Banking to a Full-Fledged Islamic Banking Branch.. Direct official PDF link provided from bb.org.bd.",
+    "key_points_en": [
+      "Official portal links: Bangla PDF.",
+      "Department family: SDAD (issuer SDAD)."
+    ],
+    "annexures": [],
+    "topics": [
+      "payments-digital/cybersecurity"
+    ],
+    "tags": [
+      "sdad",
+      "circular-letter",
+      "2026",
+      "official-catalog",
+      "bangla-pdf"
+    ],
+    "applies_to": [
+      "Scheduled banks",
+      "Financial institutions"
+    ],
+    "references": [],
+    "status": "active",
+    "source": {
+      "sha256": "",
+      "pdf_path": "",
+      "original_filename": "dec302026sdadl28.pdf",
+      "pages": 0,
+      "official_pdf_urls": {
+        "english": null,
+        "bangla": "https://www.bb.org.bd/mediaroom/circulars/sdad/dec302026sdadl28.pdf",
+        "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+      },
+      "provenance_tier": "official-portal-linked",
+      "catalog_source": "Official Bangladesh Bank Portal (bb.org.bd)"
+    },
+    "pipeline": {
+      "model": "official-bb-catalog",
+      "prompt_version": "bb-live-v1",
+      "extracted_at": "2026-12-31T12:00:36.001Z",
+      "qa_warnings": [],
+      "human_reviewed": false
+    }
+  },
+  {
     "slug": "fcrpd-circular-letter-23-2026",
     "key": {
       "family": "DFIM",
@@ -142,8 +335,8 @@
       "circular-letter",
       "2026",
       "official-catalog",
-      "bangla-pdf",
-      "full-text"
+      "full-text",
+      "bangla-pdf"
     ],
     "applies_to": [
       "Scheduled banks",
@@ -186,6 +379,73 @@
       "model": "local-pdf-extract-bn",
       "prompt_version": "pdf-text-v2",
       "extracted_at": "2026-12-30T11:40:34.133Z",
+      "qa_warnings": [],
+      "human_reviewed": false
+    }
+  },
+  {
+    "slug": "dmd-circular-letter-14-2026",
+    "key": {
+      "family": "DMD",
+      "issuer": "DMD",
+      "type": "circular-letter",
+      "number": 14,
+      "year": 2026
+    },
+    "memo_no": null,
+    "title_en": "DMD Circular Letter No. 14: Selection of Benchmark Government Securities and Two-Way Price Quoting",
+    "title_bn": null,
+    "date_issued": "2026-12-30",
+    "date_effective": null,
+    "original_language": "bn",
+    "addressees": [
+      "5 Years) BD0930101052 5 10-SEP-2025 10-SEP-2030 10.03 8,000.00 3.70",
+      "BD0931081204 20 24-AUG-2011 24-AUG-2031 10.25 10,650.00 4.65",
+      "BD0932851100 10 25-MAY-2022 25-MAY-2032 8.00 18,800.00 5.40",
+      "Class-3 BD0932111109 10 21-SEP-2022 21-SEP-2032 8.10 10,445.45 5.73",
+      "(Tenor: Above 5 BD0933071104 10 16-AUG-2023 16-AUG-2033 9.20 7,915.03 6.63",
+      "8 Years) BD0934311103 10 22-FEB-2024 22-FEB-2034 12.05 7,124.80 7.15"
+    ],
+    "signatory": null,
+    "body_en": "Annexure-A List of Benchmarked Securities\n\nOutstanding Original Tenor Maturity/Expiry Coupon Balance Sl. No. ISIN Maturity Issue Date (Remaining Date Rate (Taka in (Years) Maturity) Crore) BD0927011025 2 09-JUL-2025 09-JUL-2027 11.60 6,640.50 0.53 Class-1 BD0927091027 2 03-SEP-2025 03-SEP-2027 10.17 6,000.00 0.68 (Tenor: 0 to 2 BD0927171027 2 05-NOV-2025 05-NOV-2027 10.10 7,500.00 0.85 Years) BD0928261058 5 11-JAN-2023 11-JAN-2028 8.29 8,700.00 1.03 BD0928101056 5 13-SEP-2023 13-SEP-2028 9.10 8,789.83 1.71 BD0929061101 10 21-AUG-2019 21-AUG-2029 9.27 4,000.00 2.64 Class-2 BD0929151050 5 09-OCT-2024 09-OCT-2029 12.30 7,510.16 2.78 (Tenor: Above 2 BD0930321056 5 12-FEB-2025 12-FEB-2030 10.47 8,000.00 3.12 to 5 Years) BD0930101052 5 10-SEP-2025 10-SEP-2030 10.03 8,000.00 3.70 BD0931081204 20 24-AUG-2011 24-AUG-2031 10.25 10,650.00 4.65 BD0932851100 10 25-MAY-2022 25-MAY-2032 8.00 18,800.00 5.40 Class-3 BD0932111109 10 21-SEP-2022 21-SEP-2032 8.10 10,445.45 5.73 (Tenor: Above 5 BD0933071104 10 16-AUG-2023 16-AUG-2033 9.20 7,915.03 6.63 to 8 Years) BD0934311103 10 22-FEB-2024 22-FEB-2034 12.05 7,124.80 7.15 BD0934401102 10 17-APR-2024 17-APR-2034 12.15 6,404.73 7.30 BD0935291106 10 22-JAN-2025 22-JAN-2035 12.08 7,000.00 8.07 Class-4 BD0935371106 10 19-MAR-2025 19-MAR-2035 12.05 10,500.00 8.22 (Tenor: Above 8 BD0935451106 10 21-MAY-2025 21-MAY-2035 11.88 7,742.75 8.39 to 10 Years) BD0935031106 10 23-JUL-2025 23-JUL-2035 10.48 13,600.00 8.57 BD0935191108 10 19-NOV-2025 19-NOV-2035 10.39 18,000.00 8.89 BD0937901157 15 29-JUN-2022 29-JUN-2037 8.55 18,654.22 10.50 Class-5 BD0939371151 15 27-MAR-2024 27-MAR-2039 12.15 8,257.57 12.24 (Tenor: Above 10 BD0940381157 15 27-MAR-2025 27-MAR-2040 12.28 9,000.00 13.24 to 15 Years) BD0940401203 20 20-MAY-2020 20-MAY-2040 9.20 8,029.96 13.39 BD0940081153 15 27-AUG-2025 27-AUG-2040 10.28 8,500.00 13.66 BD0942901200 20 29-JUN-2022 29-JUN-2042 8.65 5,161.28 15.50 Class-6 BD0942241201 20 28-DEC-2022 28-DEC-2042 8.95 14,193.23 16.00 (Tenor: Above 15 BD0943281206 20 25-JAN-2023 25-JAN-2043 8.89 4,324.81 16.08 to 20 Years) BD0945461202 20 28-May-25 28-MAY-2045 12.24 6,632.82 18.41 BD0945081208 20 27-AUG-2025 27-AUG-2045 10.30 16,950.00 18.66",
+    "body_original": "Annexure-A List of Benchmarked Securities\n\nOutstanding Original Tenor Maturity/Expiry Coupon Balance Sl. No. ISIN Maturity Issue Date (Remaining Date Rate (Taka in (Years) Maturity) Crore) BD0927011025 2 09-JUL-2025 09-JUL-2027 11.60 6,640.50 0.53 Class-1 BD0927091027 2 03-SEP-2025 03-SEP-2027 10.17 6,000.00 0.68 (Tenor: 0 to 2 BD0927171027 2 05-NOV-2025 05-NOV-2027 10.10 7,500.00 0.85 Years) BD0928261058 5 11-JAN-2023 11-JAN-2028 8.29 8,700.00 1.03 BD0928101056 5 13-SEP-2023 13-SEP-2028 9.10 8,789.83 1.71 BD0929061101 10 21-AUG-2019 21-AUG-2029 9.27 4,000.00 2.64 Class-2 BD0929151050 5 09-OCT-2024 09-OCT-2029 12.30 7,510.16 2.78 (Tenor: Above 2 BD0930321056 5 12-FEB-2025 12-FEB-2030 10.47 8,000.00 3.12 to 5 Years) BD0930101052 5 10-SEP-2025 10-SEP-2030 10.03 8,000.00 3.70 BD0931081204 20 24-AUG-2011 24-AUG-2031 10.25 10,650.00 4.65 BD0932851100 10 25-MAY-2022 25-MAY-2032 8.00 18,800.00 5.40 Class-3 BD0932111109 10 21-SEP-2022 21-SEP-2032 8.10 10,445.45 5.73 (Tenor: Above 5 BD0933071104 10 16-AUG-2023 16-AUG-2033 9.20 7,915.03 6.63 to 8 Years) BD0934311103 10 22-FEB-2024 22-FEB-2034 12.05 7,124.80 7.15 BD0934401102 10 17-APR-2024 17-APR-2034 12.15 6,404.73 7.30 BD0935291106 10 22-JAN-2025 22-JAN-2035 12.08 7,000.00 8.07 Class-4 BD0935371106 10 19-MAR-2025 19-MAR-2035 12.05 10,500.00 8.22 (Tenor: Above 8 BD0935451106 10 21-MAY-2025 21-MAY-2035 11.88 7,742.75 8.39 to 10 Years) BD0935031106 10 23-JUL-2025 23-JUL-2035 10.48 13,600.00 8.57 BD0935191108 10 19-NOV-2025 19-NOV-2035 10.39 18,000.00 8.89 BD0937901157 15 29-JUN-2022 29-JUN-2037 8.55 18,654.22 10.50 Class-5 BD0939371151 15 27-MAR-2024 27-MAR-2039 12.15 8,257.57 12.24 (Tenor: Above 10 BD0940381157 15 27-MAR-2025 27-MAR-2040 12.28 9,000.00 13.24 to 15 Years) BD0940401203 20 20-MAY-2020 20-MAY-2040 9.20 8,029.96 13.39 BD0940081153 15 27-AUG-2025 27-AUG-2040 10.28 8,500.00 13.66 BD0942901200 20 29-JUN-2022 29-JUN-2042 8.65 5,161.28 15.50 Class-6 BD0942241201 20 28-DEC-2022 28-DEC-2042 8.95 14,193.23 16.00 (Tenor: Above 15 BD0943281206 20 25-JAN-2023 25-JAN-2043 8.89 4,324.81 16.08 to 20 Years) BD0945461202 20 28-May-25 28-MAY-2045 12.24 6,632.82 18.41 BD0945081208 20 27-AUG-2025 27-AUG-2045 10.30 16,950.00 18.66",
+    "summary_en": "Annexure-A List of Benchmarked Securities",
+    "key_points_en": [],
+    "annexures": [],
+    "topics": [
+      "debt-monetary/govt-securities"
+    ],
+    "tags": [
+      "dmd",
+      "circular-letter",
+      "2026",
+      "official-catalog",
+      "bangla-pdf",
+      "full-text"
+    ],
+    "applies_to": [
+      "Scheduled banks",
+      "Financial institutions"
+    ],
+    "references": [],
+    "status": "active",
+    "source": {
+      "sha256": "",
+      "pdf_path": "",
+      "original_filename": "dec302026dmdl14.pdf",
+      "pages": 2,
+      "official_pdf_urls": {
+        "english": null,
+        "bangla": "https://www.bb.org.bd/mediaroom/circulars/dmd/dec302026dmdl14.pdf",
+        "portal_page": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+      },
+      "provenance_tier": "official-portal-linked",
+      "catalog_source": "Official Bangladesh Bank Portal (bb.org.bd)"
+    },
+    "pipeline": {
+      "model": "local-pdf-extract",
+      "prompt_version": "pdf-text-v2",
+      "extracted_at": "2026-12-31T12:01:21.168Z",
       "qa_warnings": [],
       "human_reviewed": false
     }

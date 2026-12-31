@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T11:40:43.419Z",
-  "total_circulars": 4867,
+  "generated_at": "2026-12-31T12:01:29.611Z",
+  "total_circulars": 4871,
   "circulars_with_warnings": 6,
   "total_warnings": 8,
   "entries": [
@@ -15095,6 +15095,13 @@
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
+    },
+    {
+      "slug": "dmd-circular-letter-14-2026",
+      "title_en": "DMD Circular Letter No. 14: Selection of Benchmark Government Securities and Two-Way Price Quoting",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "local-pdf-extract"
     },
     {
       "slug": "dmd-circular-letter-15-2024",
@@ -30392,6 +30399,13 @@
       "model": "official-bb-catalog"
     },
     {
+      "slug": "mpd-circular-03-2026",
+      "title_en": "MPD Circular No. 3: Re-fixation of Interest Rate Corridor (IRC)",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "local-pdf-extract-bn"
+    },
+    {
       "slug": "mpd-circular-04-2010",
       "title_en": "MPD Circular No. 04 Cash Reserve Requirement (CRR)",
       "warnings": [],
@@ -30513,6 +30527,13 @@
     {
       "slug": "psd-1-circular-letter-03-2026",
       "title_en": "PSD-1 Circular Letter No. 03: Regarding \"Add Money\" from Card to MFS Personal Account",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "psd-1-circular-letter-04-2026",
+      "title_en": "PSD-1 Circular Letter No. 04: Regarding \"Add Money\" from Card to MFS Personal Account",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"
@@ -32452,6 +32473,13 @@
     {
       "slug": "sdad-circular-letter-27-2026",
       "title_en": "SDAD Circular Letter No. 27: Regarding the Submission of Information in the Integrated Supervision System.",
+      "warnings": [],
+      "human_reviewed": false,
+      "model": "official-bb-catalog"
+    },
+    {
+      "slug": "sdad-circular-letter-28-2026",
+      "title_en": "SDAD Circular Letter No. 28: Regarding Approval for the Temporary Suspension of the Core Banking System (CBS) and Related Sub-Systems as Part of the Conversion of Sonagazi Branch of National Credit and Commerce Bank PLC. from Conventional Banking to a Full-Fledged Islamic Banking Branch.",
       "warnings": [],
       "human_reviewed": false,
       "model": "official-bb-catalog"

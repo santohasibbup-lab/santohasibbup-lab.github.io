@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:40:43.237Z",
+  "generated_at": "2026-12-31T12:01:29.482Z",
   "nodes": {
     "bfiu-circular-34-2026": {
       "slug": "bfiu-circular-34-2026",
@@ -1158,6 +1158,32 @@
       "date_issued": "2002-05-18",
       "status": "active"
     },
+    "psd-1-circular-letter-04-2026": {
+      "slug": "psd-1-circular-letter-04-2026",
+      "is_stub": false,
+      "label": "PSD-1 Circular Letter No. 04 (2026)",
+      "title_en": "PSD-1 Circular Letter No. 04: Regarding \"Add Money\" from Card to MFS Personal Account",
+      "family": "PSD",
+      "issuer": "PSD-1",
+      "type": "circular-letter",
+      "number": 4,
+      "year": 2026,
+      "date_issued": "2026-12-31",
+      "status": "active"
+    },
+    "mpd-circular-03-2026": {
+      "slug": "mpd-circular-03-2026",
+      "is_stub": false,
+      "label": "MPD Circular No. 03 (2026)",
+      "title_en": "MPD Circular No. 3: Re-fixation of Interest Rate Corridor (IRC)",
+      "family": "MPD",
+      "issuer": "MPD",
+      "type": "circular",
+      "number": 3,
+      "year": 2026,
+      "date_issued": "2026-12-31",
+      "status": "active"
+    },
     "brpd-1-circular-letter-44-2026": {
       "slug": "brpd-1-circular-letter-44-2026",
       "is_stub": false,
@@ -1171,6 +1197,19 @@
       "date_issued": "2026-12-30",
       "status": "active"
     },
+    "sdad-circular-letter-28-2026": {
+      "slug": "sdad-circular-letter-28-2026",
+      "is_stub": false,
+      "label": "SDAD Circular Letter No. 28 (2026)",
+      "title_en": "SDAD Circular Letter No. 28: Regarding Approval for the Temporary Suspension of the Core Banking System (CBS) and Related Sub-Systems as Part of the Conversion of Sonagazi Branch of National Credit and Commerce Bank PLC. from Conventional Banking to a Full-Fledged Islamic Banking Branch.",
+      "family": "SDAD",
+      "issuer": "SDAD",
+      "type": "circular-letter",
+      "number": 28,
+      "year": 2026,
+      "date_issued": "2026-12-30",
+      "status": "active"
+    },
     "fcrpd-circular-letter-23-2026": {
       "slug": "fcrpd-circular-letter-23-2026",
       "is_stub": false,
@@ -1180,6 +1219,19 @@
       "issuer": "FCRPD",
       "type": "circular-letter",
       "number": 23,
+      "year": 2026,
+      "date_issued": "2026-12-30",
+      "status": "active"
+    },
+    "dmd-circular-letter-14-2026": {
+      "slug": "dmd-circular-letter-14-2026",
+      "is_stub": false,
+      "label": "DMD Circular Letter No. 14 (2026)",
+      "title_en": "DMD Circular Letter No. 14: Selection of Benchmark Government Securities and Two-Way Price Quoting",
+      "family": "DMD",
+      "issuer": "DMD",
+      "type": "circular-letter",
+      "number": 14,
       "year": 2026,
       "date_issued": "2026-12-30",
       "status": "active"
@@ -66274,6 +66326,8 @@
     "aml-circular-03-2002": [],
     "aml-circular-02-2002": [],
     "aml-circular-01-2002": [],
+    "psd-1-circular-letter-04-2026": [],
+    "mpd-circular-03-2026": [],
     "brpd-1-circular-letter-44-2026": [
       {
         "from": "brpd-1-circular-letter-44-2026",
@@ -66294,6 +66348,7 @@
         "is_stub": false
       }
     ],
+    "sdad-circular-letter-28-2026": [],
     "fcrpd-circular-letter-23-2026": [
       {
         "from": "fcrpd-circular-letter-23-2026",
@@ -66305,6 +66360,7 @@
         "is_stub": false
       }
     ],
+    "dmd-circular-letter-14-2026": [],
     "brpd-2-circular-letter-21-2026": [
       {
         "from": "brpd-2-circular-letter-21-2026",
@@ -73438,8 +73494,12 @@
     "aml-circular-03-2002": [],
     "aml-circular-02-2002": [],
     "aml-circular-01-2002": [],
+    "psd-1-circular-letter-04-2026": [],
+    "mpd-circular-03-2026": [],
     "brpd-1-circular-letter-44-2026": [],
+    "sdad-circular-letter-28-2026": [],
     "fcrpd-circular-letter-23-2026": [],
+    "dmd-circular-letter-14-2026": [],
     "brpd-2-circular-letter-21-2026": [],
     "fepd-1-circular-47-2026": [],
     "brpd-1-circular-letter-43-2026": [],
@@ -81580,6 +81640,22 @@
         "is_stub": false
       }
     ],
+    "psd-1-circular-letter-04-2026": [
+      {
+        "slug": "psd-1-circular-letter-04-2026",
+        "depth": 0,
+        "direction": "self",
+        "is_stub": false
+      }
+    ],
+    "mpd-circular-03-2026": [
+      {
+        "slug": "mpd-circular-03-2026",
+        "depth": 0,
+        "direction": "self",
+        "is_stub": false
+      }
+    ],
     "brpd-1-circular-letter-44-2026": [
       {
         "slug": "brpd-1-circular-letter-44-2026",
@@ -81602,6 +81678,14 @@
         "is_stub": false
       }
     ],
+    "sdad-circular-letter-28-2026": [
+      {
+        "slug": "sdad-circular-letter-28-2026",
+        "depth": 0,
+        "direction": "self",
+        "is_stub": false
+      }
+    ],
     "fcrpd-circular-letter-23-2026": [
       {
         "slug": "fcrpd-circular-letter-23-2026",
@@ -81614,6 +81698,14 @@
         "depth": 1,
         "direction": "ancestor",
         "relation_to_next": "refers_to",
+        "is_stub": false
+      }
+    ],
+    "dmd-circular-letter-14-2026": [
+      {
+        "slug": "dmd-circular-letter-14-2026",
+        "depth": 0,
+        "direction": "self",
         "is_stub": false
       }
     ],
@@ -128855,8 +128947,12 @@
     "aml-circular-03-2002": "active",
     "aml-circular-02-2002": "active",
     "aml-circular-01-2002": "active",
+    "psd-1-circular-letter-04-2026": "active",
+    "mpd-circular-03-2026": "active",
     "brpd-1-circular-letter-44-2026": "active",
+    "sdad-circular-letter-28-2026": "active",
     "fcrpd-circular-letter-23-2026": "active",
+    "dmd-circular-letter-14-2026": "active",
     "brpd-2-circular-letter-21-2026": "active",
     "fepd-1-circular-47-2026": "active",
     "brpd-1-circular-letter-43-2026": "active",
@@ -133655,11 +133751,11 @@
     "stub-fepd-circular-48": "unknown"
   },
   "stats": {
-    "total_circulars": 4867,
+    "total_circulars": 4871,
     "total_stubs": 20,
     "total_edges": 253,
     "by_status": {
-      "active": 4848,
+      "active": 4852,
       "amended": 18,
       "superseded": 0,
       "repealed": 1,
