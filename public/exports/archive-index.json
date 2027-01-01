@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:00:36.001Z",
+  "generated_at": "2027-01-01T12:23:05.875Z",
   "total_circulars": 4871,
   "official_pdf_count": 76,
   "official_portal_linked_count": 4795,
@@ -141,8 +141,8 @@
         "circular",
         "2026",
         "official-catalog",
-        "bangla-pdf",
-        "full-text"
+        "full-text",
+        "bangla-pdf"
       ],
       "pdf_path": "",
       "sha256": "",
@@ -304,8 +304,8 @@
         "circular-letter",
         "2026",
         "official-catalog",
-        "bangla-pdf",
-        "full-text"
+        "full-text",
+        "bangla-pdf"
       ],
       "pdf_path": "",
       "sha256": "",
